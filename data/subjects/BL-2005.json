@@ -1,0 +1,235 @@
+{
+  "course": "BALLB",
+  "semester": 2,
+  "code": "BL-2005",
+  "title": "Law of Torts and Consumer Protection",
+  "paper_code": "NS-3353",
+  "max_marks": 100,
+  "years_covered": [
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "status": "Auto-Processed via Gemini 2.5 Flash",
+  "questions": [
+    {
+      "id": "C1",
+      "section": "C",
+      "marks": 20,
+      "question_en": "What do you mean by Strict Liability and Absolute Liability? Explain both with the help of leading cases.",
+      "question_hi": "कठोर दायित्व का सिद्धान्त और पूर्ण दायित्व का सिद्धान्त से क्या तात्पर्य है? दोनों को मार्गदर्शन वादों की मदद से व्याख्या करें।",
+      "years": [
+        2022,
+        2023,
+        2026
+      ],
+      "repeat_count": 3,
+      "badge": "high-chance",
+      "answer_en": "**Introduction**\nStrict Liability and Absolute Liability are two fundamental principles in the Law of Torts that deal with liability without fault. Under these rules, a person can be held legally responsible for damage caused by their activities even if they were not negligent or did not intend to cause harm. These doctrines ensure accountability for hazardous and inherently dangerous undertakings.\n\n**Rule of Strict Liability (Rylands v. Fletcher)**\n* Origin: Established in the landmark English case of Rylands v. Fletcher (1868).\n* Core Principle: If a person brings onto their land anything that is likely to do mischief if it escapes, they are prima facie answerable for all the damage which is the natural consequence of its escape.\n* Non-natural User: The use of land must be non-natural or extraordinary.\n* Escape: The substance must escape from the defendant's premises to another property.\n* Exceptions: Act of God, plaintiff's own fault, act of a third party, statutory authority, or consent of the plaintiff.\n\n**Rule of Absolute Liability (MC Mehta v. Union of India)**\n* Origin: Evolved by the Supreme Court of India in M.C. Mehta v. Union of India (1987), commonly known as the Oleum Gas Leak case.\n* Rejection of Exceptions: The Supreme Court held that the English rule of strict liability with its exceptions is inadequate for a developing industrial economy.\n* No Exceptions Allowed: If any enterprise is engaged in a hazardous or inherently dangerous activity, and harm is caused due to an accident, the enterprise is absolutely and non-delegably liable.\n* Measure of Damages: Compensation must be proportional to the magnitude and capacity of the enterprise so that it acts as a deterrent.\n\n**Key Differences Between Strict and Absolute Liability**\n* Scope of Exceptions: Strict liability allows for traditional exceptions like Act of God; absolute liability permits no exceptions whatsoever.\n* Nature of Industry: Strict liability applies to non-natural use of land; absolute liability specifically targets hazardous or inherently dangerous industries.\n* Quantum of Damages: Damages under absolute liability can include exemplary damages designed to penalize wealthy enterprises, unlike the standard compensatory damages under strict liability.\n\n**Landmark Case Laws / Examples**\n* Rylands v. Fletcher (1868): Water from a reservoir constructed on the defendant's land burst through old coal shafts and flooded the plaintiff's mines. The defendants were held strictly liable.\n* M.C. Mehta v. Union of India (1987): Oleum gas leaked from a unit of Shriram Food and Fertiliser Industries in Delhi, causing harm. The Supreme Court formulated the absolute liability rule without allowing the enterprise to plead exceptions.\n\n**Conclusion**\nWhile strict liability laid the groundwork for holding individuals accountable for dangerous things brought onto land, absolute liability modernised this concept to suit modern industrial hazards in India. By eliminating exceptions, absolute liability ensures maximum protection for public health and environmental safety against hazardous industrial enterprises.",
+      "answer_hinglish": "**Simple Summary**\nStrict Liability aur Absolute Liability dono aisi doctrines hain jahan bina kisi negligence ke bhi insan ko culprit mana jata hai agar uska dangerous kaam nuksan kare.\n\n* **Rylands v. Fletcher (Strict Liability):** Agar aap apne land par koi khatarnak cheez laate ho aur wo bahar nikal kar nuksan karti hai, toh aap liable ho (exceptions allowed hain).\n* **MC Mehta v. Union of India (Absolute Liability):** India mein banaya gaya stricter rule jahan hazardous industries ke liye koi exception nahi milti agar gas leak ya accident ho.\n* **Major Difference:** Strict liability mein Act of God jaise defenses milte hain, par Absolute liability mein koi defense nahi milta aur compensation bahut heavy hoti hai.\n\n**Memory Hook**\nStrict = Rylands (Reservoir leak, exceptions allowed). Absolute = Mehta (Oleum gas, zero exceptions, heavy penalty).\n\n**Exam Tip**\nStart with Rylands v. Fletcher definition, then explain how Indian Supreme Court upgraded it in M.C. Mehta for hazardous industries."
+    },
+    {
+      "id": "C2",
+      "section": "C",
+      "marks": 20,
+      "question_en": "What do you mean by Defamation? Define its definition and bring out the difference between Libel and Slander.",
+      "question_hi": "मानहानि से आपका क्या अर्थ है? इसकी परिभाषा को परिभाषित कीजिये और अपवचन एवं अपलेखन के अन्तर को स्पष्ट कीजिये।",
+      "years": [
+        2022,
+        2023,
+        2026
+      ],
+      "repeat_count": 3,
+      "badge": "high-chance",
+      "answer_en": "**Introduction**\nDefamation is an injury to a person's reputation, good name, or standing in society. In the Law of Torts, defamation is a civil wrong (tort) and can also be a criminal offense under Section 356 of BNS (formerly Section 499 IPC). It protects an individual's right to reputation, which is considered an integral part of the right to life and personal liberty under Article 21 of the Indian Constitution.\n\n**Definition and Essential Ingredients of Defamation**\n* Definition: Publishing false statements about someone that lowers their reputation in the estimation of right-thinking members of society generally.\n* Statement must be defamatory: It must tend to expose the person to hatred, contempt, or ridicule.\n* Statement must refer to the plaintiff: A reasonable person must understand that the statement refers to the complainant.\n* Statement must be published: Communication of the defamatory matter to at least one third party other than the person defamed is mandatory.\n\n**Distinction Between Libel and Slander**\n* Form of Representation: Libel is defamation in a permanent form (written, printed, pictures, films), whereas slander is in a transient form (spoken words, gestures).\n* Legal Status in England vs. India: In English criminal law, libel is both a crime and a tort, while slander is only a civil wrong. In Indian criminal law under Section 356 BNS (formerly Section 499 IPC), both libel and slander are criminal offenses.\n* Actionability: Libel is actionable per se (without proving actual special damage), whereas slander is generally actionable only on proof of special damage (with few exceptions like imputation of unchastity or contagious disease).\n\n**Defenses Available in Defamation Suits**\n* Justification or Truth: If the defamatory statement is substantially true, it is a complete defense under civil law.\n* Fair Comment: Expression of an opinion on a matter of public interest made in good faith without malice.\n* Privilege: Absolute privilege (parliamentary/judicial proceedings) and Qualified privilege (privileged occasions like employer giving a reference).\n\n**Landmark Case Laws / Examples**\n* D.P. Choudhary v. Manjul Lata (AIR 1997 Raj): A false newspaper report claimed a girl had eloped with a boy, causing severe social ridicule. The paper was held liable for defamation.\n* Ram Jethmalani v. Smt. Indira Gandhi (2001): Emphasized the limits of qualified privilege and the necessity of establishing good faith and public interest when making defamatory allegations.\n\n**Conclusion**\nDefamation balances freedom of speech with the fundamental right to protect one's personal reputation. While free speech is essential in a democracy, the law ensures that malicious or negligent falsehoods causing reputational injury are duly penalized through civil damages and criminal sanctions.",
+      "answer_hinglish": "**Simple Summary**\nDefamation (manhani) tab hoti hai jab aap kisi ke reputation ko false statement se damage karte ho.\n\n* **Libel:** Permanent form mein defamation (jaise written article, video, ya print). Yeh actionable per se hai.\n* **Slander:** Temporary form mein defamation (jaise boli gayi baatein ya gestures). Isme actual loss prove karna padta hai.\n* **Criminal Law:** Section 356 BNS (formerly Section 499 IPC) ke andar defamation ek crime bhi hai.\n* **Defenses:** Sach bolna (Truth), Fair comment, aur Privilege.\n\n**Memory Hook**\nL for Libel = Letter/Written (Permanent). S for Slander = Spoken (Temporary).\n\n**Exam Tip**\nClearly differentiate Libel and Slander using a tabular approach or bulleted contrast points, and mention the publication requirement."
+    },
+    {
+      "id": "C3",
+      "section": "C",
+      "marks": 20,
+      "question_en": "What is Negligence? Is Negligence a separate tort. Discuss its essential ingredient.",
+      "question_hi": "असावधानी क्या है? क्या असावधानी एक पृथक अपकृत्य है इसके आवश्यक तत्वों की विवेचना कीजिए।",
+      "years": [
+        2022,
+        2023,
+        2025,
+        2026
+      ],
+      "repeat_count": 4,
+      "badge": "sure-shot",
+      "answer_en": "**Introduction**\nNegligence is both an independent tort and a specific mode of committing damage. In legal terms, negligence is the breach of a legal duty to take care, which results in unintended injury to the plaintiff. It occurs when a person acts without the standard of care that a reasonable, prudent person would exercise under similar circumstances.\n\n**Is Negligence a Separate Tort?**\n* Historical View: Jurists like Salmond considered negligence merely as a state of mind or a mode of committing other torts (like trespass or nuisance).\n* Modern View: Supported by Winfield and approved by the House of Lords in Donoghue v. Stevenson, negligence is recognized as a distinct and independent tort.\n* Independent Scope: Today, negligence has its own defined essential elements, standard of care, and remedial framework, making it a separate cause of action.\n\n**Essential Ingredients of Negligence**\n* Duty of Care: The defendant must owe a legal duty of care to the plaintiff (Neighbor Principle).\n* Breach of Duty: The defendant failed to measure up to the standard of care expected of a reasonable person.\n* Consequential Damage: The plaintiff must have suffered actual damage, injury, or loss as a direct result of the breach.\n\n**The 'Neighbor Principle' and Standard of Care**\n* Donoghue v. Stevenson (1932): Lord Atkin propounded the 'Neighbor Principle'—you must take reasonable care to avoid acts or omissions which you can reasonably foresee would injure your neighbor.\n* Standard of Care: Not perfection, but the care exercised by an ordinary, prudent, and reasonable person in the same situation.\n\n**Defenses in Negligence Actions**\n* Contributory Negligence: The plaintiff's own failure to take reasonable care contributed to the injury.\n* Volenti Non Fit Injuria: Voluntary assumption of risk by the plaintiff.\n* Inevitable Accident: An accident that could not have been prevented by the exercise of ordinary care and caution.\n\n**Landmark Case Laws / Examples**\n* Donoghue v. Stevenson (1932): A consumer found a decomposed snail in a ginger beer bottle manufactured by the defendant and fell ill, establishing the modern law of negligence and duty of care.\n* Municipal Corporation of Delhi v. Subhagwanti (AIR 1966 SC): A clock tower in Chandni Chowk collapsed, killing people. The Supreme Court held the Municipal Corporation negligent for failing to inspect and repair the aging structure.\n\n**Conclusion**\nNegligence as a separate tort forms the bedrock of modern civil liability, especially in professional malpractice, road accidents, and product liability. By establishing the duty of care and the neighbor principle, tort law ensures that careless conduct causing harm does not go unpunished.",
+      "answer_hinglish": "**Simple Summary**\nNegligence (laaparwahi) tab hoti hai jab kisi ke paas duty of care ho, wo use breach kare, aur samne wale ko nuksan ho jaye.\n\n* **Is it a separate tort?** Yes, modern law recognizes negligence as a standalone tort with its own essentials.\n* **Essentials:** Duty of care, Breach of duty, aur Actual damage.\n* **Neighbor Principle:** Lord Atkin ne Donoghue v. Stevenson mein kaha tha ki hume un sabka dhyan rakhna chahiye jo humare acts se affect ho sakte hain.\n* **Defenses:** Contributory negligence aur Volenti non fit injuria.\n\n**Memory Hook**\n3 Essentials = Duty + Breach + Damage (DBD).\n\n**Exam Tip**\nAlways mention Donoghue v. Stevenson and the 'Neighbor Principle' when explaining negligence and duty of care."
+    },
+    {
+      "id": "C4",
+      "section": "C",
+      "marks": 20,
+      "question_en": "What is meant by tresspass? What are its various kinds? What defences are available to a defendant in a case of tresspass.",
+      "question_hi": "अतिक्रमण अथवा अनाधिकार प्रवेश से आप क्या समझते हैं? इसके कितने प्रकार होते हैं? अनाधिकार प्रवेश के वाद में प्रतिवादी को अपनी प्रतिरक्षा में कौन से बचाव उपलब्ध हैं?",
+      "years": [
+        2022,
+        2023
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Introduction**\n\nTrespass in the law of torts is an unlawful interference with another person's possession of land, goods, or their physical person. It is actionable per se, meaning that the plaintiff does not need to prove actual damage to maintain an action. Trespass protects individual autonomy and property rights against direct and unauthorized physical intrusions.\n\n**Meaning and Essentials of Trespass**\n\n- **Direct Interference:** The act of intrusion must be direct and immediate, as opposed to consequential.\n- **Unlawful Entry:** There must be a physical entry or crossing of boundaries without lawful justification or the occupier's permission.\n- **Possession over Ownership:** Trespass is an offense against possession, not necessarily ownership. The person in actual physical custody or lawful possession can sue.\n- **Mental Element:** While strict intent is not always required for civil trespass, voluntary physical action is essential.\n\n**Kinds of Trespass**\n\n- **Trespass to Land:** Any unauthorized physical entry onto another person's real property, throwing objects onto it, or remaining on the property after permission has been revoked.\n- **Trespass to Goods (Chattels):** Direct and wrongful physical interference with personal property in the possession of another, such as damaging, using, or moving goods.\n- **Trespass to Person:** Encompasses actionable wrongs like assault, battery, and false imprisonment, involving direct and intentional interference with bodily integrity and personal liberty.\n\n**Defences Available to a Defendant**\n\n- **Prescription:** Acquiring a right of way or easement over property through continuous and peaceful use for a statutory period.\n- **Leave and Licence:** Entry was made with the express or implied consent or permission of the property occupier.\n- **Authority of Law:** Entry executed under statutory powers, court warrants, or police authority.\n- **Self-Defence or Defence of Property:** Using reasonable and proportionate force to protect oneself or one's property from an unlawful intruder.\n- **Necessity:** Trespass committed spontaneously to avert greater imminent public or private harm or danger, as established in cases like *Mouse's Case*.\n\n**Landmark Case Laws**\n\n- ***Basely v. Clarkson* (1681):** Established that even an accidental or unintentional entry onto another's land believing it to be one's own constitutes trespass.\n- ***Entick v. Carrington* (1765):** Landmark judgment affirming that every invasion of private property is a trespass unless justified by law.\n\n**Conclusion**\n\nTrespass remains a cornerstone tort safeguarding bodily integrity and property rights. While strict liability applies to direct physical entry, the law recognizes robust defences grounded in necessity, legal authority, and consent to maintain a fair balance between individual liberty and societal order.",
+      "answer_hinglish": "**Simple Summary**\nTrespass ka matlab hai kisi ke personal property, land, ya body par bina permission ke direct aur unlawful entry ya interference karna. Iske liye actual damage prove karna zaroori nahi hota kyunki yeh actionable per se hai.\n\n- **Kinds:** Trespass to Land (property mein ghusna), Trespass to Goods (saaman ko damage karna), aur Trespass to Person (assault/battery).\n- **Key Defences:** Leave and Licence (permission hona), Statutory Authority (kanooni adhikar), Necessity (badi aafat rokne ke liye), aur Self-Defence.\n- **Important Case:** *Basely v. Clarkson* jisme kaha gaya ki galti se bhi kisi ke land par jana trespass hai.\n\n**Memory Hook**\n'T' for Trespass, 'T' for Direct Threat/Touch/Transit onto another's property without permission.\n\n**Exam Tip**\nSection C ke liye trespass ke teenon main types likhein aur defence points headings mein explain karein."
+    },
+    {
+      "id": "C5",
+      "section": "C",
+      "marks": 20,
+      "question_en": "The tortious liability of the state has been shifted from civil tort to constitutional tort. Do you agree? Discuss with the help of decided cases.",
+      "question_hi": "राज्य का अपकृत्यात्मक दायित्व सिविल अपकृत्य से संवैधानिक अपकृत्य की ओर परिवर्तित हुआ है। क्या आप सहमत हैं? निर्णित वादों की सहायता से विवेचना कीजिए।",
+      "years": [
+        2024,
+        2025
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Introduction**\n\nThe tortious liability of the State in India has witnessed a profound evolutionary shift from traditional sovereign immunity toward strict constitutional tort liability. Under Article 300 of the Constitution of India, the state's liability is co-extensive with that of the Dominion of India and the provinces before the Constitution, which historically drew immunity from sovereign functions. However, progressive judicial activism has bridged civil torts with fundamental rights violations under Article 21, establishing direct constitutional compensation.\n\n**Evolution from Sovereign Immunity to Tortious Liability**\n\n- **Traditional Position:** Historically, the East India Company and subsequently the State claimed sovereign immunity for acts done in the exercise of sovereign powers (*Peninsular and Oriental Steam Navigation Co. v. Secretary of State for India*).\n- **Distinction of Functions:** Courts initially attempted to distinguish between sovereign functions (e.g., defense, maintenance of law and order) and non-sovereign functions (e.g., commercial activities, running railways).\n- **Inadequacy of Civil Law:** Traditional civil tort litigation involving state negligence often proved cumbersome, expensive, and limited by archaic procedural rules and sovereign defences.\n\n**Shift to Constitutional Tort**\n\n- **Article 21 and Public Law Remedies:** Courts began invoking Article 21 (Right to Life and Personal Liberty) to grant monetary compensation as a public law remedy for illegal detention, custodial torture, and police atrocities.\n- **Bypassing Sovereign Immunity:** Unlike civil suits where sovereign immunity could sometimes be pleaded, constitutional tort claims for fundamental rights violations operate outside ordinary tort defences.\n- **Strict Liability for State Excesses:** The state is held strictly liable when its instrumentalities infringe upon the sacrosanct rights guaranteed under Part III of the Constitution.\n\n**Landmark Case Laws**\n\n- ***Rudul Sah v. State of Bihar* (1983):** The Supreme Court for the first time awarded monetary compensation under Article 32 for illegal and prolonged detention, founding the modern doctrine of constitutional tort.\n- ***Nilabati Behera v. State of Orissa* (1993):** The Supreme Court held that the doctrine of sovereign immunity does not apply to public law remedies under Articles 32 and 226 for violation of fundamental rights, ordering compensation for custodial death.\n- ***Kasturi Lal Ralia Ram Jain v. State of Uttar Pradesh* (1965):** Classic case where the state escaped liability for police negligence because the act was done in the exercise of sovereign powers—a limitation later curtailed by constitutional tort jurisprudence.\n\n**Conclusion**\n\nThe transition from civil tort to constitutional tort marks a golden chapter in Indian jurisprudence. By establishing direct accountability under Articles 32 and 226, the judiciary has ensured that the shield of sovereign immunity cannot protect state instrumentalities from compensating citizens for grave fundamental rights violations.",
+      "answer_hinglish": "**Simple Summary**\nPehele state (government) apni sovereign functions (jaise police ya defense) ke naam par civil tort mein liability se bach jaati thi (*Kasturi Lal case*). Lekin Supreme Court ne Article 32 aur 226 ke tahat 'Constitutional Tort' ka concept nikala, jiske zariye fundamental rights (jaise Article 21) ke virodh hone par state ko compensation dena padta hai.\n\n- **Sovereign Immunity:** Pehele state ko immunity milti thi non-sovereign vs sovereign functions ke basis par.\n- **Constitutional Shift:** Ab illegal custody ya custodial death par civil suit ke bina direct writ petition ke zariye monetary compensation milta hai.\n- **Milestone Cases:** *Rudul Sah v. State of Bihar* aur *Nilabati Behera v. State of Orissa*.\n\n**Memory Hook**\n'Sovereign Shield' tuti jab 'Constitutional Compensation' aaya Article 21 ke tahat.\n\n**Exam Tip**\nArticle 300 mention karein aur *Kasturi Lal* (old rule) vs *Nilabati Behera* (new constitutional tort rule) ka comparison zaroor likhein."
+    },
+    {
+      "id": "B1",
+      "section": "B",
+      "marks": 10,
+      "question_en": "Explain the Latin Maxim 'Volenti non fit injuria' with the help of case law.",
+      "question_hi": "\"जानबूझकर आपत्ति लेना\" इस लैटिन सूत्र की वाद की सहायता से वर्णन करें।",
+      "years": [
+        2022,
+        2023,
+        2025,
+        2026
+      ],
+      "repeat_count": 4,
+      "badge": "sure-shot",
+      "answer_en": "**Introduction**\n\n'Volenti non fit injuria' is a well-established Latin maxim in the law of torts meaning \"to a willing person, injury is not done.\" It operates as a complete defense where a plaintiff voluntarily consents to run the risk of harm, thereby barring them from claiming damages against the defendant for any resulting injury.\n\n**Essentials of the Defence**\n\n- **Free Consent:** The consent must be voluntary, given without fraud, coercion, or undue influence.\n- **Knowledge of Risk:** The plaintiff must have full knowledge and appreciation of the nature and extent of the risk involved.\n- **Voluntary Assumption of Risk:** The plaintiff must freely choose to encounter the risk, often manifested in sports participation, employment hazards, or adventurous activities.\n\n**Exceptions and Limitations**\n\n- **Rescue Cases:** The maxim does not apply when a rescuer voluntarily rushes to save someone endangered by the defendant's negligence (*Merrington v. Ironbridge*) because public policy encourages rescue.\n- **Unfair Contract Terms:** Consent cannot be arbitrarily assumed through disclaimers that violate consumer protection or contract laws.\n- **Illegality (Ex turpi causa):** The defence fails if the act consented to involves a criminal violation or severe illegality.\n\n**Landmark Case Law**\n\n- ***Hall v. Brooklands Auto Racing Club* (1933):** Spectator at a car race injured when a car flew into the stand. Held, the spectator voluntarily consented to the obvious risks of motor racing; hence, the maxim applied.\n\n**Conclusion**\n\nVolenti non fit injuria balances personal autonomy with defendant liability. While consent exonerates the defendant, courts carefully scrutinize whether the risk was genuinely understood and freely accepted by the plaintiff.",
+      "answer_hinglish": "**Simple Summary**\n'Volenti non fit injuria' ka matlab hai ki jo vyakti apni marzi se kisi khatre ya risk ko accept karta hai, agar use nuksan ho jaye toh woh defendant par case nahi kar sakta.\n\n- **Key Conditions:** Plaintiff ko risk ka pata hona chahiye aur consent bina coercion ke free honi chahiye.\n- **Exception:** Rescue cases mein yeh rule lagoo nahi hota (jaise kisi ki jaan bachane mein khud khatre mein padna).\n- **Case:** *Hall v. Brooklands Auto Racing Club* (race track par spectator injured hone par maxin apply hui).\n\n**Memory Hook**\nVoluntary consent = No tort / No compensation.\n\n**Exam Tip**\nMaxim ka literal meaning likhein, essential elements batayein aur rescue case exception ko highlight karein."
+    },
+    {
+      "id": "B2",
+      "section": "B",
+      "marks": 10,
+      "question_en": "Define 'Negligence' what are the essential element of the tort of negligence? Explain with the help of appropriate examples.",
+      "question_hi": "\"उपेक्षा\" (असावधानी) को परिभाषित कीजिये। असावधानी के अपकृत्य के आवश्यक तत्व क्या है? उचित उदाहरणों की मदद से समझाइये।",
+      "years": [
+        2022,
+        2026
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Introduction**\n\nNegligence as a tort is the breach of a legal duty to take care which results in unintentional damage to the plaintiff. In the legal sense, negligence is not merely carelessness, but conduct that falls below the standard established by law for the protection of others against unreasonable risk of harm.\n\n**1. Essential Elements of Negligence**\n\nTo establish liability in a suit for negligence, the plaintiff must prove three essential elements:\n- **Duty of Care:** The defendant must owe a legal duty of care to the plaintiff. For example, a doctor owes a duty of care to their patient, or a driver owes a duty of care to pedestrians on the road.\n- **Breach of Duty:** There must be a breach of that legal duty by the defendant. The standard is that of a reasonable, prudent person (the standard of the man on top of a Clapham omnibus).\n- **Consequential Damage:** The plaintiff must have suffered actual damage, injury, or loss, and such damage must be the direct and proximate result of the defendant's breach.\n\n**2. Landmark Case Law: Donoghue v. Stevenson (1932)**\n\nThis is the foundational case where Lord Atkin propounded the famous 'Neighbour Principle'. It established that a person must take reasonable care to avoid acts or omissions which they can reasonably foresee would be likely to injure their neighbour (anyone so closely and directly affected by the act that they ought to be reasonably considered).\n\n**3. Indian Legal Context and Illustrations**\n\nIn Indian jurisprudence, negligence is widely applied in medical malpractice, road accidents, and public liability. For instance, in **Municipal Corporation of Delhi v. Subhagwanti (AIR 1966 SC 175)**, the clock tower in Chandni Chowk collapsed causing deaths. The municipal corporation was held liable for negligence as they failed to maintain the structure despite having a duty of care.\n\n**Conclusion**\n\nNegligence is a crucial pillar of the Law of Torts. It ensures accountability where individuals or corporate entities fail to exercise due caution, causing foreseeable harm to citizens.",
+      "answer_hinglish": "**Simple Summary:** Negligence ka matlab hai kisi ko aisi duty mein laparwahi karna jo legally owed thi, jisse samne wale ko nuksan ho jaye.\n\n- **Duty of Care:** Legal obligation ki samne wale ko nuksan na ho.\n- **Breach:** Uss duty ko todna ya standard of care se kam perform karna.\n- **Damage:** Plaintiff ko actual financial ya physical injury hona.\n- **Landmark Case:** Donoghue v. Stevenson (Neighbour Principle).\n\n**Memory Hook:** \"Duty - Breach - Damage\" (DBD formula yaad rakho).\n\n**Exam Tip:** Hamesha Donoghue v. Stevenson aur ek Indian case (jaise MCD v. Subhagwanti) mention karein to full marks milte hain."
+    },
+    {
+      "id": "B3",
+      "section": "B",
+      "marks": 10,
+      "question_en": "What is 'Injuria Sine Damnum'? Discuss with decided case laws.",
+      "question_hi": "बिना हानि के क्षति क्या है? निर्णित वादों की सहायता से समझाइए।",
+      "years": [
+        2023
+      ],
+      "repeat_count": 1,
+      "badge": "important",
+      "answer_en": "**Introduction**\n\n'Injuria Sine Damno' is a Latin maxim that means \"injury without damage\". In the law of torts, 'injuria' refers to the infringement of a legal right recognized by law, while 'damnum' means substantial physical, financial, or material loss. When a legal right is violated, the law presumes damage, and an action lies even if no actual physical or monetary loss has occurred.\n\n**1. Key Characteristics of Injuria Sine Damno**\n\n- **Violation of Legal Right:** The core requirement is that the plaintiff's absolute legal right has been breached.\n- **No Actual Loss Needed:** The plaintiff does not need to prove any monetary or physical harm to succeed in the suit.\n- **Actionable Per Se:** Such torts are actionable without proof of special damage because the law treats the violation of a legal right as a legal wrong in itself.\n\n**2. Landmark Case Law: Ashby v. White (1703)**\n\nIn this classic English case, the defendant, a returning officer, wrongfully refused to register the vote of the plaintiff (Mr. Ashby, a qualified voter). Although the candidate whom the plaintiff wanted to vote for still won the election and the plaintiff suffered no actual financial or material loss, the House of Lords held the defendant liable. Lord Holt famously stated that every injury imports a damage, even if it does not cost the party a farthing.\n\n**3. Indian Judicial Application: Bhim Singh v. State of Jammu & Kashmir (AIR 1986 SC 494)**\n\nIn this landmark Indian case, an MLA was wrongfully detained by the police while on his way to attend the assembly session, preventing him from exercising his constitutional and legal right to vote in the assembly. Although he was released later and suffered no severe bodily harm, the Supreme Court awarded exemplary damages for the gross violation of his legal and constitutional rights.\n\n**Conclusion**\n\n'Injuria Sine Damno' highlights that tort law is fundamentally designed to protect legal rights and personal dignity, not merely to compensate for economic or physical injuries.",
+      "answer_hinglish": "**Simple Summary:** Injuria Sine Damno ka matlab hai jab kisi ka legal right tute, chahe use paisa ya physical nuksan (damnum) na ho.\n\n- **Injuria:** Legal right ka virodh/violation.\n- **Damnum:** Actual monetary/physical loss.\n- **Actionable Per Se:** Bina nuksan proof kiye bhi case jeeta ja sakta hai kyunki right violate hua hai.\n- **Ashby v. White:** Vote dene se roka, candidate jeet bhi gaya, fir bhi officer liable tha.\n- **Bhim Singh Case:** MLA ko illegal detention mein rakha, Supreme Court ne exemplary damages diye.\n\n**Memory Hook:** \"Right tuta toh case banta hai, paisa doube ya na doube.\"\n\n**Exam Tip:** Ashby v. White ka reference aur Lord Holt ki statement likhne se examiner par bahut accha impression padta hai."
+    },
+    {
+      "id": "B4",
+      "section": "B",
+      "marks": 10,
+      "question_en": "What is difference between strict liability and absolute liability of tort?",
+      "question_hi": "अपकृत्य के कठोर दायित्व के सिद्धान्त एवं पूर्ण दायित्व के सिद्धान्त में क्या अन्तर है?",
+      "years": [
+        2026
+      ],
+      "repeat_count": 1,
+      "badge": "important",
+      "answer_en": "**Introduction**\n\nThe doctrines of Strict Liability and Absolute Liability form the bedrock of civil accountability for hazardous, inherently dangerous, or non-natural activities. While strict liability allows for certain traditional exceptions, absolute liability is a stricter, no-fault standard evolved by the Indian Judiciary to suit modern industrial hazards.\n\n**1. Strict Liability (Rule of Rylands v. Fletcher, 1868)**\n\n- **Origin:** Established in Rylands v. Fletcher, where a reservoir burst and flooded neighboring mines.\n- **Core Principle:** If a person brings something dangerous onto their land that is likely to cause mischief if it escapes, they are prima facie answerable for all the damage which is the natural consequence of its escape.\n- **Exceptions:** It recognizes traditional exceptions such as Act of God (Vis Major), Plaintiff's own fault, Act of a third party, Consent of the plaintiff, and Statutory authority.\n\n**2. Absolute Liability (Rule of M.C. Mehta v. Union of India, 1987)**\n\n- **Origin:** Formulated by the Supreme Court of India in the Oleum Gas Leak case following the Bhopal gas tragedy backdrop.\n- **Core Principle:** An enterprise engaged in a hazardous or inherently dangerous industry owes an absolute and non-delegable duty to the community. If any harm results from the operation of such enterprise, the enterprise is absolutely liable to compensate, and no exceptions (like Act of God) are available.\n- **Quantum of Damages:** Compensation must be deterrent, keeping in mind the magnitude and capacity of the enterprise.\n\n**3. Key Differences Between Strict and Absolute Liability**\n\n- **Exceptions:** Strict liability permits traditional defenses/exceptions; Absolute liability permits NO exceptions.\n- **Scope of Activity:** Strict liability applies to 'non-natural use of land'; Absolute liability applies to 'inherently dangerous and hazardous industries' operating on or off land.\n- **Extent of Damages:** Absolute liability often involves higher, deterrent damages geared toward massive industrial operations in developing economies.\n\n**Conclusion**\n\nWhile strict liability evolved in 19th-century industrializing Britain, absolute liability is India's progressive contribution to global tort jurisprudence, ensuring corporate accountability without escape routes.",
+      "answer_hinglish": "**Simple Summary:** Strict Liability mein kuch exceptions (jaise Act of God) milte hain, lekin Absolute Liability mein koi excuse nahi chalta—agar hazardous industry se nuksan hua toh poora compensation dena padega.\n\n- **Rylands v. Fletcher (Strict):** Non-natural use of land, escape zaroori hai, exceptions allowed.\n- **M.C. Mehta v. Union of India (Absolute):** Hazardous industry, no exceptions allowed, strict deterrent compensation.\n- **Difference:** Strict = Exceptions valid; Absolute = Zero exceptions.\n\n**Memory Hook:** \"Strict mein rasta (exception) hai, Absolute mein rasta band hai!\"\n\n**Exam Tip:** Dono cases (Rylands aur M.C. Mehta) ke naam aur unka comparison bullet points mein likhne se full marks milenge."
+    },
+    {
+      "id": "A1",
+      "section": "A",
+      "marks": 4,
+      "question_en": "Write the definition of Tort given by Prof. Salmond.",
+      "question_hi": "प्रो. सामण्ड द्वारा दी गई अपकृत्य की परिभाषा लिखिये।",
+      "years": [
+        2022,
+        2024
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Definition of Tort by Prof. Salmond**\n\nProf. Salmond defined Tort as: \"A civil wrong for which the remedy is a common law action for unliquidated damages and which is not exclusively the breach of a contract or the breach of a trust or other merely equitable obligation.\"\n\n**Key Elements of Salmond's Definition:**\n* **Civil Wrong:** A tort is fundamentally a civil wrong, distinct from criminal offenses which involve state punishment.\n* **Unliquidated Damages:** The primary remedy in tort law is unliquidated damages, meaning damages that are not pre-determined and are assessed by the court based on the injury.\n* **Exclusion of Breach of Contract/Trust:** It clearly separates tortious liability from contractual breaches or violations of equitable duties.\n\n**Conclusion:**\nProf. Salmond's definition highlights the core nature of tort law as an independent civil remedy system based on unliquidated damages.",
+      "answer_hinglish": "**Simple Summary:** Prof. Salmond ke anusar, tort ek aisi civil wrong (civil galati) hai jiska main remedy unliquidated damages (court dwara tay kiye gaye damages) maangna hai, aur yeh contract ya trust ka breach nahi hota.\n* **Civil Wrong:** Yeh criminal nahi civil matter hai.\n* **Unliquidated Damages:** Court decide karega kitna compensation milega.\n* **Distinct from Contract:** Contract ya trust todna tort nahi alag category hai.\n* **Memory Hook:** Salmond = Civil Wrong + Unliquidated Damages + No Contract.\n* **Exam Tip:** Salmond ki exact definition likh kar aana marks acche milenge."
+    },
+    {
+      "id": "A2",
+      "section": "A",
+      "marks": 4,
+      "question_en": "Public Nuisance Explain.",
+      "question_hi": "लोक उपद्रव-स्पष्ट कीजिये।",
+      "years": [
+        2022
+      ],
+      "repeat_count": 1,
+      "badge": "important",
+      "answer_en": "**Public Nuisance**\n\nPublic Nuisance is an unlawful act or omission that endangers the lives, safety, health, property, or comfort of the public, or which obstructs the public in the exercise of common rights. It is both a crime under criminal law and a tort under the law of torts.\n\n**Key Characteristics of Public Nuisance:**\n* **Widespread Effect:** It affects a class or community of persons rather than a single individual.\n* **Special Damage:** For an individual to sue in tort for public nuisance, they must prove \"special damage\"—meaning injury greater in degree and kind than that suffered by the general public.\n* **Statutory Recognition:** In India, public nuisances are also punishable under criminal provisions such as Section 268 of the IPC (corresponding to Section 270 of the BNS).\n\n**Conclusion:**\nPublic nuisance protects collective community rights, requiring proof of special individual harm to claim private civil remedies in tort.",
+      "answer_hinglish": "**Simple Summary:** Public nuisance ek aisi activity ya omission hai jo general public ki health, safety, ya comfort ko nuksan pahunchati hai.\n* **Widespread Effect:** Yeh pure community ya public ko affect karti hai, kisi ek vyakti ko nahi.\n* **Special Damage:** Agar kisi individual ko court jana hai, toh use prove karna padega ki use baaki public se zyada alag (special) nuksan hua hai.\n* **Memory Hook:** Public Nuisance = Community Problem + Special Damage Required for Tort Suit.\n* **Exam Tip:** Special damage ka point zaroor likhein kyunki CCSU exams mein ispe short notes frequent aate hain."
+    },
+    {
+      "id": "A3",
+      "section": "A",
+      "marks": 4,
+      "question_en": "Ubi jus ibi remedium. Explain.",
+      "question_hi": "जहाँ अधिकार है, वहाँ उपचार है। स्पष्ट कीजिये।",
+      "years": [
+        2022,
+        2024
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Ubi Jus Ibi Remedium**\n\n\"Ubi jus ibi remedium\" is a fundamental maxim of law of torts which translates to: \"Where there is a right, there is a remedy.\" It signifies that whenever the law gives a right, it also provides a remedy for its violation.\n\n**Core Principles of the Maxim:**\n* **Inseparability of Right and Remedy:** If a legal right is infringed, the law provides a mechanism to redress that wrong. Without a remedy, a right is merely an illusion.\n* **Ashby v. White Case:** In this landmark English case, the plaintiff was wrongfully prevented from voting. Even though his candidate won and no actual monetary loss occurred, the court held that his legal right was violated and awarded him a remedy.\n* **Limitations:** The maxim applies only to established legal rights (damnum sine injuria does not apply here).\n\n**Conclusion:**\nThis maxim serves as the cornerstone of tort law, ensuring that every legal injury finds an appropriate remedy in a court of law.",
+      "answer_hinglish": "**Simple Summary:** Is maxim ka matlab hai \"jahan adhikar hai, wahan upchar/remedy hai.\" Agar aapka koi legal right toda gaya hai, toh court aapko remedy dega.\n* **Right + Remedy:** Adhikar hai toh usko bachane ka rasta bhi law dega.\n* **Ashby v. White Case:** Vote dene se roka gaya, chahe jeet gaye ho, par right violate hua toh remedy mili.\n* **Memory Hook:** Jus = Right, Remedium = Remedy.\n* **Exam Tip:** Ashby v. White ka landmark case mention karna bilkul mat bhulna, answer high-scoring ban jayega."
+    },
+    {
+      "id": "A4",
+      "section": "A",
+      "marks": 4,
+      "question_en": "What are the objects of passing of Consumer Protection Act 1986.",
+      "question_hi": "उपभोक्ता संरक्षण अधिनियम 1986 पारित करने के क्या उद्देश्य हैं।",
+      "years": [
+        2022,
+        2023
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Introduction**\n\nThe Consumer Protection Act, 1986 was enacted by the Parliament of India to provide for better protection of the interests of consumers and to make provisions for the establishment of consumer councils and other authorities for the settlement of consumer disputes.\n\n**Main Objects of the Act**\n\n* **Protection of Rights:** To protect consumers against marketing of goods and services that are hazardous to life and property.\n* **Right to Information:** To ensure that consumers are informed about the quality, quantity, potency, purity, standard, and price of goods or services.\n* **Access to Remedies:** To provide speedy and inexpensive redressal of consumer grievances through a three-tier quasi-judicial machinery (District, State, and National Commissions).\n\n**Conclusion**\n\nThe primary objective of the 1986 Act (now repealed and replaced by the Consumer Protection Act, 2019) was to bridge the gap between powerful manufacturers/traders and vulnerable consumers by balancing the scales of justice.",
+      "answer_hinglish": "**Simple Summary**\nConsumer Protection Act, 1986 ko banane ka main maqsad aam grahakon (consumers) ke adhikaaron ki raksha karna aur unhe dhokhebaaz vyapariyon se bachana tha.\n\n* **Grahak Suraksha:** Aisi cheezon aur services se bachana jo jaan ya property ke liye khatarnak hon.\n* **Sahi Jankari:** Saman ki quality, price aur quantity ke baare mein poori jankari dena.\n* **Tez Nyay:** Consumer courts (District, State, National) ke zariye saste aur jaldi faisle dilana.\n\n**Memory Hook**\n'3-P' yaad rakho: Protection, Provision of information, aur Prompt redressal.\n\n**Exam Tip**\nAnswer mein zaroor mention karein ki 1986 act ab replace ho chuka hai Consumer Protection Act, 2019 se, lekin iska mool uddeshya grahak hit hi hai."
+    },
+    {
+      "id": "A5",
+      "section": "A",
+      "marks": 4,
+      "question_en": "Define 'Defamation'.",
+      "question_hi": "'मानहानि' को परिभाषित कीजिए।",
+      "years": [
+        2025
+      ],
+      "repeat_count": 1,
+      "badge": "important",
+      "answer_en": "**Introduction**\n\nDefamation is the publication of a false statement which injures the reputation of another person in the estimation of ordinary right-thinking members of society generally, or which tends to shun or avoid that person.\n\n**Essential Ingredients of Defamation**\n\n* **The statement must be defamatory:** It must lower the plaintiff's reputation in the eyes of the public.\n* **The statement must refer to the plaintiff:** It must be clear to the readers or listeners that the statement is about the plaintiff.\n* **The statement must be published:** It must be communicated to at least one person other than the plaintiff.\n\n**Conclusion**\n\nDefamation acts as a civil wrong (tort) under the law of torts attracting damages, and under criminal law, it is punishable under Section 356 BNS (formerly Section 499 IPC).",
+      "answer_hinglish": "**Simple Summary**\nDefamation (Manhani) ka matlab hai kisi ke khilaf koi aisi jhoothi baat bolna ya likhna jisse samaj mein uski izzat ya reputation kharab ho.\n\n* **Izzat ko Nuksan:** Statement aisi honi chahiye jo kisi ki image ko neecha dikhaye.\n* **Vyakti ki Pehchan:** Jhoothi baat sidhe taur par ussi vyakti ke baare mein honi chahiye.\n* **Publication:** Woh jhoothi baat kisi aur teesre vyakti tak pahuchni zaroori hai (sirf akele mein kehna defamation nahi hai).\n\n**Memory Hook**\n'False, Published, Reputation Down' — Jhoothi baat, sabke samne aana, aur image kharab hona.\n\n**Exam Tip**\nYeh bhi bata dein ki defamation dono civil wrong (tort) aur criminal offence (Section 356 BNS / Section 499 IPC) hai."
+    }
+  ],
+  "aliases": [
+    "205",
+    "BL-205",
+    "NS-3353"
+  ]
+}

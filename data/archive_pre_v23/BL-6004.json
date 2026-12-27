@@ -1,0 +1,234 @@
+{
+  "course": "BALLB",
+  "semester": 6,
+  "code": "BL-6004",
+  "title": "Public International Law",
+  "paper_code": "NS-3449 / PIL3446",
+  "max_marks": 100,
+  "years_covered": [
+    2017,
+    2019,
+    2022,
+    2023,
+    2024
+  ],
+  "status": "Auto-Processed via Gemini 2.5 Flash",
+  "questions": [
+    {
+      "id": "C1",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Discuss the various sources of International Law.",
+      "question_hi": "अन्तर्राष्ट्रीय विधि के विभिन्न स्रोतों की विवेचना कीजिए।",
+      "years": [
+        2017,
+        2019,
+        2022,
+        2023,
+        2024
+      ],
+      "repeat_count": 5,
+      "badge": "sure-shot",
+      "answer_en": "**Introduction** International Law is a system of rules governing relations between sovereign states. Article 38(1) of the Statute of the International Court of Justice (ICJ) is universally recognized as the authoritative statement on the sources of International Law. **1. International Conventions** Treaties and conventions are the most direct source. They create specific legal obligations for signatory states. Examples include the UN Charter and the Vienna Convention on the Law of Treaties. **2. International Custom** Customary law arises from consistent state practice followed out of a sense of legal obligation (opinio juris). It requires both duration and uniformity. **3. General Principles of Law** These are principles recognized by civilized nations, such as the principle of good faith (pacta sunt servanda) and the rule against bias (nemo judex in causa sua). **4. Judicial Decisions** Decisions of the ICJ and other international tribunals serve as subsidiary means for determining rules of law. While not binding as precedent, they carry immense persuasive weight. **5. Juristic Writings** The teachings of highly qualified publicists are used to clarify complex legal issues when other sources are ambiguous. **Landmark Case Laws** In the North Sea Continental Shelf Cases (1969), the ICJ emphasized the role of state practice and opinio juris in forming customary law. **Conclusion** The sources of International Law are dynamic and evolving, ensuring that the global legal order remains responsive to the changing needs of the international community.",
+      "answer_hinglish": "International Law ke sources ka matlab hai ki rules kahan se aate hain. Summary: ICJ ka Article 38 sabse important hai. Points: 1. Treaties (likhit agreements), 2. Customs (purani parampara jo law ban gayi), 3. General Principles (jo har civilised desh maanta hai), 4. Court decisions, 5. Experts ki books. Memory Hook: 'TCG-JE' (Treaties, Customs, General Principles, Judicial, Experts). Exam Tip: Article 38 ka zikr zaroor karna, marks badh jayenge."
+    },
+    {
+      "id": "C2",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Define recognition of states. Distinguish between de facto and de jure recognition and discuss their legal effects.",
+      "question_hi": "राज्य की मान्यता को परिभाषित कीजिए। तथ्यतः (de facto) और विधितः (de jure) मान्यता में अन्तर स्पष्ट कीजिए तथा उनके विधिक प्रभावों की विवेचना कीजिए।",
+      "years": [
+        2017,
+        2019,
+        2022,
+        2023
+      ],
+      "repeat_count": 4,
+      "badge": "sure-shot",
+      "answer_en": "**Introduction** Recognition is a formal act by which a state acknowledges the existence of another state or government, accepting it as a member of the international community. **1. De Facto Recognition** This is a provisional or temporary recognition. It acknowledges that a government has effective control over a territory but may lack stability or legitimacy. It is often a stepping stone to full recognition. **2. De Jure Recognition** This is final, absolute, and irrevocable. It implies that the recognized state or government fulfills all legal requirements and is entitled to full diplomatic relations. **3. Legal Effects** De jure recognition grants the state the right to sue in foreign courts, immunity from jurisdiction, and the right to represent the state in international organizations. De facto recognition provides limited rights, primarily concerning the administration of local affairs. **4. Distinction** De facto is based on factual control; De jure is based on legal legitimacy. De jure recognition is retroactive, validating acts performed by the government from the time it gained de facto control. **Landmark Case Laws** In the case of Luther v. Sagor (1921), the court held that de facto recognition of a government validates its legislative acts within its territory. **Conclusion** Recognition is a political act with profound legal consequences, balancing the reality of power with the requirements of international legality.",
+      "answer_hinglish": "Recognition ka matlab hai ek desh ka dusre desh ko 'legal status' dena. Summary: De facto matlab 'kaam chalaau' control, De jure matlab 'pakka' legal status. Points: De facto provisional hota hai, De jure permanent. De jure milne par hi embassy aur full diplomatic rights milte hain. Memory Hook: 'F' for Fact (temporary), 'J' for Jure (Judicial/Permanent). Exam Tip: Luther v. Sagor case ka naam zaroor likhna."
+    },
+    {
+      "id": "C3",
+      "section": "C",
+      "marks": 20,
+      "question_en": "What are the peaceful means of settlement of International Disputes? Discuss in detail.",
+      "question_hi": "अन्तर्राष्ट्रीय विवादों के निपटारे के शान्तिपूर्ण साधन क्या हैं? विस्तार से विवेचना कीजिए।",
+      "years": [
+        2017,
+        2019,
+        2022,
+        2023
+      ],
+      "repeat_count": 4,
+      "badge": "sure-shot",
+      "answer_en": "**Introduction** The UN Charter, under Article 33, mandates that parties to any dispute must seek a solution by peaceful means to maintain international peace and security. **1. Negotiation** The most direct method where parties discuss the dispute without third-party intervention. **2. Mediation** A third party (mediator) actively participates in the negotiations to suggest solutions, though these are not binding. **3. Inquiry** Used to establish the facts of a dispute through an impartial commission, which helps in resolving misunderstandings. **4. Conciliation** A combination of inquiry and mediation where a commission investigates the facts and proposes a settlement. **5. Arbitration** The settlement of disputes by judges chosen by the parties themselves. The decision (award) is binding. **6. Judicial Settlement** Settlement through a permanent court, such as the ICJ. The judgment is binding on the parties. **Landmark Case Laws** The Rann of Kutch Arbitration (1968) between India and Pakistan is a classic example of using arbitration to resolve a territorial dispute. **Conclusion** Peaceful settlement is the cornerstone of the UN Charter, emphasizing diplomacy over force to prevent global conflict.",
+      "answer_hinglish": "International disputes ko bina ladai ke suljhane ke tareeke. Summary: UN Charter ka Article 33 kehta hai ki pehle peaceful raste chuno. Points: 1. Negotiation (aapas mein baat), 2. Mediation (beech-bachav), 3. Inquiry (facts check karna), 4. Arbitration (judge appoint karke faisla), 5. Judicial (ICJ mein case). Memory Hook: 'NMIC-AJ' (Negotiation, Mediation, Inquiry, Conciliation, Arbitration, Judicial). Exam Tip: Article 33 ka reference zaroor dein."
+    },
+    {
+      "id": "C4",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Define International Law and discuss the relationship between International Law and Municipal Law.",
+      "question_hi": "अन्तर्राष्ट्रीय विधि को परिभाषित कीजिए तथा अन्तर्राष्ट्रीय विधि और राष्ट्रीय विधि के मध्य सम्बन्ध की विवेचना कीजिए।",
+      "years": [
+        2017,
+        2023,
+        2024
+      ],
+      "repeat_count": 3,
+      "badge": "high-chance",
+      "answer_en": "**Introduction** International Law is the body of rules and principles that govern the conduct of sovereign states and international organizations. It regulates relations between nations to ensure global order. **Monism Theory** This theory posits that International Law and Municipal Law are part of a single legal system. International Law is considered superior, and domestic laws must conform to it. **Dualism Theory** This theory argues that both systems are distinct and independent. International Law cannot operate within a state unless it is specifically incorporated through domestic legislation. **State Practice** In India, Article 51 of the Constitution directs the state to foster respect for international law. However, per the Supreme Court in Jolly George Varghese v. Bank of Cochin, international treaties are not enforceable unless incorporated by Parliament. **Transformation Theory** This suggests that international law must be transformed into municipal law by an act of the legislature to become binding on citizens. **Conclusion** While theories differ, modern practice shows a functional integration where states increasingly align domestic laws with international obligations to maintain global harmony.",
+      "answer_hinglish": "International Law nations ke beech ke rules hain. Municipal Law country ke apne laws hain. **Summary:** Monism kehta hai dono ek hain, Dualism kehta hai dono alag hain. **Key Points:** 1. Monism mein International Law superior hai. 2. Dualism mein domestic law ke bina International Law लागू nahi hota. 3. India mein treaty tabhi lagu hoti hai jab Parliament law banaye. **Memory Hook:** 'M' for Monism (Merged), 'D' for Dualism (Divided). **Exam Tip:** Jolly George Varghese case ka zikr zaroor karna, ye marks badhata hai."
+    },
+    {
+      "id": "C5",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Define Asylum and discuss its various kinds.",
+      "question_hi": "आश्रय (शरण) को परिभाषित कीजिए तथा इसके विभिन्न प्रकारों की विवेचना कीजिए।",
+      "years": [
+        2017,
+        2022,
+        2023
+      ],
+      "repeat_count": 3,
+      "badge": "high-chance",
+      "answer_en": "**Introduction** Asylum refers to the protection granted by a state to an individual who has left their home country due to persecution. It is a manifestation of state sovereignty. **Territorial Asylum** This is granted within the territory of the state. The state has the right to grant asylum to anyone entering its borders, provided it does not violate international obligations. **Extra-Territorial Asylum** This occurs outside the physical territory of the state, such as in embassies, consulates, or warships. It is generally restricted to temporary refuge. **Political Asylum** Granted to individuals persecuted for political opinions or activities. It is the most common form of asylum in international relations. **Extradition vs. Asylum** Extradition is the surrender of a criminal to another state, whereas asylum is the protection of a person from such surrender. **Landmark Case** In the Asylum Case (Colombia v. Peru), the ICJ held that the state granting asylum must prove that the person is being persecuted for political reasons, not for common crimes. **Conclusion** Asylum remains a vital humanitarian tool, balancing the rights of the individual against the sovereign rights of states to maintain law and order.",
+      "answer_hinglish": "Asylum matlab kisi ko dusre desh mein sharan dena. **Summary:** Jab koi apni country mein zulm se bachne ke liye dusri jagah jata hai. **Key Points:** 1. Territorial: Apne desh ki boundary ke andar. 2. Extra-territorial: Embassy ya ship par. 3. Political: Political reasons ki wajah se. **Memory Hook:** 'Asylum' = 'A' for 'Aashray' (Sharan). **Exam Tip:** Asylum aur Extradition ka difference likhna mat bhoolna, ye examiner ko pasand aata hai."
+    },
+    {
+      "id": "B1",
+      "section": "B",
+      "marks": 10,
+      "question_en": "Distinguish between 'Arbitration' and 'Judicial Settlement' for settlement of International disputes.",
+      "question_hi": "अन्तर्राष्ट्रीय विवादों के निपटारे के लिए 'मध्यस्थम' (Arbitration) एवं 'न्यायिक निपटारे' (Judicial Settlement) के मध्य अन्तर स्पष्ट कीजिए।",
+      "years": [
+        2017,
+        2019,
+        2024
+      ],
+      "repeat_count": 3,
+      "badge": "high-chance",
+      "answer_en": "**Arbitration** Arbitration is a process where parties submit their dispute to a third party (arbitrator) chosen by them. The decision (award) is binding and based on legal principles. **Judicial Settlement** This involves the resolution of disputes by a permanent court, such as the International Court of Justice (ICJ). It follows rigid procedural rules and is based on international law. **Key Differences** Arbitration is flexible regarding the choice of judges and procedure, whereas Judicial Settlement is formal and governed by the court's statute. Arbitration is often faster, while Judicial Settlement provides a more authoritative precedent. **Conclusion** Both mechanisms are essential for peaceful dispute resolution under Article 33 of the UN Charter, with the choice depending on the nature of the dispute and the parties' preference for control versus formality.",
+      "answer_hinglish": "International disputes solve karne ke do tareeke. **Summary:** Arbitration mein parties khud judge chunti hain, Judicial Settlement mein permanent court (ICJ) hota hai. **Key Points:** 1. Arbitration flexible hai. 2. Judicial Settlement formal hai. 3. Arbitration mein control parties ke paas hota hai. **Memory Hook:** 'Arbitration' = 'A' for 'Agreement' (parties agree on judge). **Exam Tip:** UN Charter Article 33 ka reference zaroor dein, ye answer ko professional banata hai."
+    },
+    {
+      "id": "B2",
+      "section": "B",
+      "marks": 10,
+      "question_en": "What is State Territory? How can state territory be acquired in International Law?",
+      "question_hi": "राज्य क्षेत्र क्या है? अन्तर्राष्ट्रीय विधि में राज्य क्षेत्र का अर्जन कैसे किया जा सकता है?",
+      "years": [
+        2017,
+        2019,
+        2023
+      ],
+      "repeat_count": 3,
+      "badge": "high-chance",
+      "answer_en": "**Introduction** State territory refers to the defined geographical area over which a sovereign state exercises its supreme authority and jurisdiction, including land, internal waters, territorial sea, and the airspace above. **Modes of Acquisition** 1. Occupation: Effective control over terra nullius (land belonging to no one). 2. Prescription: Long-continued and peaceful possession of territory. 3. Accretion: Natural increase in land area through geographical processes like river deposits. 4. Cession: Transfer of territory from one state to another via treaty. 5. Conquest: Historically used, though now largely prohibited under the UN Charter. **Conclusion** The acquisition of territory is governed by the principle of effective control and international recognition, ensuring stability in the global order.",
+      "answer_hinglish": "State territory ka matlab hai wo area jahan ek desh ka poora control hota hai. Iske acquisition ke 5 main tareeke hain: 1. Occupation (khali zameen par kabza), 2. Prescription (lambe samay se kabza), 3. Accretion (natural badlav), 4. Cession (treaty se transfer), 5. Conquest (ab illegal hai). Memory Hook: O-P-A-C-C (Occupation, Prescription, Accretion, Cession, Conquest). Exam Tip: 'Effective Control' aur 'International Recognition' keywords zaroor likhein."
+    },
+    {
+      "id": "B3",
+      "section": "B",
+      "marks": 10,
+      "question_en": "What are the different categories of diplomatic envoys? Discuss their privileges and immunities.",
+      "question_hi": "राजनयिक दूतों की विभिन्न श्रेणियाँ क्या हैं? उनकी उन्मुक्तियों एवं विशेषाधिकारों की विवेचना कीजिए।",
+      "years": [
+        2017,
+        2019
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Categories of Envoys** Under the Vienna Convention on Diplomatic Relations (1961), envoys are classified into: 1. Ambassadors or Nuncios accredited to Heads of State. 2. Envoys, Ministers, and Internuncios. 3. Charge d'affaires accredited to Ministers of Foreign Affairs. **Privileges and Immunities** 1. Inviolability of Person: Diplomatic agents cannot be arrested or detained. 2. Immunity from Jurisdiction: They enjoy immunity from criminal, civil, and administrative jurisdiction of the receiving state. 3. Inviolability of Premises: The embassy building and archives are protected from search or seizure. **Conclusion** These immunities are not for personal benefit but to ensure the efficient performance of diplomatic functions as representatives of their states.",
+      "answer_hinglish": "Diplomatic envoys wo log hain jo ek desh ko dusre desh mein represent karte hain. Inki 3 categories hoti hain: Ambassadors, Ministers, aur Charge d'affaires. Inhe kuch special rights milte hain: 1. Arrest nahi ho sakte, 2. Local courts ka jurisdiction in par nahi lagta, 3. Embassy ki building safe rehti hai. Memory Hook: 'Diplomatic Immunity = No Arrest + No Court'. Exam Tip: Vienna Convention 1961 ka zikr zaroor karein."
+    },
+    {
+      "id": "A1",
+      "section": "A",
+      "marks": 4,
+      "question_en": "What is Extradition?",
+      "question_hi": "प्रत्यार्पण क्या है?",
+      "years": [
+        2017,
+        2019,
+        2022
+      ],
+      "repeat_count": 3,
+      "badge": "high-chance",
+      "answer_en": "**Definition** Extradition is the formal process by which one state surrenders an individual accused or convicted of a crime to another state for trial or punishment. **Key Principles** 1. Principle of Double Criminality: The act must be a crime in both states. 2. Principle of Specialty: The person can only be tried for the specific crime for which they were extradited. 3. Political Offence Exception: Political offenders are generally not extradited. Extradition is a vital tool for international criminal justice.",
+      "answer_hinglish": "Extradition ka matlab hai ek desh ka criminal ko dusre desh ko saunp dena taaki wahan uska trial ho sake. Iske 3 rules hain: 1. Dono desh mein crime hona chahiye, 2. Sirf usi crime ke liye trial hoga jiske liye extradite kiya gaya, 3. Political criminals ko usually nahi diya jata. Memory Hook: 'Criminal Exchange'. Exam Tip: 'Double Criminality' aur 'Specialty' terms zaroor use karein."
+    },
+    {
+      "id": "A2",
+      "section": "A",
+      "marks": 4,
+      "question_en": "What is Continental Shelf?",
+      "question_hi": "महाद्वीपीय मग्नतट क्या है?",
+      "years": [
+        2022,
+        2024
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Definition** The Continental Shelf refers to the seabed and subsoil of the submarine areas that extend beyond the territorial sea throughout the natural prolongation of a coastal state's land territory. **Legal Status** Under the UN Convention on the Law of the Sea (UNCLOS), coastal states have sovereign rights over the shelf for exploring and exploiting natural resources. **Key Features** * It includes mineral and non-living resources of the seabed. * It excludes the superjacent waters, which remain high seas. The Continental Shelf grants a state exclusive economic jurisdiction over the seabed up to 200 nautical miles or more, depending on geological criteria.",
+      "answer_hinglish": "Simple Summary: Continental Shelf coastal state ka wo samundari hissa hai jo zameen ka natural extension hota hai. Points: 1. Isme state ko minerals aur oil nikalne ka exclusive right hota hai. 2. Ye territorial sea ke bahar hota hai. 3. Isme sirf seabed par adhikar hota hai, pani par nahi. Memory Hook: 'Shelf' matlab zameen ka shelf jo pani ke andar extend ho raha hai. Exam Tip: UNCLOS ka zikr zaroor karein."
+    },
+    {
+      "id": "A3",
+      "section": "A",
+      "marks": 4,
+      "question_en": "What is the legal effect of recognition?",
+      "question_hi": "मान्यता के विधिक प्रभाव क्या हैं?",
+      "years": [
+        2017,
+        2023
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Definition** Recognition is the formal acknowledgment by an existing state that a new entity possesses the necessary qualifications of statehood. **Legal Effects** * Capacity to sue and be sued in the courts of the recognizing state. * Right to enter into diplomatic relations and treaties. * Protection of state immunity for its property and representatives. Recognition validates the new state's legal acts within the territory of the recognizing state, ensuring international stability.",
+      "answer_hinglish": "Simple Summary: Recognition ka matlab hai jab ek purana desh naye desh ko 'state' maanta hai. Points: 1. Naya desh ab dusre deshon ke saath treaty kar sakta hai. 2. Wo dusre desh ki courts mein case file kar sakta hai. 3. Use diplomatic immunity milti hai. Memory Hook: 'Recognition' = 'Identity Card' of a state. Exam Tip: Declaratory aur Constitutive theory ka ek line mein mention karein."
+    },
+    {
+      "id": "A4",
+      "section": "A",
+      "marks": 4,
+      "question_en": "What is Neutrality in International Law?",
+      "question_hi": "अन्तर्राष्ट्रीय विधि के अन्तर्गत तटस्थता क्या है?",
+      "years": [
+        2019,
+        2022
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Definition** Neutrality is the legal status of a state that abstains from participating in an armed conflict between other states. **Core Principles** * Impartiality: The neutral state must not favor any belligerent party. * Abstention: It must not provide military aid or allow its territory to be used for hostile acts. * Acquiescence: It must accept the restrictions imposed by belligerents on its trade. Neutrality ensures that a state remains outside the sphere of war, preserving its sovereignty and preventing the conflict from expanding.",
+      "answer_hinglish": "Simple Summary: Neutrality ka matlab hai 'war se door rehna'. Points: 1. Neutral desh kisi bhi side ko support nahi karega. 2. Apni zameen ka istemal war ke liye nahi karne dega. 3. Military help dena mana hai. Memory Hook: 'Neutral' = 'No side'. Exam Tip: Hague Convention 1907 ka reference dein."
+    },
+    {
+      "id": "A5",
+      "section": "A",
+      "marks": 4,
+      "question_en": "What is State Responsibility?",
+      "question_hi": "राज्य उत्तरदायित्व क्या है?",
+      "years": [
+        2017,
+        2019
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Definition of State Responsibility**\nState responsibility is a fundamental principle of international law which dictates that when a state commits an internationally wrongful act against another state, it incurs legal liability to make reparation for the injury caused.\n\n**Key Elements**\n* **Attributability:** The act must be attributable to the state under international law, such as actions by state organs or officials.\n* **Breach of Obligation:** The conduct must constitute a breach of an international legal obligation binding upon that state.\n* **Reparation:** The state is obligated to provide full reparation for the injury, which may include restitution, compensation, or satisfaction.\n\n**Conclusion**\nIn essence, state responsibility serves as the enforcement mechanism of international law, ensuring that states remain accountable for their conduct in the global arena.",
+      "answer_hinglish": "Simple Summary: State responsibility ka matlab hai ki agar koi desh international law todta hai, toh use uski zimmedari leni padegi aur nuksan ki bharpai (reparation) karni hogi. Key points: 1. Act state ke kisi official ya organ dwara kiya gaya ho. 2. International law ka violation hua ho. 3. Nuksan ki bharpai karna zaroori hai. Memory Hook: 'Wrongful Act = Liability'. Exam Tip: Answer mein 'Draft Articles on Responsibility of States for Internationally Wrongful Acts' ka zikr zaroor karein, ye International Law Commission ka document hai."
+    }
+  ],
+  "aliases": [
+    "NS-3449",
+    "3449",
+    "BL-6004",
+    "BL-604",
+    "604",
+    "NP-3446",
+    "PIL3446"
+  ]
+}

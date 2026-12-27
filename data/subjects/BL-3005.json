@@ -1,0 +1,241 @@
+{
+  "course": "BALLB",
+  "semester": 3,
+  "code": "BL-3005",
+  "title": "Indian Legal and Constitutional History",
+  "paper_code": "378206 / 378405 / NS-3404",
+  "max_marks": 100,
+  "years_covered": [
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+  ],
+  "status": "Auto-Processed via Gemini 2.5 Flash",
+  "questions": [
+    {
+      "id": "C1",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Discuss the salient features of the Government of India Act 1935 and its significance in constitutional history.",
+      "question_hi": "भारत सरकार अधिनियम 1935 की प्रमुख विशेषताओं और संवैधानिक इतिहास में इसके महत्व की विवेचना कीजिए।",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "repeat_count": 5,
+      "badge": "sure-shot",
+      "answer_en": "**Introduction** The Government of India Act 1935 was the longest and most complex piece of legislation passed by the British Parliament for India, serving as the blueprint for the current Constitution of India. **All-India Federation** The Act proposed a federation consisting of British Indian provinces and Princely States, though it never fully materialized due to the reluctance of the states. **Provincial Autonomy** It abolished Dyarchy in provinces and introduced provincial autonomy, allowing elected ministers to manage provincial departments. **Division of Powers** The Act introduced three lists: Federal, Provincial, and Concurrent, clearly demarcating legislative authority between the Centre and the Provinces. **Establishment of Federal Court** It established a Federal Court in 1937 to resolve disputes between the Centre and provinces and to interpret the Act. **Abolition of Indian Council** The Secretary of State’s Council was abolished and replaced with a team of advisors. **Significance** It provided the structural framework for the Indian Constitution, with many provisions like the federal structure and emergency powers being directly incorporated into the 1950 Constitution. **Conclusion** Despite its limitations and lack of true sovereignty, the 1935 Act remains the most significant constitutional milestone in pre-independence India.",
+      "answer_hinglish": "Summary: Ye Act British India ka sabse bada law tha aur hamare current Constitution ka base hai. Key points: 1. All-India Federation ka idea diya. 2. Provinces ko autonomy di (Dyarchy khatam). 3. Power ko 3 lists mein baanta (Federal, Provincial, Concurrent). 4. Federal Court banaya. Memory Hook: '1935 = Blueprint of Constitution'. Exam Tip: Mention zaroor karna ki 1935 Act ke bahut saare features aaj bhi hamare Constitution mein hain."
+    },
+    {
+      "id": "C2",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Discuss the judicial reforms introduced by Lord Cornwallis in Bengal, Bihar, and Orissa.",
+      "question_hi": "बंगाल, बिहार और उड़ीसा में लॉर्ड कार्नवालिस द्वारा शुरू किए गए न्यायिक सुधारों की विवेचना कीजिए।",
+      "years": [
+        2021,
+        2023,
+        2024,
+        2025
+      ],
+      "repeat_count": 4,
+      "badge": "sure-shot",
+      "answer_en": "**Introduction** Lord Cornwallis introduced comprehensive judicial reforms in 1793, known as the 'Cornwallis Code', to separate executive and judicial functions. **Separation of Powers** The most significant reform was the separation of revenue collection from the administration of justice, stripping Collectors of their judicial powers. **Hierarchy of Courts** He established a structured hierarchy: Munsiff Courts, Registrar Courts, Zila Courts, Provincial Courts of Appeal, and the Sadar Diwani Adalat. **Codification of Laws** Cornwallis emphasized the rule of law by codifying regulations, ensuring that the government itself was subject to the law. **Professionalization of Judiciary** He introduced the concept of a professional judiciary, where judges were paid fixed salaries and were accountable for their decisions. **Police Reforms** He created the post of 'Daroga' to head police stations, establishing a formal police system in rural areas. **Landmark Example** The Cornwallis Code of 1793 is the primary example of his attempt to bring legal certainty to the British administration in India. **Conclusion** Cornwallis's reforms laid the foundation for the modern Indian judicial system by introducing the principle of legal equality and institutional hierarchy.",
+      "answer_hinglish": "Summary: Cornwallis ne 1793 mein 'Cornwallis Code' lakar judicial system ko organize kiya. Key points: 1. Collector se judicial power le li (Separation of powers). 2. Courts ki hierarchy banayi (Munsiff se Sadar Adalat tak). 3. Laws ko codify kiya taaki rule of law chale. 4. Police system mein 'Daroga' ka post introduce kiya. Memory Hook: 'Cornwallis = Code & Hierarchy'. Exam Tip: 'Separation of Powers' point zaroor likhna, ye sabse important hai."
+    },
+    {
+      "id": "C3",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Discuss the composition, jurisdiction, and working of the Mayor's Court established under the Charter of 1726.",
+      "question_hi": "1726 के चार्टर के तहत स्थापित मेयर कोर्ट के गठन, क्षेत्राधिकार और कार्यप्रणाली की विवेचना कीजिए।",
+      "years": [
+        2022,
+        2023,
+        2025
+      ],
+      "repeat_count": 3,
+      "badge": "high-chance",
+      "answer_en": "**Introduction** The Charter of 1726 was a landmark document that established Mayor's Courts in the three Presidency towns of Bombay, Calcutta, and Madras. **Composition** Each Mayor's Court consisted of a Mayor and nine Aldermen, seven of whom were required to be natural-born British subjects. **Jurisdiction** The court had jurisdiction over all civil suits and actions arising within the town and its subordinate factories. **Working of the Court** The court functioned as a court of record and followed English law and procedure, which was a significant shift from the previous system. **Appellate Mechanism** Appeals from the Mayor's Court lay to the Governor and Council, and further appeals could be made to the King-in-Council in England. **Limitations** The court faced criticism for being unfamiliar with local customs and for the lack of legal expertise among the Mayor and Aldermen. **Significance** It marked the formal introduction of English law into India, establishing a judicial system that mirrored the English model. **Conclusion** While the Mayor's Court was eventually replaced by the Supreme Court in 1774, it served as the first attempt to establish a formal, structured judicial system in the Presidency towns.",
+      "answer_hinglish": "Summary: 1726 Charter ne Presidency towns (Bombay, Calcutta, Madras) mein Mayor's Court banaye. Key points: 1. Mayor aur 9 Aldermen hote the. 2. Civil cases handle karte the. 3. English law aur procedure follow hota tha. 4. Appeal Governor-in-Council ke paas jati thi. Memory Hook: '1726 = English Law in India'. Exam Tip: Ye point zaroor likhna ki ye pehli baar tha jab India mein formal English judicial structure aaya."
+    },
+    {
+      "id": "C4",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Discuss the Regulating Act 1773, its causes, and main provisions.",
+      "question_hi": "रेगुलेटिंग एक्ट 1773, इसके कारणों और मुख्य प्रावधानों की विवेचना कीजिए।",
+      "years": [
+        2021,
+        2023,
+        2025
+      ],
+      "repeat_count": 3,
+      "badge": "high-chance",
+      "answer_en": "**Introduction** The Regulating Act of 1773 was the first legislative step taken by the British Parliament to control and regulate the affairs of the East India Company in India. It marked the beginning of centralized administration.\n\n**Causes of the Act**\n* The financial crisis of the East India Company due to corruption and mismanagement.\n* The need to curb the arbitrary powers of the Company officials.\n* The demand for parliamentary oversight over the Company's territorial acquisitions.\n\n**Main Provisions**\n* **Governor-General of Bengal:** The Governor of Bengal was designated as the Governor-General of Bengal, with a Council of four members to assist him.\n* **Centralization:** The Presidencies of Bombay and Madras were made subordinate to the Governor-General of Bengal.\n* **Supreme Court:** A Supreme Court was established at Calcutta in 1774, consisting of a Chief Justice and three puisne judges.\n* **Control over Servants:** Company officials were prohibited from accepting bribes or engaging in private trade.\n* **Court of Directors:** The Court of Directors was required to report all revenue and civil/military affairs to the British government.\n\n**Landmark Case Laws**\n* The Act was tested in the *Trial of Nandakumar (1775)*, which highlighted the jurisdictional confusion between the Governor-General and the Supreme Court.\n\n**Conclusion** While the Act suffered from structural defects, it established the foundation for the British constitutional framework in India, shifting the Company from a purely commercial body to a political entity.",
+      "answer_hinglish": "Simple Summary: Yeh British Parliament ka pehla attempt tha Company ko control karne ka. Causes: Company ka financial loss aur corruption. Provisions: Bengal ke Governor ko Governor-General banaya, Bombay/Madras ko subordinate kiya, aur Calcutta mein Supreme Court banaya. Memory Hook: 'G-C-S' (Governor-General, Centralization, Supreme Court). Exam Tip: Mention zaroor karna ki ye pehla step tha British control ka."
+    },
+    {
+      "id": "C5",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Critically analyze the Patna Case and its impact on the legal history of India.",
+      "question_hi": "पटना केस का आलोचनात्मक विश्लेषण कीजिए और भारतीय कानूनी इतिहास पर इसके प्रभाव को बताइए।",
+      "years": [
+        2021,
+        2023,
+        2025
+      ],
+      "repeat_count": 3,
+      "badge": "high-chance",
+      "answer_en": "**Introduction** The Patna Case (1777-1779) is a landmark event in Indian legal history that exposed the severe jurisdictional conflicts between the Supreme Court at Calcutta and the Provincial Courts (Adalats).\n\n**Facts of the Case**\n* The dispute involved the estate of a deceased Muslim merchant, Shahbaz Beg Khan. His widow, Nadara Begum, and his nephew, Bahadur Beg, fought over the inheritance.\n* The Provincial Council at Patna decided in favor of the nephew. The widow appealed to the Supreme Court at Calcutta.\n\n**The Conflict**\n* The Supreme Court issued warrants against the Provincial Council members for their judicial actions. This led to a direct confrontation between the executive and the judiciary.\n* The Court held that the Provincial Council was liable for damages for their judicial decisions.\n\n**Impact on Legal History**\n* It highlighted the ambiguity of the Regulating Act 1773 regarding the jurisdiction of the Supreme Court over the Company's servants.\n* It led to the enactment of the Act of Settlement 1781, which clearly defined the limits of the Supreme Court's jurisdiction.\n\n**Landmark Case Laws**\n* *Nadara Begum v. Bahadur Beg (1779)*: The case resulted in heavy damages against the Council members, causing administrative paralysis.\n\n**Conclusion** The Patna Case was a turning point that forced the British Parliament to rectify the flaws of the 1773 Act, ensuring a clearer separation of powers between the executive and the judiciary.",
+      "answer_hinglish": "Simple Summary: Yeh case Supreme Court aur Provincial Council ke beech ki ladai thi. Facts: Inheritance dispute mein Supreme Court ne Council members ko arrest karwaya. Impact: Isse administrative chaos hua aur baad mein Act of Settlement 1781 lana pada. Memory Hook: 'Patna-Conflict-Settlement'. Exam Tip: Focus on how this case forced the British to clarify judicial powers.",
+      "explanation_hi_full": "**Aasaan Bhasha mein Introduction / Core Concept** Hello students! Aaj hum Indian Legal and Constitutional History ka ek bahut hi important topic discuss karenge—The Patna Case (1777-1779). Dosto, jab Regulating Act of 1773 aaya, toh usne Calcutta mein Supreme Court toh bana di, lekin ye clear nahi tha ki Supreme Court ki power kahan tak hai aur Provincial Courts (jo Company ke officials chalate the) ki power kahan tak. Patna Case isi confusion ka result tha. Ye case ek 'jurisdictional battle' thi jisme judiciary aur executive aamne-saamne aa gaye the. Iska impact itna bada tha ki British Parliament ko Act of Settlement 1781 lana pada.\n\n**Har Heading & Sub-point ki Poori Explanation**\n\n**Facts of the Case:**\n\n Shahbaz Beg Khan naam ke ek ameer Muslim merchant the, jinki death ho gayi. Unki property ko lekar unki widow (Nadara Begum) aur unke nephew (Bahadur Beg) ke beech jhagda shuru ho gaya. Provincial Council at Patna ne case sunkar nephew ke favour mein faisla diya. Lekin Nadara Begum ne is faisle ko challenge karte hue Calcutta ki Supreme Court mein appeal kar di.\n\n**The Conflict:**\n\n Supreme Court ne Patna Council ke members ke khilaf warrants issue kar diye. Socho, ek court dusre court ke judges ko arrest kar rahi hai! Supreme Court ka kehna tha ki Provincial Council ke members ne galat faisla diya hai aur unhe damages (harjana) bharna padega. Isse administrative kaam ruk gaya kyunki koi bhi official faisla lene se darrne laga.\n\n**Impact on Legal History:**\n\n Is case ne dikha diya ki Regulating Act 1773 mein kitni kamiyan thi. Supreme Court ko lag raha tha ki wo sab par control rakhti hai, jabki Company ke officials ko lag raha tha ki unhe local laws ke hisaab se kaam karne ka haq hai. Is clash ne British Parliament ko majboor kiya ki wo judiciary aur executive ke beech ki line clear karein.\n\n**Sections / Articles & Dual Citations**\n\n Is case mein koi specific 'Section' nahi tha, balki Regulating Act 1773 ke 'Jurisdiction' wale clauses ka issue tha. Iske baad aaya Act of Settlement 1781, jisne Supreme Court ki power ko limit kiya aur Provincial Courts ko legal protection di. Yaad rakhiye, is samay koi IPC ya CrPC nahi thi, isliye hum sirf Regulating Act 1773 aur Act of Settlement 1781 par focus karenge.\n\n**Case Laws ka Matlab**\n\n**Nadara Begum v. Bahadur Beg (1779):**\n\n Is case mein Supreme Court ne Provincial Council ke members ko heavy damages dene ka order diya. Iska main legal issue ye tha ki kya Supreme Court ke paas Provincial Courts ke judicial acts ko judge karne ki power hai? Court ne kaha 'Haan', lekin isse administrative chaos fail gaya. Is faisle ne ye sabit kiya ki bina clear jurisdiction ke judiciary aur executive dono ek dusre ke kaam mein rukawat ban sakte hain.\n\n**Exam Writing Tip / Conclusion**\n\n 20 marks ka answer hai, toh presentation par dhyan dein. Sabse pehle 'Regulating Act 1773' aur 'Jurisdictional Conflict' keywords ko underline karein. 'Act of Settlement 1781' ko conclusion mein zaroor likhein, kyunki wahi is case ka final outcome hai. Flowchart banayein jisme dikhayein: Conflict -> Administrative Paralysis -> Act of Settlement. Ye approach aapko exam mein top marks dilwayegi!"
+    },
+    {
+      "id": "B1",
+      "section": "B",
+      "marks": 10,
+      "question_en": "Discuss the objectives and provisions of the Act of Settlement, 1781.",
+      "question_hi": "बंदोबस्त अधिनियम (Act of Settlement), 1781 के उद्देश्यों और प्रावधानों की विवेचना कीजिए।",
+      "years": [
+        2024,
+        2025
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Objectives of the Act** The Act of Settlement 1781 was passed to remove the defects of the Regulating Act 1773 and to resolve the jurisdictional conflicts between the Supreme Court and the Governor-General-in-Council.\n\n**Main Provisions**\n* **Exemption of Officials:** The acts of the Governor-General and Council were exempted from the jurisdiction of the Supreme Court.\n* **Jurisdiction Defined:** The Supreme Court's jurisdiction was limited to Calcutta residents only.\n* **Personal Law:** The Act mandated that the Supreme Court must respect the religious and personal laws of Hindus and Muslims.\n* **Provincial Courts:** The appellate jurisdiction of the Governor-General-in-Council over the Provincial Courts was formally recognized.\n\n**Conclusion** This Act was a significant remedial measure that restored the authority of the Company's administration and established a more stable legal framework for the British in India.",
+      "answer_hinglish": "Simple Summary: Yeh 1773 Act ki galtiyon ko sudharne ke liye laya gaya tha. Provisions: Supreme Court ki power ko limit kiya, Governor-General ko immunity di, aur personal laws ko respect karne ka rule banaya. Memory Hook: 'Settlement = Removing Conflict'. Exam Tip: Mention that it protected the Governor-General from judicial interference.",
+      "explanation_hi_full": "**Aasaan Bhasha mein Introduction / Core Concept**\n\nHello students! Aaj hum padhenge Act of Settlement, 1781 ke baare mein. Dekhiye, 1773 ka Regulating Act jab aaya, toh usne Supreme Court of Calcutta toh bana di, lekin usne Governor-General aur Supreme Court ke beech ek badi ladai (jurisdictional conflict) paida kar di. Supreme Court ko lagta tha ki wo Company ke har kaam mein interfere kar sakti hai. Is conflict ko khatam karne aur administration ko smooth banane ke liye British Parliament ne 1781 mein ye Act of Settlement pass kiya. Iska main maqsad tha Company ke officials ko Supreme Court ki hadd se bahar rakhna aur local customs ki izzat karna.\n\n**Har Heading & Sub-point ki Poori Explanation**\n\n* **Exemption of Officials:** Is Act ne saaf kar diya ki Governor-General aur unki Council ne agar apne official capacity mein koi kaam kiya hai, toh Supreme Court unhe arrest ya punish nahi kar sakti. Ye Company ke administration ko stable rakhne ke liye zaroori tha.\n\n* **Jurisdiction Defined:** Supreme Court ki power ko limit kar diya gaya. Ab wo sirf Calcutta ke rehne wale logon par hi apna jurisdiction chala sakti thi, poore Bengal par nahi.\n\n* **Personal Law:** Ye bahut important point hai. Act ne mandate kiya ki Court ko Hindus aur Muslims ke personal laws (jaise unke religious customs) ka poora dhyan rakhna hoga. Agar koi case Hindu ka hai, toh Hindu law se, aur Muslim ka hai, toh Muslim law se decide hoga.\n\n* **Provincial Courts:** Isne Governor-General-in-Council ko Provincial Courts ke liye appellate authority bana diya, jisse administration mein hierarchy clear ho gayi.\n\n**Sections / Articles & Dual Citations**\n\nIs Act mein koi specific 'Section' numbers nahi hain jo aaj ke IPC/BNS ki tarah cite kiye jayein, kyunki ye ek colonial era ka remedial act tha. Iska main focus 'Jurisdictional Separation' par tha, jise aap apne answer mein 'Statutory Limitation of Judicial Power' ke roop mein likh sakte hain.\n\n**Case Laws ka Matlab**\n\nIs specific topic ke liye koi landmark case law nahi hai, kyunki ye Act khud ek legislative solution tha jo purani problems ko solve karne ke liye laya gaya tha. Exam mein aap statutory provisions par focus karein.\n\n**Exam Writing Tip / Conclusion**\n\n10 marks ka answer likhte waqt 'Objectives' aur 'Provisions' ko alag-alag headings mein likhein. 'Jurisdictional Conflict' aur 'Personal Law Protection' jaise keywords ko underline zaroor karein. Conclusion mein ye zaroor likhein ki ye Act British legal framework ko India mein stabilize karne ka pehla bada kadam tha."
+    },
+    {
+      "id": "B2",
+      "section": "B",
+      "marks": 10,
+      "question_en": "Discuss the provisions and importance of the Indian Independence Act, 1947.",
+      "question_hi": "भारतीय स्वतंत्रता अधिनियम, 1947 के प्रावधानों और महत्व की विवेचना कीजिए।",
+      "years": [
+        2022,
+        2024
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Introduction**\nThe Indian Independence Act, 1947, passed by the British Parliament, gave legislative effect to the Mountbatten Plan and partitioned British India into two independent dominions.\n\n**Key Provisions**\n1. **Creation of Two Dominions:** Establishment of India and Pakistan as independent dominions effective August 15, 1947.\n2. **End of British Paramountcy:** Lapse of British paramountcy over princely states and treaties with tribal areas.\n3. **Constitutional Freedom:** Constituent Assemblies of both dominions were empowered to frame their respective constitutions without British interference.\n\n**Importance**\nIt marked the peaceful legal culmination of the Indian national movement and birth of the world's largest democracy.\n\n**Conclusion**\nThe Act successfully ended two centuries of colonial rule through a legislative enactment.",
+      "answer_hinglish": "**2-Minute Breakdown**\n* **Summary:** 1947 Act ne India aur Pakistan do independent countries banaye aur British rule khatam kiya.\n* **Key Feature:** Constituent Assembly ko sovereign power di constitution banane ke liye.\n* **Memory Hook:** '1947 Act = Partition + Dominion Status + End of British Paramountcy'.",
+      "explanation_hi_full": "**Aasaan Bhasha mein Introduction / Core Concept**\n\nHello students! Indian Independence Act, 1947 hamare desh ke itihas ka sabse important law hai. Ye British Parliament dwara pass kiya gaya aakhri bada act tha, jisne Mountbatten Plan ko legal shakal di. Iska core idea tha British rule ko khatam karke India aur Pakistan ko do alag-alag 'Dominions' mein baantna aur unhe poori azadi dena.\n\n**Har Heading & Sub-point ki Poori Explanation**\n\n1. **Creation of Two Dominions:** 15 August 1947 se India aur Pakistan do independent dominions ban gaye. Iska matlab tha ki British Crown ka control khatam ho gaya.\n\n2. **End of British Paramountcy:** Pehle princely states (riyasatein) British Crown ke under thi. Is act ne British paramountcy ko khatam kar diya, jisse states ke paas option aaya ki wo India ya Pakistan mein join karein ya independent rahein.\n\n3. **Constitutional Freedom:** Dono dominions ki Constituent Assemblies ko ye power mili ki wo apne desh ka Constitution khud banayein. British Parliament ka koi interference nahi raha.\n\n**Sections / Articles & Dual Citations**\n\nIs act mein koi specific 'Section' numbers nahi hain jo aapko ratne hon, kyunki ye ek enabling act tha. Iska main focus 'Dominion Status' aur 'Transfer of Power' par tha. Exam mein aap 'Section 1' (Title), 'Section 2' (Dominions), aur 'Section 7' (Lapse of Paramountcy) ka reference de sakte hain.\n\n**Case Laws ka Matlab**\n\nIs specific topic mein koi landmark case law nahi hai kyunki ye ek legislative act tha, koi judicial dispute nahi. Exam mein aapko kisi fake case ki zaroorat nahi hai; aap sirf act ke provisions aur uske historical impact par focus karein.\n\n**Exam Writing Tip / Conclusion**\n\n10 marks ke liye, hamesha 'Mountbatten Plan' ka zikr zaroor karein. 'Dominion Status' aur 'Constituent Assembly' jaise keywords ko underline karein. Conclusion mein likhein ki kaise ye act 200 saal ki gulami ka legal ant tha aur isne ek democratic India ki neev rakhi. Points mein answer likhne se marks zyada milte hain!"
+    },
+    {
+      "id": "B3",
+      "section": "B",
+      "marks": 10,
+      "question_en": "Discuss the main provisions of the Indian High Court Act, 1861.",
+      "question_hi": "भारतीय उच्च न्यायालय अधिनियम, 1861 के मुख्य प्रावधानों की विवेचना कीजिए।",
+      "years": [
+        2022,
+        2024
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Introduction** The Indian High Courts Act, 1861, was a landmark legislation passed by the British Parliament to reorganize the judicial system in India by merging the Supreme Courts and the Sadar Adalats into unified High Courts. **Establishment of High Courts** The Act empowered the Crown to establish High Courts in the Presidency towns of Calcutta, Madras, and Bombay through Letters Patent. **Composition and Jurisdiction** Each High Court was to consist of a Chief Justice and up to 15 judges, with at least one-third being barristers and one-third being members of the Covenanted Civil Service. They exercised both original and appellate jurisdiction. **Abolition of Old Courts** Upon the establishment of these High Courts, the existing Supreme Courts and the Sadar Diwani and Nizamat Adalats were abolished, and their records and jurisdiction were transferred to the new High Courts. **Conclusion** The 1861 Act laid the foundation for a unified judicial hierarchy in India, ensuring a more streamlined and professional administration of justice that persists in its core structure today.",
+      "answer_hinglish": "Summary: 1861 ka Act British India mein judicial system ko unify karne ke liye laya gaya tha. Points: 1. Supreme Court aur Sadar Adalats ko merge karke High Court banaye gaye. 2. Calcutta, Madras, aur Bombay mein pehle High Courts establish hue. 3. Judges mein barristers aur civil servants ka mix rakha gaya. Memory Hook: 'High Court Merger Act' - Purane courts khatam, naye unified courts shuru. Exam Tip: High Courts Act 1861 aur 1911 ke amendments ka difference yaad rakhein.",
+      "explanation_hi_full": "**Aasaan Bhasha mein Introduction / Core Concept**\n\nHello students! Indian Legal History mein Indian High Courts Act, 1861 ek bahut bada turning point tha. Isse pehle India mein judicial system do hisson mein banta tha—ek taraf British Crown ke Supreme Courts aur doosri taraf Company ke Sadar Adalats. Is Act ne in dono ko khatam karke ek unified 'High Court' system banaya, jisse aaj ka hamara judicial structure shuru hua. Iska main maqsad tha judicial administration ko simple aur professional banana.\n\n**Har Heading & Sub-point ki Poori Explanation**\n\n1. **Establishment of High Courts:** Is Act ne British Crown ko power di ki wo Calcutta, Madras, aur Bombay mein High Courts establish karein. Ye kaam 'Letters Patent' ke zariye kiya gaya. \n\n2. **Composition and Jurisdiction:** Har High Court mein ek Chief Justice aur maximum 15 judges ho sakte the. Rule ye tha ki kam se kam 1/3 judges 'Barristers' hone chahiye aur 1/3 'Covenanted Civil Service' ke members. Inhe original (seedhe case sunne ki) aur appellate (lower court ke faisle ke khilaaf sunne ki) dono powers di gayi.\n\n3. **Abolition of Old Courts:** Jaise hi naye High Courts bane, purane Supreme Courts aur Sadar Diwani/Nizamat Adalats ko abolish kar diya gaya. Unke saare records aur cases naye High Courts mein transfer ho gaye.\n\n**Sections / Articles & Dual Citations**\n\nIs Act mein koi specific 'Section' numbers nahi hain jo aapko ratne hon, kyunki ye ek 'Enabling Act' tha jo Crown ko powers deta tha. Iska core legal framework 'Letters Patent' ke through define hota tha. Yaad rakhein, ye Act 1861 mein pass hua tha aur isne British judicial system ko India mein unify kiya.\n\n**Case Laws ka Matlab**\n\nIs specific topic mein koi landmark case law reference answer mein nahi hai, isliye aapko exam mein kisi fake case ka zikr nahi karna hai. Aapko sirf Act ke provisions aur uske impact par focus karna hai.\n\n**Exam Writing Tip / Conclusion**\n\n10-mark ke answer mein 'Letters Patent', 'Unified Judicial Hierarchy', aur 'Abolition of Sadar Adalats' jaise keywords ko zaroor underline karein. Conclusion mein likhein ki kaise is Act ne aaj ke modern High Court system ki neev rakhi. Presentation ke liye headings ka use karein, marks achhe milenge!"
+    },
+    {
+      "id": "A1",
+      "section": "A",
+      "marks": 4,
+      "question_en": "Write a short note on the Simon Commission.",
+      "question_hi": "साइमन कमीशन पर संक्षिप्त टिप्पणी लिखिए।",
+      "years": [
+        2021,
+        2024
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Definition** The Simon Commission, officially the Indian Statutory Commission, was a group of seven British Members of Parliament sent to India in 1927 to report on the working of the Government of India Act, 1919. **Key Features** • It was headed by Sir John Simon. • It consisted entirely of British members, which led to widespread protests in India under the slogan 'Simon Go Back'. • The Commission recommended the abolition of dyarchy and the establishment of a federal government. **Conclusion** The Commission's failure to include any Indian members significantly fueled the nationalist movement and accelerated the demand for complete independence.",
+      "answer_hinglish": "Summary: 1927 mein British government ne India ke constitutional reforms check karne ke liye ek commission bheja. Points: 1. Isme saare members British the, koi Indian nahi tha. 2. Indians ne iska boycott kiya aur 'Simon Go Back' ke naare lagaye. Memory Hook: 'All-White Commission' - Isliye Indians gussa the. Exam Tip: Mention karein ki iske protest mein hi Lala Lajpat Rai par lathi charge hua tha.",
+      "explanation_hi_full": "**Aasaan Bhasha mein Introduction / Core Concept**\n\nSamajhiye dosto, Simon Commission (Indian Statutory Commission) 1927 mein British sarkar dwara bheja gaya ek group tha. Iska main kaam Government of India Act, 1919 ke kaam-kaaj ki jaanch karna aur sudhaar ke liye report dena tha.\n\n**Har Heading & Sub-point ki Poori Explanation**\n\nIs commission ke head Sir John Simon the. Iski sabse badi kami ye thi ki ismein saare 7 members British the, koi bhi Indian nahi tha. Isliye Bharat mein iska bhari virodh hua aur 'Simon Go Back' ke naare lage. Commission ne baad mein 'dyarchy' (do-shasani vyavastha) ko khatam karne aur federal government banane ki recommendation di.\n\n**Sections / Articles & Dual Citations**\n\nIs commission ka gathan Government of India Act, 1919 ke section 84 ke tehat kiya gaya tha, jismein 10 saal baad constitutional progress ki review karne ka pravdhan tha.\n\n**Case Laws ka Matlab**\n\nIs topic mein koi specific case law nahi hai, kyunki ye ek historical commission tha. Exam mein aap iske political impact par focus karein.\n\n**Exam Writing Tip / Conclusion**\n\n4 marks ke liye 'Simon Go Back' slogan, 1927 ka saal, aur 'All-British' composition jaise keywords ko zaroor underline karein. Conclusion mein likhein ki iske virodh ne Indian nationalist movement ko aur mazboot kiya."
+    },
+    {
+      "id": "A2",
+      "section": "A",
+      "marks": 4,
+      "question_en": "What are Diwani Rights?",
+      "question_hi": "दीवानी अधिकार क्या हैं?",
+      "years": [
+        2023,
+        2024
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Definition** Diwani Rights refer to the authority granted to the East India Company to collect land revenue and administer civil justice in the provinces of Bengal, Bihar, and Orissa. **Key Features** • These rights were granted by the Mughal Emperor Shah Alam II to the East India Company in 1765 after the Battle of Buxar. • It marked the transition of the Company from a trading body to a political and territorial power. **Conclusion** The acquisition of Diwani Rights effectively gave the British control over the financial resources of the richest provinces in India.",
+      "answer_hinglish": "Summary: Diwani Rights ka matlab hai tax collect karne aur civil cases handle karne ka haq. Points: 1. 1765 mein Mughal Emperor Shah Alam II ne ye rights East India Company ko diye. 2. Isse Company sirf trader nahi, ruler ban gayi. Memory Hook: 'Diwani = Revenue Power'. Exam Tip: Battle of Buxar (1764) ka reference zaroor dein.",
+      "explanation_hi_full": "**Aasaan Bhasha mein Introduction / Core Concept** Diwani Rights ka matlab hai East India Company ko milne wala wo legal adhikar, jiske tahat unhe Bengal, Bihar aur Orissa mein land revenue collect karne aur civil justice administer karne ki power mil gayi thi. Ye ek trading company ka political power banne ka pehla bada kadam tha.\n\n**Har Heading & Sub-point ki Poori Explanation**\n\n 1765 mein Battle of Buxar ke baad, Mughal Emperor Shah Alam II ne ek 'Farman' ke zariye ye rights Company ko diye. Iska matlab tha ki ab tax vasoolne ka sara paisa Company ke paas jane laga. Example ke liye, jaise aaj koi company kisi state ka sara tax collection handle kare, waisa hi kuch Britishers ne kiya tha. Isse Company sirf ek vyapari nahi, balki zameen ki malik aur judge ban gayi.\n\n**Sections / Articles & Dual Citations**\n\n Is topic mein koi specific statutory section nahi hai, balki ye 1765 ka 'Farman' (Royal Decree) tha jo constitutional history ka base bana.\n\n**Case Laws ka Matlab**\n\n Is topic mein koi specific case law nahi hai, isliye exam mein 1765 ke 'Farman' aur 'Battle of Buxar' ke context par focus karein.\n\n**Exam Writing Tip / Conclusion**\n\n 4 marks ke liye '1765', 'Shah Alam II', aur 'Bengal, Bihar, Orissa' keywords ko zaroor underline karein. Conclusion mein likhein ki ye British rule ki shuruat thi."
+    },
+    {
+      "id": "A3",
+      "section": "A",
+      "marks": 4,
+      "question_en": "What is the significance of Pitt's India Act 1784?",
+      "question_hi": "पिट्स इंडिया एक्ट 1784 का क्या महत्व है?",
+      "years": [
+        2021,
+        2023
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Significance of Pitt's India Act 1784**\n\nPitt’s India Act 1784 was a landmark legislation that established the system of 'Double Government' in India, effectively bringing the East India Company under the direct control of the British Crown.\n\n* **Establishment of Board of Control:** It created a six-member Board of Control to supervise the Company’s civil, military, and revenue affairs, separating political functions from commercial ones.\n* **Centralization of Power:** It reduced the number of members in the Governor-General’s Council from four to three, strengthening the Governor-General’s authority over the Presidencies.\n* **British Possessions:** For the first time, the Company's territories in India were formally referred to as 'British possessions in India.'\n\nIn conclusion, this Act laid the foundation for British parliamentary control over Indian administration, which lasted until 1858.",
+      "answer_hinglish": "**Simple Summary:** Pitt's India Act 1784 ne Company ke rule ko British Government ke control mein la diya. Isse 'Double Government' shuru hui.\n\n* **Board of Control:** Ek naya body banaya gaya jo Company ke political kaam dekhta tha.\n* **Double Government:** Commercial kaam Company ke paas rahe, aur political kaam Board of Control ke paas.\n* **Governor-General:** Inki power badha di gayi aur Council members kam kar diye gaye.\n\n**Memory Hook:** 'P' for Pitt, 'P' for Political control (Board of Control).\n\n**Exam Tip:** Hamesha 'Double Government' aur 'Board of Control' ka zikr zaroor karein, ye is act ka core hai.",
+      "explanation_hi_full": "**Aasaan Bhasha mein Introduction / Core Concept**\n\nHello students! Pitt’s India Act 1784 British Parliament dwara laya gaya ek bahut important law tha. Iska main maqsad East India Company par British Crown ka control badhana tha. Isne India mein 'Double Government' system ki shuruat ki, jisse Company ke commercial aur political kaam alag-alag ho gaye.\n\n**Har Heading & Sub-point ki Poori Explanation**\n\n* **Board of Control:** Is Act ne 6 members ki ek body banayi jise 'Board of Control' kehte hain. Iska kaam Company ke civil, military aur revenue mamlon par nazar rakhna tha. Example ke liye, ab Company apni marzi se koi war nahi lad sakti thi, use Board ki permission chahiye hoti thi.\n* **Centralization:** Governor-General ki Council mein members ki sankhya 4 se ghata kar 3 kar di gayi, jisse Governor-General ki power aur strong ho gayi.\n* **British Possessions:** Pehli baar Company ke ilakon ko 'British possessions in India' kaha gaya, jiska matlab tha ki ab ye zameen seedhe British Crown ke under thi.\n\n**Sections / Articles & Dual Citations**\n\nIs Act mein koi specific section numbers nahi hain jo aapko yaad karne hon, lekin iska main legal impact 'Double Government' system establish karna tha.\n\n**Case Laws ka Matlab**\n\nIs topic mein koi landmark case law nahi hai, isliye aapko sirf statutory provisions aur Act ke main features par focus karna chahiye.\n\n**Exam Writing Tip / Conclusion**\n\n4-mark ke answer mein 'Double Government', 'Board of Control', aur 'British Possessions' keywords ko zaroor underline karein. Conclusion mein likhein ki isne 1858 tak British parliamentary control ki neev rakhi."
+    },
+    {
+      "id": "A4",
+      "section": "A",
+      "marks": 4,
+      "question_en": "What is the Regulating Act, 1773?",
+      "question_hi": "रेगुलेटिंग एक्ट, 1773 क्या है?",
+      "years": [
+        2022,
+        2023
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Definition**\nThe Regulating Act of 1773 was the first parliamentary enactment by the British Parliament to regulate and control the affairs of the East India Company in India. It established the Supreme Court at Calcutta and designated the Governor of Bengal as Governor-General.",
+      "answer_hinglish": "**2-Minute Breakdown**\n* **Summary:** British Parliament ka pehla act jo Company ko control karne ke liye 1773 mein laya gaya.",
+      "explanation_hi_full": "**Aasaan Bhasha mein Introduction / Core Concept**\n\nHello students! Regulating Act, 1773 British Parliament ka pehla aisa kadam tha jiske zariye unhone East India Company ke kaam-kaaj ko control karna shuru kiya. Pehle Company apni marzi se chalti thi, lekin is Act ne pehli baar British Government ko Company ke affairs mein interfere karne ka haq diya.\n\n**Har Heading & Sub-point ki Poori Explanation**\n\nIs Act ke do main pillars the: \n1. Governor of Bengal ko 'Governor-General of Bengal' bana diya gaya, jisse baki Presidencies (Bombay aur Madras) unke control mein aa gayi. \n2. Calcutta mein ek 'Supreme Court' ki sthapna ki gayi taaki legal disputes ko handle kiya ja sake. \nExample: Jaise aaj ek company ka CEO hota hai, waise hi Governor-General ko poore India ke British territories ka head banaya gaya taaki administration mein discipline rahe.\n\n**Sections / Articles & Dual Citations**\n\nIs Act mein koi specific section number yaad karne ki zaroorat nahi hai, bas ye yaad rakhein ki isne Company ke directors ke liye reporting compulsory kar di thi.\n\n**Case Laws ka Matlab**\n\nIs topic mein koi specific case law nahi hai, isliye aapko sirf statutory provisions aur constitutional history par focus karna chahiye.\n\n**Exam Writing Tip / Conclusion**\n\n4 marks ke liye, 'First Parliamentary Enactment', 'Governor-General of Bengal', aur 'Supreme Court at Calcutta' jaise keywords ko zaroor underline karein. Ek chhota flowchart bana dena ki kaise power Company se Parliament ki taraf shift hui."
+    },
+    {
+      "id": "A5",
+      "section": "A",
+      "marks": 4,
+      "question_en": "Write a short note on the trial of Raja Nand Kumar.",
+      "question_hi": "राजा नंद कुमार के विचारण (मुकदमे) पर संक्षिप्त टिप्पणी लिखिए।",
+      "years": [
+        2021,
+        2022
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Definition**\nConducted in 1775 before the Supreme Court at Calcutta under Sir Elijah Impey, Raja Nand Kumar was tried and convicted of forgery under English law and hanged. This trial is historically criticized as a judicial murder due to political conspiracy involving Warren Hastings.",
+      "answer_hinglish": "**2-Minute Breakdown**\n* **Summary:** 1775 ka famous trial jisme Raja Nand Kumar ko forgery ke liye Supreme Court ne फांसी di; ise judicial murder bhi kaha jata hai.",
+      "explanation_hi_full": "**Aasaan Bhasha mein Introduction / Core Concept**\n\nHello students! Raja Nand Kumar ka trial Indian Legal History ka ek bahut hi controversial chapter hai. Yeh 1775 mein Calcutta mein Supreme Court ke samne hua tha. Iska core idea yeh hai ki kaise British judicial system ka istemal political dushmani nikalne ke liye kiya gaya tha.\n\n**Har Heading & Sub-point ki Poori Explanation**\n\nIs trial mein Raja Nand Kumar par forgery (jaali dastavej banane) ka aarop lagaya gaya tha. Yeh trial Sir Elijah Impey ki presiding bench ke samne chala. Raja Nand Kumar ne Warren Hastings par corruption ke ilzaam lagaye the, jiske badle mein unhe phansaya gaya. Unhe guilty paya gaya aur English law ke mutabik unhe phaansi (hanging) ki saza di gayi. Isliye ise history mein 'Judicial Murder' kaha jata hai.\n\n**Sections / Articles & Dual Citations**\n\nIs case mein koi specific Indian Penal Code section nahi tha kyunki yeh 1775 ki baat hai. Tab English Law ke forgery provisions apply kiye gaye the, jo ki us waqt ke British legal framework ke hisaab se bahut sakht the.\n\n**Case Laws ka Matlab**\n\nIs case mein koi separate case law nahi hai, balki yeh khud ek landmark 'Judicial Murder' ka example hai. Isme main legal issue yeh tha ki kya English law ko India mein bina kisi adaptation ke apply karna sahi tha ya nahi.\n\n**Exam Writing Tip / Conclusion**\n\n4 marks ke liye, 'Judicial Murder' aur 'Warren Hastings' ka naam zaroor underline karein. Sir Elijah Impey ka mention karna na bhoolein. Answer ko points mein likhein taaki examiner ko key facts turant dikh jayein."
+    }
+  ],
+  "aliases": [
+    "305-BCL-3005",
+    "305",
+    "BCL-3005",
+    "BCL3005",
+    "BL-305",
+    "NS-3404",
+    "3404",
+    "378206",
+    "378405"
+  ]
+}

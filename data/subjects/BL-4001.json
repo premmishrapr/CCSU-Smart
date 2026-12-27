@@ -1,0 +1,257 @@
+{
+  "course": "BALLB",
+  "semester": 4,
+  "code": "BL-4001",
+  "title": "General English-IV",
+  "paper_code": "NS-3435",
+  "max_marks": 100,
+  "years_covered": [
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "status": "Auto-Processed via Gemini 2.5 Flash",
+  "questions": [
+    {
+      "id": "C1",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Describe and analyze the character of Shylock in Shakespeare's The Merchant of Venice.",
+      "question_hi": "शेकस्पियर के नाटक 'द मर्चेंट ऑफ वेनिस' में शylock (शायलॉक) के चरित्र का वर्णन और विश्लेषण कीजिए।",
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "repeat_count": 5,
+      "badge": "sure-shot",
+      "answer_en": "**Introduction**\n\nShylock is one of the most complex, psychologically rich, and debated characters in William Shakespeare’s tragicomic masterpiece, *The Merchant of Venice*. Traditionally played as a stereotypical villain in early productions, modern literary criticism views Shylock as a deeply misunderstood victim of systemic anti-Semitism, marginalization, and Christian hypocrisy. His character oscillates between a vengeful creditor demanding a pound of flesh and a tragic figure crying out against human injustice.\n\n**1. Victim of Severe Anti-Semitism and Social Marginalization**\n\nShylock’s resentment does not emerge in a vacuum; it is forged by years of institutional abuse and public humiliation by the Christian merchant class of Venice. Antonio, the titular merchant, has spat on Shylock’s Jewish gaberdine, called him a dog, and cursed his sacred nation simply for practicing usury. Shylock’s famous courtroom defense highlights this systemic bigotry: \"Hath not a Jew eyes? hath not a Jew hands, organs, dimensions, senses, affections, passions?... If you prick us, do we not bleed?\" Through this, Shakespeare humanizes a marginalized outcast.\n\n**2. The Rigid Pursuer of Justice and the Bond**\n\nWhen Antonio approaches Shylock for a loan of three thousand ducats, Shylock seizes the opportunity for legal retribution by demanding a pound of human flesh as a forfeit. Driven by a relentless thirst for revenge against Antonio's insults and economic interference, Shylock refuses all offers of monetary repayment. He places absolute faith in the letter of Venetian law, famously declaring, \"I crave the law, the penalty and forfeit of my bond.\" This legalistic rigidity ultimately becomes his fatal flaw.\n\n**3. Shylock as a Complex Villain and Monster**\n\nDespite his sympathetic background, Shylock displays genuine malice and cruelty. He shows no pity toward Antonio, instructing his friend Tubal to prepare officers for the execution even before the bond falls due. His cold-blooded determination to take a human life distances him from pure heroism. Furthermore, his strained relationship with his daughter Jessica—who robs him and elopes with a Christian—elicits mixed reactions, though his grief over losing his wife Leah's turquoise ring reveals a rare, tender human core.\n\n**4. The Irony of Mercantile Hypocrisy**\n\nShakespeare uses Shylock to expose the moral hypocrisy of Venetian society. While Christians like Antonio condemn usury as unchristian, they practice predatory capitalism themselves. The Venetian court, led by the Duke, claims to uphold mercy, yet it weaponizes the legal system to strip Shylock of his wealth, dignity, and religious identity. The law protects Christian interests while offering a rigged justice to the minority.\n\n**5. The Tragic Downfall and Forced Conversion**\n\nShylock’s climax arrives in the trial scene where Portia outsmarts him using the exact letter of the law—granting him his pound of flesh but forbidding a single drop of Christian blood. Defeated, Shylock faces brutal state-sanctioned punishment: half his goods are confiscated by the state, the other half goes to Antonio and Lorenzo, and he is forced under duress to convert to Christianity. This forced apostasy strips him of his eternal soul in his own eyes, turning his exit into a profound human tragedy.\n\n**Conclusion**\n\nShylock transcends the flat villainy of Elizabethan melodrama to become a universal symbol of the oppressed fighting back against systemic cruelty. Whether viewed as an unrelenting monster or a tragic victim of religious intolerance, Shylock remains one of Shakespeare’s most unforgettable creations, embodying the timeless tension between harsh justice and redemptive mercy.",
+      "answer_hinglish": "**Simple Summary**\nShylock is a Jewish moneylender in Venice who seeks revenge against Antonio for years of anti-Semitic abuse by demanding a pound of flesh as collateral for a loan, only to be ruthlessly defeated and forced to convert to Christianity by the end.\n\n**Key Points**\n- **Systemic Abuse:** Antonio and other Christians constantly humiliate Shylock, calling him a dog and spitting on him.\n- **Humanization:** His speech \"Hath not a Jew eyes?\" proves that Jews share the same human emotions and pain as Christians.\n- **Legalistic Vengeance:** He rigidly demands the exact pound of flesh, refusing money because he wants legal revenge.\n- **Tragic End:** Portia defeats him using a legal loophole, and the court robs him of his money and forces him to convert to Christianity.\n\n**Memory Hook**\nThink of Shylock as the ultimate \"Pound of Flesh\" creditor who fought back against bullies using the law, but lost everything in a rigged courtroom.\n\n**Exam Tip**\nAlways balance your answer by discussing both his cruelty (wanting to kill Antonio) and his victimization (anti-Semitism and forced conversion)."
+    },
+    {
+      "id": "C2",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Give a character sketch of Portia as the heroine of Shakespeare's comedy 'The Merchant of Venice'.",
+      "question_hi": "शेकस्पियर के नाटक 'द मर्चेंट ऑफ वेनिस' की नायिका पोर्श्या का चरित्र चित्रण कीजिए।",
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "repeat_count": 5,
+      "badge": "sure-shot",
+      "answer_en": "**Introduction**\n\nPortia is undoubtedly one of William Shakespeare’s most brilliant, witty, and multifaceted heroines. Appearing in the romantic comedy *The Merchant of Venice*, she shatters traditional Elizabethan gender stereotypes by stepping out of the domestic sphere to outwit men in a male-dominated courtroom. Wealthy, beautiful, intelligent, and fiercely loyal, Portia serves as the intellectual savior of the play, embodying both divine grace and razor-sharp legal acumen.\n\n**1. Wealth, Beauty, and Noble Birth**\n\nAt the opening of the play, Portia is introduced as an heiress of immense wealth living at Belmont. Her late father has left behind a unique matrimonial test involving three caskets (gold, silver, and lead) to save her from fortune hunters. Despite her high status and aristocratic upbringing, Portia possesses profound humility and deeply resents her lack of personal agency in choosing a husband, lamenting to her maid Nerissa that her small body is weighed down by this great world.\n\n**2. Devoted Wife and Romantic Ideal**\n\nDespite her aristocratic aloofness, Portia is capable of intense, selfless love. When Bassanio arrives at Belmont and successfully chooses the lead casket, Portia instantly surrenders herself and her vast estate to him, declaring herself \"an unlessoned girl, unschooled, unpractised.\" Her love is active and practical; upon learning of Antonio’s mortal danger, she immediately hands over money to save his life, marries Bassanio in haste, and plans her secret mission to Venice.\n\n**3. Intellectual Brilliance and Wit**\n\nPortia’s sharp intellect shines brightly in her dealings with various suitors. She mocks the pompous Neapolitan prince, the melancholy County Palatine, and the arrogant Prince of Morocco with biting, elegant wit. Her intelligence is matched only by her strategic foresight, proving that she is far more intellectually capable than any of the male characters surrounding her.\n\n**4. Disguise as Balthasar and Mastery of Law**\n\nPortia’s greatest triumph occurs in Act IV, where she disguises herself as a young male doctor of laws named Balthasar. Entering the Venetian court, she delivers the immortal speech on mercy (\"The quality of mercy is not strained...\"), urging Shylock to show compassion. When he refuses, she deploys a brilliant legal loophole: the bond grants Shylock flesh, but not a single drop of Christian blood, nor can he take more or less than precisely one pound. Her courtroom mastery saves Antonio and defeats Shylock without violence.\n\n**5. Playful Humour and Feminine Grace**\n\nEven amidst high drama, Portia maintains her playful spirit. In the ring trick episode in the final act, she and Nerissa tease their newlywed husbands for giving away their wedding rings, exposing male hypocrisy and testing their fidelity before revealing the truth at Belmont.\n\n**Conclusion**\n\nPortia is the driving force of *The Merchant of Venice*, uniting romance, comedy, and legal drama. She proves that true strength lies not in physical force, but in intellect, moral courage, and compassionate wisdom, making her an enduring feminist icon of English literature.",
+      "answer_hinglish": "**Simple Summary**\nPortia is the wealthy, intelligent, and witty heroine of Belmont who rescues her husband's friend Antonio from Shylock's death trap by disguising herself as a male lawyer and outsmarting the Venetian court.\n\n**Key Points**\n- **Wealth and Beauty:** A rich heiress bound by her dead father's strange casket test for marriage.\n- **Sharp Wit:** She mocks her foreign suitors with clever sarcasm and intelligence.\n- **Master of Disguise:** Dresses up as 'Balthasar' the lawyer to save Antonio in court.\n- **Legal Genius:** Uses the exact wording of the law (flesh without blood) to defeat Shylock and teach a lesson in mercy.\n\n**Memory Hook**\nRemember Portia as the \"Casket Heiress turned Courtroom Lawyer\" who proved brains beat brawn.\n\n**Exam Tip**\nMention her famous speech on mercy and how she balances romantic charm with legal brilliance."
+    },
+    {
+      "id": "C3",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Write a note on Shakespeare as a playwright par excellence / Why is William Shakespeare considered as the greatest dramatist of English literature?",
+      "question_hi": "सर्वोत्कृष्ट नाटककार के रूप में शेकस्पियर पर एक नोट लिखें / विलियम शेकस्पियर को अंग्रेजी साहित्य का महानतम नाटककार क्यों माना जाता है?",
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "repeat_count": 5,
+      "badge": "sure-shot",
+      "answer_en": "**Introduction**\n\nWilliam Shakespeare (1564–1616) stands towering above all literary figures as the greatest dramatist in the history of English literature and playwright *par excellence*. Writing during the Elizabethan and Jacobean eras, Shakespeare captured the entire spectrum of human emotion, psychology, and social dynamics. His works transcend boundaries of time, culture, and language because they reflect timeless universal truths about ambition, love, jealousy, and power.\n\n**1. Universal Appeal and Psychological Depth**\n\nShakespeare’s characters are not flat, stock types; they are living, breathing human beings with complex psychological inner lives. From the paralyzing indecision of Hamlet and the destructive ambition of Macbeth to the consuming jealousy of Othello and the agonizing pride of King Lear, Shakespeare explored the darkest corners of the human psyche. His characters speak to every generation because their flaws and triumphs mirror our own.\n\n**2. Mastery Across Literary Genres**\n\nShakespeare achieved unmatched mastery across three distinct dramatic genres:\n- **Tragedies:** Such as *Hamlet*, *Macbeth*, *Othello*, and *King Lear*, which explore human suffering, hubris, and cosmic injustice.\n- **Comedies:** Such as *As You Like It*, *Twelfth Night*, and *A Midsummer Night's Dream*, featuring witty banter, mistaken identities, and romantic resolution.\n- **Histories:** Such as *Richard II*, *Henry IV*, and *Henry V*, which dramatize English political intrigue, patriotism, and the responsibilities of monarchy.\n\n**3. Incomparable Poetic Diction and Blank Verse**\n\nShakespeare revolutionized English poetry and drama through his supreme command of blank verse (unrhymed iambic pentameter) and prose. His language is rich in metaphor, imagery, and rhythmic cadence. He single-handedly enriched the English vocabulary by inventing thousands of words and common idioms that modern speakers use daily, such as \"break the ice,\" \"heart of gold,\" and \"wild goose chase.\"\n\n**4. Reflection of the Elizabethan-Jacobean Zeitgeist**\n\nAs a true child of the Renaissance, Shakespeare reflected the shifting worldview of his era—moving away from medieval dogmatism toward humanism, individual agency, and scientific curiosity. At the same time, his plays engaged with contemporary anxieties regarding state stability, religious conflict, colonization, and gender roles.\n\n**5. Enduring Legacy and Global Influence**\n\nFour centuries after his death, Shakespeare remains the most frequently performed and translated playwright in the world. Writers, filmmakers, philosophers, and legal scholars continue to draw inspiration from his plots and moral dilemmas, cementing his status as a universal cultural icon.\n\n**Conclusion**\n\nWilliam Shakespeare earned the title of dramatist *par excellence* because no other writer has combined profound philosophical insight, theatrical genius, and linguistic mastery in such perfect harmony. He wrote not for an age, but for all time.",
+      "answer_hinglish": "**Simple Summary**\nWilliam Shakespeare is hailed as the greatest dramatist of English literature because of his unmatched psychological depth, poetic brilliance, and his ability to write timeless tragedies, comedies, and history plays.\n\n**Key Points**\n- **Human Psychology:** Characters like Hamlet and Macbeth feel real because their inner doubts and ambitions are explored deeply.\n- **Three Genres:** Mastered Tragedies, Comedies, and History plays effortlessly.\n- **Language Wizard:** Invented thousands of new words and idioms used in English today.\n- **Timelessness:** His themes of love, power, and betrayal remain relevant 400 years later.\n\n**Memory Hook**\nRemember Shakespeare as the \"Universal Mirror of Humanity\" who wrote for all time, not just for the Elizabethan age.\n\n**Exam Tip**\nGive examples of his major plays across different genres (Hamlet for tragedy, Midsummer for comedy) to score maximum marks."
+    },
+    {
+      "id": "C4",
+      "section": "C",
+      "marks": 20,
+      "question_en": "This question has two parts: (A) Fill in suitable words in the blanks as instructed (Pronoun, Article, Adjective, Preposition, Conjunction). (B) Correct the following sentences.",
+      "question_hi": "इस प्रश्न के दो भाग हैं: (A) निर्देशानुसार रिक्त स्थानों में उपयुक्त शब्द भरें। (B) निम्नलिखित वाक्यों को शुद्ध करें।",
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "repeat_count": 5,
+      "badge": "sure-shot",
+      "answer_en": "**Introduction**\n\nGrammar forms the backbone of professional legal drafting and communication. Competency in using articles, pronouns, adjectives, prepositions, conjunctions, and sentence correction ensures clarity and precision in legal documents.\n\n**Articles (Definite and Indefinite)**\n\n* Use 'a' or 'an' for singular countable nouns introduced for the first time.\n* Use 'the' for specific nouns, previously mentioned items, or superlatives.\n* Example: He is an honest advocate in the Supreme Court.\n\n**Pronouns and Adjectives**\n\n* Pronouns must agree with their antecedents in number, person, and gender (e.g., Every lawyer must bring his or her file).\n* Adjectives modify nouns and follow proper degrees of comparison (positive, comparative, superlative).\n* Example: This is the most important precedent of the case.\n\n**Prepositions and Conjunctions**\n\n* Prepositions establish spatial, temporal, or logical relationships (e.g., liable under, appeal against).\n* Conjunctions link clauses or sentences (e.g., although, unless, whereas).\n* Example: The contract was signed by both parties, yet the payment was delayed.\n\n**Sentence Correction Guidelines**\n\n* Check for subject-verb agreement (e.g., 'The jury were divided' vs 'The jury was unanimous').\n* Eliminate redundant phrases and correct misplaced modifiers.\n* Ensure parallel construction in lists and comparisons.\n\n**Conclusion**\n\nMastery over these foundational grammar rules enables law students to draft precise pleadings, petitions, and legal opinions without ambiguity.",
+      "answer_hinglish": "**Simple Summary**\nGrammar correction aur parts of speech (Articles, Pronouns, Prepositions, Conjunctions) ka use legal drafting ko clear banane ke liye zaroori hai.\n\n* Articles ('a', 'an', 'the') nouns ko specify karte hain.\n* Pronouns aur Adjectives proper agreement aur degree maintain karte hain.\n* Sentence correction mein subject-verb agreement aur dangling modifiers check kiye jaate hain.\n\n**Memory Hook**\n'APACHE' yaad rakho: Articles, Pronouns, Adjectives, Conjunctions, H (Helping verbs), Prepositions.\n\n**Exam Tip**\nSentence correction solve karte waqt verb ki tense aur subject ke number ka khas dhyan rakhein."
+    },
+    {
+      "id": "C5",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Write a precis of the given paragraph and give a suitable title.",
+      "question_hi": "दिए गए गद्यांश का संक्षेपण (प्रेिस) लिखिए और एक उपयुक्त शीर्षक दीजिए।",
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "repeat_count": 5,
+      "badge": "sure-shot",
+      "answer_en": "**Introduction**\n\nPrecis writing is the art of condensing a comprehensive passage into its essential points while retaining its core tone, arguments, and legal reasoning. A precise title reflects the central theme of the passage.\n\n**Rules of Effective Precis Writing**\n\n* Read the passage thoroughly to grasp the primary objective and supporting arguments.\n* Eliminate redundant adjectives, illustrative examples, and repetitive clauses.\n* Reduce the original word count to approximately one-third (1/3).\n* Maintain the third-person perspective and reported speech.\n* Draft a concise, apt title that encapsulates the core message.\n\n**Drafting the Precis**\n\n* Step 1: Identify the main legal or factual proposition.\n* Step 2: Note down 3-4 key sub-points without altering the author's intent.\n* Step 3: Rewrite fluently in your own words, ensuring logical cohesion.\n\n**Example Application**\n\nWhen summarizing a judicial judgment, discard lengthy obiter dicta and focus strictly on the ratio decidendi (reasoning) and the final order.\n\n**Conclusion**\n\nA well-crafted precis demonstrates the student's analytical clarity and ability to distill voluminous legal material into actionable summaries.",
+      "answer_hinglish": "**Simple Summary**\nPrecis writing ka matlab hai kisi bade paragraph ya judgment ko 1/3 word count mein summarize karna bina uska main meaning badle.\n\n* Passage ko dhyan se padh kar main idea nikalein.\n* Faltu examples aur repetition hata dein.\n* Third person mein apne shabdon mein likhein.\n* Ek chhota aur sateek title zaroor dein.\n\n**Memory Hook**\n'1/3 Rule' yaad rakho—One-third size, zero personal opinion, original meaning intact.\n\n**Exam Tip**\nTitle hamesha 3-6 words ka rakhein aur passage ki core theme se directly connected ho."
+    },
+    {
+      "id": "B1",
+      "section": "B",
+      "marks": 10,
+      "question_en": "Explain the following lines with reference to the context, from the play prescribed in your course (The Merchant of Venice).",
+      "question_hi": "आपके पाठ्यक्रम में निर्धारित नाटक से संदर्भ सहित निम्नलिखित पंक्तियों की व्याख्या कीजिए।",
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "repeat_count": 5,
+      "badge": "sure-shot",
+      "answer_en": "**Introduction**\n\nWilliam Shakespeare's *The Merchant of Venice* is a masterpiece exploring themes of justice, mercy, revenge, and prejudice. Contextual explanation requires identifying the speaker, the listener, the exact situation in the play, and its broader thematic significance.\n\n**Contextual Breakdown**\n\n* **Speaker and Situation:** Usually spoken by key characters such as Portia ('The quality of mercy is not strained'), Shylock ('Hath not a Jew eyes?'), or Antonio during intense courtroom or relational conflicts.\n* **Dramatic Significance:** These lines highlight the tension between strict legalism (Shylock's bond) and equitable equity/mercy (Portia's advocacy).\n* **Thematic Resonance:** The contrast between Christian mercy and Judaic strict justice drives the central plot of the bond trial.\n\n**Explanation of Lines**\n\nThe excerpt must be interpreted both literally within the plot and symbolically regarding Elizabethan societal attitudes toward justice and law.\n\n**Conclusion**\n\nReference-to-context questions test the student's literary comprehension, character analysis, and appreciation of Shakespearean dramatic irony.",
+      "answer_hinglish": "**Simple Summary**\nShakespeare ke play 'The Merchant of Venice' ki lines ka context likhna hota hai ki kisne, kisko, aur kis scene mein kaha.\n\n* Speaker aur listener ka naam likhein.\n* Scene ka background (jaise court trial ya bond signing) explain karein.\n* Line ka hidden meaning aur play ki theme (Mercy vs Justice) se connection batayein.\n\n**Memory Hook**\n'Who, To Whom, Why, Theme' formula use karein.\n\n**Exam Tip**\nExplanation mein Shakespearean English ke legal terms (jaise 'bond', 'penalty', 'pound of flesh') ko zaroor mention karein."
+    },
+    {
+      "id": "B2",
+      "section": "B",
+      "marks": 10,
+      "question_en": "Write a paragraph, not exceeding 200 words on any one of the given topics.",
+      "question_hi": "दिए गए विषयों में से किसी एक पर 200 शब्दों से अधिक का अनुच्छेद न लिखें।",
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "repeat_count": 5,
+      "badge": "sure-shot",
+      "answer_en": "**Importance of Legal Education in Modern Society**\n\nLegal education is a cornerstone of a democratic and civilized society. In contemporary times, the study of law is not merely confined to courtroom advocacy; it empowers citizens with the knowledge of their fundamental rights and constitutional duties. A well-structured legal education fosters critical thinking, ethical reasoning, and a deep understanding of justice, equity, and good conscience.\n\n**Role of Lawyers and Legal Professionals**\n\nLawyers act as social engineers and architects of peace. They bridge the gap between the state and the citizen, ensuring that executive actions and legislative enactments remain within constitutional boundaries. By upholding the rule of law, legal professionals protect marginalized sections of society, promote access to justice, and prevent the arbitrary exercise of power by authorities.\n\n**Conclusion**\n\nIn conclusion, legal education is vital for shaping informed citizens and responsible leaders. As society evolves with technological and socio-economic complexities, the legal fraternity must continuously adapt, ensuring that justice is accessible, timely, and responsive to the needs of the public.",
+      "answer_hinglish": "**Simple Summary**: Yeh paragraph legal education aur lawyers ke modern society mein importance par likha gaya hai.\n- **Rights Awareness**: Legal education citizens ko unke rights aur duties sikhata hai.\n- **Social Engineering**: Lawyers society mein justice, equity, aur rule of law maintain karte hain.\n- **Access to Justice**: Marginalized logo ko nyay dilane mein legal professionals ka bada yogdaan hota hai.\n- **Memory Hook**: Law is the shield of democracy.\n- **Exam Tip**: Exam mein headings bold karein aur word limit (approx 200 words) ka dhyan rakhein."
+    },
+    {
+      "id": "B3",
+      "section": "B",
+      "marks": 10,
+      "question_en": "Add a prefix to the following words.",
+      "question_hi": "निम्नलिखित शब्दों में उपसर्ग (प्रेसिफ़िक्स) जोड़ें।",
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "repeat_count": 5,
+      "badge": "sure-shot",
+      "answer_en": "**Introduction to Prefixes in English Grammar**\n\nPrefixes are affixes placed at the beginning of root words to modify their meaning, create new words, or indicate opposites. In legal and general English drafting, understanding prefixes is essential for precise vocabulary and formal communication.\n\n**Common Prefixes and Their Applications**\n\n- **Un-**: Added to adjectives and verbs to form antonyms or show negation. Example: *Just* becomes *Unjust*.\n- **Mis-**: Indicates wrongly or badly. Example: *Conduct* becomes *Misconduct*.\n- **Non-**: Denotes absence or negation without necessarily forming a direct antonym. Example: *Payment* becomes *Non-payment*.\n- **Dis-**: Expresses separation, reversal, or negation. Example: *Agree* becomes *Disagree*.\n\n**Conclusion**\n\nMastering prefixes enhances legal drafting capabilities by allowing precision in terminology, ensuring that contracts, pleadings, and statutes are unambiguous and legally sound.",
+      "answer_hinglish": "**Simple Summary**: Prefixes wo words ya letters hote hain jo root word ke shuru mein lagkar uska meaning badal dete hain.\n- **Un-**: Jaise *Just* ka *Unjust*.\n- **Mis-**: Jaise *Conduct* ka *Misconduct* (galat kaam).\n- **Non-**: Jaise *Payment* ka *Non-payment*.\n- **Memory Hook**: Pre matlab pehle, fix matlab jodna - root word ke pehle fix karna.\n- **Exam Tip**: Exam mein examples ke saath proper formatting do taaki full marks milein."
+    },
+    {
+      "id": "A1",
+      "section": "A",
+      "marks": 4,
+      "question_en": "Give antonyms of any four of the following words.",
+      "question_hi": "निम्नलिखित में से किन्हीं चार शब्दों के विलोम शब्द लिखिए।",
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "repeat_count": 5,
+      "badge": "sure-shot",
+      "answer_en": "**Definition and Importance of Antonyms**\n\nAntonyms are words that have opposite meanings. In legal communication and general English, the precise choice of words—and understanding their opposites—ensures clarity and prevents ambiguity in contracts and arguments.\n\n**Key Antonym Pairs**\n\n- **Legal**: Illegal\n- **Valid**: Void / Invalid\n- **Guilty**: Innocent\n- **Accept**: Reject\n\n**Conclusion**\n\nAccurate knowledge of antonyms is indispensable for law students to draft precise legal documents and articulate arguments effectively.",
+      "answer_hinglish": "**Simple Summary**: Antonyms ka matlab hota hai vilom shabd ya ulte arth wale shabd.\n- **Legal x Illegal**\n- **Valid x Void**\n- **Guilty x Innocent**\n- **Accept x Reject**\n- **Memory Hook**: Anti matlab against, toh meaning bhi ek dusre ke against hota hai.\n- **Exam Tip**: Sirf 4 words ke antonyms mange hain toh neat and clean bullet points likhein."
+    },
+    {
+      "id": "A2",
+      "section": "A",
+      "marks": 4,
+      "question_en": "Give synonyms of any four of the following words.",
+      "question_hi": "निम्नलिखित में से किन्हीं चार शब्दों के पर्यायवाची शब्द लिखिए।",
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "repeat_count": 5,
+      "badge": "sure-shot",
+      "answer_en": "**Definition of Synonyms**\n\nSynonyms are words that have the same or nearly the same meaning in some or all contexts. In legal drafting and general English, choosing the precise synonym ensures clarity and avoids ambiguity.\n\n* **Abandone:** Desert, forsake, leave.\n* **Benevolent:** Kind, generous, charitable.\n* **Candor:** Honesty, frankness, openness.\n* **Diligence:** Care, industry, attentiveness.\n\nMastering synonyms enhances vocabulary richness and aids in drafting precise legal arguments and briefs.",
+      "answer_hinglish": "**Simple Summary:** Synonyms wo words hote hain jinka meaning same ya similar hota hai.\n\n* **Key Points:** Exam me commonly asked words jaise Abandon (desert), Benevolent (kind), aur Diligence (care) ke exact meanings yaad rakhein.\n* **Memory Hook:** 'Same Meaning = Synonym (S se Same, S se Synonym)'.\n* **Exam Tip:** Four words ke correct synonyms likhkar ek-ek sentence example likhne se full marks milte hain."
+    },
+    {
+      "id": "A3",
+      "section": "A",
+      "marks": 4,
+      "question_en": "Give the meaning of homonyms and use them in your own sentences.",
+      "question_hi": "समोच्चारित शब्दों (होमोन्यूम्स) का अर्थ दीजिए और उन्हें अपने वाक्यों में प्रयोग कीजिए।",
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "repeat_count": 5,
+      "badge": "sure-shot",
+      "answer_en": "**Meaning of Homonyms**\n\nHomonyms are words that share the exact same spelling, the exact same pronunciation, or both, but have completely different meanings and origins. Understanding homonyms is crucial in legal interpretation to avoid ambiguity in statutory wording.\n\n* **Definition:** Words with identical spellings/sounds but distinct meanings.\n* **Example 1 - Bat (Animal vs. Sports equipment):** The cricket bat broke during the match, while a bat flew out of the cave at dusk.\n* **Example 2 - Right (Correct direction/Legal entitlement):** Every citizen has a fundamental right to equality; make a right turn at the traffic signal.\n\nUsing homonyms correctly in sentences demonstrates a strong command over lexical nuances essential for clear legal communication.",
+      "answer_hinglish": "**Simple Summary:** Homonyms wo words hain jo sound ya spelling me same hote hain par meaning bilkul alag hota hai.\n\n* **Key Points:** Jaise 'Bat' (janwar ya khelne ka balla) aur 'Right' (sahi ya adhikar).\n* **Memory Hook:** 'Homo' means same; same spelling/sound, different meaning.\n* **Exam Tip:** Definition likhne ke baad dono meanings ko clear sentences me use karke dikhayein."
+    },
+    {
+      "id": "A4",
+      "section": "A",
+      "marks": 4,
+      "question_en": "Change the form of words as instructed against them in brackets (Noun, Verb, Adjective, Adverb).",
+      "question_hi": "कोष्ठकों में दिए गए निर्देशानुसार शब्दों के रूप बदलें (संज्ञा, क्रिया, विशेषण, क्रियाविशेषण)।",
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "repeat_count": 5,
+      "badge": "sure-shot",
+      "answer_en": "**Transformation of Word Forms**\n\nChanging the form of words (parts of speech) involves converting a root word into a Noun, Verb, Adjective, or Adverb by adding appropriate suffixes or prefixes. This is a fundamental language skill tested in English grammar to evaluate grammatical flexibility.\n\n* **Process:** Shifting a root word across grammatical categories without altering its core semantic root.\n* **Examples:**\n  * Root: *Decision* (Noun) -> Decide (Verb) -> Decisive (Adjective) -> Decisively (Adverb).\n  * Root: *Argument* (Noun) -> Argue (Verb) -> Argumentative (Adjective) -> Arguably (Adverb).\n\nPracticing word transformation enhances writing fluency and ensures grammatically flawless legal drafting.",
+      "answer_hinglish": "**Simple Summary:** Word forms change karne ka matlab hai kisi ek word ko noun, verb, adjective ya adverb me badalna suffix laga kar.\n* **Key Points:** Jaise 'Decide' (verb) se 'Decision' (noun) aur 'Decisive' (adjective) banta hai.\n* **Memory Hook:** 'N-V-Adj-Adv' - Har word ke 4 forms ko yaad rakhne ka pattern banayein.\n* **Exam Tip:** Bracket me diye gaye instruction (jaise Noun ya Verb) ke anusaar hi exact word form likhein."
+    },
+    {
+      "id": "A5",
+      "section": "A",
+      "marks": 4,
+      "question_en": "Give the meaning of any four words given below.",
+      "question_hi": "नीचे दिए गए किन्हीं चार शब्दों के अर्थ लिखिए।",
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "repeat_count": 5,
+      "badge": "sure-shot",
+      "answer_en": "**Legal Vocabulary Meanings**\n\nLegal terminology forms the bedrock of statutory interpretation and courtroom advocacy. Below are the meanings of four foundational legal terms frequently used in jurisprudence:\n\n* **Alibi (Noun):** A defense claim or evidence that an accused person was elsewhere at the time the alleged crime was committed, thereby making their participation impossible.\n* **Amicus Curiae (Noun):** Literally meaning \"friend of the court,\" it refers to an impartial advisor, not party to a case, who assists the court by offering information, expertise, or insight that has a bearing on the case.\n* **Bona Fide (Adjective / Adverb):** Latin term meaning \"in good faith,\" denoting sincerity, honesty, and absence of fraud, deceit, or collusion in entering into a transaction or legal relationship.\n* **Habeas Corpus (Noun):** A prerogative writ issued under Article 32 and Article 226 of the Constitution of India directing an authority who is detaining another person to produce the body of the prisoner before the court to determine whether the detention is lawful.\n\n**Conclusion**\nMastering these precise legal terms ensures clarity in drafting plaints, written statements, and analyzing judicial precedents during legal practice.",
+      "answer_hinglish": "**Simple Summary:** Yeh question legal vocabulary ke common terms ke meanings poochta hai jo courtroom aur legal drafts mein daily use hote hain.\n\n* **Alibi:** Yeh ek defense hota hai jisme accused prove karta hai ki wo crime ke time kisi doosri jagah tha.\n* **Amicus Curiae:** Iska matlab \"friend of the court\" hota hai, jo court ko legal matter par unbiased advice deta hai.\n* **Bona Fide:** Iska matlab hai \"in good faith\" yaani bina kisi fraud ya dishonest intention ke.\n* **Habeas Corpus:** Yeh ek writ hai jiske through unlawful detention ke against prisoner ko court mein produce karne ko bola jata hai.\n\n**Memory Hook:** Yaad rakho 'Alibi' matlab 'anywhere else', 'Amicus' matlab 'friend', 'Bona Fide' matlab 'good faith', aur 'Habeas Corpus' matlab 'body ko produce karo'.\n\n**Exam Tip:** Exam mein in terms ko define karke ek-ek chhota sentence ya example likh doge toh full 4 marks milenge."
+    }
+  ],
+  "aliases": [
+    "401",
+    "BL-401",
+    "NS-3435"
+  ]
+}

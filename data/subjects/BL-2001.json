@@ -1,0 +1,266 @@
+{
+  "course": "BALLB",
+  "semester": 2,
+  "code": "BL-2001",
+  "title": "GENERAL ENGLISH-II (English Language and Legal Writing)",
+  "paper_code": "NS-3349",
+  "max_marks": 100,
+  "years_covered": [
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+  ],
+  "status": "Auto-Processed via Gemini 2.5 Flash",
+  "questions": [
+    {
+      "id": "C1",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Discuss David Copperfield as an autobiographical novel or discuss Charles Dickens as a social reformer.",
+      "question_hi": "डेविड कॉपरफील्ड को एक आत्मकथात्मक उपन्यास के रूप में चर्चा करें या एक सामाजिक सुधारक के रूप में चार्ल्स डिकेंस की चर्चा करें।",
+      "years": [
+        2021,
+        2022,
+        2024,
+        2025,
+        2026
+      ],
+      "repeat_count": 5,
+      "badge": "sure-shot",
+      "answer_en": "**Introduction**\n\nCharles Dickens's classic novel *David Copperfield* (1850) is widely regarded as his most deeply personal masterpiece, often termed a 'novel-autobiography' because it mirrors the trials, tribulations, and emotional growth of its author. Beyond its literary brilliance, Dickens uses the narrative as a powerful vehicle for social reform, exposing systemic cruelties in Victorian England, particularly regarding child labor, institutional abuse, and the oppressive legal and judicial systems. This dual focus makes the novel a profound reflection of Dickens’s own life and his lifelong crusade as a social reformer.\n\n**Parallels with Dickens’s Life: The Autobiographical Element**\n\n- **Child Labor and Debt:** Much like David being sent to work in Murdstone and Grinby's warehouse, a young Dickens was forced to work in a boot-blacking factory when his father was imprisoned in the Marshalsea Debtors' Prison.\n- **Unfortunate Romances:** David’s infatuation with the impractical Dora Spenlow closely mirrors Dickens’s own youthful and frustrating infatuation with Maria Beadnell.\n- **Literary Ambitions:** David’s journey from a parliamentary shorthand writer to a successful novelist parallels Dickens's own ascent from a court reporter and journalist to a legendary literary icon.\n\n**Dickens as a Social Reformer: Exposing Institutional Evils**\n\n- **Child Exploitation:** Through David’s miserable childhood, Dickens condemns the economic desperation that forces children into grueling labor without education or protection.\n- **Flawed Legal and Prison Systems:** The novel lampoons the rigid, archaic, and exorbitant legal practices through the unscrupulous lawyer Uriah Heep and the sluggish, esoteric procedures of Doctors' Commons.\n- **Debtor Woes:** The character of Mr. Micawber highlights the tragic plight of honest debtors trapped in a vicious cycle of poverty and imprisonment under old English laws.\n\n**Educational Reform and Cruelty in Schools**\n\n- **Salem House Academy:** Run by the tyrannical Mr. Creakle, Salem House represents the brutal pedagogical methods of Victorian private schools where physical violence and humiliation were standard disciplinary tools.\n- **Need for Humane Education:** By contrasting Creakle with the benevolent Dr. Strong, Dickens advocates for a compassionate, nurturing, and character-building educational environment.\n\n**The Status of Women and Marriage Laws**\n\n- **Subjugation of Women:** Characters like Dora Spenlow and Mrs. Copperfield reflect the Victorian ideal of women as helpless, childlike dependents, unequipped for the practical realities of life.\n- **Need for Legal Equality:** Dickens subtly critiques the legal subordination of married women and the rigidity of marriage laws that offered little recourse for emotional incompatibility.\n\n**Landmark Case Laws / Literary Precedents**\n\n- Though *David Copperfield* is a work of fiction, it functioned similarly to landmark investigative reports of the era, such as the *Factory Acts* inquiries, prompting public conscience and leading to legislative reforms like the *Elementary Education Act 1870* and subsequent child labor regulations in British legal history.\n\n**Conclusion**\n\n*David Copperfield* stands as a monumental achievement that successfully bridges personal confession with public conscience. By transforming his own painful memories into universal art, Charles Dickens transcended the role of a mere storyteller to emerge as one of Victorian England’s greatest social reformers, awakening the collective empathy of society and laying the groundwork for vital humanitarian and legal reforms.",
+      "answer_hinglish": "**Simple Summary**\n\nDavid Copperfield Charles Dickens ka sabse personal novel hai jo unke khud ke bachpan, struggles aur life experiences par based hai. Saath hi, yeh novel Victorian society ki buraiyon jaise child labor, kharaab school systems, aur judicial delays par bada social commentary hai.\n\n- **Autobiographical Link:** Jaise David ne warehouse mein kaam kiya, waise hi Dickens ne bhi bachpan mein boot-blacking factory mein kaam kiya tha jab unke father debt ki wajah se jail gaye the.\n- **Social Reform:** Mr. Creakle ka Salem House school Victorian schools ki cruelty dikhata hai, aur Uriah Heep legal system ke corruption ko expose karta hai.\n- **Micawber's Plight:** Yeh character debtors ki tragic condition kohighlight karta hai jo old laws ki wajah se suffer karte the.\n\n- **Memory Hook:** 'David = Dickens's mirror, and Novel = Social Reform tool.'\n\n- **Exam Tip:** Introduction mein 'autobiographical novel' aur 'social reformer' dono angles ko mention karein aur Victorian legal/educational flaws par special focus dein."
+    },
+    {
+      "id": "C2",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Write an essay on any one of the given topics such as Legal Profession and its importance, Causes and consequences of corruption in India, Cybercrime and legal challenges, or Right to Education in India.",
+      "question_hi": "दिए गए विषयों में से किसी एक पर निबंध लिखें जैसे कि कानूनी पेशा और उसका महत्व, भारत में भ्रष्टाचार के कारण और परिणाम, साइबर अपराध और कानूनी चुनौतियाँ, या भारत में शिक्षा का अधिकार।",
+      "years": [
+        2021,
+        2022,
+        2024,
+        2025,
+        2026
+      ],
+      "repeat_count": 5,
+      "badge": "sure-shot",
+      "answer_en": "**Introduction**\n\nThe legal profession is not merely a commercial occupation or a means of livelihood; it is a noble calling intimately connected with the administration of justice and the maintenance of the rule of law. In a democratic society governed by constitutional principles, lawyers act as officers of the court and guardians of civil liberties. A robust, ethical, and independent legal profession is indispensable for protecting citizen rights, resolving socio-economic disputes peacefully, and preserving the democratic fabric of the nation.\n\n**Historical Evolution and Constitutional Status in India**\n\n- **Statutory Framework:** The legal profession in India is primarily regulated by the **Advocates Act, 1961**, which establishes the Bar Council of India (BCI) and State Bar Councils to set standards of professional conduct and legal education.\n- **Constitutional Mandate:** Article 22(1) of the Constitution of India guarantees every arrested person the right to consult and be defended by a legal practitioner of their choice, elevating the right to legal representation to a fundamental right.\n- **Access to Justice:** Article 39A directs the State to secure that the operation of the legal system promotes justice on a basis of equal opportunity, leading to the creation of the *Legal Services Authorities Act, 1987*.\n\n**Pillars of Importance of the Legal Profession**\n\n- **Upholding the Rule of Law:** Lawyers ensure that no individual, regardless of wealth or political power, is above the law by rigorously testing evidence and arguments in court.\n- **Safeguarding Fundamental Rights:** Through Public Interest Litigations (PILs) and writ petitions, lawyers and jurists have expanded human rights jurisprudence, protecting environmental standards, bonded labor victims, and gender equality.\n- **Mediation and Dispute Resolution:** Beyond litigation, legal professionals act as counselors, arbitrators, and mediators, ensuring peaceful and amicable resolution of commercial and domestic conflicts.\n- **Checks on Executive Power:** An independent bar acts as a crucial check against executive overreach and arbitrary state action, ensuring accountability within governmental institutions.\n\n**Current Challenges Facing the Legal Profession**\n\n- **Commercialization and Ethics:** The growing perception of law as a purely profit-driven corporate business rather than a public service raises concerns about professional ethics and ambulance chasing.\n- **Access for Young Lawyers:** Financial instability and lack of structured mentorship make it exceedingly difficult for first-generation lawyers to establish themselves.\n- **Pendency and Delays:** Court backlogs test the resilience of advocates and litigants alike, demanding urgent systemic reforms in case management.\n\n**Landmark Case Laws / Examples**\n\n- In ***Supreme Court Bar Association v. Union of India (1998)***, the apex court emphasized that the legal profession is a noble calling and advocates are integral parts of the judicial machinery.\n- In ***Emperor v. S.N. Bannerjee (1942)*** and subsequent BCI rulings, the courts have consistently maintained that professional misconduct undermines public faith in the administration of justice.\n\n**Conclusion**\n\nThe legal profession remains the bedrock of a civilized, equitable, and democratic society. By balancing zealous advocacy with unwavering ethical commitment, lawyers fulfill their sacred duty as officers of the court. Protecting the integrity, independence, and accessibility of the legal profession is paramount for sustaining faith in India’s constitutional democracy.",
+      "answer_hinglish": "**Simple Summary**\n\nLegal profession ek noble calling hai jo society mein justice, rule of law aur fundamental rights ko protect karta hai. Advocates sirf litigants ke agents nahi hote, balki courts ke officers hote hain jo democracy ko zinda rakhte hain.\n\n- **Advocates Act, 1961:** Is act ke andar Bar Council of India (BCI) legal profession aur standards ko regulate karti hai.\n- **Constitutional Right:** Article 22(1) har citizen ko right deta hai ki woh apne pasand ke lawyer se legal advice le aur defend ho sake.\n- **Access to Justice:** Article 39A ke tahat free legal aid provide ki jaati hai taaki gareebon ko bhi nyay mil sake.\n- **Public Interest Litigation (PIL):** Lawyers ne PILs ke zariye social reforms aur environmental protection mein bada yogdaan diya hai.\n\n- **Memory Hook:** 'Lawyer = Officer of Court + Guardian of Justice under Advocates Act 1961.'\n\n- **Exam Tip:** Advocates Act 1961, Article 22(1), aur SCBA v. Union of India case ka reference zaroor dein taaki answer professional lage."
+    },
+    {
+      "id": "C3",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Draft a suit for the recovery of money lent on a promissory note or draft a petition challenging the illegal encroachment on your flat/property by your tenant.",
+      "question_hi": "प्रॉमिसरी नोट पर उधार दिए गए धन की वसूली के लिए एक वाद का मसौदा तैयार करें या अपने किरायेदार द्वारा आपके फ्लैट/संपत्ति पर अवैध अतिक्रमण को चुनौती देते हुए एक याचिका का मसौदा तैयार करें।",
+      "years": [
+        2021,
+        2022,
+        2024,
+        2025,
+        2026
+      ],
+      "repeat_count": 5,
+      "badge": "sure-shot",
+      "answer_en": "**Introduction**\n\nA promissory note is a negotiable instrument containing an unconditional undertaking, signed by the maker, to pay a certain sum of money only to, or to the order of, a certain person or to the bearer of the instrument. When the maker defaults on repayment upon maturity, the holder or payee has the statutory right to institute a summary or regular civil suit for the recovery of the lent amount along with pendente lite and future interest under the provisions of the Code of Civil Procedure, 1908 (CPC).\n\n**Drafting a Suit for Recovery on a Promissory Note**\n\n- **Heading and Jurisdiction:** The plaint must specify the appropriate court of competent pecuniary and territorial jurisdiction (e.g., District Court or Civil Judge Senior Division).\n- **Description of Parties:** Full names, descriptions, and addresses of the Plaintiff (creditor) and Defendant (debtor).\n- **Material Facts:** Clear narration of the date of execution of the pronote, the exact amount lent, the rate of interest agreed upon, and the date of maturity or demand.\n- **Cause of Action:** Paragraph explicitly stating when the cause of action arose (e.g., upon refusal to pay despite legal notice or upon expiry of the stipulated period).\n- **Limitation Period:** Verification that the suit is filed within 3 years from the date of execution or default as per the Limitation Act, 1963.\n- **Relief Claimed:** Specific prayer for principal sum, interest accrued, costs of the suit, and any other relief deemed fit.\n\n**Specimen Draft: Suit for Recovery**\n\n- **COURT OF THE CIVIL JUDGE, SENIOR DIVISION, MEERUT**\n- **Civil Suit No. _____ of 202X**\n- **Shri Rajesh Sharma S/o Late Shri R.K. Sharma, R/o Civil Lines, Meerut** ... **Plaintiff**\n- **VERSUS**\n- **Shri Suresh Kumar S/o Shri Mohan Lal, R/o Shastri Nagar, Meerut** ... **Defendant**\n\n**SUIT UNDER ORDER XXXVII OF THE CPC / REGULAR SUIT FOR RECOVERY OF RS. 5,00,000/- (RUPEES FIVE LAKHS ONLY) ALONG WITH INTEREST**\n\n- **1.** That the Plaintiff is a law-abiding citizen residing at the above-mentioned address. The Defendant is a known acquaintance of the Plaintiff.\n- **2.** That on 15th January 2023, the Defendant approached the Plaintiff for a friendly loan of Rs. 5,00,000/- for urgent business requirements. The Plaintiff advanced the said sum in cash/via cheque on the same date.\n- **3.** In consideration of the said loan, the Defendant executed a Promissory Note (Pronote) and receipt on 15th January 2023, promising to repay the said amount on demand with interest at the rate of 12% per annum.\n- **4.** That despite repeated oral requests and a formal Legal Notice dated 10th February 2024 sent via Registered Post, the Defendant failed and neglected to clear the dues.\n- **5.** That the cause of action arose on 15th January 2023 when the pronote was executed, subsequently on 10th February 2024 upon issuance of notice, and is continuing.\n- **6.** That the transaction took place within the territorial jurisdiction of this Hon'ble Court, and the suit is valued at Rs. 5,00,000/- for court fees and jurisdiction.\n- **PRAYER:** It is, therefore, most respectfully prayed that this Hon'ble Court may be pleased to pass a decree in favor of the Plaintiff and against the Defendant for a sum of Rs. 5,00,000/- together with pendente lite and future interest at 12% p.a. and costs.\n- **Plaintiff** (Through Counsel)\n\n**Verification**\n\n- Verification clause signed by the Plaintiff affirming that paragraphs 1 to 6 are true to personal knowledge and belief.\n\n**Conclusion**\n\nDrafting a suit for recovery on a promissory note requires meticulous adherence to procedural rules under the CPC, 1963 Limitation Act, and Negotiable Instruments Act, 1881. Ensuring accurate statements of material facts and limitation safeguards the plaintiff's right to speedy and effective legal remedy.",
+      "answer_hinglish": "**Simple Summary**\n\nJab koi vyakti promissory note (pronote) par paise udhar leta hai aur time par wapas nahi karta, toh creditor (lender) ko Civil Court mein recovery suit file karne ka legal right milta hai under CPC, 1908.\n\n- **Promissory Note:** Negotiable Instruments Act, 1881 ke tahat ek unconditional written promise hota hai to pay money.\n- **Limitation Period:** Suit hamesha 3 saal ke andar file hona chahiye from the date of execution or default as per Limitation Act, 1963.\n- **Essential Parts:** Plaint mein jurisdiction, description of parties, material facts, cause of action, aur specific prayer (relief) honi chahiye.\n- **Order 37 CPC:** Summary suits ke zariye fast recovery ke liye bhi apply kiya ja sakta hai agar pronote strict criteria meet karta hai.\n\n- **Memory Hook:** 'Pronote + 3 Years Limitation + Plaint Draft = Civil Recovery Suit.'\n\n- **Exam Tip:** Exam mein draft likhte waqt standard format follow karein—Court heading, Plaintiff vs Defendant, Body paragraphs, Cause of action, aur Prayer clause zaroor include karein."
+    },
+    {
+      "id": "C4",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Write a detailed character sketch of Uriah Heep or Peggotty or Edward Murdstone in David Copperfield.",
+      "question_hi": "डेविड कॉपरफील्ड में उरिया हीप, पेगोटी या एडवर्ड मर्डस्टोन का विस्तृत चरित्र चित्रण लिखें।",
+      "years": [
+        2021,
+        2022,
+        2024,
+        2025,
+        2026
+      ],
+      "repeat_count": 5,
+      "badge": "sure-shot",
+      "answer_en": "**Introduction**\n\nCharles Dickens' masterpiece *David Copperfield* is renowned for its unforgettable gallery of characters, among whom Uriah Heep stands out as one of the most vividly drawn and chilling villains in English literature. Representing hypocrisy, malicious cunning, and social climbing through deceit, Uriah Heep is the epitome of unctuous villainy.\n\n**Physical Appearance and Mannerisms**\n\n* Dickens paints a striking physical portrait of Uriah Heep: tall, scrawny, red-haired, and completely clean-shaven with no eyebrows or eyelashes.\n* His skin has a sickly, cadaverous hue, and his hands are notoriously cold, damp, and fish-like.\n* He constantly writhes, twists his body, and rubs his hands together in a grotesque pantomime of servility, embodying physical discomfort and moral contortion.\n\n**The Philosophy of 'Humbug' and False Humility**\n\n* Uriah's central weapon is his relentless profession of being \"umble\" (humble).\n* He uses false humility to disarm his superiors, masking his towering ambition and utter contempt for others.\n* By repeatedly reminding everyone of his lowly station, he manipulates Mr. Wickfield and gains complete control over his legal practice and personal life.\n\n**Deep-Seated Malice and Betrayal**\n\n* Beneath his groveling exterior lies a ruthless, calculating mind driven by greed and malice.\n* He ruthlessly exploits Mr. Wickfield's alcoholism to manipulate him into signing fraudulent documents and business partnerships.\n* He plots to marry Agnes Wickfield against her will, demonstrating total disregard for human dignity and emotional blackmail.\n\n**Contrast with David Copperfield**\n\n* Uriah serves as a dark foil to the protagonist David Copperfield.\n* While David strives for moral integrity, education, and honest labor, Uriah seeks power and wealth through blackmail, forgery, and psychological torture.\n* Ultimately, Uriah's villainy is exposed by Mr. Micawber, leading to his downfall and imprisonment, highlighting poetic justice.\n\n**Conclusion**\n\nUriah Heep is not merely a caricature of evil but a psychological study in hypocrisy fostered by an oppressive social system. Dickens uses Heep to critique the dangers of unchecked ambition and the moral corruption inherent in manipulative compliance, securing his place as one of the most enduring antagonists in classic literature.",
+      "answer_hinglish": "**Simple Summary**\nUriah Heep Charles Dickens ke novel *David Copperfield* ka ek iconic villain hai jo apni fake humility (vinamrata) aur \"umble\" hone ka naatak karke sabko dhokha deta hai.\n\n* **Appearance:** Patla, bina eyebrows ka, aur thande-chipchipe haath wala.\n* **Weapon of Deceit:** Khud ko hamesha \"umble\" kehkar dusron ka bharosa jeetna aur andar hi andar blackmail karna.\n* **Wickfield Betrayal:** Mr. Wickfield ko sharab ki lat ka fayda uthakar unke legal business par kabza karna.\n* **Downfall:** Mr. Micawber ki madad se iska fraud pakda jata hai aur ise jail hoti hai.\n\n**Memory Hook**\nUriah Heep = \"I'm well aware I'm an 'umble person\" + cold, wet hands + ultimate hypocrite.\n\n**Exam Tip**\nCharacter sketch likhte waqt physical traits, psychological cunning, aur Mr. Micawber ke dwara exposure ka zikr zaroor karein."
+    },
+    {
+      "id": "C5",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Write a report on events/camps organized in your college/institute such as Blood Donation Camp, Independence Day celebration, Women's Help Desk, or Constitution Day celebration.",
+      "question_hi": "अपने कॉलेज/संस्थान में आयोजित कार्यक्रमों/शिविरों जैसे रक्त दान शिविर, स्वतंत्रता दिवस समारोह, महिला सहायता डेस्क, या संविधान दिवस समारोह पर एक रिपोर्ट लिखें।",
+      "years": [
+        2021,
+        2022,
+        2024,
+        2025,
+        2026
+      ],
+      "repeat_count": 5,
+      "badge": "sure-shot",
+      "answer_en": "**Introduction**\n\nOrganizing institutional events and social welfare camps plays a vital role in the holistic development of law students. Recently, the Legal Aid and Social Service Committee of our Law Institute organized a comprehensive Constitution Day and Legal Awareness Camp to commemorate the adoption of the Indian Constitution and educate the local underprivileged community about their fundamental rights and duties.\n\n**Objectives of the Camp**\n\n* To spread awareness regarding constitutional values, fundamental rights, and duties among citizens.\n* To provide free legal aid consultation to marginalized sections of society.\n* To bridge the gap between academic legal education and practical societal needs.\n* To instill social responsibility and professional ethics among law students.\n\n**Inauguration and Dignitaries**\n\n* The event commenced with the lighting of the ceremonial lamp by the Hon'ble Director and Dean of the Law Faculty.\n* Esteemed district judges, senior advocates, and local social activists were invited as keynote speakers.\n* The Preamble of the Indian Constitution was read aloud collectively by all faculty members, students, and local attendees.\n\n**Activities and Legal Aid Sessions**\n\n* **Free Legal Consultation Desk:** Law students under the supervision of clinical legal education faculty assisted villagers with drafting applications, property disputes, and domestic grievances.\n* **Awareness Seminars:** Informative lectures were delivered on women's safety, Right to Information (RTI), consumer rights, and free legal services under the Legal Services Authorities Act, 1987.\n* **Poster and Nukkad Natak:** Students performed a street play depicting the importance of fundamental rights and the prevention of domestic violence.\n\n**Feedback and Conclusion**\n\n* The camp witnessed an overwhelming turnout of over 300 community members who actively sought legal guidance.\n* Feedback forms indicated high satisfaction and a greater understanding of legal remedies.\n* The camp concluded with a formal vote of thanks delivered by the Student Coordinator, reinforcing our institution's commitment to social justice and community outreach.",
+      "answer_hinglish": "**Simple Summary**\nCollege me Constitution Day ya Legal Aid Camp organize karne par ek professional report kaise likhi jaye, uska format diya gaya hai.\n\n* **Objective:** Logon ko fundamental rights aur free legal aid ke baare me aware karna.\n* **Inauguration:** Dean aur judges dwara lamp lighting aur Preamble ki oath.\n* **Activities:** Legal consultation desk, Nukkad Natak, aur awareness lectures.\n* **Outcome:** 300+ villagers ko help mili aur students ko practical legal exposure mila.\n\n**Memory Hook**\nReport writing format = Title -> Introduction -> Objectives -> Activities -> Conclusion & Vote of Thanks.\n\n**Exam Tip**\nReport hamesha past tense me likhein aur headings ko underline karein taaki examiner ko attractive lage."
+    },
+    {
+      "id": "B1",
+      "section": "B",
+      "marks": 10,
+      "question_en": "Prepare a resume for the post of an assistant professor in a Law College or legal adviser in a medical firm.",
+      "question_hi": "लॉ कॉलेज में सहायक प्रोफेसर या मेडिकल फर्म में कानूनी सलाहकार के पद के लिए बायोडाटा/रिज्यूमे तैयार करें।",
+      "years": [
+        2021,
+        2022,
+        2024,
+        2025,
+        2026
+      ],
+      "repeat_count": 5,
+      "badge": "sure-shot",
+      "answer_en": "**Introduction**\n\nA professional resume for a legal academician or legal advisor must reflect academic excellence, practical advocacy experience, research contributions, and deep understanding of jurisprudence. Below is a structured curriculum vitae tailored for an Assistant Professor in a Law College or a Legal Advisor in a medical corporate firm.\n\n**Curriculum Vitae (CV)**\n\n**Personal Details**\n* **Name:** Adv. Aarav Sharma, LL.M., Ph.D. (Pursuing)\n* **Address:** 45, Civil Lines, Meerut, Uttar Pradesh - 250001\n* **Contact No:** +91-9876543210 | **Email:** aarav.sharma@lawmail.com\n\n**Career Objective**\nTo secure a challenging position as an Assistant Professor of Law / Legal Advisor where I can leverage my expertise in Constitutional and Medical Jurisprudence, foster critical legal thinking among students, and provide robust corporate compliance solutions.\n\n**Educational Qualifications**\n* **Ph.D. in Law (Enrolled):** CCSU Meerut (Specialization: Medical Law & Ethics).\n* **Master of Laws (LL.M.):** National Law University, 9.2 CGPA (First Class with Distinction).\n* **Bachelor of Arts & Bachelor of Laws (B.A. LL.B. Hons.):** Campus Law Centre, 78%.\n* **All India Bar Examination (AIBE):** Qualified.\n\n**Professional Experience**\n* **Senior Legal Associate (2021–Present):** LexMed Corporate Advisories, Delhi. Handling medico-legal litigations, drafting healthcare compliance contracts, and advising on medical negligence under consumer protection and criminal laws.\n* **Guest Lecturer (2022–2023):** Department of Legal Studies, CCSU Meerut. Taught Constitutional Law and Jurisprudence to LL.B. students.\n\n**Publications and Seminars**\n* Authored research papers on \"Medical Negligence and Criminal Liability\" published in peer-reviewed UGC Care Law Journals.\n* Presented papers at National Conferences on Healthcare Reforms and Legal Ethics.\n\n**Conclusion**\nThis resume effectively balances academic credentials and practical corporate-legal exposure, making the candidate an ideal fit for both higher education institutions and specialized legal advisory roles.",
+      "answer_hinglish": "**Simple Summary**\nLaw professor ya medical firm ke legal advisor ke liye professional resume ka format kaise banayein.\n\n* **Details:** Name, contact, aur professional email.\n* **Objective:** Teaching ya corporate legal advisory me career banana.\n* **Education:** LL.M., B.A. LL.B., aur AIBE qualified.\n* **Experience:** Legal associate ya guest lecturer ka experience.\n\n**Memory Hook**\nResume format = Objective -> Education -> Experience -> Publications -> Skills.\n\n**Exam Tip**\nResume hamesha ek hi page ya clear boxed format me design karein taaki professional look aaye."
+    },
+    {
+      "id": "B2",
+      "section": "B",
+      "marks": 10,
+      "question_en": "Write an official letter such as a letter of reminder to a customer for overdue payment, an application to the Bar Council for registration as an advocate, or a complaint letter to DSO against irregular supply of LPG.",
+      "question_hi": "एक औपचारिक पत्र लिखें जैसे कि अतिदेय भुगतान के लिए ग्राहक को अनुस्मारक पत्र, एक अधिवक्ता के रूप में पंजीकरण के लिए बार काउंसिल को आवेदन, या एलपीजी की अनियमित आपूर्ति के खिलाफ डीएसओ को शिकायत पत्र।",
+      "years": [
+        2021,
+        2022,
+        2024,
+        2025,
+        2026
+      ],
+      "repeat_count": 5,
+      "badge": "sure-shot",
+      "answer_en": "**Introduction**\n\nOfficial letters are formal written communications used in legal, administrative, and commercial transactions. They require a specific, structured format including sender details, date, recipient details, subject line, salutation, body paragraphs, and formal sign-off. Below is a draft of an application to the Bar Council for registration as an advocate, which is vital for law graduates aspiring to practice in courts.\n\n**Drafting Application for Registration as an Advocate**\n\n* **Sender Details:** Write your name, residential address, email, and contact number at the top left.\n* **Recipient Details:** Address it to the Secretary, Bar Council of the State (e.g., Bar Council of Uttar Pradesh, Prayagraj).\n* **Subject Line:** Clearly state the purpose, such as \"Application for Enrolment as an Advocate under the Advocates Act, 1961.\"\n* **Salutation:** Use a formal greeting like \"Respected Sir/Madam.\"\n* **Body of the Letter:** Introduce yourself as a law graduate who has successfully passed the LL.B. examination from a recognized university. Declare fulfillment of all eligibility criteria under Section 24 of the Advocates Act, 1961.\n* **Enclosures:** List required documents clearly, such as provisional LL.B. degree certificate, marksheets, proof of date of birth, character certificate, and passport-size photographs.\n\n**Key Legal Requirements & Conclusion**\n\n* **Statutory Compliance:** Enrolment is governed strictly by the Advocates Act, 1961, and Bar Council of India Rules.\n* **Conclusion:** Conclude with a request for favorable consideration and speedy issuance of the enrolment certificate, followed by \"Yours faithfully\" and your signature.\n\n**Drafting Format Example**\n\nFrom,\n[Your Name], LL.B.\n[Your Address]\nDate: [Date]\nTo,\nThe Secretary,\nBar Council of Uttar Pradesh,\nAllhabad High Court Campus, Prayagraj.\n\nSubject: Application for Registration as an Advocate.\n\nRespected Sir,\nI have the honor to submit that I have passed my 3-year LL.B. examination from [University Name] in the year 2024. I enclose herewith the prescribed application form, requisite fee, and all supporting documents as per Section 24 of the Advocates Act, 1961. Kindly register my name on the roll of advocates.\n\nYours faithfully,\n[Your Signature]",
+      "answer_hinglish": "**Simple Summary:** Yeh question official letters ke format aur drafting par hai, khas kar Bar Council mein advocate registration ke application par.\n\n* **Format Matters:** Sender, receiver, subject, salutation, body aur signature ka proper formal layout hona chahiye.\n* **Statutory Basis:** Yeh application Advocates Act, 1961 ke Section 24 ke rules ke tahat submit hoti hai.\n* **Enclosures:** Degree certificate, marksheets, aur fee receipt attach karna zaroori hai.\n\n**Memory Hook:** Official letter matlab 'To-The-Point & Structured'—Sender upar, receiver niche, beech mein formal subject.\n\n**Exam Tip:** Exam mein proper margins aur headings draw karein taaki examiner impress ho."
+    },
+    {
+      "id": "B3",
+      "section": "B",
+      "marks": 10,
+      "question_en": "Write a personal/informal letter to your uncle informing about selection in IAS, to your father explaining professional degree plans, or to your brother narrating a visit to the High Court of Judicature.",
+      "question_hi": "अपने चाचा को आईएएस में चयन की सूचना देने वाला, अपने पिता को व्यावसायिक डिग्री योजनाओं को समझाने वाला, या अपने भाई को उच्च न्यायालय के दौरे का वर्णन करने वाला एक व्यक्तिगत पत्र लिखें।",
+      "years": [
+        2021,
+        2022,
+        2024
+      ],
+      "repeat_count": 3,
+      "badge": "high-chance",
+      "answer_en": "**Introduction**\n\nPersonal and informal letters are written to friends, family members, and relatives. Unlike official correspondence, they do not require strict formal layouts or subject lines, allowing for a warm, conversational tone while still maintaining clarity and good structure. Below is a personal letter to your brother narrating a visit to the High Court of Judicature.\n\n**Drafting Personal Letter: Visit to High Court**\n\n* **Sender Details & Date:** Write only your address and the date on the top right corner.\n* **Salutation:** Use affectionate greetings like \"My dear [Brother's Name]\" or \"Dear Rohan.\"\n* **Opening:** Express well-being and introduce the main purpose of the letter—sharing an exciting and educational visit to the High Court.\n* **Body Paragraphs:** Narrate the live court proceedings witnessed. Mention observing senior advocates presenting arguments before the bench, the decorum of the courtroom, the role of court clerks, and the grandeur of the judicial architecture.\n* **Reflective Note:** Share how witnessing the legal system in action inspired your professional journey in law school.\n\n**Tone and Conclusion**\n\n* **Emotional Connection:** Keep the tone encouraging, affectionate, and personal.\n* **Conclusion:** Sign off warmly with phrases like \"Yours affectionately\" or \"Your loving brother/sister\" followed by your first name.",
+      "answer_hinglish": "**Simple Summary:** Yeh question personal ya informal letter drafting par hai, jisme bhai ko High Court visit ka experience narrate kiya gaya hai.\n\n* **Informal Tone:** Isme official strictness nahi hoti, balki warm aur conversational language use hoti hai.\n* **Key Elements:** Sirf sender ka address top right par aur affection-based salutation.\n* **Content:** Court proceedings, lawyers ki advocacy, aur judicial environment ka description dena hota hai.\n\n**Memory Hook:** Personal letter matlab 'Heart-to-Heart'—Sender address right side, cozy salutation, aur affectionate closing.\n\n**Exam Tip:** Salutation aur sign-off mein informal words jaise 'Yours lovingly' ka use zaroor karein."
+    },
+    {
+      "id": "B4",
+      "section": "B",
+      "marks": 10,
+      "question_en": "Write a report on a Mute Court organized in your institute or draft a brief report regarding a theft in your office store room.",
+      "question_hi": "अपने संस्थान में आयोजित मूट कोर्ट पर एक रिपोर्ट लिखें या अपने कार्यालय के स्टोर रूम में हुई चोरी के संबंध में एक संक्षिप्त रिपोर्ट का मसौदा तैयार करें।",
+      "years": [
+        2021,
+        2022,
+        2024
+      ],
+      "repeat_count": 3,
+      "badge": "high-chance",
+      "answer_en": "**Introduction**\n\nReport writing is a factual and structured form of official communication designed to present a clear account of an event, accident, seminar, or crime. In a legal and professional context, reports must be objective, precise, and organized under logical headings. Below is a brief report regarding a theft in an office store room.\n\n**Drafting Report: Theft in Office Store Room**\n\n* **Title / Heading:** Give a clear, concise title such as \"REPORT ON THEFT INCIDENT AT OFFICE STORE ROOM.\"\n* **Metadata:** Mention details like Date, Time, Place, and the Reporting Authority (e.g., Administrative Officer).\n* **Factual Narration of Incident:** Detail how the theft was discovered on opening the office in the morning, noting signs of forced entry such as a broken window latch or damaged lock.\n* **Stolen Property Assessment:** Provide an inventory of missing items, equipment, or documents based on preliminary inspection.\n* **Action Taken:** Note that immediate reporting was done to local police authorities, an FIR was lodged, and internal security footage is being reviewed.\n\n**Recommendations and Conclusion**\n\n* **Security Enhancements:** Recommend installation of CCTV cameras, biometric locks, and night patrols.\n* **Conclusion:** Sign off with the reporter's designation, signature, and date at the bottom left.",
+      "answer_hinglish": "**Simple Summary:** Yeh question factual report drafting par hai, jisme office store room mein hui theft (chori) ki incident ko report karna hai.\n\n* **Objective Tone:** Report hamesha objective, factual aur clear language mein honi chahiye.\n* **Structure:** Title, metadata (date/time), incident details, stolen items, aur police action include karna zaroori hai.\n* **Recommendations:** Future safety ke liye suggestions bhi dene hote hain.\n\n**Memory Hook:** Report matlab 'The 5 Ws'—Who, What, When, Where, Why + Action Taken.\n\n**Exam Tip:** Headings ko underline karein aur incident ko chronological order mein present karein."
+    },
+    {
+      "id": "A1",
+      "section": "A",
+      "marks": 4,
+      "question_en": "Write the meaning and explain any two of the given legal terms/phrases (e.g., Conspiracy, Minor, Affidavit, De facto, Quo Warranto, Actus Reus).",
+      "question_hi": "दिए गए कानूनी शब्दों/वाक्यांशों में से किन्हीं दो का अर्थ और व्याख्या लिखिए (जैसे कि षड्यंत्र, नाबालिग, हलफनामा, वस्तुतः, अधिकार पृच्छा, आपराधिक कृत्य)।",
+      "years": [
+        2021,
+        2022,
+        2024,
+        2025,
+        2026
+      ],
+      "repeat_count": 5,
+      "badge": "sure-shot",
+      "answer_en": "**Legal Maxims and Terms: Minor and Affidavit**\n\n**Minor**: Under Indian law, a minor is a person who has not completed 18 years of age (as per Section 3 of the Indian Majority Act, 1875). Minors lack the legal capacity to enter into valid contracts, and any agreement made with a minor is void ab initio (void from the beginning), as established in Mohori Bibee v. Dharmodas Ghose (1903).\n- **Legal Incapacity**: Cannot sue or be sued directly without a next friend or guardian ad litem.\n- **Protection**: Law protects minors from exploitation due to their tender age and lack of judgment.\n\n**Affidavit**: An affidavit is a written statement of facts voluntarily made by an affiant under oath or affirmation, administered by a person authorized by law (such as an Oath Commissioner, Notary, or Magistrate).\n- **Evidentiary Value**: Governed generally by the Code of Civil Procedure (Order XIX CPC); it serves as formal evidence in judicial proceedings upon court permission.\n- **Veracity**: A false affidavit constitutes perjury, punishable under Section 191/193 IPC (now Section 227 BNS).\n\nIn conclusion, understanding these fundamental terms is essential for grasping the baseline civil and evidentiary standards in legal drafting.\n\n**Conclusion**: Both terms represent fundamental thresholds of legal capacity and formal judicial documentation respectively.",
+      "answer_hinglish": "**Simple Summary**: Ye question do important legal terms (Minor aur Affidavit) ke meaning aur explanation ke bare mein hai. \n- **Minor**: Wo vyakti jo 18 saal se kam umr ka hai, jiske sath kiya gaya contract void hota hai (Mohori Bibee case).\n- **Affidavit**: Ek written statement jo oath/affirmation par sign ki jati hai aur court mein evidence ke roop mein use hoti hai; jhootha hone par perjury ka case ban sakta hai.\n- **Memory Hook**: Minor matlab 'naabalig' jise contract ki power nahi, aur Affidavit matlab 'shapath-patra' jo court ke liye written sachhai hai.\n- **Exam Tip**: Definitions ko exact legal terms ke sath likhein aur Minor ke liye Mohori Bibee case zaroor cite karein."
+    },
+    {
+      "id": "A2",
+      "section": "A",
+      "marks": 4,
+      "question_en": "Use any two of the given idioms in your own sentences (e.g., Blessing in disguise, In the bad books, On the spur of the moment, Caught red handed, In black and white).",
+      "question_hi": "दिए गए मुहावरों में से किन्हीं दो का अपने वाक्यों में प्रयोग करें (जैसे कि छिपा वरदान, बुरी नजर में, तत्काल, रंगे हाथों पकड़ा गया, लिखित रूप में)।",
+      "years": [
+        2021,
+        2022,
+        2024,
+        2025,
+        2026
+      ],
+      "repeat_count": 5,
+      "badge": "sure-shot",
+      "answer_en": "**Idioms in Legal Context: Blessing in Disguise and Caught Red-Handed**\n\n**Blessing in Disguise**: This idiom means a misfortune or difficult situation that ultimately results in something good happening later. \n- **Context in Law**: Often used in descriptive legal essays or arguments to show how a strict regulatory burden led to better corporate compliance and higher profits.\n- **Sentence**: The unexpected strict audit turned out to be a blessing in disguise, as it exposed internal fraud before it could ruin the firm.\n\n**Caught Red-Handed**: This idiom means to apprehend someone in the very act of committing a crime or wrongdoing.\n- **Context in Law**: Directly relates to direct ocular evidence and immediate apprehension during the commission of an offense.\n- **Sentence**: The thief was caught red-handed by the night watchman while breaking into the legal archives.\n\n**Conclusion**: Utilizing idioms effectively in English language papers demonstrates fluency and nuanced expression of legal arguments.",
+      "answer_hinglish": "**Simple Summary**: Is question mein do idioms (Blessing in disguise aur Caught red-handed) ka meaning samajhkar unhe sentences mein use karna hai.\n- **Blessing in disguise**: Bura dikhne wala haalat jo baad mein faydemand nikle.\n- **Caught red-handed**: Kisi ko turant jurm karte hue ya ronge haath pakad lena.\n- **Memory Hook**: Red-handed matlab haath laal yaani crime karte waqt pakda gaya.\n- **Exam Tip**: Sentences legal ya general context mein likhein aur spelling mistakes bilkul na karein."
+    },
+    {
+      "id": "A3",
+      "section": "A",
+      "marks": 4,
+      "question_en": "Give one word substitution for any two of the given expressions (e.g., Living in the same age, One who entertains guests, A place where monks lives, False written statement under oath).",
+      "question_hi": "दिए गए अभिव्यक्तियों में से किन्हीं दो के लिए एक शब्द प्रतिस्थापन दें (जैसे कि एक ही युग में रहना, मेहमानों का मनोरंजन करने वाला, वह स्थान जहाँ साधु रहते हैं, शपथ के तहत झूठा लिखित बयान)।",
+      "years": [
+        2021,
+        2022,
+        2024,
+        2025,
+        2026
+      ],
+      "repeat_count": 5,
+      "badge": "sure-shot",
+      "answer_en": "**One Word Substitution: Contemporary and Perjury**\n\n**Living in the same age**: The single-word substitution for this expression is **Contemporary**.\n- **Legal Significance**: Often used in comparative jurisprudence, constitutional interpretation, or while analyzing historical judgments of judges belonging to the same era.\n- **Usage**: Justice Khanna and Justice H.R. Khanna were contemporaries on the bench.\n\n**False written statement under oath**: The single-word substitution for this expression is **Perjury**.\n- **Legal Significance**: A grave offense against the administration of justice where a witness or party deliberately lies under oath.\n- **Statutory Provision**: Punishable under Section 191/193 IPC (now Section 227 of the Bharatiya Nyaya Sanhita, 2023).\n\n**Conclusion**: One-word substitutions test precision in legal vocabulary, enabling concise and impactful drafting.\n\n**Conclusion**: Precise legal terminology avoids ambiguity in pleadings and submissions.",
+      "answer_hinglish": "**Simple Summary**: Yahan di gayi lambi expressions ke liye ek single English word likhna hai.\n- **Contemporary**: Ek hi samay ya yug mein jeene wala vyakti.\n- **Perjury**: Shapath ke baad court mein jhootha bayan dena.\n- **Memory Hook**: Perjury ko 'jury ke samne jhooth' se yaad rakhein.\n- **Exam Tip**: Words ki spelling bilkul sahi likhein aur agar possible ho toh relevant section bhi mention karein."
+    },
+    {
+      "id": "A4",
+      "section": "A",
+      "marks": 4,
+      "question_en": "Explain the meaning of any two of the given Latin maxims or legal terms (e.g., Falsus in uno falsus in omnibus, Audi Alteram Partem, Mutais Mutandis, De Hors).",
+      "question_hi": "दिए गए लैटिन सूत्रों या कानूनी शर्तों में से किन्हीं दो का अर्थ स्पष्ट करें (जैसे कि एक बात में झूठा सब में झूठा, दूसरे पक्ष को भी सुनें, बिना किसी बदलाव के, बाहर)।",
+      "years": [
+        2021,
+        2022,
+        2024
+      ],
+      "repeat_count": 3,
+      "badge": "high-chance",
+      "answer_en": "**Audi Alteram Partem**\n\n**Definition:** Audi Alteram Partem is a fundamental Latin legal maxim meaning \"let the other side be heard\" or \"hear the other side as well.\"\n\n* **Core Principle:** It forms the cornerstone of natural justice, ensuring that no person shall be judged, condemned, or penalized without a fair hearing and a reasonable opportunity to present their case.\n* **Application in Law:** This principle is integrated into judicial proceedings, administrative actions, and disciplinary inquiries to prevent arbitrariness and bias.\n\n**Conclusion:** It guarantees procedural fairness and constitutional protection under Article 14 and Article 21 of the Indian Constitution.\n\n**Mutatis Mutandis**\n\n**Definition:** Mutatis Mutandis is a Latin phrase meaning \"with things changed that should be changed\" or \"with necessary changes being made.\"\n\n* **Core Principle:** It is used in legal drafting and document interpretation to apply clauses, rules, or agreements from one context to another without rewriting every detail.\n* **Application in Law:** Frequently found in statutes, contracts, and notifications where standard provisions are adopted for a new situation with appropriate structural modifications.\n\n**Conclusion:** It saves time and ensures consistency in legal drafting by avoiding repetitive provisions.",
+      "answer_hinglish": "**Simple Summary:** Ye do Latin legal terms hain jo court aur legal drafting me use hote hain. Audi Alteram Partem ka matlab hai ki doosre party ko bhi sunna zaroori hai, aur Mutatis Mutandis ka matlab hai zaroori badlaav ke sath apply karna.\n\n* Audi Alteram Partem natural justice ka rule hai jisme bina sunye saza nahi di ja sakti.\n* Mutatis Mutandis ka use tab hota hai jab purane rules ko thoda change karke nayi situation par lagate hain.\n\n**Memory Hook:** Audi = sunna (audio), Mutatis = modify/change.\n\n**Exam Tip:** Definition likhkar ek-ek chota example zaroor dein."
+    },
+    {
+      "id": "A5",
+      "section": "A",
+      "marks": 4,
+      "question_en": "Write the full form of any two of the given abbreviations (e.g., AIHC, ACC, IPC, ACJ, LPA, CSR, SHO, FIR).",
+      "question_hi": "दिए गए संक्षिप्त रूपों में से किन्हीं दो का पूर्ण रूप लिखिए (जैसे कि एआईएचसी, एसीसी, आईपीसी, एसीजे, एलपीए, सीएसआर, एसएचओ, एफआईआर)।",
+      "years": [
+        2025,
+        2026
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Full Forms of Abbreviations: IPC and FIR**\n\n**IPC: Indian Penal Code**\n\n* **Definition:** The substantive criminal law of India enacted in 1860, which defines various criminal offenses and prescribes punishments.\n* **Legal Status:** Currently being transitioned to or read alongside the Bharatiya Nyaya Sanhita (BNS), 2023.\n\n**FIR: First Information Report**\n\n* **Definition:** A written document prepared by police officers upon receiving information about the commission of a cognizable offense.\n* **Legal Status:** Governed under Section 173 BNSS (formerly Section 154 CrPC), marking the initiation of criminal machinery.\n\n**Conclusion:** Knowing these abbreviations is essential for legal drafting, court documentation, and criminal procedure.",
+      "answer_hinglish": "**Simple Summary:** Yeh do common legal abbreviations hain jo criminal law aur police procedure me use hote hain.\n\n* **IPC:** Indian Penal Code, jo criminal offences aur punishments define karta hai.\n* **FIR:** First Information Report, jo police station me cognizable offence hone par likhayi jati hai (Section 173 BNSS, formerly Section 154 CrPC).\n\n**Memory Hook:** FIR matlab sabse pehli information jo police ke paas jati hai.\n\n**Exam Tip:** Full form ke sath unka legal section ya context ek line me zaroor mention karein."
+    }
+  ],
+  "aliases": [
+    "201",
+    "BL-201",
+    "NS-3349"
+  ]
+}

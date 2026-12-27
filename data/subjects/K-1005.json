@@ -1,0 +1,275 @@
+{
+  "course": "LLB",
+  "semester": 1,
+  "code": "K-1005",
+  "title": "CONTRACT-I General Principles of Contract",
+  "paper_code": "11204",
+  "max_marks": 100,
+  "years_covered": [
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+  ],
+  "status": "Auto-Processed via Gemini 2.5 Flash",
+  "questions": [
+    {
+      "id": "C1",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Explain the essentials of a valid proposal (offer) with the help of decided case laws.",
+      "question_hi": "वैध प्रस्ताव के आवश्यक तत्वों की निर्णीत वादों की सहायता से विवेचना कीजिए।",
+      "years": [
+        2021,
+        2024,
+        2025
+      ],
+      "repeat_count": 3,
+      "badge": "high-chance",
+      "answer_en": "**Introduction** A proposal is the starting point of a contract. Under Section 2(a) of the Indian Contract Act, 1872, when one person signifies to another his willingness to do or abstain from doing anything, with a view to obtaining the assent of that other, he is said to make a proposal. **Essentials of a Valid Proposal** 1. Intention to create legal relationship: The offer must be made with the intention to be legally bound. 2. Certainty and Clarity: The terms of the offer must be definite and not vague. 3. Communication: The offer must be communicated to the offeree. 4. Different from Invitation to Treat: An invitation to offer (e.g., display of goods in a shop) is not an offer. 5. Specific or General: An offer can be made to a specific person or to the public at large. **Landmark Case Laws** In *Carlill v. Carbolic Smoke Ball Co.*, the court held that a general offer made to the public can be accepted by anyone who performs the conditions. In *Balfour v. Balfour*, it was established that social or domestic agreements do not create legal relations. In *Harvey v. Facey*, the court distinguished between a mere statement of price and an offer. **Conclusion** A valid proposal is the foundation of an agreement. Without a clear, communicated, and legally intended offer, no contract can come into existence.",
+      "answer_hinglish": "Simple Summary: Proposal matlab kisi ko kuch karne ya na karne ke liye offer dena. Points: 1. Legal intent honi chahiye. 2. Terms clear hone chahiye. 3. Offer communicate hona zaroori hai. 4. Invitation to offer (jaise shop display) aur offer mein farak hota hai. Memory Hook: 'I-C-C-S' (Intention, Communication, Certainty, Specific/General). Exam Tip: Carlill v. Carbolic Smoke Ball case zaroor likhna, yeh general offer ka best example hai."
+    },
+    {
+      "id": "C2",
+      "section": "C",
+      "marks": 20,
+      "question_en": "What damages can be claimed in case of breach of contract? Discuss the principles applicable in determining damages with case law.",
+      "question_hi": "संविदा भंग होने की दशा में किन प्रतिकर (हरजानों) को माँगा जा सकता है? प्रतिकर निर्धारण के सिद्धांतों की व्याख्या कीजिए।",
+      "years": [
+        2021,
+        2023,
+        2025
+      ],
+      "repeat_count": 3,
+      "badge": "high-chance",
+      "answer_en": "**Introduction** When a contract is breached, the aggrieved party is entitled to compensation under Section 73 of the Indian Contract Act, 1872. The objective is to put the injured party in the same position as if the contract had been performed. **Principles for Determining Damages** 1. Ordinary Damages: Damages that naturally arise in the usual course of things from the breach. 2. Special Damages: Damages that can be claimed only if the special circumstances were known to the parties at the time of contract. 3. Mitigation of Loss: The injured party has a duty to take reasonable steps to minimize the loss. 4. Liquidated Damages vs. Penalty: Courts award reasonable compensation not exceeding the amount named in the contract. **Landmark Case Laws** In *Hadley v. Baxendale*, the rule of remoteness of damage was established: damages are only recoverable if they are natural consequences or in the contemplation of parties. In *Karsandas H. Thacker v. Saran Engineering Co. Ltd.*, the court emphasized that the burden of proof for damages lies on the plaintiff. **Conclusion** Damages are compensatory, not punitive. The court ensures that the compensation is fair and based on the actual loss suffered due to the breach.",
+      "answer_hinglish": "Simple Summary: Contract toote toh nuksan ki bharpai (damages) milti hai. Points: 1. Ordinary damages (jo natural loss ho). 2. Special damages (agar pehle se pata ho). 3. Loss kam karne ki duty (mitigation). 4. Penalty nahi, sirf compensation. Memory Hook: 'H-M-L' (Hadley rule, Mitigation, Liquidated damages). Exam Tip: Hadley v. Baxendale case ka naam aur principle zaroor mention karna, ye damages ka foundation hai."
+    },
+    {
+      "id": "C3",
+      "section": "C",
+      "marks": 20,
+      "question_en": "What do you understand by a Contingent Contract? Discuss the legal rules relating to enforcement of contingent contracts.",
+      "question_hi": "आकस्मिकताश्रित (समाश्रित) संविदा से आप क्या समझते हैं? ऐसी संविदाओं के प्रवर्तन से संबंधित नियमों की विवेचना कीजिए।",
+      "years": [
+        2022,
+        2023,
+        2025
+      ],
+      "repeat_count": 3,
+      "badge": "high-chance",
+      "answer_en": "**Introduction** A contingent contract is a contract to do or not to do something, if some event, collateral to such contract, does or does not happen (Section 31). **Legal Rules for Enforcement** 1. Enforcement of contracts contingent on an event happening: These can be enforced only when the event occurs (Section 32). 2. Enforcement of contracts contingent on an event not happening: These can be enforced when the happening of that event becomes impossible (Section 33). 3. When event on which contract is contingent to be deemed impossible: If the future event is the conduct of a living person, it is impossible if that person does anything to make it so (Section 34). 4. Contracts contingent on specified event happening within fixed time: These become void if the time expires or the event becomes impossible (Section 35). **Landmark Case Laws** In *Chandulal Harjivandas v. CIT*, the court clarified that the event must be collateral to the contract, not a part of the consideration. **Conclusion** Contingent contracts depend on uncertain future events. Their validity and enforcement are strictly governed by the timing and possibility of the occurrence of the specified event.",
+      "answer_hinglish": "Simple Summary: Contingent contract matlab 'agar-magar' wali contract. Agar ye hua toh main ye karunga. Points: 1. Event hona zaroori hai (Section 32). 2. Event na hona (Section 33). 3. Time limit ka dhyan rakhna (Section 35). 4. Event collateral hona chahiye. Memory Hook: 'C-E-T' (Collateral, Event, Time). Exam Tip: Section 31 se 36 tak ka reference dena aur yaad rakhna ki event 'uncertain' hona chahiye."
+    },
+    {
+      "id": "C4",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Explain the different modes of discharge of contract, with special reference to the doctrine of frustration and impossibility of performance.",
+      "question_hi": "संविदा के उन्मोचन की विभिन्न रीतियों की व्याख्या कीजिए तथा संविदा की असंभवता व विफलता के सिद्धांत को समझाइए।",
+      "years": [
+        2022,
+        2023,
+        2024
+      ],
+      "repeat_count": 3,
+      "badge": "high-chance",
+      "answer_en": "**Introduction** Discharge of a contract means the termination of the contractual relationship between parties. Under the Indian Contract Act, 1872, a contract is discharged when the parties are freed from their obligations. **Modes of Discharge** 1. By Performance: Actual performance or attempted performance (tender) discharges the contract. 2. By Agreement: Parties may discharge by novation, rescission, alteration, or remission (Section 62). 3. By Breach: Failure of a party to perform their obligation entitles the other to rescind and claim damages. 4. By Operation of Law: Includes insolvency, merger, or unauthorized material alteration. 5. By Impossibility (Doctrine of Frustration): Under Section 56, an agreement to do an impossible act is void. If the act becomes impossible or unlawful after the contract is made, it becomes void. **Doctrine of Frustration** Frustration occurs when the subject matter is destroyed, or the fundamental purpose is defeated by an unforeseen event. It does not apply to commercial hardship. **Landmark Case Laws** Satyabrata Ghose v. Mugneeram Bangur & Co. (1954) clarified that 'impossibility' includes practical impossibility. Taylor v. Caldwell (1863) established the doctrine of implied term regarding the destruction of the subject matter. **Conclusion** Discharge effectively ends the legal bond. Section 56 serves as a shield against performance when the very foundation of the contract is destroyed by supervening events.",
+      "answer_hinglish": "Simple Summary: Discharge matlab contract khatam hona. Jab parties apne obligations se free ho jati hain. Key points: 1. Performance (kaam pura karna). 2. Agreement (mutual consent se badalna). 3. Breach (koi party kaam na kare). 4. Frustration (Section 56: agar kaam karna impossible ho jaye). Memory Hook: 'P-A-B-O-F' (Performance, Agreement, Breach, Operation of Law, Frustration). Exam Tip: Section 56 zaroor mention karna aur Satyabrata Ghose case ka reference dena."
+    },
+    {
+      "id": "C5",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Discuss the contractual liability of a minor. Can a minor ratify an agreement on attaining majority?",
+      "question_hi": "अवयस्क के संविदात्मक दायित्व की विवेचना कीजिए। क्या एक व्यक्ति वयस्क होने पर अवयस्कता में किए गए करार का अनुसमर्थन कर सकता है?",
+      "years": [
+        2023,
+        2025
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Introduction** Under the Indian Contract Act, 1872, a minor (a person under 18 years) is incompetent to contract. Any agreement with a minor is void ab initio. **Contractual Liability of a Minor** 1. Void Agreement: An agreement with a minor is a nullity from the beginning. 2. No Estoppel: A minor is not estopped from pleading minority even if they misrepresented their age. 3. Liability for Necessaries: Under Section 68, if a minor is supplied with necessaries, the supplier is entitled to reimbursement from the minor's property, not personal liability. 4. No Specific Performance: Courts will not grant specific performance against a minor. **Ratification** A minor cannot ratify an agreement upon attaining majority because a void agreement cannot be validated. A new contract is required after attaining the age of majority. **Landmark Case Law** Mohori Bibee v. Dharmodas Ghose (1903) is the leading authority establishing that a minor's agreement is void ab initio. **Conclusion** The law protects minors from their own immaturity. Since the agreement is void, there is no legal obligation to perform, and ratification is legally impossible.",
+      "answer_hinglish": "Simple Summary: Minor ke saath contract 'Void Ab Initio' (shuru se hi null) hota hai. Minor ki koi personal liability nahi hoti. Key points: 1. Minor ka agreement void hai. 2. Section 68: Sirf 'necessaries' (roti, kapda, makaan) ke liye minor ki property liable ho sakti hai. 3. Ratification: Minor hone par kiya gaya agreement bada hone par valid nahi ho sakta. Memory Hook: 'Minor = Void'. Exam Tip: Mohori Bibee case ka naam zaroor likhna, ye answer ki jaan hai."
+    },
+    {
+      "id": "C6",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Discuss the provisions of the Indian Contract Act relating to Quasi-Contractual obligations (Sections 68 to 72).",
+      "question_hi": "भारतीय संविदा अधिनियम में वर्णित अर्ध-संविदात्मक दायित्वों (धारा 68 से 72) से संबंधित उपबंधों की विवेचना कीजिए।",
+      "years": [
+        2022,
+        2025
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Introduction** Quasi-contracts are not real contracts but are based on the principle of 'Unjust Enrichment' (Nemo debet locupletari ex aliena jactura). The law creates an obligation similar to a contract to prevent one party from gaining an unfair advantage. **Provisions (Sections 68-72)** 1. Section 68: Claim for necessaries supplied to a person incapable of contracting (e.g., a minor or lunatic). 2. Section 69: Reimbursement of money paid by one person on behalf of another who is bound to pay. 3. Section 70: Obligation of a person enjoying the benefit of a non-gratuitous act. 4. Section 71: Responsibility of a finder of goods (bailee). 5. Section 72: Liability of a person to whom money is paid or thing delivered by mistake or under coercion. **Nature of Obligation** These are legal obligations imposed by law, not by the consent of parties. The remedy is usually a claim for damages or restitution. **Conclusion** Quasi-contracts ensure justice by preventing unjust enrichment. They fill the gap where no formal contract exists but equity demands compensation.",
+      "answer_hinglish": "Simple Summary: Quasi-contract asli contract nahi hote, ye law banata hai taaki kisi ka unfair fayda na ho (Unjust Enrichment). Key points: 1. Section 68: Necessaries ka paisa wapas lena. 2. Section 69: Kisi aur ka bill pay karna. 3. Section 70: Free mein service ka fayda uthana. 4. Section 71: Khoyi hui cheez milna (Finder of goods). 5. Section 72: Galti se paisa transfer hona. Memory Hook: 'N-R-B-F-M' (Necessaries, Reimbursement, Benefit, Finder, Mistake). Exam Tip: 'Unjust Enrichment' term zaroor use karna."
+    },
+    {
+      "id": "B1",
+      "section": "B",
+      "marks": 10,
+      "question_en": "What is a Wagering Agreement? Discuss its essential elements and legal position under Section 30 of Indian Contract Act.",
+      "question_hi": "बाजी का करार क्या है? इसके आवश्यक तत्वों एवं भारतीय संविदा अधिनियम की धारा 30 के अंतर्गत इसकी विधिक स्थिति को समझाइए।",
+      "years": [
+        2021,
+        2022,
+        2024,
+        2025
+      ],
+      "repeat_count": 4,
+      "badge": "sure-shot",
+      "answer_en": "**Introduction** A wagering agreement is an agreement between two parties where one party wins and the other loses upon the happening or non-happening of an uncertain future event. Under Section 30 of the Indian Contract Act, 1872, such agreements are void. **Essential Elements** 1. Uncertain Event: The outcome must depend on an event that is uncertain at the time of the agreement. 2. Mutual Chance of Gain or Loss: Each party must have a chance to win or lose; if one party cannot lose, it is not a wager. 3. No Other Interest: Neither party should have any interest in the event other than the sum of money to be won or lost. 4. Control: Neither party should have control over the event. **Legal Position under Section 30** Agreements by way of wager are void. No suit can be brought for recovering anything alleged to be won on any wager. **Landmark Case Law** In *Carlill v. Carbolic Smoke Ball Co.*, the court distinguished between a wager and a contract of insurance. **Conclusion** Wagering agreements are unenforceable in India as they are considered against public policy, though they are not illegal (except in states like Gujarat and Maharashtra where they are illegal).",
+      "answer_hinglish": "Simple Summary: Wagering agreement ka matlab hai 'satta' ya 'betting'. Section 30 kehte hain ki ye agreements void hote hain. Points: 1. Event uncertain hona chahiye. 2. Dono parties ka jeetne ya haarne ka chance hona chahiye. 3. Sirf paise ka interest hona chahiye. Memory Hook: 'Satta is void'. Exam Tip: Hamesha likho ki wager void hai par illegal nahi (except in Gujarat/Maharashtra)."
+    },
+    {
+      "id": "B2",
+      "section": "B",
+      "marks": 10,
+      "question_en": "'An agreement without consideration is void.' Explain this rule and state the exceptions provided under Section 25.",
+      "question_hi": "'बिना प्रतिफल के किया गया करार शून्य होता है।' इस नियम की व्याख्या कीजिए तथा इसके अपवादों का उल्लेख कीजिए।",
+      "years": [
+        2022,
+        2023,
+        2025
+      ],
+      "repeat_count": 3,
+      "badge": "high-chance",
+      "answer_en": "Introduction: Under Section 25 of the Indian Contract Act, 1872, the general rule is that an agreement made without consideration is void ('nudum pactum'). However, Section 25 provides specific exceptions where such agreements are valid and enforceable. **1. Natural Love and Affection (Sec 25(1)):** An agreement is valid if it is expressed in writing, registered under the law, and made on account of natural love and affection between parties standing in a near relation to each other (e.g., Rajlukhy Dabee v. Bhootnath Mookerjee). **2. Voluntary Compensation (Sec 25(2)):** A promise to compensate wholly or in part a person who has already voluntarily done something for the promisor is enforceable. **3. Time-Barred Debt (Sec 25(3)):** A written and signed promise by a debtor to pay a debt barred by the law of limitation is valid. **4. Completed Gifts (Sec 25 Explanation 1):** The rule does not affect the validity of any gift actually made between donors and donees. **5. Agency (Sec 185):** No consideration is necessary to create an agency. Conclusion: While consideration is fundamental to form a valid contract, Section 25 ensures justice and protects genuine moral obligations and familial commitments through its statutory exceptions.",
+      "answer_hinglish": "Simple Summary: General rule ye hai ki bina consideration (paisa ya badle ki cheez) ke contract void hota hai, lekin Section 25 ke andar kuch khaas exceptions hain jahan bina consideration ke bhi agreement valid mana jata hai. - 1. Natural Love & Affection: Agar family ke log paas ke relation mein hain, agreement written aur registered hai, toh pyar-mohabbat mein kiya gaya wada valid hai. - 2. Voluntary Services: Agar kisi ne aapke liye bina bole pehle kuch kiya aur aap baad mein use pay karne ka wada karte hain, toh wo valid hai. - 3. Time-Barred Debt: Agar purana udhaar jo time nikalne ki wajah se court mein nahi manga ja sakta tha, use dene ka written promise kiya jaye toh contract valid hai. Memory Hook: Yaad rakho 'Love, Past Help, Old Debt, Gifts, aur Agency' ke liye consideration zaroori nahi hai. Exam Tip: Section 25 zaroor likhein aur Rajlukhy Dabee case ka reference dein."
+    },
+    {
+      "id": "B3",
+      "section": "B",
+      "marks": 10,
+      "question_en": "'A stranger to a contract cannot sue.' Explain this rule of privity of contract and state its exceptions.",
+      "question_hi": "'संविदा से अजनबी व्यक्ति वाद नहीं ला सकता।' संविदा की संसर्गता के इस नियम को समझाइए एवं इसके अपवाद बताइए।",
+      "years": [
+        2021,
+        2024
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Introduction** The doctrine of 'Privity of Contract' states that only parties to a contract can sue or be sued. A stranger to a contract cannot enforce the obligations arising from it. **The Rule** The rule implies that consideration must move from the promisee, and only the person who is a party to the contract can enforce it. **Exceptions to the Rule** 1. Beneficiary under a Trust: A beneficiary can sue even if not a party. 2. Family Settlement: If a contract is made for the benefit of a family member, they can sue. 3. Charge on Land: If land is transferred with a condition to pay a third party, the third party can sue. 4. Estoppel: If a party acknowledges an obligation to a third party, they are bound. **Landmark Case Law** *Dunlop Pneumatic Tyre Co. v. Selfridge & Co.* established that only a person who is a party to a contract can sue on it. **Conclusion** While the doctrine protects the sanctity of contracts, the law provides specific exceptions to ensure justice for third-party beneficiaries.",
+      "answer_hinglish": "Simple Summary: Sirf wahi insaan case kar sakta hai jo contract ka part hai. Stranger case nahi kar sakta. Points: 1. Trust ke cases mein beneficiary suit file kar sakta hai. 2. Family settlement mein family member sue kar sakta hai. 3. Land charge ke cases mein third party sue kar sakti hai. Memory Hook: 'Only parties can sue'. Exam Tip: *Dunlop* case ka naam zaroor likhna."
+    },
+    {
+      "id": "B4",
+      "section": "B",
+      "marks": 10,
+      "question_en": "Distinguish clearly between an 'Offer' and an 'Invitation to Offer'.",
+      "question_hi": "'प्रस्ताव' तथा 'प्रस्ताव के लिए आमंत्रण' के मध्य अंतर स्पष्ट कीजिए।",
+      "years": [
+        2022,
+        2023
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Invitation to Offer**\n\nAn invitation to offer is an act of inviting parties to make an offer, rather than making an offer itself. Under the Indian Contract Act, 1872, when a person discloses their willingness to negotiate or deal, it does not constitute a proposal under Section 2(a) but is merely an invitation to receive proposals.\n\n* **Distinction from Offer:** While an offer is made with the intention to obtain assent and create a binding contract upon acceptance, an invitation to offer precedes an offer and aims at inducing negotiations.\n* **Common Examples:** Display of goods in a shop window with price tags, menu cards in a restaurant, railway timetables, advertisements of auctions without reserve, and prospectus issued by a company are classic examples.\n* **Legal Effect:** A contract is formed only when the other party responds to the invitation by making an actual offer, which is subsequently accepted by the inviter.\n\n**Conclusion:** Thus, an invitation to offer is a preliminary step in contract formation, as established in the landmark case *Harvey v. Facey* (1893).\n\n**Leading Case:** *Pharmaceutical Society of Great Britain v. Boots Cash Chemists* (1953).",
+      "answer_hinglish": "**Simple Summary:**\nInvitation to offer ka matlab hai samne wale ko offer karne ke liye invite karna, khud offer na dena. Jaise dukaan me saman dikhana sirf ek invitation hai, offer nahi!\n\n**Key Points:**\n* **Offer nahi hai:** Yeh contract banane ka pehla step hai jisme party sirf baat shuru karne ya proposal mangane ki koshish karti hai.\n* **Shop Window Example:** Agar kisi dukaan ke bahar price tag ke sath kapde ya saman rakha hai, toh woh offer nahi, invitation to offer hai. Aap dukaan ke andar jaakar purchase karne ka offer dete ho.\n* **Auction/Menu:** Restaurant ka menu card ya auction advertisement bhi invitation to offer hote hain.\n\n**Memory Hook:**\nInvitation = 'Aao mujhe offer do!' (Come and make an offer to me).\n\n**Exam Tip:**\nYeh question CCSU exams me short notes me bohot pucha jata hai. *Harvey v. Facey* ya *Boots Cash Chemists* ka case law likh kar aane se 4 me se poore 4 marks milenge."
+    },
+    {
+      "id": "A1",
+      "section": "A",
+      "marks": 4,
+      "question_en": "Explain the rule: 'Acceptance must be absolute and unqualified'.",
+      "question_hi": "इस नियम को समझाइए: 'स्वीकृति संपूर्ण और शर्तहीन होनी चाहिए'।",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2025
+      ],
+      "repeat_count": 4,
+      "badge": "sure-shot",
+      "answer_en": "**Definition** Acceptance must be absolute and unqualified as per Section 7(1) of the Indian Contract Act, 1872. This means the acceptance must correspond exactly with the terms of the offer. **Key Principles** 1. No Variation: Any change in terms makes the acceptance a 'counter-offer'. 2. Mirror Image Rule: The acceptance must be a mirror image of the offer. 3. Conditional Acceptance: An acceptance subject to conditions is not a valid acceptance. **Conclusion** If the acceptance is not absolute and unqualified, it fails to create a binding contract.",
+      "answer_hinglish": "Simple Summary: Acceptance waisi hi honi chahiye jaisa offer diya gaya hai, bina kisi badlav ke. Points: 1. Agar aapne terms change kiye, toh wo acceptance nahi, counter-offer ban jayega. 2. Acceptance 'Mirror Image' honi chahiye. Memory Hook: 'Acceptance = Offer'. Exam Tip: 'Counter-offer' term ka use zaroor karein."
+    },
+    {
+      "id": "A2",
+      "section": "A",
+      "marks": 4,
+      "question_en": "Differentiate between a 'Void Agreement' and a 'Voidable Contract'.",
+      "question_hi": "'शून्य करार' तथा 'शून्यकरणीय संविदा' के मध्य अंतर स्पष्ट कीजिए।",
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "repeat_count": 4,
+      "badge": "sure-shot",
+      "answer_en": "**Definition and Distinction**\n\n* **Void Agreement (Section 2(g)):** An agreement not enforceable by law from its inception. It lacks legal validity.\n* **Voidable Contract (Section 2(i)):** A contract which is enforceable at the option of one or more parties, but not at the option of the other(s).\n\n**Key Differences**\n\n* **Enforceability:** A void agreement is void ab initio (from the start), whereas a voidable contract is valid until the aggrieved party chooses to rescind it.\n* **Legal Remedy:** No legal action can be taken on a void agreement, while a voidable contract allows the aggrieved party to claim damages or seek rescission.\n\n**Conclusion**\nWhile a void agreement never creates legal rights, a voidable contract creates valid rights until it is legally challenged.",
+      "answer_hinglish": "Simple Summary: Void agreement legal hi nahi hota, voidable contract tab tak valid hai jab tak victim party use cancel na kare. Points: 1. Void agreement shuru se hi invalid hota hai. 2. Voidable contract mein victim party ke paas option hota hai ki wo contract continue kare ya cancel. Memory Hook: 'Void' means 'Zero' (kuch nahi), 'Voidable' means 'Cancelable' (option hai). Exam Tip: Section 2(g) aur 2(i) ka reference zaroor likhein."
+    },
+    {
+      "id": "A3",
+      "section": "A",
+      "marks": 4,
+      "question_en": "What is Bilateral Mistake of Fact and what is its effect on a contract?",
+      "question_hi": "तथ्य की द्विपक्षीय भूल क्या है तथा संविदा पर इसका क्या प्रभाव पड़ता है?",
+      "years": [
+        2021,
+        2024,
+        2025
+      ],
+      "repeat_count": 3,
+      "badge": "high-chance",
+      "answer_en": "**Definition of Bilateral Mistake**\n\n* **Section 20:** A bilateral mistake occurs when both parties to an agreement are under a mistake as to a matter of fact essential to the agreement.\n\n**Legal Effect**\n\n* **Void Status:** Under Section 20, where both parties are mistaken about an essential fact, the agreement is rendered void.\n* **Essentiality:** The mistake must relate to the existence of the subject matter, identity, or title, which goes to the root of the contract.\n\n**Conclusion**\nBilateral mistake negates 'consensus ad idem' (meeting of minds), making the contract legally unenforceable.",
+      "answer_hinglish": "Simple Summary: Jab dono parties kisi zaroori fact par galatfehmi mein hon, toh use bilateral mistake kehte hain. Points: 1. Section 20 ke mutabik, aisi agreement 'void' hoti hai. 2. Dono parties ka mistake mein hona zaroori hai. Memory Hook: 'Bilateral' = 'Both sides' = 'Void'. Exam Tip: 'Consensus ad idem' term ka use zaroor karein, isse marks acche milte hain."
+    },
+    {
+      "id": "A4",
+      "section": "A",
+      "marks": 4,
+      "question_en": "Define Fraud under Section 17 of the Indian Contract Act.",
+      "question_hi": "भारतीय संविदा अधिनियम की धारा 17 के अंतर्गत कपट की परिभाषा दीजिए।",
+      "years": [
+        2024,
+        2025
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Definition under Section 17**\n\n* **Fraud:** Fraud means and includes any act committed by a party to a contract with intent to deceive another party or to induce him to enter into the contract.\n\n**Essential Elements**\n\n* **Intentional Deception:** The act must be done with a dishonest intention to cheat.\n* **Active Concealment:** Suppressing a material fact which the party is bound to disclose.\n* **False Representation:** Making a promise without any intention of performing it.\n\n**Conclusion**\nFraud makes a contract voidable at the option of the party whose consent was so caused.",
+      "answer_hinglish": "Simple Summary: Fraud ka matlab hai jaan-bujhkar kisi ko dhoka dena taaki wo contract sign kar le. Points: 1. Intentional jhooth bolna ya sach chupana. 2. Bina irade ke promise karna. Memory Hook: 'Fraud' = 'Dhoka' = 'Voidable'. Exam Tip: Section 17 ke 5 points (suggestion, concealment, promise, act, law) mein se kam se kam 3 zaroor mention karein."
+    },
+    {
+      "id": "A5",
+      "section": "A",
+      "marks": 4,
+      "question_en": "What is Novation of Contract (Novation)?",
+      "question_hi": "संविदा का नवीयन (नवीकरण) क्या होता है?",
+      "years": [
+        2022,
+        2024
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Definition of Novation**\n\nNovation is a legal mechanism under Section 62 of the Indian Contract Act, 1872, where an existing contract is discharged by the substitution of a new contract in its place. It requires the consent of all parties involved.\n\n**Key Characteristics**\n\n* **Mutual Consent:** All parties must agree to replace the old contract with a new one.\n* **Extinguishment of Old Contract:** The original contract is completely discharged and cannot be enforced once the new one is executed.\n* **Substitution of Parties:** Novation can involve changing the terms of the contract or substituting a new party for an existing one.\n\n**Legal Effect**\n\n* The new contract must be valid and enforceable in law.\n* If the new contract is found to be void, the original contract may revive, provided the parties intended to rescind the old one only upon the validity of the new one.\n\n**Conclusion**\n\nIn essence, novation is the process of 'novation' or 'renewal' where the old obligation is replaced by a fresh one, effectively terminating the previous legal relationship.",
+      "answer_hinglish": "**Simple Summary:** Novation ka matlab hai purane contract ko khatam karke uski jagah naya contract lana. Isme purani zimmedariyan khatam ho jati hain.\n\n**Key Points:**\n* Sabhi parties ki sehmati (consent) zaroori hai.\n* Purana contract puri tarah cancel ho jata hai.\n* Naya contract valid hona chahiye.\n\n**Memory Hook:** 'Novation' = 'New-ation' (Naya contract).\n\n**Exam Tip:** Section 62 mention karna mat bhoolna, ye iska core legal provision hai."
+    },
+    {
+      "id": "A6",
+      "section": "A",
+      "marks": 4,
+      "question_en": "Explain the validity of an 'Agreement in Restraint of Marriage'.",
+      "question_hi": "'विवाह के अवरोधार्थ करार' की विधिक स्थिति स्पष्ट कीजिए।",
+      "years": [
+        2022,
+        2024
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "Introduction: Under Indian Contract Law, freedom of marriage is considered a fundamental personal right and a matter of public policy. Section 26 of the Indian Contract Act, 1872 explicitly declares that every agreement in restraint of the marriage of any person, other than a minor, is void. Therefore, an agreement in restraint of marriage is not a valid contract and cannot be enforced by law.\n\n**Absolute vs. Partial Restraint**: Section 26 invalidates both absolute and partial restraints on marriage. An absolute restraint prohibits a person from marrying altogether or forever, which is clearly void. Similarly, even a partial restraint—such as an agreement restricting a person from marrying a specific person, or belonging to a particular class, or for a specific time—is also void, as public policy favors absolute freedom in matrimonial alliances.\n\n**Exception Regarding Minors**: The only statutory exception to Section 26 is an agreement in restraint of the marriage of a minor. Protecting minors from premature or child marriage is encouraged by law and public policy, hence agreements protecting minors or imposing restrictions during minority are valid and enforceable.\n\n**Case Law and Judicial Approach**: In the landmark case of Lowe v. Peers, the court held that a promise not to marry anyone except the plaintiff under a penalty was void as it was an unreasonable restraint on marriage. Indian courts consistently follow this principle, ruling that any agreement tending to promote celibacy or restrict marital freedom violates public policy.\n\nConclusion: In summary, any agreement that curtails a person's freedom to choose their life partner (except in the case of minors) is void ab initio under Section 26 of the Indian Contract Act. It lacks legal enforceability because it opposes public policy and individual personal liberty.",
+      "answer_hinglish": "Simple Summary: Shaadi rokne ya restrict karne wala koi bhi agreement legally void hota hai. Indian Contract Act ka Section 26 saaf kehta hai ki agar aap kisi adult ki marriage ke khilaf agreement karte ho, toh woh valid contract nahi ban sakta.\n\nKey Points:\n- Section 26 ke mutabiq, minor ko chhodkar kisi bhi adult ki marriage par rok lagane wala agreement void hota hai.\n- Restraint chahe absolute ho (kisi se bhi na shadi karna) ya partial ho (kisi khaas vyakti ya class se shadi na karna), dono hi void hain.\n- Iska ek hi exception hai: agar koi agreement minor ki marriage ko protect karne ya rokne ke liye hai, toh woh valid mana jata hai.\n- Aise agreements public policy ke khilaf hote hain kyunki law har vyakti ki personal liberty aur matrimonial freedom ka samarthan karta hai.\n\nMemory Hook: 26 se Shaadi Fix! Yaad rakho ki Section 26 shadi ki azadi chinne walon ke khilaf hai.\n\nExam Tip: Section 26 likhna aur 'Void ab initio' term use karna mat bhoolna, kyunki 10 marks ke question mein yeh key keywords hain."
+    }
+  ],
+  "aliases": [
+    "105",
+    "K-105",
+    "11204"
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "code": "BL-2002",
+  "display_code": "BL-2002",
+  "course": "BALLB",
+  "semester": 2,
+  "title": "Sociology-II",
+  "archived_year": 2018,
+  "archived_at": "2026-12-27",
+  "reason": "Rolled out of Top-5 latest years window",
+  "questions": [
+    {
+      "id": "C5",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Discuss the social impact of Urbanization in India.",
+      "question_hi": "भारत में नगरीकरण के सामाजिक प्रभाव की विवेचना कीजिये।",
+      "years": [
+        2017,
+        2018,
+        2022,
+        2025,
+        2026
+      ]
+    },
+    {
+      "id": "C7",
+      "section": "C",
+      "marks": 20,
+      "question_en": "What is Jajmani system? Discuss its merits and demerits.",
+      "question_hi": "जजमानी व्यवस्था क्या है? इसके गुणों एवं अवगुणों की विवेचना कीजिए।",
+      "years": [
+        2017,
+        2018,
+        2019
+      ]
+    },
+    {
+      "id": "C8",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Critically examine Weber's views on the bases of legitimacy.",
+      "question_hi": "वैधता के आधारों के बारे में वेबर के विचारों का आलोचनात्मक परीक्षण कीजिए।",
+      "years": [
+        2017,
+        2018
+      ]
+    },
+    {
+      "id": "B8",
+      "section": "B",
+      "marks": 10,
+      "question_en": "Explain briefly the evolution of legal system.",
+      "question_hi": "विधिक व्यवस्था के उद्भव की संक्षिप्त व्याख्या कीजिए।",
+      "years": [
+        2018
+      ]
+    },
+    {
+      "id": "A7",
+      "section": "A",
+      "marks": 4,
+      "question_en": "Distinguish between Custom and Law.",
+      "question_hi": "प्रथा एवं विधि में भेद स्पष्ट कीजिए।",
+      "years": [
+        2017,
+        2018
+      ]
+    }
+  ]
+}

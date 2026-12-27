@@ -1,0 +1,62 @@
+{
+  "code": "BL-2002",
+  "display_code": "BL-2002",
+  "course": "BALLB",
+  "semester": 2,
+  "title": "Sociology-II",
+  "archived_year": 2019,
+  "archived_at": "2026-12-27",
+  "reason": "Rolled out of Top-5 latest years window",
+  "questions": [
+    {
+      "id": "C1",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Explain the characteristics and differences between Caste and Class.",
+      "question_hi": "जाति व वर्ग की विशेषताएँ लिखिए व इनके मध्य के अन्तर को बताइये।",
+      "years": [
+        2019,
+        2022,
+        2024,
+        2025
+      ]
+    },
+    {
+      "id": "C3",
+      "section": "C",
+      "marks": 20,
+      "question_en": "What is Communalism? Explain its causes and consequences for Indian Society.",
+      "question_hi": "सामप्रदायिकता किसे कहते हैं? भारतीय समाज इसके कारणों एवं परिणामों की व्याख्या कीजिये।",
+      "years": [
+        2017,
+        2019,
+        2023,
+        2024,
+        2026
+      ]
+    },
+    {
+      "id": "C6",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Define class. How class is different from caste? Give examples.",
+      "question_hi": "वर्ग की परिभाषा दीजिए। वर्ग, जाति से किस प्रकार भिन्न है? उदाहरण दीजिए।",
+      "years": [
+        2017,
+        2019
+      ]
+    },
+    {
+      "id": "C7",
+      "section": "C",
+      "marks": 20,
+      "question_en": "What is Jajmani system? Discuss its merits and demerits.",
+      "question_hi": "जजमानी व्यवस्था क्या है? इसके गुणों एवं अवगुणों की विवेचना कीजिए।",
+      "years": [
+        2017,
+        2018,
+        2019
+      ]
+    }
+  ]
+}

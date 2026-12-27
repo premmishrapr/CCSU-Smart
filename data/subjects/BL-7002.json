@@ -1,0 +1,233 @@
+{
+  "course": "BALLB",
+  "semester": 7,
+  "code": "BL-7002",
+  "title": "Company Law",
+  "paper_code": "NS-3521",
+  "max_marks": 100,
+  "years_covered": [
+    2020,
+    2021,
+    2022,
+    2024,
+    2025
+  ],
+  "status": "Auto-Processed via Gemini 2.5 Flash",
+  "questions": [
+    {
+      "id": "C1",
+      "section": "C",
+      "marks": 20,
+      "question_en": "What do you understand by winding up of a company? Discuss the different modes of winding up.",
+      "question_hi": "कंपनी के समापन से आप क्या समझते हैं? कंपनी के समापन के विभिन्न प्रकारों का वर्णन कीजिए।",
+      "years": [
+        2020,
+        2021,
+        2022,
+        2024,
+        2025
+      ],
+      "repeat_count": 5,
+      "badge": "sure-shot",
+      "answer_en": "**Introduction** Winding up is the process by which the life of a company is brought to an end and its assets are administered for the benefit of its creditors and members. Under the Companies Act, 2013, it is the terminal stage of a company's existence. **Modes of Winding Up** 1. Winding up by the Tribunal (Compulsory Winding Up): Under Section 271, the Tribunal may order winding up if the company is unable to pay debts, has acted against the sovereignty of India, or the affairs have been conducted in a fraudulent manner. 2. Voluntary Winding Up: Under Section 304, a company may be wound up voluntarily if the company passes a special resolution or an ordinary resolution in a general meeting due to the expiry of its duration or occurrence of an event. **Procedure** The process involves the appointment of a Liquidator who takes control of the company's assets, settles claims of creditors, and distributes the surplus among shareholders. **Key Legal Provisions** Sections 270 to 365 of the Companies Act, 2013 govern the entire procedure. **Landmark Case Law** In *Cotton Corporation of India Ltd. v. United Industrial Bank Ltd.*, the court emphasized that winding up is a legal process to ensure equitable distribution of assets. **Conclusion** Winding up is a statutory mechanism ensuring that the dissolution of a company is conducted fairly, protecting the interests of all stakeholders involved.",
+      "answer_hinglish": "Simple Summary: Winding up company ko band karne ka legal process hai jahan assets bech kar debts chukaye jaate hain. Points: 1. Tribunal (Compulsory): Jab court order de (e.g., fraud ya debt na chuka paana). 2. Voluntary: Jab members khud resolution pass karke band karna chahein. Memory Hook: 'W-T-V' (Winding up, Tribunal, Voluntary). Exam Tip: Section 271 aur 304 zaroor mention karna, marks achhe milenge."
+    },
+    {
+      "id": "C2",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Explain the doctrine of 'Ultra Vires' with relevant case laws.",
+      "question_hi": "निर्णित वादों की सहायता से 'अधिकारतीत' (Ultra Vires) के सिद्धांत की व्याख्या कीजिए।",
+      "years": [
+        2020,
+        2021,
+        2022,
+        2025
+      ],
+      "repeat_count": 4,
+      "badge": "sure-shot",
+      "answer_en": "**Introduction** The doctrine of 'Ultra Vires' means 'beyond the powers'. A company is a legal entity created by its Memorandum of Association (MOA), and it cannot perform any act that is outside the scope of the objects defined in its MOA. **Core Principles** 1. Acts beyond the MOA are void ab initio. 2. Even if all shareholders ratify an ultra vires act, it remains void. 3. The company is not bound by such acts, and it cannot sue or be sued upon them. **Legal Consequences** Any contract entered into by a company that is ultra vires is null and void. The directors may be held personally liable for any loss caused to the company due to such acts. **Landmark Case Law** In the landmark case of *Ashbury Railway Carriage and Iron Co. Ltd. v. Riche (1875)*, the company's MOA did not authorize it to finance a railway line. The court held the contract void, establishing that acts beyond the objects clause are unenforceable. **Conclusion** The doctrine protects shareholders and creditors by ensuring that the company's funds are used only for the purposes for which they were subscribed.",
+      "answer_hinglish": "Simple Summary: Ultra Vires ka matlab hai 'power ke bahar'. Company sirf wahi kaam kar sakti hai jo uske Memorandum (MOA) mein likha hai. Points: 1. MOA ke bahar ka koi bhi kaam void (illegal) hota hai. 2. Shareholders bhi ise ratify nahi kar sakte. 3. Directors personally liable ho sakte hain. Memory Hook: 'Ultra = Beyond, Vires = Powers'. Exam Tip: Ashbury Railway case ka naam zaroor likhna, ye doctrine ka base hai."
+    },
+    {
+      "id": "C3",
+      "section": "C",
+      "marks": 20,
+      "question_en": "What is Corporate Veil? State the circumstances under which the corporate veil is lifted.",
+      "question_hi": "निगमन का आवरण (Corporate Veil) क्या है? उन परिस्थितियों का वर्णन कीजिए जिनके अंतर्गत निगमन का आवरण उठाया जाता है।",
+      "years": [
+        2020,
+        2022,
+        2024,
+        2025
+      ],
+      "repeat_count": 4,
+      "badge": "sure-shot",
+      "answer_en": "**Introduction** A company is a separate legal entity distinct from its members, a concept known as the 'Corporate Veil'. This veil protects members from personal liability for the company's debts. **Lifting of Corporate Veil** The court may 'lift' or 'pierce' this veil to look behind the legal facade to identify the real persons controlling the company. **Circumstances for Lifting** 1. Prevention of Fraud or Improper Conduct: Where the company is used as a sham to commit fraud. 2. Determination of Character: To identify if the company is an 'enemy' character during war. 3. Avoidance of Welfare Legislation: Where the company is formed to evade legal obligations like labor laws. 4. Protection of Revenue: To prevent tax evasion. **Landmark Case Law** In *Salomon v. Salomon & Co. Ltd.*, the principle of separate legal entity was established. However, in *Gilford Motor Co. v. Horne*, the court lifted the veil because the company was formed solely to evade a restrictive covenant. **Conclusion** While the corporate veil is a fundamental principle, courts lift it in the interest of justice to prevent the misuse of the corporate form.",
+      "answer_hinglish": "Simple Summary: Corporate Veil ek parda hai jo company aur uske members ko alag rakhta hai. Iska fayda ye hai ki members ki personal liability nahi hoti. Points: 1. Jab fraud ho raha ho. 2. Jab tax chori karni ho. 3. Jab enemy character identify karna ho. Memory Hook: 'Veil = Parda, Lifting = Parda hatana'. Exam Tip: Salomon case se start karna aur batana ki ye veil kab hataya ja sakta hai."
+    },
+    {
+      "id": "C4",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Who are Promoters? Explain their legal position and duties in relation to the company.",
+      "question_hi": "प्रवर्तक कौन होते हैं? कंपनी के संदर्भ में उनकी विधिक स्थिति और दायित्वों की व्याख्या कीजिए।",
+      "years": [
+        2021,
+        2022,
+        2025
+      ],
+      "repeat_count": 3,
+      "badge": "high-chance",
+      "answer_en": "**Introduction** A promoter is a person who conceives the idea of forming a company and takes the necessary steps to incorporate it. Under Section 2(69) of the Companies Act, 2013, a promoter is defined as a person named in the prospectus or identified by the company in the annual return, or one who has control over the affairs of the company. **Legal Position** Promoters are neither agents nor trustees of the company, as the company is not yet in existence. However, they occupy a fiduciary position. They must act in good faith and disclose all material facts regarding any profit made. **Duties of Promoters** 1. Duty to disclose secret profits: A promoter must disclose any profit made from the sale of property to the company. 2. Duty to disclose interests: They must reveal any personal interest in transactions. 3. Duty to act in good faith: They must ensure the company is formed on a sound financial basis. 4. Duty to provide full information: They must provide all relevant facts to the board of directors. **Consequences of Breach** If a promoter fails to disclose profits, the company can rescind the contract or recover the secret profit. **Landmark Case Laws** In Erlanger v. New Sombrero Phosphate Co., the court held that promoters stand in a fiduciary position and must make full disclosure of their interests. In Gluckstein v. Barnes, the court emphasized that disclosure must be clear and not hidden in complex documents. **Conclusion** Promoters are the architects of a company. Their fiduciary duty ensures that the company is not exploited during its inception, protecting the interests of future shareholders.",
+      "answer_hinglish": "Simple Summary: Promoter wo hai jo company banane ka idea lata hai aur incorporation process pura karta hai. Fiduciary position ka matlab hai 'trust' wala rishta. Key points: 1. Promoter agent nahi hota kyunki company tab exist nahi karti. 2. Secret profit nahi kama sakte. 3. Sab kuch disclose karna padta hai. Memory Hook: 'P' for Promoter, 'P' for Position (Fiduciary) and 'P' for Profit (Disclosure). Exam Tip: Section 2(69) zaroor mention karein aur Erlanger case ka naam likhein."
+    },
+    {
+      "id": "C5",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Define Reconstruction and Amalgamation. Draw a distinction between the two.",
+      "question_hi": "पुनर्गठन और समामेलन को परिभाषित कीजिए। दोनों के मध्य अंतर स्पष्ट कीजिए।",
+      "years": [
+        2020,
+        2021,
+        2025
+      ],
+      "repeat_count": 3,
+      "badge": "high-chance",
+      "answer_en": "**Introduction** Reconstruction and Amalgamation are corporate restructuring methods used to reorganize a company's financial or operational structure. **Reconstruction** Reconstruction involves the transfer of the undertaking of an existing company to a new company formed for the purpose, where the shareholders remain substantially the same. It is an internal reorganization to settle liabilities or improve efficiency. **Amalgamation** Amalgamation is the merger of two or more companies into one. It can be by absorption (one company survives) or by consolidation (a new company is formed). It is governed by Sections 230-232 of the Companies Act, 2013. **Distinction** 1. Nature: Reconstruction is internal reorganization; Amalgamation is a merger of two entities. 2. Parties: Reconstruction involves one company; Amalgamation involves two or more. 3. Purpose: Reconstruction aims to revive a struggling company; Amalgamation aims for synergy and market expansion. 4. Legal Effect: In reconstruction, the identity often remains similar; in amalgamation, the transferor company loses its identity. **Landmark Case Laws** In Hindustan Lever Employees Union v. Hindustan Lever Ltd., the Supreme Court held that the court must ensure the amalgamation is fair and reasonable to shareholders and creditors. **Conclusion** Both processes are essential for corporate growth and survival. While reconstruction focuses on internal health, amalgamation focuses on external expansion and synergy.",
+      "answer_hinglish": "Simple Summary: Reconstruction matlab company ko andar se theek karna (internal), aur Amalgamation matlab do companies ka mil jana (merger). Key points: 1. Reconstruction mein shareholders wahi rehte hain. 2. Amalgamation mein do entities ek ho jati hain. 3. Sections 230-232 Companies Act 2013 apply hote hain. Memory Hook: 'R' for Repair (Reconstruction), 'A' for Addition (Amalgamation). Exam Tip: Difference table ki jagah points mein likhein aur Hindustan Lever case ka zikr karein."
+    },
+    {
+      "id": "B1",
+      "section": "B",
+      "marks": 10,
+      "question_en": "Explain the legal position of Directors in a company. What are their duties?",
+      "question_hi": "कंपनी में निदेशकों की विधिक स्थिति क्या है? उनके क्या कर्तव्य हैं? वर्णन कीजिए।",
+      "years": [
+        2020,
+        2022,
+        2024,
+        2025
+      ],
+      "repeat_count": 4,
+      "badge": "sure-shot",
+      "answer_en": "**Legal Position of Directors** Directors are the 'brains' of the company. Their position is multifaceted: they are agents of the company, trustees of the company's property, and organs of the company. They are not employees but officers. **Duties of Directors** 1. Duty to act in good faith: To promote the success of the company for the benefit of its members. 2. Duty of Care and Diligence: To exercise reasonable care and skill in their functions. 3. Duty to avoid conflict of interest: Not to achieve any undue gain or advantage. 4. Duty not to delegate: To perform their duties personally unless authorized. **Conclusion** Directors hold a position of high responsibility. Under Section 166 of the Companies Act, 2013, their duties are codified, ensuring accountability and ethical governance.",
+      "answer_hinglish": "Simple Summary: Directors company ka 'dimag' hote hain. Wo agent bhi hain aur trustee bhi. Key points: 1. Section 166 mein duties di gayi hain. 2. Good faith mein kaam karna zaroori hai. 3. Conflict of interest avoid karna chahiye. Memory Hook: 'D' for Directors, 'D' for Duties, 'D' for Diligence. Exam Tip: Section 166 zaroor likhein, ye marks badhane mein help karega."
+    },
+    {
+      "id": "B2",
+      "section": "B",
+      "marks": 10,
+      "question_en": "Define Prospectus. What are the remedies for misrepresentation in prospectus?",
+      "question_hi": "प्रॉस्पेक्टस को परिभाषित कीजिए। प्रॉस्पेक्टस में मिथ्यापदेशन के लिए क्या उपचार हैं?",
+      "years": [
+        2021,
+        2022,
+        2024
+      ],
+      "repeat_count": 3,
+      "badge": "high-chance",
+      "answer_en": "**Definition of Prospectus** Under Section 2(70) of the Companies Act, 2013, a prospectus is any document described or issued as a prospectus, including a red herring prospectus or shelf prospectus, inviting offers from the public for subscription or purchase of securities. **Remedies for Misrepresentation** When a prospectus contains untrue statements, the following remedies are available: 1. Civil Liability: Under Section 35, the company and every director/promoter can be held liable to pay compensation to any person who suffered loss by subscribing on the faith of the misleading prospectus. 2. Criminal Liability: Under Section 34, any person who authorizes the issue of a prospectus containing untrue statements is punishable with imprisonment up to 10 years or fine. 3. Rescission of Contract: An allottee can rescind the contract and claim a refund of money paid. **Landmark Case Law** In *Peek v. Gurney*, it was held that only those who subscribed on the faith of the prospectus can sue for misrepresentation. **Conclusion** Misrepresentation in a prospectus is a serious offense, and the law provides both compensatory and punitive measures to protect investors.",
+      "answer_hinglish": "Summary: Prospectus ek invitation hai public ko shares khareedne ke liye. Agar isme galat jankari (misrepresentation) di gayi hai, toh investors ko protection milti hai. Key points: 1. Civil liability mein compensation milta hai. 2. Criminal liability mein jail ho sakti hai. 3. Contract cancel (rescind) kar sakte hain. Memory Hook: 'P-R-O' (Prospectus, Remedies, Offense). Exam Tip: Section 34 (Criminal) aur 35 (Civil) zaroor likhna, marks ache milenge."
+    },
+    {
+      "id": "B3",
+      "section": "B",
+      "marks": 10,
+      "question_en": "Explain the doctrine of Indoor Management with its exceptions.",
+      "question_hi": "आंतरिक प्रबंधन के सिद्धांत की इसके अपवादों सहित व्याख्या कीजिए।",
+      "years": [
+        2020,
+        2024
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Doctrine of Indoor Management** This doctrine, also known as the 'Turquand Rule', protects outsiders dealing with a company. It states that persons dealing with a company are entitled to assume that internal proceedings are complied with. **Exceptions to the Doctrine** 1. Knowledge of Irregularity: If the outsider knows that the internal procedure was not followed, they cannot claim protection. 2. Negligence: If the circumstances were suspicious and the outsider failed to make inquiries. 3. Forgery: The doctrine does not apply to forged documents (Ruben v. Great Fingall Consolidated). 4. Acts outside Authority: If the act is ultra vires the company's powers. **Landmark Case Law** *Royal British Bank v. Turquand* established that outsiders are not bound to inquire into the internal management of the company. **Conclusion** While the doctrine promotes ease of business, the exceptions ensure that it is not misused by those acting in bad faith.",
+      "answer_hinglish": "Summary: Ye doctrine kehti hai ki bahar wale (outsiders) ye maan sakte hain ki company ke andar ke saare kaam sahi se hue hain. Unhe company ke internal rules check karne ki zaroorat nahi. Exceptions: 1. Agar outsider ko pata ho ki kuch gadbad hai. 2. Agar document fake (forgery) ho. 3. Agar company ke powers ke bahar ka kaam ho. Memory Hook: 'Turquand Rule = Trust the outsiders'. Exam Tip: Case ka naam 'Royal British Bank v. Turquand' zaroor mention karna."
+    },
+    {
+      "id": "A1",
+      "section": "A",
+      "marks": 4,
+      "question_en": "Distinguish between Memorandum of Association and Article of Association.",
+      "question_hi": "सीमा नियम (Memorandum) और अंतर्नियम (Article) के बीच अंतर बताइए।",
+      "years": [
+        2022,
+        2025
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Distinction between MOA and AOA** 1. Scope: MOA defines the company's objectives and relationship with the outside world, while AOA defines internal management rules. 2. Status: MOA is the charter or fundamental document; AOA is subordinate to MOA. 3. Alteration: MOA is harder to alter, requiring special resolutions and sometimes government approval; AOA can be altered by a special resolution. **Conclusion** MOA is the foundation, while AOA provides the operational framework for the company.",
+      "answer_hinglish": "Summary: MOA company ka 'Constitution' hai (bahar ke liye), aur AOA company ka 'Rulebook' hai (andar ke liye). Points: 1. MOA main document hai, AOA subordinate hai. 2. MOA change karna mushkil hai, AOA aasaan. Memory Hook: 'MOA = Main Object, AOA = Admin Operations'. Exam Tip: MOA aur AOA ka difference table format mein yaad rakhna, par yahan points mein likhna."
+    },
+    {
+      "id": "A2",
+      "section": "A",
+      "marks": 4,
+      "question_en": "What do you mean by Company?",
+      "question_hi": "कंपनी से आप क्या समझते हैं?",
+      "years": [
+        2020,
+        2024
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Definition of Company** A company is a voluntary association of persons formed for a common purpose, incorporated under the Companies Act, 2013 or any previous company law. It is a legal entity distinct from its members. **Key Characteristics** * Separate Legal Entity: It has an identity independent of its shareholders. * Perpetual Succession: The company continues to exist regardless of the death or insolvency of its members. * Limited Liability: The liability of members is limited to the unpaid amount on their shares. In essence, a company is an artificial person created by law with a common seal and perpetual succession.",
+      "answer_hinglish": "Simple Summary: Company ek artificial legal person hai jo law ke through banti hai. Key points: 1. Separate Legal Entity (company aur members alag hote hain). 2. Perpetual Succession (members aayein ya jayein, company chalti rehti hai). 3. Limited Liability (shareholders ki risk limited hoti hai). Memory Hook: 'Company is a person created by law, not by nature.' Exam Tip: Salomon v. Salomon case ka zikr zaroor karein."
+    },
+    {
+      "id": "A3",
+      "section": "A",
+      "marks": 4,
+      "question_en": "What is Corporate Social Responsibility?",
+      "question_hi": "कॉर्पोरेट सामाजिक जिम्मेदारी (CSR) क्या है?",
+      "years": [
+        2020,
+        2024
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Meaning of CSR** Corporate Social Responsibility (CSR) refers to the obligation of companies to contribute to social welfare, environmental sustainability, and community development. Under Section 135 of the Companies Act, 2013, certain profitable companies must spend a portion of their profits on CSR activities. **Key Provisions** * Applicability: Applies to companies with a net worth of Rs 500 crore, turnover of Rs 1000 crore, or net profit of Rs 5 crore. * Expenditure: Companies are required to spend at least 2% of their average net profits made during the three immediately preceding financial years. CSR ensures that corporations act as responsible citizens by giving back to society.",
+      "answer_hinglish": "Simple Summary: CSR ka matlab hai badi companies ka apni kamai ka kuch hissa samaj ke bhale ke liye kharch karna. Key points: 1. Section 135 ke under mandatory hai. 2. 2% profit spend karna hota hai. 3. Education, health, aur environment jaise areas mein kaam hota hai. Memory Hook: 'Profit with Purpose.' Exam Tip: 2% wala figure zaroor likhein, ye marks dilata hai."
+    },
+    {
+      "id": "A4",
+      "section": "A",
+      "marks": 4,
+      "question_en": "Explain the concept of 'One Person Company'.",
+      "question_hi": "एक व्यक्ति कंपनी (One Person Company) की अवधारणा को समझाइए।",
+      "years": [
+        2021,
+        2022
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Concept of OPC** A One Person Company (OPC) is a company that has only one person as a member. Introduced by the Companies Act, 2013 (Section 2(62)), it allows a single individual to enjoy the benefits of a corporate structure while maintaining control. **Key Features** * Single Member: Only one natural person can be a member. * Nominee: The member must appoint a nominee who will become the member in case of the subscriber's death or incapacity. * Limited Liability: The liability of the member is limited to the unpaid share capital. OPC bridges the gap between sole proprietorship and private limited companies.",
+      "answer_hinglish": "Simple Summary: OPC ek aisi company hai jisme sirf ek hi member hota hai. Key points: 1. Section 2(62) of Companies Act 2013. 2. Ek nominee appoint karna zaroori hai. 3. Sole proprietorship jaisa control lekin corporate status. Memory Hook: 'One man, one company, limited risk.' Exam Tip: Mention karein ki OPC sirf ek 'natural person' hi bana sakta hai, koi dusri company nahi."
+    },
+    {
+      "id": "A5",
+      "section": "A",
+      "marks": 4,
+      "question_en": "Why is 'Certificate of Incorporation' considered important?",
+      "question_hi": "निगमन का प्रमाण पत्र (Certificate of Incorporation) महत्वपूर्ण क्यों होता है?",
+      "years": [
+        2021,
+        2022
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Definition and Significance**\nThe Certificate of Incorporation is the conclusive evidence that all requirements of the Companies Act, 2013, regarding registration have been complied with. It acts as the 'birth certificate' of a company, bringing it into legal existence.\n\n**Key Legal Implications**\n* **Legal Entity:** Upon the issuance of this certificate, the company becomes a body corporate capable of exercising all functions of an incorporated company.\n* **Conclusive Evidence:** Under Section 7(7) of the Companies Act, 2013, the certificate is conclusive proof that the company is duly registered.\n* **Perpetual Succession:** It grants the company a distinct legal identity separate from its members, ensuring it continues to exist regardless of changes in ownership.\n\n**Conclusion**\nIt is the foundational document that transforms an association of persons into a legal person, granting it the power to own property and sue in its own name.",
+      "answer_hinglish": "Simple Summary: Certificate of Incorporation company ka 'birth certificate' hota hai. Iske bina company legal existence mein nahi aa sakti.\n\nKey Points:\n* Ye proof hai ki company ka registration process legally complete ho gaya hai.\n* Iske milte hi company ek 'Separate Legal Entity' ban jati hai.\n* Section 7(7) ke according, ye conclusive evidence hai ki company ab ek registered body corporate hai.\n\nMemory Hook: 'Birth Certificate = Legal Birth of Company'.\n\nExam Tip: Hamesha mention karein ki ye document milne ke baad hi company apne naam par property khareed sakti hai aur contract kar sakti hai."
+    }
+  ],
+  "aliases": [
+    "NS-3521",
+    "3521",
+    "BL-7002",
+    "BL-702",
+    "702",
+    "NP-3520"
+  ]
+}

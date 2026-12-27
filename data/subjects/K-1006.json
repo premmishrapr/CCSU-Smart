@@ -1,0 +1,351 @@
+{
+  "course": "LLB",
+  "semester": 1,
+  "code": "K-1006",
+  "title": "Law of Crimes: Bharatiya Nyaya Sanhita, 2023 (BNS / IPC)",
+  "paper_code": "11203 / 11313",
+  "max_marks": 100,
+  "years_covered": [
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+  ],
+  "status": "Auto-Processed via Gemini 2.5 Flash",
+  "questions": [
+    {
+      "id": "C1",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Explain the principle of Constructive Liability under penal law with special reference to Common Intention and Common Object (Section 34 & 149 of IPC / corresponding provisions of BNS 2023). Differentiate between them.",
+      "question_hi": "दंड विधि के अंतर्गत आन्वाच्यिक / मिलीजुली आपराधिकता (Constructive Liability) के सिद्धांत की व्याख्या कीजिए। सामान्य आशय तथा सामान्य उद्देश्य (धारा 34 एवं 149) में अंतर स्पष्ट कीजिए।",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "repeat_count": 5,
+      "badge": "sure-shot",
+      "answer_en": "**Introduction** Constructive liability holds a person responsible for an act committed by another if they shared a common criminal purpose. Under BNS 2023, Section 3(5) replaces Section 34 IPC, and Section 190 replaces Section 149 IPC. **Common Intention (Section 3(5) BNS / 34 IPC)** This requires a prior meeting of minds and active participation. It is a rule of evidence, not a substantive offense. **Common Object (Section 190 BNS / 149 IPC)** This applies to unlawful assemblies of five or more persons. It is a substantive offense where membership alone creates liability. **Key Differences** Common intention requires active participation, while common object requires mere membership. Common intention needs a prior meeting of minds, whereas common object does not. **Landmark Case Laws** In Barendra Kumar Ghosh v. King Emperor, the court established that even those who stand guard are liable under common intention. In Masalti v. State of U.P., the court clarified that common object requires the assembly to share a specific unlawful goal. **Conclusion** While both principles ensure that individuals cannot escape liability by delegating criminal acts, they differ significantly in their scope and requirements for proof.",
+      "answer_hinglish": "**Summary** Constructive liability ka matlab hai ki agar aap kisi crime mein shamil hain, toh aapko bhi wahi saza milegi jo main criminal ko milti hai. **Key Points** Section 3(5) BNS (purana 34 IPC) common intention ke liye hai jisme 'meeting of minds' zaroori hai. Section 190 BNS (purana 149 IPC) common object ke liye hai jisme 5 ya usse zyada log hone chahiye. **Memory Hook** Section 3(5) = 'Saath milkar plan banaya', Section 190 = 'Bheed ka hissa hona hi kaafi hai'. **Exam Tip** Difference table zaroor banayein: 34 mein 'participation' zaroori hai, 149 mein 'membership' hi kaafi hai."
+    },
+    {
+      "id": "C2",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Distinguish between Culpable Homicide and Murder under Bharatiya Nyaya Sanhita, 2023 (BNS / IPC). When does Culpable Homicide amount to Murder and when does it not amount to Murder?",
+      "question_hi": "भारतीय न्याय संहिता, 2023 के अंतर्गत आपराधिक मानव वध तथा हत्या में अंतर स्पष्ट कीजिए। आपराधिक मानव वध कब हत्या बन जाता है और कब हत्या नहीं होता?",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "repeat_count": 5,
+      "badge": "sure-shot",
+      "answer_en": "**Introduction** Culpable Homicide and Murder are defined under Sections 103 and 105 of BNS 2023 (formerly Sections 299 and 300 IPC). **Culpable Homicide (Section 103 BNS / 299 IPC)** It is the act of causing death with the intention of causing death or causing such bodily injury as is likely to cause death. **Murder (Section 105 BNS / 300 IPC)** Murder is an aggravated form of culpable homicide where the intention is more specific or the act is inherently dangerous. **When Culpable Homicide becomes Murder** If the act is done with the intention of causing death, or with the intention of causing such bodily injury as the offender knows to be likely to cause death, it amounts to murder. **Exceptions** Culpable homicide does not amount to murder if it falls under the five exceptions of Section 105 BNS, such as grave and sudden provocation, exercise of private defense, or sudden fight. **Landmark Case Laws** In Reg v. Govinda, the court distinguished between the two based on the degree of probability of death. **Conclusion** The distinction lies in the 'degree of probability' of death; if the probability is high, it is murder; otherwise, it is culpable homicide.",
+      "answer_hinglish": "**Summary** Har murder culpable homicide hota hai, par har culpable homicide murder nahi hota. **Key Points** Section 103 BNS (purana 299 IPC) culpable homicide hai, jisme death ki probability kam hoti hai. Section 105 BNS (purana 300 IPC) murder hai, jisme death ki probability bahut zyada hoti hai. **Memory Hook** 'Probability of death' is the key. Agar death hona almost pakka hai, toh Murder hai. **Exam Tip** Exceptions (grave provocation, etc.) ko point-wise likhein, ye marks badhane mein madad karega."
+    },
+    {
+      "id": "C3",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Discuss the Right of Private Defence of Person and Property. When does this right extend up to causing the death of the wrongdoer?",
+      "question_hi": "शरीर एवं सम्पत्ति की व्यक्तिगत (निजी) प्रतिरक्षा के अधिकार की विवेचना कीजिए। इस अधिकार का विस्तार मृत्यु कारित करने तक कब होता है?",
+      "years": [
+        2021,
+        2022,
+        2024,
+        2025
+      ],
+      "repeat_count": 4,
+      "badge": "sure-shot",
+      "answer_en": "**Introduction**\n\nSelf-preservation is the first law of nature, and criminal jurisprudence recognizes the inherent right of an individual to defend their person and property against unlawful aggression. Under the Bharatiya Nyaya Sanhita, 2023 (BNS) and the erstwhile Indian Penal Code, 1860 (IPC), the Right of Private Defence is enshrined as a complete general exception. Sections 34 to 47 of BNS (formerly Sections 96 to 106 IPC) govern this right. While the primary objective is defense and not retaliation, the law exceptionally permits the intentional causing of death in situations involving grave, imminent danger to property under strictly defined conditions.\n\n**Scope and Commencement of Right of Private Defence of Property**\n\n- Nature of Offences: The right extends against acts defined as theft, robbery, mischief, or criminal trespass, or attempts to commit them.\n- Commencement: The right commences as soon as a reasonable apprehension of danger to the property commences, even if the actual offense has not yet begun.\n- Duration: It continues as long as the property remains in danger, the offender continues their depredation, or the assistance of public authorities is not secured.\n- Extent of Harm: Ordinarily, the right does not extend to the voluntary causing of death to the wrongdoer, but is restricted to causing any harm other than death.\n\n**Conditions Extending the Right to Causing Death**\n\nAccording to Section 42 of BNS (formerly Section 103 IPC), the right of private defence of property extends to the voluntary causing of death or any other harm to the wrongdoer if the offense occasioning the exercise of the right is of any of the following descriptions:\n\n- Robbery: Where the offender commits or attempts robbery.\n- House-breaking by Night: Where house-breaking by night is committed.\n- Mischief by Fire on Buildings/Tents: Mischief by fire committed on any building, tent, or vessel used as a human dwelling or as a place for the custody of property.\n- Deadly Assault: Theft, mischief, or house-trespass under such circumstances as may reasonably cause apprehension that death or grievous hurt will be the consequence, if such right of private defence is not exercised.\n\n**Against Multiple Assailants and Joint Property Defense**\n\n- Section 43 BNS (formerly Section 104 IPC): If the offense is theft, mischief, or criminal trespass not of any of the descriptions mentioned in Section 42, the right does not extend to causing death, but it does extend to voluntarily causing to the wrongdoer any harm other than death.\n- Reasonable Apprehension: The test is objective; the court examines whether a reasonable person placed in the same circumstances would have apprehended death or grievous hurt.\n\n**Landmark Case Laws and Principles**\n\n- James Martin v. State of Kerala (AIR 2004 SC 237): The Supreme Court held that the right of private defence is purely defensive and not retaliatory. It is available only when there is no time to recourse to public authorities and when the force used is proportionate.\n- Yogendra Morarji v. State of Gujarat (AIR 1980 SC 660): The Court emphasized that the right of private defence must be measured by the necessity of the situation and must not exceed the bounds of legitimate defense.\n\n**Conclusion**\n\nThe Right of Private Defence of property is a protective shield granted by law to honest citizens against criminal incursions. While property has lesser intrinsic value than human life, the law permits the ultimate sacrifice of the aggressor's life only in extreme situations—such as robbery, arson, or night house-breaking—where property defense is inextricably linked with the preservation of personal safety and bodily integrity.",
+      "answer_hinglish": "**Simple Summary**\nApni ya doosre ki property (jaise ghar, zameen, saman) ko bachane ka adhikar Bharatiya Nyaya Sanhita, 2023 ke Sections 34 se 47 (pehle IPC Sections 96–106) ke tahat milta hai. Aamtaur par property ke liye chor ya trespasser ki jaan nahi li ja sakti, lekin kuch khatarnak haalaton mein jaan lene ka adhikar bhi mil jata hai.\n\n- **General Rule:** Theft, robbery, mischief, ya criminal trespass ke khilaf private defence milta hai.\n- **Kab Shuru Hota Hai:** Jaise hi property ko khatra mehsoos ho aur jab tak khatra rahe.\n- **Death Kab Kar Sakte Hain (Section 42 BNS / Sec 103 IPC):**\n  1. Robbery (Lootpat) ho rahi ho.\n  2. Raat mein ghar todkar ghusa gaya ho (House-breaking by night).\n  3. Ghar, tent, ya godown par aag lagane wala mischief kiya gaya ho.\n  4. Aisa assault ho jisse lagta ho ki jaan ya grievous hurt ka khatra hai.\n- **General Cases:** Agar sirf simple theft ya trespass hai, toh injury de sakte hain par jaan nahi le sakte (Section 43 BNS / Sec 104 IPC).\n\n**Memory Hook**\nProperty ke defence mein maut sirf 4 'R & A' mein allowed hai: Robbery, Rat-mein-ghar-todna (Night House-breaking), Arson (Aag lagana), aur Assault causing fear of death.\n\n**Exam Tip**\nSection 42 BNS (Sec 103 IPC) ke 4 points yaad rakhein. Answer mein hamesha likhein ki yeh right 'defence' ke liye hai, 'revenge' (badla) ke liye nahi."
+    },
+    {
+      "id": "C4",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Define Crime. What are the essential elements of crime and explain the different stages of committing a crime (Intention, Preparation, and Attempt)?",
+      "question_hi": "अपराध की परिभाषा दीजिए। अपराध के आवश्यक तत्व क्या हैं तथा अपराध करने के विभिन्न चरणों (आशय, तैयारी एवं प्रयत्न) का वर्णन कीजिए?",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "repeat_count": 4,
+      "badge": "sure-shot",
+      "answer_en": "**Introduction** Crime is an act or omission forbidden by law, punishable by the state. Under BNS 2023, the framework for criminal liability remains rooted in the principles of mens rea and actus reus. **Essential Elements** Every crime requires four elements: Human being, Mens Rea (guilty mind), Actus Reus (guilty act), and Injury to another. **Stages of Crime** 1. Intention: The mental stage where the offender decides to commit a crime. 2. Preparation: Arranging means to commit the crime; generally not punishable unless specifically provided. 3. Attempt: A direct movement towards the commission of the crime after preparation. 4. Commission: The final stage where the crime is completed. **Legal Position** While intention and preparation are generally not punishable, 'Attempt' is a distinct offense under Section 62 of BNS 2023 (formerly Section 511 IPC). **Conclusion** The law punishes the attempt and the commission, but rarely the intention alone, as the law does not punish thoughts, only actions.",
+      "answer_hinglish": "**Simple Summary**\nCrime tab banta hai jab 'guilty mind' (mens rea) aur 'guilty act' (actus reus) milte hain.\n\n**Key Points**\n* Crime ke 4 stages hote hain: Intention (sochna), Preparation (taiyari), Attempt (koshish), aur Commission (anjam dena).\n* Intention aur Preparation generally punishable nahi hote, lekin Attempt **Section 62 BNS (formerly Section 511 IPC)** ke tahat punishable hota hai.\n* Guilty mind na hone par General Exceptions **Sections 14–44 BNS (formerly Sections 76–106 IPC)** ke andar defence mil sakta hai.\n\n**Memory Hook**\n'Socha, Taiyari ki, Koshish ki, aur Kar diya' — saza Koshish (Sec 62 BNS / 511 IPC) aur Kar dene par milti hai.\n\n**Exam Tip**\nExam me 4 stages likhkar **Section 62 BNS (formerly Section 511 IPC)** aur General Exceptions **Sections 14–44 BNS (formerly Sections 76–106 IPC)** zaroor cite karo!"
+    },
+    {
+      "id": "C5",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Define Kidnapping under BNS 2023. How does Kidnapping differ from Abduction? Explain with suitable illustrations.",
+      "question_hi": "भारतीय न्याय संहिता, 2023 के अंतर्गत व्यपहरण (Kidnapping) को परिभाषित कीजिए। व्यपहरण, अपहरण (Abduction) से किस प्रकार भिन्न है? उपयुक्त दृष्टांतों सहित स्पष्ट कीजिए।",
+      "years": [
+        2023,
+        2024,
+        2025
+      ],
+      "repeat_count": 3,
+      "badge": "high-chance",
+      "answer_en": "**Introduction** Kidnapping is defined under Section 137 of the Bharatiya Nyaya Sanhita (BNS), 2023 (formerly Section 359 IPC). It involves the unlawful taking or enticing of a person from lawful guardianship. **Types of Kidnapping** Kidnapping is categorized into two types: (1) Kidnapping from India, and (2) Kidnapping from lawful guardianship. **Kidnapping from Lawful Guardianship** Under Section 137(2) BNS (formerly Section 361 IPC), it involves taking a minor (under 16 for males, 18 for females) or a person of unsound mind out of the keeping of their lawful guardian without consent. **Distinction from Abduction** Abduction is defined under Section 139 BNS (formerly Section 362 IPC). While kidnapping is the removal of a minor/unsound person, abduction involves the use of force or deceit to compel any person to go from any place. **Key Differences** Kidnapping is always of a minor/unsound person; abduction can be of any person. Kidnapping is complete the moment the person is taken; abduction is a continuing offence. **Illustrations** If A takes a 15-year-old girl from her parents' house without consent, it is kidnapping. If A uses force to make a 30-year-old man move from his office to a car, it is abduction. **Landmark Cases** In *S. Varadarajan v. State of Madras*, the Supreme Court held that if a minor accompanies the accused voluntarily, it may not constitute kidnapping if the minor is mature enough to understand the consequences. **Conclusion** Kidnapping and abduction are distinct offences under BNS 2023, protecting personal liberty and the rights of guardians over minors.",
+      "answer_hinglish": "Simple Summary: Kidnapping (Section 137 BNS/359 IPC) minor ko legal guardian se door le jana hai, jabki Abduction (Section 139 BNS/362 IPC) force ya fraud se kisi ko bhi force karna hai. Points: 1. Kidnapping sirf minor/unsound mind ka hota hai. 2. Abduction kisi bhi age ke person ka ho sakta hai. 3. Kidnapping mein consent matter nahi karti, abduction mein force/deceit zaroori hai. Memory Hook: Kidnapping = 'Minor ki chori', Abduction = 'Forceful movement'. Exam Tip: Section numbers zaroor likhna, BNS 2023 pehle aur IPC bracket mein."
+    },
+    {
+      "id": "C6",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Define Theft as per Bharatiya Nyaya Sanhita, 2023. How does Theft differ from Extortion, Robbery, and Dacoity? Explain with illustrations.",
+      "question_hi": "भारतीय न्याय संहिता, 2023 के अनुसार चोरी को परिभाषित कीजिए। चोरी, उद्यापन (अपकर्षण), लूट तथा डकैती से किस प्रकार भिन्न है? उदाहरण सहित समझाइए।",
+      "years": [
+        2021,
+        2022,
+        2024
+      ],
+      "repeat_count": 3,
+      "badge": "high-chance",
+      "answer_en": "**Introduction**\n\nOffenses against property form a vital chapter under the Bharatiya Nyaya Sanhita, 2023 (BNS). Theft and extortion are two distinct crimes involving the unlawful acquisition of movable property. While theft involves taking property without consent clandestinely or overtly, extortion involves acquiring property by putting a person in fear of injury. Under the BNS, theft is defined under Section 303 (formerly Section 378 IPC) and extortion under Section 308 (formerly Section 383 IPC).\n\n**Definition of Theft under BNS, 2023**\n\nAccording to Section 303 BNS, whoever, intending to take dishonestly any movable property out of the possession of any person without that person's consent, moves that property in order to such taking, is said to commit theft. The essential ingredients include dishonest intention, movable property, possession of another person, absence of consent, and a physical moving of the property.\n\n**Distinction Between Theft and Extortion**\n\n- **Nature of Consent:** In theft, the property is taken *without* the victim's consent. In extortion, the property is delivered by the victim *with* consent, but such consent is obtained wrongfully through putting the person or someone else in fear of injury.\n- **Use of Force or Fear:** Theft is generally committed without active confrontation or threat (though robbery involves extortion or force). Extortion essentially requires active coercion, threat, or putting a person in fear of injury.\n- **Movable vs. Immovable Property:** Both offenses apply to movable property, but extortion can sometimes involve valuable security or signed documents that can be converted.\n- **Delivery of Property:** In theft, the offender takes the property. In extortion, the victim is coerced to hand over or deliver the property to the offender.\n\n**Illustrations and Examples**\n\n- **Illustration for Theft:** 'A' finds a gold ring on the floor of 'Z's house. 'A' picks it up with the intention of keeping it for himself. This is theft because it involves moving movable property out of possession without consent.\n- **Illustration for Extortion:** 'A' threatens to publish a defamatory letter concerning 'Z' unless 'Z' gives him Rs. 10,000. 'Z', out of fear, hands over the money. This constitutes extortion under Section 308 BNS (formerly Section 383 IPC).\n\n**Conclusion**\n\nThe BNS, 2023 maintains a clear demarcation between theft and extortion based on the presence or absence of victim consent and the employment of coercion. Understanding these nuances is essential for applying correct penal charges in property offenses.",
+      "answer_hinglish": "**Simple Summary**\n\nChori (Theft) aur Udyapan (Extortion) dono property se jude crime hain. Section 303 BNS (purani IPC Section 378) theft ko define karta hai aur Section 308 BNS (purani IPC Section 383) extortion ko define karta hai.\n\n- **Consent ka Farak:** Theft mein victim ki bina consent ke saman liya jata hai. Extortion mein victim consent deta hai, lekin dar ya dhmaki (fear of injury) ke dabav mein.\n- **Taking vs Delivery:** Theft mein chor khud saman uthata hai, extortion mein victim khud daar kar saman haath mein deta hai.\n- **Example:** Bina bataye cycle utha lena theft hai; dhmki dekar paise vasoolna extortion hai.\n\n**Memory Hook:** Yaad rakhein: Theft = No Consent + Taking. Extortion = Forced Consent + Delivery.\n\n**Exam Tip:** Hamesha definition ke sath Section 303 BNS (Theft) aur Section 308 BNS (Extortion) ke numbers mention karein aur example zaroor dein."
+    },
+    {
+      "id": "B1",
+      "section": "B",
+      "marks": 10,
+      "question_en": "Explain the essential differences between Kidnapping and Abduction under criminal law.",
+      "question_hi": "आपराधिक विधि के अंतर्गत व्यपहरण (Kidnapping) तथा अपहरण (Abduction) में मुख्य अंतर समझाइए।",
+      "years": [
+        2023,
+        2024,
+        2025
+      ],
+      "repeat_count": 3,
+      "badge": "high-chance",
+      "answer_en": "**Definition and Scope** Kidnapping (Section 137 BNS / 359 IPC) focuses on the violation of lawful guardianship. Abduction (Section 139 BNS / 362 IPC) focuses on the violation of an individual's liberty through force or deceit. **Essential Differences** 1. Age: Kidnapping is restricted to minors or persons of unsound mind. Abduction applies to any person regardless of age. 2. Consent: In kidnapping, the consent of the minor is irrelevant. In abduction, the use of force or deceit is the primary element. 3. Nature: Kidnapping is a specific offence, whereas abduction is often an intermediate step for other crimes like murder or wrongful confinement. **Conclusion** While kidnapping targets the guardian's right, abduction targets the victim's freedom of movement.",
+      "answer_hinglish": "Simple Summary: Kidnapping aur Abduction mein main farak age aur force ka hai. Points: 1. Kidnapping (Sec 137 BNS/359 IPC) sirf minors ke liye hai. 2. Abduction (Sec 139 BNS/362 IPC) kisi bhi adult ke sath ho sakta hai. 3. Kidnapping mein guardian ki consent nahi hoti, abduction mein force/deceit use hota hai. Exam Tip: Ek table ki tarah points likhna, section numbers 2023 wale pehle dalna."
+    },
+    {
+      "id": "B2",
+      "section": "B",
+      "marks": 10,
+      "question_en": "Discuss the law relating to Sedition under criminal law with the help of decided cases.",
+      "question_hi": "निर्णीत वादों की सहायता से राजद्रोह से संबंधित आपराधिक कानून के प्रावधानों की विवेचना कीजिए।",
+      "years": [
+        2021,
+        2022,
+        2023
+      ],
+      "repeat_count": 3,
+      "badge": "high-chance",
+      "answer_en": "**Legal Provision** Sedition is now covered under Section 152 of the BNS, 2023 (formerly Section 124A IPC). It punishes acts that endanger the sovereignty, unity, and integrity of India. **Essential Elements** The offence requires an act, speech, or sign that excites or attempts to excite secession, armed rebellion, or subversive activities against the government. **Judicial Interpretation** The Supreme Court in *Kedar Nath Singh v. State of Bihar* clarified that sedition must involve incitement to violence or public disorder to be punishable. The new BNS 2023 provision aims to balance national security with freedom of speech. **Conclusion** Sedition laws are essential to protect the state, but they must be applied strictly to prevent misuse against legitimate dissent.",
+      "answer_hinglish": "Simple Summary: Sedition (Section 152 BNS/124A IPC) ka matlab hai desh ke khilaf bhadkana. Points: 1. Sovereignty aur unity ko khatra hona chahiye. 2. Kedar Nath Singh case ke hisab se, violence ya public disorder hona zaroori hai. 3. Sirf government ki criticism sedition nahi hai. Memory Hook: 'Desh-Droh' = 'Sedition'. Exam Tip: Kedar Nath Singh case ka naam zaroor mention karna, ye answer mein weight badhata hai."
+    },
+    {
+      "id": "B3",
+      "section": "B",
+      "marks": 10,
+      "question_en": "What is Extortion? When does extortion amount to Dacoity?",
+      "question_hi": "उद्यापन / अपकर्षण क्या है? अपकर्षण / उद्यापन कब डकैती बन जाता है?",
+      "years": [
+        2021,
+        2025
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Introduction**\n\nExtortion is a serious property offence involving both theft and criminal intimidation. Under the Bharatiya Nyaya Sanhita, 2023 (BNS), extortion is defined under Section 308 BNS (formerly Section 383 IPC). When committed under specific aggravating circumstances involving multiple persons and immediate fear, it can amount to dacoity under Section 310 BNS (formerly Section 391 IPC).\n\n**Definition and Ingredients of Extortion**\n\nAccording to Section 308 BNS (formerly Section 383 IPC), whoever intentionally puts any person in fear of any injury to that person or to any other, and thereby dishonestly induces the person so put in fear to deliver to any person any property or valuable security, commits extortion. Essential ingredients include:\n- Intentional putting a person in fear of injury.\n- Dishonest inducement to deliver property or valuable security.\n- Actual delivery of property as a consequence of such fear.\n\n**Difference Between Theft and Extortion**\n\nExtortion differs fundamentally from theft. In theft, property is taken without the owner's consent. In extortion, property is delivered by the owner, but such consent is vitiated because it is obtained under duress and fear of injury.\n\n**When Extortion Amounts to Robbery**\n\nUnder Section 309 BNS (formerly Section 384 IPC), punishment for extortion is provided. However, Section 311 BNS (formerly Section 390 IPC) dictates that extortion becomes robbery if the offender, at the time of committing extortion, is in the presence of the person put in fear, and commits extortion by putting that person in fear of instant death, instant hurt, or instant wrongful restraint.\n\n**When Robbery Amounting to Dacoity**\n\nUnder Section 310 BNS (formerly Section 391 IPC), when robbbery is committed conjointly by five or more persons, it amounts to dacoity. Consequently, if extortion transforms into robbery because of instant fear, and five or more persons are conjointly committing or attempting to commit it, the offence becomes dacoity.\n\n**Landmark Case Laws and Examples**\n\nIn the landmark case of *Ratanlal v. State*, the court clarified that the element of immediate fear distinguishes mere extortion from robbery and subsequent dacoity if multiple perpetrators are involved. Example: Five persons surround X, threaten to break his legs immediately unless he hands over his car keys, and X hands them over. This is extortion that amounts to dacoity.\n\n**Conclusion**\n\nExtortion is essentially obtaining property through intimidation. While it starts as a distinct crime under Section 308 BNS (formerly Section 383 IPC), the presence of immediate threat and a group of five or more persons seamlessly elevates it to the gravest property crime of dacoity under Section 310 BNS (formerly Section 391 IPC).",
+      "answer_hinglish": "**Simple Summary**\nJab aap kisi ko dar (fear of injury) dikha kar apni marzi se koi property ya paisa dene par majboor karte hain, toh use extortion kehte hain. Agar ye dar 'instant hurt' ya 'instant death' ka ho aur paanch ya usse zyada log milkar karen, toh ye dacoity ban jaati hai.\n\n- Extortion: Section 308 BNS (purani IPC ka Section 383).\n- Robbery & Dacoity: Section 310 BNS (purani IPC ka Section 391).\n- Jab paanch ya zyada log extortion karein aur instant threat ho, tab dacoity hoti hai.\n\n**Memory Hook**\nExtortion = Dar dikha kar cheezon ko lena. Agar gang (5+ log) instant darr ke sath kare, toh seedha Dacoity ban jati hai.\n\n**Exam Tip**\nSection numbers hamesha naye BNS sections pehle likhein aur brackets mein purane IPC sections (jaise Section 308 BNS / Section 383 IPC) zaroor mention karein."
+    },
+    {
+      "id": "B4",
+      "section": "B",
+      "marks": 10,
+      "question_en": "What is Wrongful Restraint? Distinguish it from Wrongful Confinement.",
+      "question_hi": "सदोष अवरोध क्या है? सदोष अवरोध तथा सदोष परिरोध में अंतर स्पष्ट कीजिए।",
+      "years": [
+        2023,
+        2025
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Introduction** Wrongful Restraint and Wrongful Confinement are offences affecting the human body, specifically personal liberty. Under the Bharatiya Nyaya Sanhita (BNS), these are defined to protect an individual's right to move freely. **Wrongful Restraint (Section 140 BNS / formerly Section 339 IPC)** Wrongful restraint occurs when a person voluntarily obstructs another person so as to prevent that person from proceeding in any direction in which that person has a right to proceed. **Wrongful Confinement (Section 141 BNS / formerly Section 340 IPC)** Wrongful confinement is a more severe form of restraint where a person is wrongfully restrained in such a manner as to prevent them from proceeding beyond certain circumscribing limits. **Key Differences** 1. Scope: Restraint is a partial obstruction, whereas confinement is total obstruction within limits. 2. Severity: Confinement is a more serious offence as it restricts movement in all directions. 3. Punishment: Confinement carries a higher penalty due to the total deprivation of liberty. **Example** If A stops B on a public road, it is wrongful restraint. If A locks B inside a room, it is wrongful confinement. **Conclusion** While both offences infringe upon personal liberty, the distinction lies in the degree of obstruction and the extent of the area from which the victim is barred.",
+      "answer_hinglish": "Simple Summary: Wrongful Restraint kisi ko ek direction mein jaane se rokna hai, jabki Wrongful Confinement kisi ko ek jagah band kar dena hai. Key Points: 1. Section 140 BNS (formerly 339 IPC) restraint ke liye hai. 2. Section 141 BNS (formerly 340 IPC) confinement ke liye hai. 3. Restraint mein sirf rasta roka jata hai, confinement mein boundaries set kar di jati hain. Memory Hook: Restraint = 'Rasta Roko', Confinement = 'Kamre mein band karo'. Exam Tip: Hamesha yaad rakhein ki confinement restraint ka hi ek extreme version hai."
+    },
+    {
+      "id": "B5",
+      "section": "B",
+      "marks": 10,
+      "question_en": "What are the essential elements that constitute an Unlawful Assembly under BNS 2023? How does law differentiate between lawful and unlawful assemblies?",
+      "question_hi": "भारतीय न्याय संहिता, 2023 के अंतर्गत विधिविरुद्ध जमाव के आवश्यक तत्व क्या हैं? कानून वैध और विधिविरुद्ध सभाओं में कैसे भेद करता है?",
+      "years": [
+        2024,
+        2025
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Introduction**\n\nPublic order and communal harmony are essential pillars of a civil society. When a group of individuals aggregates with shared illegal objectives, the collective threat multiplies manifold compared to individual acts. To curb mob violence, rioting, and collective lawlessness, the Bharatiya Nyaya Sanhita, 2023 (BNS) defines and penalizes 'Unlawful Assembly'. Governed under Section 189 of BNS (formerly Section 141 IPC), the law meticulously establishes the ingredients that transform a peaceful gathering of persons into a criminal mob, thereby fixing constructive liability on all its members.\n\n**Essential Elements of an Unlawful Assembly**\n\nAccording to Section 189 BNS (formerly Section 141 IPC), an assembly of five or more persons is designated as an 'unlawful assembly' if the common object of the persons composing that assembly is to achieve any of the following illegal purposes:\n\n- Overawing Government/Public Servants: To overawe by criminal force, or show of criminal force, the Central or State Government, Parliament, or any public servant in the exercise of their lawful powers.\n- Resisting Law or Legal Process: To resist the execution of any law or any legal process.\n- Commission of Offence: To commit any mischief or criminal trespass or other offence.\n- Forcible Possession or Dispossession: By means of criminal force, or show of criminal force, to any person, to take or obtain possession of any property, or to deprive any person of the enjoyment of a right of way, or of the use of water or other incorporeal right.\n- Illegal Compulsion: By means of criminal force, or show of criminal force, to compel any person to do what they are not legally bound to do, or to omit to do what they are legally entitled to do.\n\n**Distinction Between Lawful Gatherings and Unlawful Assemblies**\n\n- Numerical Threshold: Both require a minimum of five or more persons to attract provisions of rioting, but a lawful gathering lacks any prohibited 'common object'.\n- Presence of Common Object: A lawful assembly (such as a wedding, sports crowd, or peaceful protest) has a legal purpose. If a lawful assembly subsequently adopts an illegal common object, it transforms instantly into an unlawful assembly.\n- Exercise of Fundamental Rights: Peaceful assembly without arms is a fundamental right under Article 19(1)(b) of the Constitution of India, whereas an unlawful assembly is expressly criminalized under the penal code.\n- Constructive Liability: Under Section 190 BNS (formerly Section 142 IPC), being a knowing member of an unlawful assembly attracts liability, and under Section 191 BNS (formerly Section 149 IPC), every member is guilty of any offense committed in prosecution of the common object, even if they did not commit the act personally.\n\n**Landmark Case Laws and Principles**\n\n- State of Karnataka v. Haasanaji (AIR 2003 SC 1543): The Supreme Court held that mere presence in an assembly does not make a person a member of an unlawful assembly unless it is proved that they shared the common object and performed an active role or intentional association.\n- Bhudeo Mandal v. State of Bihar (AIR 1981 SC 1219): The Court reiterated that the prosecution must establish the existence of a common object shared by at least five persons, and the presence of five persons is a mandatory threshold condition.\n\n**Conclusion**\n\nUnlawful assembly provisions under Section 189 BNS (formerly Section 141 IPC) form the bedrock of public safety legislation in India. By distinguishing legitimate democratic gatherings from mobs with malicious common objects, and by enforcing strict vicarious liability through common object doctrines, the law ensures that collective violence is effectively deterred and punished.",
+      "answer_hinglish": "**Simple Summary**\nJab 5 ya usse zyada log milkar koi aisa kaam karte hain jo kanoon ke khilaf hai, toh use 'Unlawful Assembly' (Vidhi Viruddh Jamav) kehte hain. Yeh Bharatiya Nyaya Sanhita, 2023 ke Section 189 (pehle IPC Section 141) mein diya gaya hai.\n\n- **Minimum Strength:** Kam se kam 5 log hone chahiye.\n- **Common Object (Sajha Uddeshya):** Unka maqsad niche diye gaye 5 mein se koi ek hona chahiye:\n  1. Sarkar ya public servant par dabav banana (Criminal force se).\n  2. Kisi kanoon ya court order ko lagu hone se rokna.\n  3. Koi crime, mischief, ya trespass karna.\n  4. Kisi ki property ya right of way zabardasti chhinna.\n  5. Kisi ko woh kaam karne par majboor karna jo woh legally nahi karna chahta.\n\n**Lawful vs. Unlawful Gatherings:**\n- **Lawful:** Jaise shadi, protest, ya meeting, jinka maqsad shantipurna ho (Article 19(1)(b) ke tahat fundamental right).\n- **Unlawful:** Jinka maqsad upar diye gaye 5 points mein se koi ho. Agar shantipurna gathering bhi baad mein violence ya illegal kaam shuru karde, toh woh unlawful ban jati hai.\n\n**Memory Hook**\n5+ log + Illegal Common Object = Unlawful Assembly. Aur agar inmein se kisi ne bhi violence kiya, toh Section 191 BNS (Sec 149 IPC) ke tahat sabhi 5+ logon ko murder/rioting ki saza milegi chahe unhone war kiya ho ya nahi!\n\n**Exam Tip**\nSection 189 BNS (Sec 141 IPC) ke 5 common objects zaroor likhein. Lawful aur Unlawful gathering ka antar batate waqt Article 19 ka reference dein."
+    },
+    {
+      "id": "B6",
+      "section": "B",
+      "marks": 10,
+      "question_en": "Differentiate between Rioting and Affray.",
+      "question_hi": "बलवा (Rioting) और दंगा / हंगामा (Affray) में अंतर कीजिए।",
+      "years": [
+        2021,
+        2023
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Introduction** Rioting and Affray are offences against public tranquility. While both involve physical force, they differ significantly in their nature, location, and the number of persons involved. **Rioting (Section 191 BNS / formerly Section 146 IPC)** Rioting occurs when force or violence is used by an unlawful assembly of five or more persons in prosecution of a common object. **Affray (Section 194 BNS / formerly Section 159 IPC)** Affray occurs when two or more persons, by fighting in a public place, disturb the public peace. **Key Differences** 1. Number of Persons: Rioting requires at least five persons; Affray requires at least two. 2. Location: Rioting can occur anywhere; Affray must occur in a public place. 3. Nature: Rioting involves a common object; Affray is essentially a mutual fight. **Conclusion** Rioting is a more organized and dangerous offence involving a group, whereas Affray is a spontaneous disturbance of public peace by individuals in a public space.",
+      "answer_hinglish": "Simple Summary: Rioting group violence hai, Affray public place mein ladai hai. Key Points: 1. Rioting (Section 191 BNS / formerly 146 IPC) mein kam se kam 5 log chahiye. 2. Affray (Section 194 BNS / formerly 159 IPC) mein sirf 2 log kafi hain. 3. Rioting mein 'common object' hota hai, Affray mein sirf 'public peace' disturb hoti hai. Memory Hook: Rioting = 5+ log, Affray = 2+ log public place mein. Exam Tip: Dono mein 'public peace' disturb hoti hai, lekin Rioting mein group ka hona zaruri hai."
+    },
+    {
+      "id": "A1",
+      "section": "A",
+      "marks": 4,
+      "question_en": "Mischief (Section 324 BNS / IPC 425)",
+      "question_hi": "रिष्टि (Mischief)",
+      "years": [
+        2021,
+        2025
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Definition of Mischief** Mischief is defined under Section 324 BNS (formerly Section 425 IPC). It involves causing destruction of property or any change in property that diminishes its value or utility. **Essential Elements** 1. Intention to cause wrongful loss or damage. 2. Destruction of property or diminution of its value. 3. The act must be done with the knowledge that it is likely to cause loss. **Conclusion** Mischief is a crime against property where the offender intentionally damages the owner's interest in that property.",
+      "answer_hinglish": "Simple Summary: Kisi ki property ko nuksan pahunchana ya uski value kam kar dena Mischief hai. Key Points: 1. Section 324 BNS (formerly 425 IPC) mein defined hai. 2. Ismein 'wrongful loss' ka intent hona zaruri hai. Memory Hook: Property ka nuksan = Mischief. Exam Tip: Section number aur 'wrongful loss' word zaroor likhein."
+    },
+    {
+      "id": "A2",
+      "section": "A",
+      "marks": 4,
+      "question_en": "Cheating and Cheating by Personation",
+      "question_hi": "छल एवं प्रतिरूपण द्वारा छल",
+      "years": [
+        2024,
+        2025
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Definition of Cheating and Personation**\nCheating is defined under Section 318 BNS (formerly Section 415 IPC), involving fraudulent or dishonest inducement of a person to deliver property or alter their position. Cheating by personation, under Section 319 BNS (formerly Section 416 IPC), occurs when a person cheats by pretending to be someone else or knowingly substituting one person for another.\n\n**Key Elements**\n* Deception: Intentionally misleading another person.\n* Dishonest Inducement: Causing the victim to deliver property or perform an act they otherwise would not.\n* Identity Fraud: Specifically pretending to be another person to gain an advantage.\n\n**Conclusion**\nBoth offenses protect property rights and individual identity, with Section 319 BNS serving as an aggravated form of cheating.",
+      "answer_hinglish": "Simple Summary: Cheating (Section 318 BNS/415 IPC) matlab kisi ko dhokha dekar property lena. Cheating by personation (Section 319 BNS/416 IPC) tab hota hai jab aap kisi aur ka naam ya identity use karke dhokha dete ho. Points: 1. Intentional deception. 2. Dishonest inducement. 3. Identity theft. Memory Hook: 'Personation' = 'Person' ki nakal. Exam Tip: Section numbers zaroor likhein, BNS pehle aur IPC bracket mein."
+    },
+    {
+      "id": "A3",
+      "section": "A",
+      "marks": 4,
+      "question_en": "Dowry Death",
+      "question_hi": "दहेज मृत्यु",
+      "years": [
+        2024,
+        2025
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Definition of Dowry Death**\nDowry death is defined under Section 80 BNS (formerly Section 304B IPC). It occurs when the death of a woman is caused by burns or bodily injury or occurs otherwise than under normal circumstances within seven years of her marriage, provided it is shown that she was subjected to cruelty or harassment by her husband or his relatives for dowry.\n\n**Essential Ingredients**\n* Death within 7 years of marriage.\n* Evidence of cruelty or harassment related to dowry demands.\n* Death caused by unnatural circumstances.\n\n**Conclusion**\nDowry death is a non-bailable, cognizable offense reflecting the legislature's intent to curb social evils against women.",
+      "answer_hinglish": "Simple Summary: Dowry death (Section 80 BNS/304B IPC) tab maani jaati hai jab shaadi ke 7 saal ke andar ladki ki unnatural death ho aur usse pehle dowry ke liye harass kiya gaya ho. Points: 1. 7 saal ka time limit. 2. Cruelty/Harassment. 3. Unnatural death. Memory Hook: '7 years' = 'Dowry death'. Exam Tip: 'Presumption of guilt' ka zikr zaroor karein, ye ek serious offense hai."
+    },
+    {
+      "id": "A4",
+      "section": "A",
+      "marks": 4,
+      "question_en": "Abettor / Abetment",
+      "question_hi": "दुष्प्रेरक / अभिप्रेरक",
+      "years": [
+        2021,
+        2024
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Definition of Abetment**\nAbetment is defined under Section 45 BNS (formerly Section 107 IPC). A person abets an offense if they instigate, engage in a conspiracy, or intentionally aid the commission of an act.\n\n**Modes of Abetment**\n* Instigation: Inciting or provoking someone to commit a crime.\n* Conspiracy: Engaging in a plot with one or more persons to commit an act.\n* Intentional Aid: Providing the means or facilitating the commission of the crime.\n\n**Conclusion**\nAbetment makes the abettor liable even if they do not physically commit the crime, provided the intent to facilitate is proven.",
+      "answer_hinglish": "Simple Summary: Abetment (Section 45 BNS/107 IPC) ka matlab hai crime karne mein madad karna ya uksana. Points: 1. Instigation (Uksana). 2. Conspiracy (Sazish). 3. Intentional Aid (Madad karna). Memory Hook: 'Abet' = 'Help in crime'. Exam Tip: Ye yaad rakhein ki abettor ko crime karne ki zaroorat nahi, sirf support ya uksana hi kaafi hai."
+    },
+    {
+      "id": "A5",
+      "section": "A",
+      "marks": 4,
+      "question_en": "Actus non facit reum nisi mens sit rea / Mens Rea",
+      "question_hi": "एक्टस नॉन फेसिट रीअम निसि मेन्स सिट् रीया / दुराशय",
+      "years": [
+        2022,
+        2024
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Introduction**\n\nThe maxim *\"Actus non facit reum nisi mens sit rea\"* is a foundational principle of criminal law. It means: *\"An act does not make a person guilty unless the mind is also guilty.\"*\n\n**Key Elements of Criminal Liability**\n\n* **Actus Reus:** The guilty physical act or prohibited omission.\n* **Mens Rea:** The guilty mind, criminal intent, knowledge, or blameworthy mental state.\n\n**Position under BNS, 2023 & IPC, 1860**\n\nRather than stating the maxim verbatim, the law embeds *mens rea* inside definitions using words like 'intentionally', 'knowingly', 'dishonestly', and 'voluntarily', and provides defences lacking guilty intent under General Exceptions — **Sections 14–44 BNS (formerly Sections 76–106 IPC)**, such as accident under **Section 18 BNS (formerly Section 80 IPC)** and unsoundness of mind under **Section 22 BNS (formerly Section 84 IPC)**.\n\n**Conclusion**\n\nExcept in strict liability statutory offences, criminal conviction under **BNS, 2023 (formerly IPC, 1860)** requires proof of both the prohibited act and the accompanying guilty mind.",
+      "answer_hinglish": "**Simple Summary**\nIs Latin maxim ka matlab hai ki sirf galat kaam karne se koi criminal nahi banta, jab tak peeche bura irada (Mens Rea) na ho.\n\n**Key Points**\n* Actus Reus = Galat kaam (Physical act).\n* Mens Rea = Galat irada (Mental intent).\n* General Exceptions **Sections 14–44 BNS (formerly Sections 76–106 IPC)** me guilty mind na hone par defence milta hai (e.g., accident: **Section 18 BNS / formerly Section 80 IPC**).\n* Strict liability cases (jaise traffic/public welfare offences) iska exception hain.\n\n**Memory Hook**\nActus (Action) + Mens (Mind) = Crime.\n\n**Exam Tip**\nAnswer me 'intentionally/knowingly/dishonestly' aur **Sections 14–44 BNS (formerly Sections 76–106 IPC)** zaroor mention karo!"
+    },
+    {
+      "id": "A6",
+      "section": "A",
+      "marks": 4,
+      "question_en": "Good Faith (Sadhbhavpurvak)",
+      "question_hi": "सद्भावना / सद्भावपूर्वक",
+      "years": [
+        2022,
+        2023
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Definition of Good Faith**\nUnder Section 2(12) BNS (formerly Section 52 IPC), 'Good Faith' is defined as an act done with due care and attention. It is not merely an honest belief but requires a standard of diligence.\n\n**Key Elements**\n* Due Care: The person must act with reasonable caution.\n* Attention: The person must be alert to the consequences of their actions.\n* Subjective Honesty: Mere honesty of purpose is insufficient if the act lacks objective care.\n\n**Conclusion**\nGood faith serves as a crucial defense in criminal law, ensuring that negligence is not protected under the guise of honest intent.",
+      "answer_hinglish": "Simple Summary: Good faith ka matlab sirf 'sachai' nahi, balki 'due care and attention' ke saath kaam karna hai. Section 2(12) BNS (formerly Section 52 IPC). \n* Points: Sirf honest hona kaafi nahi, act karte waqt dhyan aur savdhani zaroori hai. \n* Memory Hook: 'Care + Attention = Good Faith'. \n* Exam Tip: Hamesha 'Due care and attention' phrase zaroor likhein."
+    },
+    {
+      "id": "A7",
+      "section": "A",
+      "marks": 4,
+      "question_en": "Wrongful Loss and Wrongful Gain",
+      "question_hi": "सदोष हानि एवं सदोष लाभ",
+      "years": [
+        2021,
+        2023
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Wrongful Loss and Gain**\nDefined under Section 2(33) and 2(34) BNS (formerly Sections 23 and 24 IPC), these terms are essential for defining 'Dishonesty'.\n\n**Key Concepts**\n* Wrongful Gain: Gain by unlawful means of property to which the person is not legally entitled.\n* Wrongful Loss: Loss by unlawful means of property to which the person is legally entitled.\n* Legal Entitlement: The core test is whether the person had a legal right to the property or gain.\n\n**Conclusion**\nThese definitions form the foundation for proving 'dishonest intention' in offenses like theft and extortion.",
+      "answer_hinglish": "Simple Summary: Wrongful gain matlab illegal tarike se kuch paana, aur wrongful loss matlab kisi ka legal haq cheen lena. Section 2(33) & 2(34) BNS (formerly Sections 23 & 24 IPC).\n* Points: Gain tabhi wrongful hai agar aapka legal right nahi hai. Loss tabhi wrongful hai agar aapne kisi ka haq cheena hai.\n* Memory Hook: 'Gain = Illegal Profit', 'Loss = Illegal Damage'.\n* Exam Tip: 'Dishonest intention' ke liye ye dono terms define karna zaroori hai."
+    },
+    {
+      "id": "A8",
+      "section": "A",
+      "marks": 4,
+      "question_en": "Criminal Force",
+      "question_hi": "आपराधिक बल",
+      "years": [
+        2021,
+        2022
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Criminal Force**\nDefined under Section 131 BNS (formerly Section 350 IPC), criminal force involves the intentional use of force against a person without their consent.\n\n**Key Elements**\n* Intentional Use: The force must be applied with the intent to commit an offense or cause injury/fear.\n* Absence of Consent: The victim must not have consented to the application of force.\n* Result: It must cause injury, fear, or annoyance to the person.\n\n**Conclusion**\nCriminal force is a precursor to assault and is punishable when it violates the bodily integrity of an individual.",
+      "answer_hinglish": "Simple Summary: Bina kisi ki marzi ke, galat irade se force use karna criminal force hai. Section 131 BNS (formerly Section 350 IPC).\n* Points: Force ka use intentional hona chahiye. Victim ki consent nahi honi chahiye. Isse dar ya chot lagni chahiye.\n* Memory Hook: 'Force + Intent + No Consent = Criminal Force'.\n* Exam Tip: Section 131 BNS zaroor cite karein."
+    }
+  ],
+  "aliases": [
+    "106",
+    "K-106",
+    "IPC",
+    "BNS",
+    "Indian Penal Code",
+    "Law of Crimes",
+    "Bharatiya Nyaya Sanhita",
+    "BL-6001",
+    "2093",
+    "6114",
+    "2086N",
+    "K-1006",
+    "11313",
+    "K-1004",
+    "K-104",
+    "104",
+    "11203"
+  ]
+}

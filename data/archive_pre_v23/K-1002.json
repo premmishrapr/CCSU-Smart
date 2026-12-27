@@ -1,0 +1,267 @@
+{
+  "course": "LLB",
+  "semester": 1,
+  "code": "K-1002",
+  "title": "Constitutional Law of India-I (Nature of the Constitution and Fundamental Right)",
+  "paper_code": "11201",
+  "max_marks": 100,
+  "years_covered": [
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+  ],
+  "status": "Auto-Processed via Gemini 2.5 Flash",
+  "questions": [
+    {
+      "id": "C1",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Explain the expanding horizons of right to life and personal liberty as guaranteed under Article 21 of the Indian Constitution. Refer to decided cases.",
+      "question_hi": "भारतीय संविधान के अनुच्छेद 21 में प्रत्याभूत प्राण एवं दैहिक स्वतंत्रता के अधिकार के विस्तारित आयामों का वर्णन कीजिए। निर्णित वादों का हवाला दीजिए।",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "repeat_count": 5,
+      "badge": "sure-shot",
+      "answer_en": "**Introduction**\n\nArticle 21 of the Indian Constitution is the procedural and substantive cornerstone of personal liberty, declaring that no person shall be deprived of his life or personal liberty except according to procedure established by law. Originally interpreted strictly in A.K. Gopalan v. State of Madras (1950), the Supreme Court has dramatically expanded its horizons over the decades, transforming it from a mere negative restraint into a fountainhead of positive human rights.\n\n**Post-Maneka Gandhi Era: The Golden Triangle**\n\nIn the landmark case of Maneka Gandhi v. Union of India (1978), the Supreme Court overruled Gopalan and held that the procedure depriving a person of life or liberty must be 'right, just and fair' and not arbitrary, fanciful, or oppressive, thereby importing the American doctrine of due process of law. Furthermore, Article 21, along with Article 14 (Equality) and Article 19 (Freedoms), forms the 'Golden Triangle' of the Constitution.\n\n**Inclusion of Unenumerated Fundamental Rights**\n\nThrough active judicial interpretation, the Supreme Court has read numerous implicit rights into Article 21 to make life meaningful. Some of the most notable rights derived from Article 21 include:\n- Right to clean water, pollution-free air, and ecological balance (M.C. Mehta v. Union of India).\n- Right to privacy as a fundamental right (K.S. Puttaswamy v. Union of India, 2017).\n- Right to education up to the age of 14 years (Mohini Jain and Unni Krishnan cases, which paved the way for Article 21A).\n- Right to speedy trial (Hussainara Khatoon v. State of Bihar).\n- Right to free legal aid in criminal trials (M.H. Hoskot v. State of Maharashtra).\n- Right to livelihood (Olga Tellis v. Bombay Municipal Corporation).\n- Right to medical care and emergency aid (Parmanand Katara v. Union of India).\n\n**Procedural Rights and Dignified Treatment**\n\nArticle 21 now ensures that every individual is treated with human dignity at all stages of life, including incarceration and execution:\n- Right against solitary confinement, handcuffing, and custodial violence (Sunil Batra v. Delhi Administration).\n- Right to die with dignity through passive euthanasia and living wills (Common Cause v. Union of India, 2018).\n- Right of prisoners to human dignity and protection from torture (D.K. Basu v. State of West Bengal).\n\n**Landmark Case Laws / Examples**\n\n- A.K. Gopalan v. State of Madras (1950): Initial narrow view of Article 21.\n- Maneka Gandhi v. Union of India (1978): Expanded horizons and introduced procedural fairness.\n- Olga Tellis v. Bombay Municipal Corporation (1985): Established that right to life includes right to livelihood.\n- K.S. Puttaswamy v. Union of India (2017): Established privacy as an intrinsic part of Article 21.\n\n**Conclusion**\n\nArticle 21 has evolved from a restrictive statutory constraint into the beating heart of the Indian Constitution. Through judicial activism, the Supreme Court has ensured that the right to life does not merely mean animal existence, but living with human dignity, autonomy, and wholesome environmental conditions.",
+      "answer_hinglish": "**Simple Summary**\nArticle 21 kehta hai ki kisi ki jaan ya personal freedom bina law ke procedure ke nahi cheeni ja sakti. Pehle iska matlab bahut narrow tha, lekin Supreme Court ne judgements ke zariye iska scope itna bada diya hai ki isme ab jeene ka adhikar hi nahi, balki izzat, health, privacy aur environment ke rights bhi jud gaye hain.\n\n- **Maneka Gandhi Case (1978):** Isne sab kuch badal diya aur bola ki law sirf hona nahi chahiye, balki fair aur just bhi hona chahiye.\n- **Golden Triangle:** Article 14, 19 aur 21 milkar fundamental rights ka sabse strong pillar banate hain.\n- **Implicit Rights:** Isme privacy (Puttaswamy case), clean environment, education, livelihood (Olga Tellis case) aur medical aid jaise rights shamil hain.\n\n**Memory Hook**\nArticle 21 = Life + Liberty + Dignity (Jaise jaise waqt badla, court ne isme naye naye rights jode taaki zindagi shaan se ji ja sake).\n\n**Exam Tip**\nManeka Gandhi case (1978) zaroor mention karna aur likhna ki kaise 'Procedure established by law' ko 'Due process' ke kareeb laya gaya."
+    },
+    {
+      "id": "C2",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Discuss with the help of decided cases the right to freedom of speech and expression and the restrictions imposed on it.",
+      "question_hi": "निर्णित वादों की सहायता से अभिव्यक्ति की स्वतंत्रता के अधिकार एवं उस पर लगाए गए प्रतिबंधों की विवेचना कीजिए।",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "repeat_count": 5,
+      "badge": "sure-shot",
+      "answer_en": "**Introduction**\n\nArticle 19(1)(a) of the Indian Constitution guarantees to all citizens the freedom of speech and expression. This right is foundational to a democratic polity, as it ensures free interchange of thoughts, dissemination of information, and critical evaluation of governmental policies. However, this freedom is not absolute and is subject to well-defined exceptions under Article 19(2).\n\n**Scope and Dimensions of Freedom of Speech and Expression**\n\nThe expression 'speech and expression' is of wide amplitude and covers various forms of communication:\n- Right to propagate one's views as well as the views of others (Romesh Thappar v. State of Madras).\n- Freedom of the press, which is an implicit part of Article 19(1)(a) (Express Newspapers v. Union of India).\n- Right to broadcast, telecast, and use electronic media (Secretary, Ministry of Information & Broadcasting v. Cricket Association of Bengal).\n- Right to commercial speech and advertisements (Tata Press Ltd. v. Mahanagar Telephone Nigam Ltd.).\n- Right to remain silent or express dissent through peaceful means (Bijoe Emmanuel v. State of Kerala).\n\n**Grounds of Restrictions under Article 19(2)**\n\nUnder Article 19(2), the State can impose reasonable restrictions on the exercise of freedom of speech and expression only on the following eight exhaustive grounds:\n- Sovereignty and integrity of India (added by 16th Constitutional Amendment, 1963).\n- Security of the State.\n- Friendly relations with foreign States.\n- Public order.\n- Decency or morality.\n- Contempt of court.\n- Defamation.\n- Incitement to an offence.\n\n**Test of 'Reasonableness'**\n\nRestrictions must pass the test of reasonableness, which is objective and subject to judicial review. The restriction must have a nexus with the objects mentioned in Article 19(2) and cannot be arbitrary or excessive (Chintaman Rao v. State of Madhya Pradesh).\n\n**Landmark Case Laws / Examples**\n\n- Romesh Thappar v. State of Madras (1950): Emphasized that freedom of speech includes freedom of circulation.\n- Kameshwar Prasad v. State of Bihar (1962): Dealt with government servants' right to demonstrate.\n- Shreya Singhal v. Union of India (2015): Struck down Section 66A of the Information Technology Act for violating Article 19(1)(a) due to vagueness.\n- Anuradha Bhasin v. Union of India (2020): Ruled that freedom of speech through the internet is protected under Article 19(1)(a).\n\n**Conclusion**\n\nFreedom of speech and expression is the lifeblood of democracy. While the Constitution empowers the State to regulate this right to maintain public order and national security, such restrictions must always be narrowly tailored, reasonable, and subjected to strict judicial scrutiny to prevent authoritarian censorship.",
+      "answer_hinglish": "**Simple Summary**\nArticle 19(1)(a) sabhi citizens ko bolne, likhne aur apne vichar rakhne ki aazadi deta hai. Isme press ki aazadi, internet par vichar rakhna aur chup rehne ka adhikar bhi shamil hai. Lekin yeh aazadi unlimited nahi hai; desh ki suraksha, morality aur public order ko bachane ke liye is par reasonable restrictions lagaye ja sakte hain.\n\n- **Scope:** Isme sirf bolna nahi, balki media, commercial ads, cinema aur internet communication bhi aata hai.\n- **Exceptions (Article 19(2)):** 8 grounds hain jinke tahat restriction lag sakta hai jaise sovereignty, public order, decency aur contempt of court.\n- **Reasonable Test:** Restriction arbitrary nahi hona chahiye, balki valid reason ke sath hona chahiye.\n\n**Memory Hook**\n19(1)(a) = Speech & Expression, lekin 19(2) = 8 Lakkh (Lakh) restrictions jo desh aur samaj ki bhalai ke liye hain.\n\n**Exam Tip**\nShreya Singhal case (IT Act Section 66A ko radh karna) aur Anuradha Bhasin (Internet shutdown case) zaroor cite karein modern relevance dikhane ke liye."
+    },
+    {
+      "id": "C3",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Public Interest Litigation has become an important tool to get remedies for violation of rights of society at large. Discuss with the help of decided cases.",
+      "question_hi": "लोकहित वाद, समाज के बड़े वर्ग के अधिकारों के उल्लंघन के विरुद्ध उपचार करने का एक महत्वपूर्ण मंत्र बन चुका है। निर्णित वादों की सहायता से विवेचना कीजिए।",
+      "years": [
+        2021,
+        2023,
+        2024,
+        2025
+      ],
+      "repeat_count": 4,
+      "badge": "sure-shot",
+      "answer_en": "**Introduction**\n\nPublic Interest Litigation (PIL) represents a monumental judicial innovation that relaxed the traditional strict rule of 'locus standi' (standing to sue), enabling socially conscious individuals, public-spirited organizations, and activist judges to approach courts on behalf of marginalized, oppressed, and disadvantaged sections of society whose fundamental rights have been violated. It transformed the Indian judiciary from a passive adjudicator into an active protector of human rights.\n\n**Evolution and Relaxation of Locus Standi**\n\nTraditionally, only an aggrieved person could approach the court for redressal. However, in the landmark case of Mumbai Kamgar Sabha v. Abdulbhai (1976) and Fertilizer Corporation Kamgar Union v. Union of India, the Supreme Court initiated the relaxation of locus standi. The formal birth of modern PIL occurred in S.P. Gupta v. Union of India (Judges' Transfer Case), where Justice P.N. Bhagwati firmly established that any member of the public can move the court in cases of public injury where victims are unable to approach court due to poverty, ignorance, or disability.\n\n**Key Features and Salient Aspects of PIL**\n\n- Epistolary Jurisdiction: The Supreme Court and High Courts even accept letters, postcards, and telegrams as writ petitions.\n- Remedial in Nature: Focused on enforcement of rights and structural reforms rather than mere adversarial litigation.\n- Judicial Activism: Courts issue guidelines, appoint commissioners, and monitor executive agencies to ensure compliance.\n- Protection of Environment and Human Rights: Most PILs deal with bonded labor, undertrial prisoners, environmental degradation, and gender justice.\n\n**Landmark Case Laws / Examples**\n\n- Hussainara Khatoon v. State of Bihar (1979): The first major PIL that exposed the plight of undertrial prisoners languishing in jails, leading to their release and right to speedy trial.\n- M.C. Mehta v. Union of India (Oleum Gas Leak / Taj Trapezium case): Used PIL extensively to combat environmental pollution and enforce strict liability.\n- Vishaka v. State of Rajasthan (1997): PIL filed for workplace sexual harassment, resulting in landmark guidelines by the Supreme Court.\n- Bandhua Mukti Morcha v. Union of India (1984): Addressed the inhuman conditions of stone quarry workers and bonded labor.\n\n**Abuse of PIL and Preventive Measures**\n\nWhile PIL is a potent instrument of social justice, it has unfortunately been misused for personal vendetta, publicity stunts, or political mileage (Publicity Interest Litigation). To counter this, the Supreme Court in cases like State of Uttar Pradesh v. Krishan Mohan Tripathi and Duryodhan Jena v. Jitendra Kumar Swain laid down guidelines to entertain only genuine petitions and impose heavy costs on frivolous ones.\n\n**Conclusion**\n\nPublic Interest Litigation has democratized access to justice in India, giving a voice to the voiceless and holding the executive and legislature accountable. Despite occasional risks of misuse, its contribution to environmental protection, human rights, and social justice remains unparalleled in global constitutional jurisprudence.",
+      "answer_hinglish": "**Simple Summary**\nPublic Interest Litigation (PIL) ka matlab hai ki ab sirf wohi insaan court nahi ja sakta jiske sath galat hua hai, balki koi bhi samajik karyakarta ya sanstha garib, majboor ya pidit logon ke behalf par court mein awaaz utha sakti hai. Isse 'locus standi' ka purana niyam badal gaya.\n\n- **Origin:** S.P. Gupta case aur Justice P.N. Bhagwati ne PIL ko aage badhaya.\n- **Epistolary Jurisdiction:** Ek simple postcard ya letter ko bhi court writ petition maan kar sunvayi kar sakta hai.\n- **Major Examples:** Hussainara Khatoon (undertrial prisoners), M.C. Mehta (environment), aur Vishaka (workplace harassment).\n\n**Memory Hook**\nPIL = Public + Justice + Letter (Postcard se bhi justice mil sakta hai agar garib ki awaaz ho).\n\n**Exam Tip**\nJustice P.N. Bhagwati ka naam zaroor likhein aur batayein ki kaise PIL ne traditional adversarial litigation ko social action litigation mein badal diya."
+    },
+    {
+      "id": "C4",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Critically examine the reservation policy as guaranteed under Indian Constitution. Refer to decided cases.",
+      "question_hi": "भारतीय संविधान में प्रत्याभूत आरक्षण नीति का आलोचनात्मक परीक्षण कीजिए। निर्णित वादों का हवाला दीजिए।",
+      "years": [
+        2021,
+        2023,
+        2024
+      ],
+      "repeat_count": 3,
+      "badge": "high-chance",
+      "answer_en": "**Introduction**\n\nThe reservation policy enshrined in the Indian Constitution is a cornerstone of its egalitarian framework. Designed as a tool for compensatory discrimination and social engineering, it aims to uplift historically disadvantaged sections such as the Scheduled Castes (SCs), Scheduled Tribes (STs), and Other Backward Classes (OBCs). Articles 15(4), 15(5), 16(4), 16(4A), and 16(4B) empower the State to make special provisions for their advancement and adequate representation in public employment.\n\n**Constitutional Basis and Scope**\n\nThe mandate for reservation originates from the Directive Principles of State Policy under Article 46, which directs the State to promote with special care the educational and economic interests of the weaker sections. Articles 15(4) and 16(4) were added by the Constitution (First Amendment) Act, 1951, as a legislative response to the Supreme Court judgment in *State of Madras v. Champakam Dorairajan*, ensuring that protective discrimination survives formal equality checks under Article 14.\n\n**The 50% Ceiling Limit and Creamy Layer**\n\nA major milestone in reservation jurisprudence is the landmark ruling in *Indra Sawhney v. Union of India* (1992), popularly known as the Mandal Case. The Supreme Court upheld the constitutionality of 27% reservation for OBCs but laid down crucial safeguards: (a) reservation cannot exceed the 50% ceiling limit except in extraordinary circumstances, (b) the 'creamy layer' (socially and economically advanced individuals among backward classes) must be excluded, and (c) reservation is restricted only to initial appointments and does not apply to promotions.\n\n**Subsequent Constitutional Amendments and Legislation**\n\nTo nullify the judicial bar on reservations in promotions and carry-forward rules from *Indra Sawhney*, Parliament enacted several constitutional amendments. Article 16(4A) was introduced to allow reservations in promotions for SCs and STs, and Article 16(4B) permitted the carrying forward of unfilled reserved vacancies. Furthermore, the 103rd Constitutional Amendment Act, 2019, introduced a 10% reservation for Economically Weaker Sections (EWS) in higher education and public employment, which was upheld by the Supreme Court in *Janeshwar Prasad v. Union of India* (*Janhit Abhiyan v. Union of India*, 2022).\n\n**Judicial Limitations: The Nagaraj and Jarnail Singh Tests**\n\nWhile enabling provisions exist, the judiciary has insisted on objective criteria before granting reservations in promotions. In *M. Nagaraj v. Union of India* (2006), the Supreme Court held that the State must collect quantifiable data showing backwardness, inadequacy of representation, and the maintenance of administrative efficiency under Article 335. This was further refined in *Jarnail Singh v. Lachhmi Narain Gupta* (2018), which held that the creamy layer concept applies even to SCs and STs.\n\n**Landmark Case Laws / Examples**\n\nKey decisions shaping this policy include *State of Madras v. Champakam Dorairajan* (1951), *Indra Sawhney v. Union of India* (1992), *M. Nagaraj v. Union of India* (2006), *Jarnail Singh v. Union of India* (2018), and *Janhit Abhiyan v. Union of India* (2022).\n\n**Conclusion**\n\nThe reservation policy of India reflects a delicate constitutional balance between formal equality and substantive justice. While it remains an indispensable instrument for eliminating historical structural inequalities, judicial oversight ensures that it does not compromise national merit and administrative efficiency, fulfilling the Preamble's promise of fraternity, social justice, and equality of opportunity.",
+      "answer_hinglish": "**Simple Summary**\nReservation policy in India is a affirmative action tool under Articles 15 and 16 to uplift SC, ST, and OBC communities by giving them special quotas in education and jobs.\n\n**Key Points**\n- **Constitutional Backing:** Articles 15(4) and 16(4) allow the state to make special provisions for backward classes.\n- **Indra Sawhney Case (1992):** Fixed a maximum 50% ceiling limit and ordered the exclusion of the 'creamy layer'.\n- **Promotions and EWS:** Amendments added rules for promotions (Article 16(4A)) and a 10% quota for Economically Weaker Sections (EWS).\n- **Nagaraj Case (2006):** States must show data on backwardness and lack of representation before giving reservation in promotions.\n\n**Memory Hook**\n'15 and 16 open the door, Indra Sawhney sets fifty percent score.'\n\n**Exam Tip**\nAlways mention the Mandal Case (Indra Sawhney) and the 50% rule, as no reservation answer is complete without it."
+    },
+    {
+      "id": "C5",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Examine the Cultural and Educational Rights of Minorities as prescribed under Articles 29 and 30 of Indian Constitution. Refer to decided cases.",
+      "question_hi": "भारतीय संविधान के अनुच्छेद 29 एवं 30 में विहित एवं अल्पसंख्यक के सांस्कृतिक एवं शैक्षणिक अधिकारों का परीक्षण कीजिए। निर्णित वादों का हवाला दीजिए।",
+      "years": [
+        2021,
+        2024,
+        2025
+      ],
+      "repeat_count": 3,
+      "badge": "high-chance",
+      "answer_en": "**Introduction**\n\nArticles 29 and 30 of the Indian Constitution enshrine comprehensive cultural and educational rights designed to protect minority groups. India is a pluralistic society, and these articles ensure that religious and linguistic minorities can preserve their distinct language, script, and culture while establishing and administering educational institutions of their choice without facing state discrimination.\n\n**Protection of Interests of Minorities (Article 29)**\n\nArticle 29 guarantees two specific rights. Article 29(1) grants any section of citizens residing in India having a distinct language, script, or culture the right to conserve the same. Article 29(2) prohibits the denial of admission into any educational institution maintained by the State or receiving aid out of State funds on grounds only of religion, race, caste, language, or any of them, ensuring individual non-discrimination within institutional spaces.\n\n**Right of Minorities to Establish and Administer Educational Institutions (Article 30)**\n\nArticle 30(1) grants all minorities, whether based on religion or language, the right to establish and administer educational institutions of their choice. Article 30(2) explicitly prohibits the State, when granting aid to educational institutions, from discriminating against any educational institution on the ground that it is managed by a minority community. This ensures financial parity and operational autonomy.\n\n**Scope of 'Minority' and Extent of Regulation**\n\nThe term 'minority' is not explicitly defined in the Constitution, but judicial interpretation in cases like *D.A.V. College v. State of Punjab* and *T.M.A. Pai Foundation v. State of Karnataka* clarifies that minorities are determined on a state-wide basis. Furthermore, 'administration' under Article 30(1) means managing the affairs of the institution. While the right is wide, it is not absolute; the State can impose reasonable regulations concerning academic standards, sanitation, employment of qualified staff, and financial probity to ensure educational excellence.\n\n**State Regulation vs. Minority Autonomy**\n\nThe balance between minority autonomy and state regulation has evolved through landmark verdicts. In *St. Xavier's College v. State of Gujarat* (1974), the Supreme Court held that while minorities have autonomy in administration, regulations can be framed to secure excellence in education. This was synthesized in the eleven-judge bench ruling of *T.M.A. Pai Foundation v. State of Karnataka* (2002), which held that minority institutions can admit students of their own community up to a certain percentage but must maintain transparency and prevent malpractices.\n\n**Landmark Case Laws / Examples**\n\nImportant judgments include *In re Kerala Education Bill* (1958), *St. Xavier's College v. State of Gujarat* (1974), *T.M.A. Pai Foundation v. State of Karnataka* (2002), and *Islamic Academy of Education v. State of Karnataka* (2003).\n\n**Conclusion**\n\nArticles 29 and 30 are essential guarantees for preserving India's composite culture and secular fabric. They shield minorities from majoritarian assimilation while allowing harmonious coexistence through balanced regulatory frameworks managed by both the community and the State.",
+      "answer_hinglish": "**Simple Summary**\nArticles 29 and 30 protect the cultural identity and educational rights of religious and linguistic minorities in India, giving them the right to run their own schools and colleges.\n\n**Key Points**\n- **Article 29(1):** Right to conserve distinct language, script, or culture.\n- **Article 29(2):** No denial of admission to state-aided schools based on religion, race, caste, or language.\n- **Article 30(1):** Right of religious and linguistic minorities to establish and administer educational institutions.\n- **T.M.A. Pai Foundation Case (2002):** Settled key disputes on minority status determination and administration standards.\n\n**Memory Hook**\n'Article 29 saves your culture fine, Article 30 lets minorities build institutions of design.'\n\n**Exam Tip**\nClarify that 'minority' is determined state-wise, and remember that Article 30 administration rights are subject to general state regulations."
+    },
+    {
+      "id": "C6",
+      "section": "C",
+      "marks": 20,
+      "question_en": "With the help of decided cases discuss Religious Freedom as provided to individuals under Article 25 of Indian Constitution.",
+      "question_hi": "निर्णित वादों की सहायता से भारतीय संविधान के अनुच्छेद 25 में प्रदत्त व्यक्तियों को धार्मिक स्वतंत्रता की विवेचना कीजिए।",
+      "years": [
+        2021,
+        2023,
+        2024
+      ],
+      "repeat_count": 3,
+      "badge": "high-chance",
+      "answer_en": "**Introduction**\n\nReligious freedom is a core pillar of India's secular democracy. Enshrined under Article 25 of the Constitution, it guarantees every individual—not just citizens—the freedom of conscience and the right freely to profess, practice, and propagate religion. However, unlike absolute freedoms in some jurisdictions, Indian constitutional jurisprudence subjects religious freedom to strict public order, morality, health, and other provisions of Part III.\n\n**Freedom of Conscience and Core Dimensions**\n\nArticle 25(1) begins with 'freedom of conscience,' which refers to an individual's inner freedom to mold their own relation with God or creator in whatever matter they choose. 'Profess' means the right to declare one's religious beliefs openly. 'Practice' means performance of religious worship, rituals, ceremonies, and exhibitions of beliefs. 'Propagate' means the right to spread and disseminate one's religious views for edification, though it does not include a right to forced or fraudulent conversion (*Rev. Stainislaus v. State of Madhya Pradesh*).\n\n**Subject to Public Order, Morality, and Health**\n\nThe freedoms guaranteed under Article 25(1) are not absolute. They are expressly subject to 'public order, morality and health' and to the other provisions of Part III. This means religious practices cannot violate public safety, public peace, basic morality, or general sanitation. For instance, animal sacrifice in public places or disturbing public peace via loudspeakers can be legally regulated or restricted.\n\n**The Essential Religious Practices (ERP) Test**\n\nA critical judicial innovation under Article 25 is the 'Essential Religious Practices' doctrine. Originating in the *Shirur Mutt Case* (1954), the Supreme Court held that protection under Articles 25 and 26 extends only to practices that are integral and essential to a religion. Practices that are secular, superstitious, or non-essential do not enjoy constitutional immunity. This doctrine enables courts to reform harmful social customs disguised as religion.\n\n**State Regulation and Social Reform under Article 25(2)**\n\nArticle 25(2) empowers the State to make laws: (a) regulating or restricting any economic, financial, political, or other secular activity associated with religious practice, and (b) providing for social welfare and reform or the throwing open of Hindu religious institutions of a public character to all classes and sections of Hindus. Thus, practices like untouchability or gender discrimination in entry to shrines can be dismantled by state legislation, as seen in the Sabarimala temple entry case (*Indian Young Lawyers Association v. State of Kerala*).\n\n**Landmark Case Laws / Examples**\n\nKey decisions include *Commissioner, Hindu Religious Endowments v. Lakshmindra Thirtha Swaminaraya of Shirur Mutt* (1954), *Rev. Stainislaus v. State of Madhya Pradesh* (1977), *Shayara Bano v. Union of India* (Triple Talaq, 2017), and *Indian Young Lawyers Association v. State of Kerala* (Sabarimala Case, 2019).\n\n**Conclusion**\n\nArticle 25 establishes a robust framework for religious liberty in India, balancing personal faith with secular governance and social reform. Through doctrines like Essential Religious Practices, the judiciary ensures that religious freedom fosters human dignity and constitutional morality without undermining public order or social justice.",
+      "answer_hinglish": "**Simple Summary**\nArticle 25 gives every person in India the freedom of conscience and the right to profess, practice, and propagate religion, subject to public order, morality, and health.\n\n**Key Points**\n- **Four Pillars:** Freedom of conscience, profess, practice, and propagate (no forced conversion).\n- **Limitations:** Subject to public order, morality, health, and fundamental rights.\n- **Essential Religious Practices Test:** Courts decide whether a ritual is an essential part of the religion to grant it protection.\n- **Social Reform:** State can interfere in secular activities and enforce social reforms (e.g., banning Triple Talaq or allowing temple entry).\n\n**Memory Hook**\n'Article 25 gives the right to pray, but public order and ERP rules the day.'\n\n**Exam Tip**\nAlways explain the 'Essential Religious Practices' (ERP) test and mention that propagation does not include the right to convert someone forcibly."
+    },
+    {
+      "id": "B1",
+      "section": "B",
+      "marks": 10,
+      "question_en": "Directive Principles of State Policy and fundamental rights are complementary and supplementary to each other. Do you agree? Discuss with the help of decided cases.",
+      "question_hi": "राज्य के नीति निर्देशक तत्व एवं मूल अधिकार एक दूसरे के पूरक एवं सहायक हैं। क्या आप सहमत हैं? निर्णित वादों की सहायता से विवेचना कीजिए।",
+      "years": [
+        2021,
+        2023,
+        2024,
+        2025
+      ],
+      "repeat_count": 4,
+      "badge": "sure-shot",
+      "answer_en": "**Introduction**\n\nFundamental Rights (Part III) and Directive Principles of State Policy (Part IV) form the core conscience of the Constitution of India. While Fundamental Rights guarantee civil and political liberties to individuals, DPSP outlines social and economic objectives for the welfare state. Together, they represent the social philosophy of the Constitution.\n\n**Complementary and Supplementary Nature**\n\nFar from being antagonistic, Fundamental Rights and DPSP are designed to operate in tandem. Fundamental Rights provide the means (procedural and civil liberties), whereas DPSP provides the ends (socio-economic justice). One cannot be effectively realized without the other.\n\n*   Fundamental Rights without economic security are meaningless for the poor.\n*   DPSP cannot be implemented by violating individual civil liberties guaranteed under Part III.\n\n**Judicial Evolution: From Conflict to Harmony**\n\nIn the early years, the Supreme Court held that Fundamental Rights override DPSP in case of a conflict (State of Madras v. Champakam Dorairajan, 1951). However, the judiciary later evolved the doctrine of harmonious construction. In Kesavananda Bharati v. State of Kerala (1973), the Court held that Fundamental Rights and DPSP together constitute the core of constitutional commitment to social revolution, and neither is superior to the other.\n\n**Landmark Case Laws**\n\n*   **Minerva Mills v. Union of India (1980):** The Supreme Court held that the Indian Constitution is founded on the bedrock of the balance between Part III and Part IV. Giving absolute primacy to either would destroy the constitutional harmony.\n*   **Unni Krishnan v. State of Andhra Pradesh (1993):** The Court ruled that Fundamental Rights and DPSP are complementary and supplementary to each other, and provisions like the right to education (Article 21A) draw direct sustenance from DPSP (Article 45).\n\n**Conclusion**\n\nThus, Fundamental Rights and DPSP are two wheels of a chariot, essential for achieving a socio-economic democracy and fulfilling the preamble's objectives.",
+      "answer_hinglish": "**Simple Summary**\n\nFundamental Rights (Part III) aur DPSP (Part IV) ek dusre ke dushman nahi balki ek dusre ke purak (complementary) hain. FRs political democracy dete hain jabki DPSP economic democracy.\n\n*   FRs = Civil & Political Rights (Means)\n*   DPSP = Socio-Economic Goals (Ends)\n*   Pehle conflict maana jata tha (Champakam Dorairajan), par ab 'Harmonious Construction' ka rule chalta hai.\n\n**Memory Hook**\n\nChariot Wheels: FR and DPSP are two wheels of the constitutional chariot. Minerva Mills (1980) balances them.\n\n**Exam Tip**\n\nConclude by writing that FR without DPSP is empty, and DPSP without FR is blind."
+    },
+    {
+      "id": "B2",
+      "section": "B",
+      "marks": 10,
+      "question_en": "Indian Constitution is neither federal nor unitary in nature but it is quasi-federal. Do you agree? Discuss.",
+      "question_hi": "भारतीय संविधान प्राकृतिक रूप में न ही संघात्मक है, न ही एकात्मक बल्कि यह अर्द्ध-संघात्मक है। क्या आप सहमत हैं? विवेचना कीजिए।",
+      "years": [
+        2021,
+        2024,
+        2025
+      ],
+      "repeat_count": 3,
+      "badge": "high-chance",
+      "answer_en": "**Introduction**\n\nArticle 1 of the Constitution describes India as a 'Union of States', avoiding the term 'federal'. Scholars and jurists have long debated the exact nature of the Indian polity. While it contains features of both federal and unitary systems, K.C. Wheare famously described it as 'quasi-federal'.\n\n**Federal Features of the Indian Constitution**\n\n*   **Dual Government:** There is a government at the Centre and separate governments in the States.\n*   **Division of Powers:** The Seventh Schedule divides legislative powers into Union, State, and Concurrent Lists.\n*   **Written and Rigid Constitution:** The Constitution is supreme and its federal provisions cannot be amended easily without state ratification under Article 368.\n*   **Independent Judiciary:** The Supreme Court acts as an independent arbiter in constitutional disputes between Centre and States.\n\n**Unitary Features of the Indian Constitution**\n\n*   **Single Citizenship:** Unlike the USA, India has single citizenship to foster national unity.\n*   **Strong Centre:** The Union List contains more subjects, and residuary powers rest with Parliament (Article 248).\n*   **Appointment of Governors:** Governors are appointed by the President and act as central agents in states (Article 155).\n*   **Emergency Provisions:** During an Emergency (Part XVIII), the federal structure practically converts into a unitary one.\n\n**Judicial Approach**\n\nIn State of West Bengal v. Union of India (1962), the Supreme Court held that the Indian Constitution is not strictly federal. Later in S.R. Bommai v. Union of India (1994), a nine-judge bench ruled that federalism is a part of the 'basic structure' of the Constitution, though the Centre holds overriding powers during crises.\n\n**Conclusion**\n\nTherefore, the Indian Constitution is sui generis (unique of its kind). It is federal in structure but unitary in spirit, aptly described as quasi-federal or cooperative federalism.",
+      "answer_hinglish": "**Simple Summary**\n\nIndia ka Constitution na toh pure federal hai aur na hi pure unitary; yeh dono ka mix hai jise K.C. Wheare ne 'quasi-federal' kaha hai.\n\n*   Federal features: Dual Government, Division of Powers (7th Schedule), Independent Judiciary.\n*   Unitary features: Single Citizenship, Strong Centre, Governor appointment, Emergency powers.\n*   S.R. Bommai case (1994) ne kaha ki Federalism Constitution ka 'Basic Structure' hai.\n\n**Memory Hook**\n\nWCW: Wheare called it Quasi-federal, Centre is Strong, West Bengal case proved it.\n\n**Exam Tip**\n\nAlways mention that India is a 'Union of States' (Article 1) and features 'Cooperative Federalism'."
+    },
+    {
+      "id": "B3",
+      "section": "B",
+      "marks": 10,
+      "question_en": "What do you mean by Federalism? Is Indian Constitution federal? Discuss.",
+      "question_hi": "संघवाद से आप क्या समझते हैं? क्या भारतीय संविधान संघीय है? विवेचना कीजिए।",
+      "years": [
+        2021,
+        2024,
+        2025
+      ],
+      "repeat_count": 3,
+      "badge": "high-chance",
+      "answer_en": "**Introduction**\n\nFederalism is an institutional mechanism established for sharing power between two sets of governments—national and regional—derived from a written constitution. It reconciles national unity with regional autonomy.\n\n**Essential Characteristics of Federalism**\n\n*   Dual polity with constitutional division of powers.\n*   Written, supreme, and rigid constitution.\n*   An independent judiciary with the power of judicial review.\n\n**Is the Indian Constitution Federal?**\n\nThe Indian Constitution establishes a unique federal system tailored to Indian conditions. While it possesses traditional federal features like division of powers and a written constitution, it contains heavy centralizing tendencies. Professor K.C. Wheare termed it 'quasi-federal' due to unitary provisions like emergency powers, single citizenship, and Parliament's power to alter state boundaries (Article 3).\n\n**Judicial Pronouncements**\n\nIn Kesavananda Bharati v. State of Kerala (1973), the Supreme Court recognized federalism as an essential feature of the basic structure. In Sat Pal v. State of Punjab (1969) and S.R. Bommai v. Union of India (1994), the apex court reaffirmed that despite overriding central powers, states possess constitutional autonomy within their sphere.\n\n**Conclusion**\n\nIndia is federal in normal times but can transform into a unitary system during emergencies. It is best described as cooperative federalism or 'federal in form, unitary in spirit'.",
+      "answer_hinglish": "**Simple Summary**\n\nFederalism ka matlab aisi governance jahan powers Centre aur States ke beech banti hoti hain. India ka Constitution federal features rakhta hai par Centre ko zyada taakat deta hai.\n\n*   Features: Written constitution, independent judiciary, power division.\n*   Debate: K.C. Wheare says 'Quasi-federal', Supreme Court says Federalism is 'Basic Structure' (Bommai Case).\n*   Conclusion: India operates as cooperative federalism.\n\n**Memory Hook**\n\nFED: Division (Federal), Emergency (Unitary), Dual Government.\n\n**Exam Tip**\n\nUse the term 'Sui Generis' (one of its kind) while describing Indian federalism in your answer."
+    },
+    {
+      "id": "B4",
+      "section": "B",
+      "marks": 10,
+      "question_en": "What do you understand by protection against ex-post facto law? Explain.",
+      "question_hi": "कार्योत्तर विधि के विरुद्ध सुरक्षा से आप क्या समझते हैं? व्याख्या कीजिए।",
+      "years": [
+        2022,
+        2023,
+        2025
+      ],
+      "repeat_count": 3,
+      "badge": "high-chance",
+      "answer_en": "**Introduction**\n\nProtection against ex-post facto law is a fundamental constitutional guarantee enshrined under Article 20(1) of the Indian Constitution. It safeguards individuals from being convicted under retrospective criminal legislation, ensuring that penal liability is determined solely by the law in force at the time of the commission of the act. This principle upholds the rule of law and protects citizens from arbitrary state penal actions.\n\n**Meaning and Scope of Ex-Post Facto Laws**\n\nAn ex-post facto law is a law that retrospectively changes the legal consequences of actions committed, or relationships that existed, before the enactment of the law. Under Article 20(1), no person can be convicted of an offense except for violation of a law in force at the time of the commission of the act charged, nor can they be subjected to a penalty greater than that which might have been inflicted under the law in force at the time of the commission of the offense.\n\n**Twofold Protection under Article 20(1)**\n\nThe protection is divided into two distinct limbs:\n- **Prohibition of Retrospective Criminal Conviction:** No criminal liability can be created for an act that was innocent when done. A person cannot be convicted under a law enacted after the act was committed.\n- **Prohibition of Enhanced Punishment:** Even if an act was an offense when committed, a person cannot be subjected to a penalty greater than what was prescribed under the law prevailing at the time of commission.\n\n**Civil Liability vs. Criminal Liability**\n\nThe protection guaranteed under Article 20(1) applies strictly to criminal laws and penal statutes. It does not extend to civil proceedings, tax laws, or preventive detention. The Supreme Court has clarified that retrospective taxation or civil liabilities are not barred by this provision.\n\n**Landmark Case Laws / Examples**\n\nIn the landmark case of *Rattan Lal v. State of Punjab (1965)*, the Supreme Court held that Article 20(1) guards against the infliction of a greater penalty than what was applicable at the time of the offense. Similarly, in *Kedar Nath v. State of West Bengal (1953)*, it was established that procedural laws are not retrospective in the penal sense, but substantive penal laws cannot be applied retrospectively.\n\n**Conclusion**\n\nArticle 20(1) acts as an impenetrable shield for individuals against arbitrary and retrospective penal actions by the legislature. By ensuring that individuals are judged only by the rules known to them at the time of their actions, it maintains fairness and predictability in criminal jurisprudence.",
+      "answer_hinglish": "**Simple Summary**\nArticle 20(1) ke tahat ex-post facto law se suraksha milti hai. Iska matlab hai ki kisi vyakti ko kisi aise aparaadh ke liye saza nahi di ja sakti jo us samay aparaadh nahi tha jab usne kiya tha, aur na hi usko us samay se badi saza di ja sakti hai jo us waqt ke kanoon mein tay thi.\n\n- **No Retrospective Crime:** Jo kaam karte waqt galat nahi tha, use baad mein kanoon bana kar aparaadh ghoshit karke saza nahi di ja sakti.\n- **No Higher Penalty:** Agar aparaadh ke waqt saza 2 saal ki thi, toh baad mein kanoon badalkar 5 saal nahi ki ja sakti.\n- **Civil Cases Excluded:** Yeh niyam sirf criminal cases par lagu hota hai, civil ya tax matters par nahi.\n\n**Memory Hook**\n'20(1) = Past ke kanoon se current saza nahi, aur purani limit se badi saza nahi.'\n\n**Exam Tip**\nCCS University exam mein Article 20(1) ke dono parts (retrospective conviction aur enhanced punishment) ko case laws jaise Kedar Nath case ke sath zaroor likhein."
+    },
+    {
+      "id": "A1",
+      "section": "A",
+      "marks": 4,
+      "question_en": "Who can claim fundamental rights and against whom these rights are available?",
+      "question_hi": "मूल अधिकार का दावा कौन कर सकता है और ये अधिकार किसके विरुद्ध उपलब्ध है?",
+      "years": [
+        2021,
+        2022,
+        2025
+      ],
+      "repeat_count": 3,
+      "badge": "high-chance",
+      "answer_en": "**Who Can Claim Fundamental Rights**\n\nFundamental Rights guaranteed under Part III of the Indian Constitution are available to all citizens of India. Certain fundamental rights, such as equality before law (Article 14) and protection of life and personal liberty (Article 21), are also available to non-citizens, including foreigners residing in India.\n\n- **Citizens Only:** Rights under Articles 15, 16, 19, 29, and 30 are exclusively available to Indian citizens.\n- **Citizens and Foreigners:** Rights under Articles 14, 20, 21, 21A, 22, 23, 24, 25, 26, 27, and 28 are available to both citizens and non-citizens (except enemy aliens).\n\n**Against Whom These Rights Are Available**\n\nFundamental rights are primarily claimed against the 'State' as defined under Article 12, which includes the government, Parliament, state legislatures, local authorities, and other statutory or non-statutory bodies acting as instrumentalities of the state.\n\n- **Vertical Application:** They protect individuals against state action and arbitrary state power.\n- **Horizontal Application:** Certain rights like Article 17 (Untouchability), Article 23 (Traffic in human beings), and Article 24 (Child labor) are enforceable against private individuals as well.\n\n**Conclusion**\n\nFundamental rights act as a vital check on state power while ensuring essential freedoms are preserved for both citizens and residents alike against state and, in select cases, private transgressions.",
+      "answer_hinglish": "**Simple Summary**\nFundamental rights Bharat ke nagrikon aur kuch mamlon mein videshiyon ko bhi milte hain. Yeh adhikar mukhyata 'State' (Sarkar aur sarkari vibhag) ke khilaf uplabdh hain.\n\n- **Nagrikon ke liye vishesh:** Article 15, 16, 19, 29, 30 sirf Indian citizens ke liye hain.\n- **Sabhi ke liye (Foreigners sahit):** Article 14, 21, 21A jaise adhikar sabhi ko milte hain (enemy aliens ko chhodkar).\n- **Against whom:** Yeh rights mainly Article 12 ki 'State' definition ke khilaf milte hain, par kuch jaise Article 17 aur 23 private vyaktiyon par bhi lagu hote hain.\n\n**Memory Hook**\n'Part III = Citizens + Foreigners vs State (Article 12).'\n\n**Exam Tip**\nArticle 12 ki State ki definition aur citizens-only rights ki list short answer mein zaroor mention karein."
+    },
+    {
+      "id": "A2",
+      "section": "A",
+      "marks": 4,
+      "question_en": "Under what conditions Fundamental Rights can be suspended?",
+      "question_hi": "किन परिस्थितियों में मूल अधिकारों का निलंबन किया जा सकता है?",
+      "years": [
+        2022,
+        2024,
+        2025
+      ],
+      "repeat_count": 3,
+      "badge": "high-chance",
+      "answer_en": "**Conditions for Suspension of Fundamental Rights**\n\nFundamental Rights guaranteed under Part III of the Constitution can be suspended under specific constitutional provisions, primarily during a declared National Emergency under Article 352.\n\n- **Emergency Proclamation (Article 358):** Upon the declaration of a National Emergency on grounds of war or external aggression, the freedoms guaranteed under Article 19 are automatically suspended.\n- **Specific Suspension Orders (Article 359):** The President is empowered by order to suspend the right to move any court for the enforcement of other fundamental rights (except Articles 20 and 21) during an emergency.\n- **Inviolable Rights:** By virtue of the 44th Constitutional Amendment Act, 1978, the rights guaranteed under Article 20 (protection in respect of conviction for offenses) and Article 21 (protection of life and personal liberty) can never be suspended under any circumstances.\n\n**Conclusion**\n\nThus, fundamental rights are not absolute and can be temporarily curtailed during grave national crises, subject to strict constitutional safeguards protecting core human freedoms.",
+      "answer_hinglish": "**Simple Summary**\nEmergency ke dauran desh ki suraksha ke liye fundamental rights ko suspend kiya ja sakta hai.\n\n- **Article 19 Auto-Suspend:** Yadi war ya external aggression se National Emergency lagi hai, toh Article 19 ke rights apne aap suspend ho jate hain.\n- **Article 359 Order:** President ke dwara baaki rights ke enforcement ke liye court jaane ka adhikar roka ja sakta hai.\n- **Never Suspendable:** Article 20 aur 21 ko 44th Amendment ke baad kabhi bhi suspend nahi kiya ja sakta.\n\n**Memory Hook**\n'Emergency = 19 auto-off, 20 & 21 never off.'\n\n**Exam Tip**\n44th Amendment 1978 ka reference dena na bhulein kyunki isne hi Article 20 aur 21 ko emergency mein bhi surakshit kiya hai."
+    },
+    {
+      "id": "A3",
+      "section": "A",
+      "marks": 4,
+      "question_en": "Write down any four fundamental duties enshrined under Indian Constitution.",
+      "question_hi": "भारतीय संविधान में प्रदत्त किन्हीं चार मूल कर्तव्यों को लिखिए।",
+      "years": [
+        2023,
+        2024,
+        2025
+      ],
+      "repeat_count": 3,
+      "badge": "high-chance",
+      "answer_en": "**Introduction**\nFundamental Duties were added to Part IV-A (Article 51A) of the Constitution of India by the 42nd Constitutional Amendment Act, 1976, upon the recommendation of the Swaran Singh Committee. Originally ten, they are now eleven duties.\n\n**Four Fundamental Duties**\n* To abide by the Constitution and respect its ideals and institutions, the National Flag, and the National Anthem (Art. 51A(a)).\n* To cherish and follow the noble ideals which inspired our national struggle for freedom (Art. 51A(b)).\n* To protect and improve the natural environment including forests, lakes, rivers, and wildlife, and to have compassion for living creatures (Art. 51A(g)).\n* To provide opportunities for education to his child or ward between the age of six and fourteen years, added by the 86th Amendment Act, 2002 (Art. 51A(k)).\n\n**Conclusion**\nThough non-justiciable in nature, these duties serve as a constant reminder to citizens that rights and duties are correlative under the Indian legal system.",
+      "answer_hinglish": "**Simple Summary**: Fundamental Duties are moral obligations for citizens added in Part IV-A (Article 51A).\n* **Core Duties**: Respecting the National Flag/Anthem, following freedom struggle ideals, protecting the environment, and providing education to children aged 6-14 (86th Amendment).\n* **Nature**: Non-justiciable (cannot be directly enforced by courts).\n**Memory Hook**: Think of FUND - Flag, Union ideals, Nature protection, والد (parents educating kids).\n**Exam Tip**: Mention the Swaran Singh Committee and 42nd Amendment for full marks in short notes."
+    },
+    {
+      "id": "A4",
+      "section": "A",
+      "marks": 4,
+      "question_en": "What do you mean by 'equal protection of Laws'?",
+      "question_hi": "'विधियों का समान संरक्षण' से आप क्या समझते हैं?",
+      "years": [
+        2021,
+        2022
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Introduction**\n'Equal protection of laws' is enshrined in Article 14 of the Constitution of India. Borrowed from the Fourteenth Amendment of the US Constitution, it has a positive connotation implying equality of treatment in equal circumstances.\n\n**Key Aspects**\n* **Positive Concept**: It mandates that like should be treated alike, and equals must be placed under identical conditions and obligations.\n* **Reasonable Classification**: It does not mean absolute equality among all persons. The State can create reasonable classes of persons for legislation, provided the classification is based on an intelligible differentia and has a rational nexus with the objective sought to be achieved.\n* **No Arbitrariness**: It ensures the absence of any arbitrary discrimination by the State against any individual.\n\n**Conclusion**\nThus, equal protection of laws ensures substantive justice by treating unequals differently to bring them on par with the rest of society.",
+      "answer_hinglish": "**Simple Summary**: Equal protection of laws (Art. 14, US origin) means 'equals should be treated equally'.\n* **Key Rule**: Classification is allowed, but it must be reasonable and not arbitrary.\n* **Test**: Must have intelligible differentia and rational nexus to the law's goal.\n**Memory Hook**: 'Like gets like' - equals get equal treatment, unequals get special protection.\n**Exam Tip**: Clearly distinguish it from 'equality before law' (which is of British origin and a negative concept)."
+    },
+    {
+      "id": "A5",
+      "section": "A",
+      "marks": 4,
+      "question_en": "Write in very brief about Right to Education.",
+      "question_hi": "शिक्षा के अधिकार को अति-संक्षेप में लिखिए।",
+      "years": [
+        2023,
+        2024
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Introduction**\nRight to Education (RTE) is a fundamental right crucial for the holistic development of individuals and the nation. It was elevated to a fundamental right through the 86th Constitutional Amendment Act, 2002.\n\n**Key Features**\n* **Constitutional Provision**: Article 21A guarantees free and compulsory education to all children aged 6 to 14 years in such manner as the State may determine.\n* **Legislative Enactment**: Parliament enacted the Right of Children to Free and Compulsory Education Act, 2009, to operationalize Article 21A.\n* **Judicial Recognition**: In *Mohini Jain v. State of Karnataka* (1992) and *Unni Krishnan v. State of Andhra Pradesh* (1993), the Supreme Court held that education flows directly from the right to life under Article 21.\n\n**Conclusion**\nArticle 21A ensures that lack of financial resources does not hinder basic education, empowering the future generations of India.",
+      "answer_hinglish": "**Simple Summary**: RTE guarantees free and compulsory education to children aged 6 to 14 under Article 21A.\n* **Amendment**: Added by the 86th Constitutional Amendment, 2002.\n* **Statute**: Backed by the RTE Act, 2009.\n**Memory Hook**: '6 to 14 = Article 21A' - primary school years.\n**Exam Tip**: Mention Article 21A and the 2009 Act to score full marks in this 4-mark question."
+    }
+  ],
+  "aliases": [
+    "102",
+    "K-102",
+    "11201"
+  ]
+}

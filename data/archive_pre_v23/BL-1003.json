@@ -1,0 +1,240 @@
+{
+  "course": "BALLB",
+  "semester": 1,
+  "code": "BL-1003",
+  "title": "Political Science-I (Political Theory-I)",
+  "paper_code": "178203 / NP-3346 / NS-3346",
+  "max_marks": 100,
+  "years_covered": [
+    2018,
+    2020,
+    2021,
+    2022,
+    2025
+  ],
+  "status": "Rolling Top-5 (2018–2025)",
+  "questions": [
+    {
+      "id": "C1",
+      "section": "C",
+      "marks": 20,
+      "question_en": "What is the Social Contract Theory? Evaluate the views of Hobbes, Locke and Rousseau.",
+      "question_hi": "सामाजिक अनुबंध सिद्धांत क्या है? हॉब्स, लॉक और रूसो के विचारों का मूल्यांकन कीजिए।",
+      "years": [
+        2020,
+        2025
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Introduction**\nSocial Contract Theory is one of the most prominent doctrines explaining the origin of the state and the basis of political obligation. Emerging during the 17th and 18th centuries, it posits that the state originated from an imaginary contract or agreement among individuals who lived in a pre-social, pre-political 'State of Nature', surrendering certain freedoms to an authority in exchange for security, order, and natural rights.\n\n**Thomas Hobbes and the Absolute State**\n* **State of Nature:** Described as solitary, poor, nasty, brutish, and short, characterized by a perpetual state of war where every man is against every man.\n* **The Contract:** Men entered into a contract to escape chaos, surrendering all their natural rights to a sovereign ruler in exchange for self-preservation and security.\n* **Nature of Sovereignty:** Hobbes championed absolute monarchy, arguing that the sovereign's power is indivisible, unlimited, and resistance is unjustified.\n\n**John Locke and Constitutional Democracy**\n* **State of Nature:** Peaceful, rational, and governed by natural law, but insecure due to the lack of an impartial judge to settle disputes.\n* **The Contract:** Individuals surrendered only the right to enforce natural law, retaining fundamental rights to Life, Liberty, and Property.\n* **Nature of Sovereignty:** Locke advocated for a limited, constitutional government based on the consent of the governed, laying the groundwork for modern liberalism and the right to revolution against tyrannical rule.\n\n**Jean-Jacques Rousseau and Popular Sovereignty**\n* **State of Nature:** A golden age of human happiness, freedom, and equality, which was eventually corrupted by the advent of private property and civil society.\n* **The Contract:** To regain freedom within civil society, individuals surrendered themselves completely to the community under the guidance of the 'General Will'.\n* **Nature of Sovereignty:** Rousseau formulated the theory of Popular Sovereignty, asserting that sovereignty resides indivisibly and inalienably in the general body of citizens.\n\n**Landmark Case Laws / Examples**\n* **Kesavananda Bharati v. State of Kerala (1973):** Reflects Lockean and Rousseauian ideals where the collective social contract (Constitution) limits state power to protect fundamental public freedoms.\n\n**Conclusion**\nSocial Contract Theory successfully transitioned political thought from divine right theories to human-centric, consent-based governance. It remains the foundational philosophy underpinning modern democratic constitutions globally.",
+      "answer_hinglish": "**Simple Summary**\nSocial Contract Theory yeh batati hai ki state logo ke aapas me ek anubandh (contract) ke tahat bani hai jisme sabne apni kuch shaktiyan sarkar ko di taki sabki suraksha ho sake.\n\n**Key Points**\n* Hobbes ne State of Nature ko darawana bataya aur absolute monarchy ka samarthan kiya.\n* Locke ne natural rights (Life, Liberty, Property) ki baat ki aur limited government ka vichar diya.\n* Rousseau ne 'General Will' aur popular sovereignty (lokpriya samprabhuta) ka siddhant diya.\n\n**Memory Hook**\n'H-L-R' (Hobbes = Absolute, Locke = Liberal, Rousseau = Popular).\n\n**Exam Tip**\nTeeno vicharakon (Hobbes, Locke, Rousseau) ke State of Nature, Contract, aur Sovereignty ke views ko comparison table ya subheading wise likhein."
+    },
+    {
+      "id": "C2",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Define State. What are its main elements? Differentiate between State and Government.",
+      "question_hi": "राज्य को परिभाषित कीजिए। इसके मुख्य तत्व क्या हैं? राज्य और सरकार के बीच अंतर स्पष्ट कीजिए।",
+      "years": [
+        2018,
+        2021
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Introduction**\n\nThe State is the most important political and legal institution in human civilization. In legal and political theory, the State possesses supreme authority over a specific territory and population. For a BA LLB student, distinguishing between the State and the Government is fundamental, as it forms the bedrock of constitutional law, administrative law, and public governance.\n\n**Definition of State**\n\n* **Classical Definition:** According to Professor Garner, \"The State is a community of persons, more or less numerous, permanently occupying a definite portion of territory, independent of external control, and possessing an organized government to which the great body of inhabitants render habitual obedience.\"\n\n**Four Essential Elements of the State**\n\n* **Population:** A body of human beings inhabiting the territory. There is no fixed numerical requirement, but it must be viable.\n* **Territory:** A definite, permanent geographical area over which the state exercises jurisdiction.\n* **Government:** The agency or machinery through which the collective will of the state is formulated, expressed, and executed.\n* **Sovereignty:** The supreme, absolute, and unlimited power of the state internally and externally, free from any external control.\n\n**Difference Between State and Government**\n\n* **Permanence:** The State is permanent and enduring, whereas the Government is temporary and subject to change through elections or revolutions.\n* **Abstract vs. Concrete:** The State is an abstract entity comprising population, territory, government, and sovereignty; the Government is the visible, concrete agency or instrument of the state.\n* **Possession of Sovereignty:** Sovereignty resides in the State, not in the Government. The government merely exercises delegated power on behalf of the state.\n* **Membership:** All citizens are members of the State, but only those participating in governance or holding public office constitute the Government.\n* **Universality:** The State is universal within its boundaries, whereas governments can be overthrown, replaced, or altered without destroying the identity of the State.\n\n**Landmark Legal and Constitutional Context**\n\nUnder Indian constitutional law, Article 12 defines the 'State' extensively to include the Government and Parliament of India, the Government and Legislature of each State, and all local or other authorities within the territory of India. In cases like *Pradeep Kumar Biswas v. Indian Institute of Chemical Biology (2002)*, the Supreme Court clarified the expansive reach of state instrumentality.\n\n**Conclusion**\n\nWhile the State represents the permanent sovereign political entity, the Government is its dynamic operating agency. Recognizing this distinction is vital for understanding constitutional checks and balances and the limits of executive power.",
+      "answer_hinglish": "**Simple Summary**\nState ek permanent political entity hai jiske 4 pillars hote hain (Population, Territory, Government, Sovereignty). Government sirf state ko run karne ki ek temporary agency hai.\n\n**Key Points**\n* **State Elements:** Population, Territory, Government, and Sovereignty (sabse important).\n* **State vs Government:** State permanent hai, government temporary hai. State ke paas sovereignty hoti hai, government ke paas nahi.\n* **Indian Law:** Article 12 (Constitution) 'State' ki wide definition deta hai.\n\n**Memory Hook**\n'PTS-G' -> Population, Territory, Sovereignty, Government = State!\n\n**Exam Tip**\nGarner ki definition aur State-Government me 4-5 points ka comparative table ya bullet points zaroor banayein."
+    },
+    {
+      "id": "C3",
+      "section": "C",
+      "marks": 20,
+      "question_en": "What do you understand by Political science? Describe the nature and scope of Political Science.",
+      "question_hi": "राजनीति विज्ञान से आप क्या समझते हैं? राजनीति विज्ञान की प्रकृति और क्षेत्र का वर्णन कीजिए।",
+      "years": [
+        2022
+      ],
+      "repeat_count": 1,
+      "badge": "important",
+      "answer_en": "**Introduction**\n\nPolitical Science is a foundational social science that systematically studies the state, government, power, and political behavior. Derived from the Greek word 'polis' (city-state), it explores how societies organize themselves, exercise authority, and distribute resources. As a BA LLB student, understanding political science is crucial because law is essentially the instrument through which political power and public policy are manifested and enforced.\n\n**Etymology and Definition**\n\n* **Origin:** The term originates from Aristotle's seminal work titled 'Politics', where he famously referred to man as a 'political animal' and called political science the 'master science'.\n* **Modern Definitions:** Renowned scholars like Garner define it as beginning and ending with the state, while modern behavioralists like Harold Lasswell define it as the study of 'who gets what, when, and how' (the study of power and influence).\n\n**Nature of Political Science**\n\n* **Dynamic Nature:** The nature of political science is not static; it has evolved from philosophical speculation in ancient times to institutional analysis in the 19th century, and finally to empirical behavioral analysis in the modern era.\n* **Art and Science:** It is both a science (due to systematic observation, empirical data collection, and analytical frameworks) and an art (due to the subjective application of policies, governance ethics, and human judgment).\n* **Interdisciplinary Character:** It maintains deep roots with law, history, sociology, economics, and ethics, influencing constitutional and statutory frameworks globally.\n\n**Scope of Political Science**\n\n* **Study of State and Government:** Encompasses the origin, evolution, structures, functions, and future trajectory of states and governmental organs (legislature, executive, judiciary).\n* **Study of Power and Authority:** Examines how power is acquired, retained, distributed, and legitimized within political systems.\n* **Political Ideologies:** Analyzes major political philosophies such as Liberalism, Socialism, Marxism, Fascism, and Anarchism that shape legal systems and constitutional rights.\n* **Public Administration and Policy:** Investigates bureaucratic structures, policy formulation, and administrative law implementation.\n* **International Relations:** Covers diplomacy, international organizations (like the United Nations), international law, and global security dynamics.\n\n**Landmark Legal and Constitutional Context**\n\nIn the Indian constitutional framework, the nature and scope of political science find direct expression in the Preamble, Fundamental Rights (Part III), and Directive Principles of State Policy (Part IV). Cases such as *Kesavananda Bharati v. State of Kerala (1973)* reflect the delicate balance between political power, constitutionalism, and the rule of law, proving that political theory underpins constitutional jurisprudence.\n\n**Conclusion**\n\nPolitical science is indispensable for legal scholars. By analyzing the structural foundations of the state and the dynamics of political power, it provides the vital theoretical context necessary for interpreting statutes, evaluating public policies, and upholding constitutionalism.",
+      "answer_hinglish": "**Simple Summary**\nPolitical Science state, government, power aur politics ki study hai. Ye batata hai ki society kaise govern hoti hai aur law political power ka instrument kaise banta hai.\n\n**Key Points**\n* **Origin:** Aristotle ki book 'Politics' se start hua, jinhone human ko 'political animal' kaha.\n* **Nature:** Ye science bhi hai (systematic study) aur art bhi (governance ki art).\n* **Scope:** Isme state, government, power, political ideologies, aur international relations cover hote hain.\n\n**Memory Hook**\n'Aristotle's Polis' -> State, Power, aur Law ki study!\n\n**Exam Tip**\nIntroduction me Aristotle ki definition aur Garner ki state-centric definition zaroor likhein, marks acche milenge."
+    },
+    {
+      "id": "C4",
+      "section": "C",
+      "marks": 20,
+      "question_en": "What do you understand by Democracy? Discuss the Merits and Demerits of Democracy.",
+      "question_hi": "लोकतंत्र से आप क्या समझते हैं? लोकतंत्र के गुण और दोषों की व्याख्या कीजिए।",
+      "years": [
+        2020
+      ],
+      "repeat_count": 1,
+      "badge": "important",
+      "answer_en": "**Introduction**\nDemocracy, derived from the Greek words 'demos' (people) and 'kratos' (power), is defined famously by Abraham Lincoln as \"government of the people, by the people, for the people.\" As a form of government, it ensures that political power rests with the citizenry, exercised either directly through public assemblies or indirectly through elected representatives.\n\n**Merits of Democracy**\n* **Protection of Individual Liberties:** Ensures fundamental freedoms, equality before law, and protection against arbitrary state action.\n* **Responsibility and Accountability:** Elected representatives are directly accountable to voters at periodic elections.\n* **Political Education:** Enhances civic consciousness and public participation in national affairs.\n* **Based on Consent:** Minimizes the likelihood of violent revolutions because power changes hands through peaceful, institutionalized ballot processes.\n* **Promotes Equality:** Treats all citizens equally regardless of caste, creed, gender, or wealth.\n\n**Demerits of Democracy**\n* **Rule of the Incompetent (Ignorance):** Critics like Plato argued that governance requires specialized skill, whereas democracy often elevates populist or incompetent leaders.\n* **Instability:** Coalition governments and frequent elections can lead to political instability and policy inconsistency.\n* **Tyranny of the Majority:** Potential marginalization of minority groups through majoritarian electoral outcomes.\n* **Corruption and Delay:** Bureaucratic red tape, electoral malpractice, and money power often compromise the democratic ethos.\n\n**Landmark Case Laws / Examples**\n* **Indira Nehru Gandhi v. Raj Narain (1975):** The Supreme Court held that 'Democracy' is an essential feature of the Basic Structure of the Indian Constitution.\n\n**Conclusion**\nDespite its operational flaws and structural challenges, democracy remains the most accepted and desirable form of government globally because it honors human dignity, liberty, and self-determination.",
+      "answer_hinglish": "**Simple Summary**\nDemocracy (loktantra) aisi shasan pranali hai jisme janta apni marzi se sarkar chunti hai aur shasan me bhag leti hai.\n\n**Key Points**\n* Yeh freedom, equality aur human rights ki raksha karti hai.\n* Isme government janta ke prati accountable hoti hai.\n* Demerits me corruption, political instability aur majority ki tyranny shamil hain.\n* Yeh 'Rule of Law' par adharit hoti hai.\n\n**Memory Hook**\n'A-R-E' (Accountability, Rights, Equality) for Merits.\n\n**Exam Tip**\nLincoln ki definition se shuru karein, merits aur demerits ko points me likhein aur basic structure case law mention karein."
+    },
+    {
+      "id": "C5",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Define Law with its main features. Discuss the different kinds and sources of law.",
+      "question_hi": "कानून को उसकी मुख्य विशेषताओं के साथ परिभाषित कीजिए। कानून के विभिन्न प्रकारों और स्रोतों की चर्चा कीजिए।",
+      "years": [
+        2018
+      ],
+      "repeat_count": 1,
+      "badge": "important",
+      "answer_en": "**Introduction**\nLaw is an indispensable instrument of social control, order, and justice in any civilized society. Derived from the Old Teutonic word 'Lag', meaning 'specific' or 'fixed', law represents a body of rules recognized and applied by the state in the administration of justice. In a political and legal framework, law regulates human behavior, protects individual liberties, and resolves conflicts peacefully.\n\n**Main Features of Law**\n* **Universality and Uniformity:** Laws apply universally within a given jurisdiction to all citizens without arbitrary discrimination.\n* **State Authority:** Law is promulgated, backed, and enforced by the sovereign authority of the state through legitimate coercive power.\n* **Obligatory Nature:** Laws carry a binding character; non-compliance invites legal sanctions or penalties.\n* **Morality and Justice:** Ideally, laws reflect the moral consensus and pursuit of justice within society.\n\n**Different Kinds of Law**\n* **Municipal (National) Law:** Laws enacted by a sovereign state governing its internal affairs, further divided into Public Law (Constitutional, Administrative, Criminal) and Private Law (Law of Contract, Torts, Property).\n* **International Law:** A set of rules and principles accepted as binding by civilized states in their mutual relations.\n* **Natural Law:** Unwritten principles of justice, morality, and reason inherent in human nature.\n* **Constitutional and Statutory Law:** Fundamental laws defining state organs versus legislations passed by elected legislatures.\n\n**Sources of Law**\n* **Customs and Traditions:** Long-standing societal practices that acquire legal binding force over time.\n* **Legislation:** Statutes and acts enacted by the supreme legislative organ of the state.\n* **Precedent (Judicial Decisions):** Judgments delivered by superior courts that serve as binding authority for lower courts (stare decisis).\n* **Juristic Writings (Commentaries):** Opinions of jurists and legal scholars that guide judicial interpretation.\n\n**Landmark Case Laws / Examples**\n* **Kesavananda Bharati v. State of Kerala (1973):** Established the 'Basic Structure' doctrine, limiting legislative power to amend the supreme law of the land (Constitution).\n\n**Conclusion**\nLaw acts as the bedrock of constitutional democracy and the rule of law. By balancing individual freedom with collective order, it ensures peaceful coexistence and socio-economic progress.",
+      "answer_hinglish": "**Simple Summary**\nLaw state dwara banaye gaye wo niyam hain jo society me shanti, vyavastha aur nyay banaye rakhne ke liye zaroori hain.\n\n**Key Points**\n* Law sabhi ke liye saman roop se lagoo hota hai.\n* Iske peeche state ki shakti hoti hai taki iska palan karwaya ja sake.\n* Law ke mukhy srot Custom, Legislation, aur Judicial Precedents hain.\n* Yeh public law aur private law me batta ho sakta hai.\n\n**Memory Hook**\n'CL-JP' (Customs, Legislation, Judicial Precedents).\n\n**Exam Tip**\nLaw ki definition Salmond ya Austin ke anusar likhein aur sources ko chart ya bullet points me represent karein."
+    },
+    {
+      "id": "C6",
+      "section": "C",
+      "marks": 20,
+      "question_en": "What do you understand by the concept of 'sovereignty'? Critically analyse John Austin's theory of sovereignty.",
+      "question_hi": "'प्रभुत्व' की अवधारणा से आप क्या समझते हैं? जॉन ऑस्टिन के संप्रभुता के सिद्धांत का आलोचनात्मक विश्लेषण कीजिए।",
+      "years": [
+        2018
+      ],
+      "repeat_count": 1,
+      "badge": "important",
+      "answer_en": "**Introduction**\n\nSovereignty is the supreme, absolute, and unlimited power of the state, superior to all other associations and subjects, and unrestrained by any human laws. Coined by Jean Bodin in the 16th century, sovereignty is the defining attribute that distinguishes a state from all other social organizations. John Austin later gave the most prominent legal exposition of this concept.\n\n**Concept and Nature of Sovereignty**\n* **Internal Sovereignty:** Supreme authority over all individuals and associations within the geographical boundaries of the state.\n* **External Sovereignty:** Absolute independence of the state from foreign control or external interference in international affairs.\n* **Attributes:** It is permanent, indivisible, absolute, and inalienable.\n\n**John Austin's Theory of Sovereignty (Monistic Theory)**\n* **Legal Positivism:** Propounded in his work *Lectures on Jurisprudence* (1832), Austin stated that if a determinate human superior, not in the habit of obedience to a like superior, receives habitual obedience from the bulk of a given society, that determinate superior is sovereign in that society, and the society is a political and independent society.\n* **Key Tenets of Austin's Theory:**\n  * Sovereignty must reside in a determinate human superior (person or body of persons).\n  * Sovereign power is absolute, indivisible, and unlimited by any legal constraints.\n  * Law is the command of the sovereign backed by sanctions.\n  * Habitual obedience by the citizens is essential.\n\n**Critical Analysis of Austin's Theory**\n* **Neglect of Popular Sovereignty:** Historical and democratic realities show that in democracies (like India), sovereignty resides in the people ('We, the people of India'), not in a single determinate monarch or autocratic body.\n* **Indivisibility Flaw:** Federal systems (such as India and the USA) divide sovereign powers between the Centre and States, contradicting Austin's claim that sovereignty cannot be divided.\n* **Ignoring International Law:** Austin treats international law merely as 'positive morality', failing to account for how treaties and international covenants legally bind sovereign states.\n* **Overemphasis on Force:** Reducing law merely to 'commands backed by sanctions' ignores customary law, sociological factors, and moral obligations.\n\n**Landmark Legal and Constitutional Context**\n\nIn India, sovereignty vests in the people as declared in the Preamble (\"We, the people of India... give to ourselves this Constitution\"). Constitutional supremacy prevails over parliamentary absolutism, as established in the landmark ruling of *Kesavananda Bharati v. State of Kerala (1973)*, where the Supreme Court held that even the amending power of Parliament is subject to the basic structure of the Constitution.\n\n**Conclusion**\n\nWhile John Austin's monistic theory provided a rigorous analytical framework for legal positivism and statutory interpretation, it fails to capture the realities of modern federal, democratic, and pluralistic constitutional states where sovereignty is distributed and constitutionalism reigns supreme.",
+      "answer_hinglish": "**Simple Summary**\nSovereignty state ki supreme power hai jiske andar koi dusra authority use override nahi kar sakta. John Austin ne kaha ki sovereign ek determinate human superior hota hai jo sabse command deta hai aur jise sab obedience dete hain.\n\n**Key Points**\n* **Jean Bodin:** Sovereignty term ko sabse pehle define kiya.\n* **Austin's Monistic Theory:** Law is the command of the sovereign backed by sanction. Power absolute aur indivisible hai.\n* **Criticism:** Federalism, popular sovereignty (people are sovereign), aur international law Austin ki theory ko reject karte hain.\n\n**Memory Hook**\n'Austin's Command' -> Sovereign = Determinate Superior + Habitual Obedience + Command + Sanction!\n\n**Exam Tip**\nAustin ki theory ke 4 core points likhne ke baad, federalism aur Indian Preamble (\"We the people\") ke reference se uska criticism zaroor likhein."
+    },
+    {
+      "id": "B1",
+      "section": "B",
+      "marks": 10,
+      "question_en": "Describe in detail the elements of the state?",
+      "question_hi": "राज्य के तत्वों का विस्तार से वर्णन कीजिए?",
+      "years": [
+        2022
+      ],
+      "repeat_count": 1,
+      "badge": "important",
+      "answer_en": "**Introduction**\n\nThe state is the most universal and powerful of all social institutions. According to Professor Garner, \"State is a community of persons, more or less numerous, permanently occupying a definite portion of territory, independent of external control, and possessing an organized government to which the great body of inhabitants render habitual obedience.\" Understanding the constituents of a state is vital for legal and political studies under BALLB.\n\n**1. Population**\n\n*   A state is a human association; hence, a substantial population is a fundamental prerequisite.\n*   There is no fixed constitutional rule on the exact number required, but it must be sufficient to maintain self-sufficiency and governance.\n*   Examples range from micro-states like Vatican City to populous nations like India.\n\n**2. Definite Territory**\n\n*   People must occupy a fixed and recognized geographical area permanently.\n*   Nomadic tribes do not form a state because they lack a permanent territory.\n*   Territory includes land, internal waters, territorial seas, and the airspace above them.\n\n**3. Government**\n\n*   Government is the agency or machinery through which the collective will of the state is formulated, expressed, and executed.\n*   It comprises three main organs: Legislature, Executive, and Judiciary.\n*   Without a functioning government, anarchy prevails, and the state cannot function.\n\n**4. Sovereignty**\n\n*   Sovereignty is the supreme, absolute, and unlimited power of the state over its citizens and subjects, unrestrained by any laws.\n*   It has two dimensions: Internal (supreme over all individuals and associations within) and External (free from foreign control).\n*   Sovereignty distinguishes a state from other organizations like clubs or municipal bodies.\n\n**Constitutional Examples**\n\n*   Article 1 of the Montevideo Convention on the Rights and Duties of States (1933) codifies these four elements universally.\n*   Article 1 of the Constitution of India defines India as a sovereign socialist secular democratic republic possessing all these constitutive attributes.\n\n**Conclusion**\n\nIn summation, population, territory, government, and sovereignty form the four pillars of the state. Among these, sovereignty acts as the soul of the state, without which territorial existence is merely a geographical expression.",
+      "answer_hinglish": "**Simple Summary**: State banane ke liye chaar mukhya cheezein chahiye—log (population), zameen (territory), sarkar (government), aur sarvauchta yaani ki aazaadi (sovereignty).\n\n*   Population aur Territory ke bina koi samaj ya desh nahi ban sakta.\n*   Government saare niyam chalati hai, aur Sovereignty matlab desh apne faisle khud lega.\n*   Sovereignty state ko baaki organisations se alag karti hai.\n\n**Memory Hook**: \"PT-GS\" yaad rakho—Population, Territory, Government, Sovereignty.\n\n**Exam Tip**: Garner ki definition likh kar aana aur Montevideo Convention mention karna extra marks dilayega."
+    },
+    {
+      "id": "B2",
+      "section": "B",
+      "marks": 10,
+      "question_en": "Describe the social contract theory of origin of state?",
+      "question_hi": "राज्य की उत्पत्ति के सामाजिक अनुबंध सिद्धांत का वर्णन कीजिए?",
+      "years": [
+        2022
+      ],
+      "repeat_count": 1,
+      "badge": "important",
+      "answer_en": "**Introduction**\n\nThe Social Contract Theory is one of the most prominent philosophies explaining the origin of the state and political obligation. According to this theory, the state is not a divine creation or a product of force, but the result of a deliberate, voluntary agreement (contract) made by individuals living in a hypothetical \"State of Nature\" to secure safety, order, and property.\n\n**1. State of Nature**\n\n*   Before the state existed, humans lived in a pre-social or pre-political condition called the State of Nature.\n*   Thinkers like Thomas Hobbes described it as solitary, poor, nasty, brutish, and short due to constant conflict.\n*   John Locke viewed it as relatively peaceful but lacking impartial judges, while Jean-Jacques Rousseau saw early humans as noble savages living in idyllic freedom.\n\n**2. The Contract and Surrender of Rights**\n\n*   To escape insecurity or inconvenience, individuals entered into a social contract.\n*   In Hobbes' view, people surrendered all rights to an absolute monarch in exchange for protection.\n*   In Locke's model, rights to life, liberty, and property were retained, and the contract was a trust between the people and the government.\n\n**3. Emergence of Civil Society and State**\n\n*   The contract created a political authority, establishing laws, courts, and enforcement mechanisms.\n*   It shifted human organization from the law of the jungle to the rule of law.\n*   It established the fundamental democratic premise that legitimate power flows from the consent of the governed.\n\n**Landmark Case Laws / Examples**\n\n*   The preamble of the Indian Constitution reflects social contract principles by declaring that \"We, the people... give to ourselves this Constitution.\"\n*   Landmark judgments like *Kesavananda Bharati v. State of Kerala* emphasize that constitutionalism and basic structure limit state power, akin to Locke's social contract theory.\n\n**Conclusion**\n\nUltimately, the Social Contract Theory revolutionized political philosophy by shifting the basis of political authority from divine right or brute force to human consent and rational agreement, laying the intellectual foundation for modern constitutional democracies.",
+      "answer_hinglish": "**Simple Summary**: Social Contract Theory kehti hai ki state koi bhagwan ki den nahi hai, balki logo ne aapas mein samajhauta (contract) karke state banaya hai taaki sabhi surakshit reh sakein.\n\n*   State of Nature: Log pehle bina kisi kanoon ke rehte the jahan ladai jhagde hote the.\n*   Contract: Sabne milkar apne kuch adhikaar sarkar ko diye badle mein suraksha aur shanti maangi.\n*   Consent: Sarkar ki taakat logo ki aam sehmati (consent) par tikee hai.\n\n**Memory Hook**: \"HLR\"—Hobbes (absolute rule), Locke (limited trust), Rousseau (general will).\n\n**Exam Tip**: Hamesha state of nature se contract aur fir state ki utpatti tak ka flow chart banakar aana."
+    },
+    {
+      "id": "B3",
+      "section": "B",
+      "marks": 10,
+      "question_en": "Differentiate between State and Society.",
+      "question_hi": "राज्य और समाज में अंतर स्पष्ट कीजिए।",
+      "years": [
+        2018
+      ],
+      "repeat_count": 1,
+      "badge": "important",
+      "answer_en": "**Introduction**\n\nIn political theory, State and Society are often used interchangeably by laypersons, but from a legal and political science perspective, they possess distinct characteristics, origins, and functions. While society is a vast network of social relationships and institutions, the state is a politically organized society possessing a definite territory and sovereign power.\n\n**1. Origin and Evolution**\n- **Society:** Society is natural and historical; it existed long before the state came into existence. Human beings are social animals, and society emerged from basic human needs and social instincts.\n- **State:** The state is a political creation, often considered subsequent to society. It emerged later to regulate conflicts, maintain order, and administer justice within society.\n\n**2. Scope and Inclusiveness**\n- **Society:** Society is much broader than the state. It encompasses all social, cultural, economic, religious, and moral relationships among human beings.\n- **State:** The state is narrower in scope. It is essentially one association within society, concerned primarily with political, legal, and regulatory matters.\n\n**3. Sovereignty and Coercive Power**\n- **Society:** Society relies on custom, tradition, moral persuasion, and social ostracism to enforce its norms. It does not possess a monopoly on physical coercion.\n- **State:** The state possesses absolute sovereignty and a monopoly on the legitimate use of physical force. It can enact binding laws and punish violators through courts and police.\n\n**Landmark Examples**\n- Religious organizations, cultural clubs, and family structures form part of civil society, whereas legislative bodies, high courts, and law enforcement agencies represent the apparatus of the State.\n\n**Conclusion**\n\nTo sum up, society is the web of social life, whereas the state is the legal and political framework designed to maintain peace and order within that web. Every state exists within a society, but not every society constitutes a state.",
+      "answer_hinglish": "**Simple Summary**\nState aur Society (Samaj) mein bada antar hota hai. Samaj pehle aaya aur state baad mein. Samaj ek bada network hai jismein parivaar, dharam, aur sanskriti aate hain, jabki state ek political aur legal sanstha hai jiske paas kanoon banane aur laagu karne ki shakti hoti hai.\n\n- **Natural vs Political:** Society natural hai (manushya samajik jeev hai), state ek political creation hai.\n- **Scope:** Society ka daayra bahut bada hai; state sirf political aur legal maamlon tak seemit hai.\n- **Sovereignty:** State ke paas police aur court jaisi coercive power hoti hai, samaj ke paas sirf social norms aur moral pressure hota hai.\n\n**Memory Hook**\n\"Society is the ocean of human relationships; State is the ship that sails through it to maintain order.\"\n\n**Exam Tip**\nExam mein likhein: \"All states are societies, but not all societies are states\" aur MacIver ka reference zaroor dein."
+    },
+    {
+      "id": "B4",
+      "section": "B",
+      "marks": 10,
+      "question_en": "Discuss the scope of Political Science.",
+      "question_hi": "राजनीति विज्ञान के क्षेत्र की विवेचना कीजिए।",
+      "years": [
+        2018
+      ],
+      "repeat_count": 1,
+      "badge": "important",
+      "answer_en": "**Introduction**\n\nPolitical Science is a social science discipline that deals with systems of governance, and the analysis of political activities, political thoughts, and political behavior. The scope of political science determines its boundaries, subject matter, and areas of study, which have expanded vastly from classical philosophy to modern empirical policy analysis.\n\n**1. Study of State and Government**\n\n*   Traditionally, the core scope focuses on the origin, nature, evolution, and future of the state.\n*   It examines the three organs of government: Legislature, Executive, and Judiciary.\n*   It analyzes various forms of government, such as democracy, monarchy, federalism, and totalitarianism.\n\n**2. Study of Power, Authority, and Influence**\n\n*   Modern political science, influenced by behavioralism, studies power dynamics in society.\n*   It investigates how power is acquired, exercised, maintained, and challenged.\n*   It explores political parties, pressure groups, and interest groups.\n\n**3. Political Ideologies and Public Policy**\n\n*   The scope includes analyzing political philosophies like liberalism, socialism, Marxism, and feminism.\n*   It covers public policy formulation, implementation, and evaluation.\n*   International relations, diplomacy, international law, and global organizations (like the UN) are also part of its broad umbrella.\n\n**Academic and Constitutional Examples**\n\n*   The UNESCO Colloquium of 1948 officially defined the scope of political science to include political theory, political institutions, parties, and international relations.\n*   In India, constitutional bodies like the Election Commission and UPSC operate within the practical domain of political science principles.\n\n**Conclusion**\n\nIn conclusion, the scope of political science is dynamic and all-encompassing. It begins with the study of the state and government and extends to human political behavior, power structures, and global international relations in an interconnected world.",
+      "answer_hinglish": "**Simple Summary**: Political Science ka scope bahut bada hai. Isme sirf sarkar aur state ki padhai nahi hoti, balki power, political parties, kanoon, aur international relations bhi shamil hain.\n\n*   Traditional scope: State, Government, aur uske organs.\n*   Modern scope: Power, authority, voting behavior, aur interest groups.\n*   Global scope: International organizations, foreign policy, aur global issues.\n\n**Memory Hook**: \"SG-PI-G\"—State/Govt, Power/Ideology, Global/International relations.\n\n**Exam Tip**: Traditional vs Modern approach likhne se answer professional lagta hai aur marks acche milte hain."
+    },
+    {
+      "id": "A1",
+      "section": "A",
+      "marks": 4,
+      "question_en": "Explain Political Science",
+      "question_hi": "राजनीति विज्ञान की व्याख्या कीजिए",
+      "years": [
+        2018,
+        2022
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Definition of Political Science**\n\nPolitical Science is a social science discipline that deals with systems of governance, the analysis of political activities, political thoughts, political behavior, and associated constitutions and laws.\n\n- **Etymology:** Derived from the Greek word 'polis' meaning city-state.\n- **Core Focus:** Study of power, authority, state, government, and public policies.\n- **Modern View:** Focuses on both formal institutions (parliaments, courts) and informal processes (voting behavior, pressure groups).\n\n**Conclusion**\nPolitical Science helps in understanding how power is distributed and exercised, enabling citizens to participate effectively in a democratic society.",
+      "answer_hinglish": "**Simple Summary**\nPolitical Science (Rajneeti Vigyan) woh vishay hai jo state, government, power aur political behavior ki padhai karta hai.\n\n- **Root Word:** Greek word 'polis' se bana hai.\n- **Key Areas:** Sarkar kaise chalti hai, kanoon kaise bante hain, aur nagrikon ke adhikar.\n\n**Memory Hook**\n\"Polis = City-state, Science = Systematic study of power.\"\n\n**Exam Tip**\nAristotle ko 'Father of Political Science' zaroor mention karein."
+    },
+    {
+      "id": "A2",
+      "section": "A",
+      "marks": 4,
+      "question_en": "Public opinion",
+      "question_hi": "लोकमत",
+      "years": [
+        2018,
+        2022
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Public Opinion (Lokmat)**\n\nPublic opinion refers to the collective views, attitudes, and beliefs held by a significant portion of the adult population regarding political issues, leaders, policies, and events.\n\n- **Democratic Role:** Acts as the lifeblood of democracy, guiding policymakers between elections.\n- **Formation Factors:** Media, education, political parties, and cultural traditions.\n- **Expression:** Expressed through polls, protests, media debates, and voting.\n\n**Conclusion**\nHealthy public opinion ensures government accountability and responsive governance in a democratic framework.",
+      "answer_hinglish": "**Simple Summary**\nPublic opinion (lokmat) ka matlab aam janta ki vichardhara ya rai hai jo kisi rajnitik mudde ya sarkar ki niti par hoti hai.\n\n- **Democracy:** Democracy mein public opinion sabse powerful tool hai.\n- **Sources:** Media, newspapers aur public debates se public opinion banta hai.\n\n**Memory Hook**\n\"Public Opinion = The collective voice of the people that keeps the government in check.\"\n\n**Exam Tip**\nLippmann ki kitaab 'Public Opinion' ka reference likh kar answer shuru karein."
+    },
+    {
+      "id": "A3",
+      "section": "A",
+      "marks": 4,
+      "question_en": "Types of power",
+      "question_hi": "शक्ति के प्रकार",
+      "years": [
+        2018,
+        2022
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Definition**\n\nPower, in political theory, is the capacity of an individual or group to influence the behavior of others and compel compliance, even against their resistance.\n\n**Types of Power**\n- **Political Power**: Exercised through state organs and laws to govern society.\n- **Economic Power**: Based on control over wealth, resources, and means of production.\n- **Ideological/Cultural Power**: Involves shaping beliefs, values, and public opinion.\n\n**Conclusion**\nUnderstanding these distinct types helps analyze how dominance and control operate within civil society and the state.",
+      "answer_hinglish": "**Simple Summary**\n\nPower woh ability hai jisse koi person ya group doosro se apna kaam karwa sake, chahe woh mana hi kyun na kare.\n\n**Key Points**\n- Political power government aur laws ke through milti hai.\n- Economic power paisa aur property control karne se aati hai.\n- Ideological power logo ki soch aur values ko badalti hai.\n\n**Memory Hook**\nP-E-I: Political, Economic, Ideological.\n\n**Exam Tip**\nList the types cleanly with brief one-line explanations."
+    },
+    {
+      "id": "A4",
+      "section": "A",
+      "marks": 4,
+      "question_en": "Parliamentary Democracy",
+      "question_hi": "संसदीय लोकतंत्र",
+      "years": [
+        2022
+      ],
+      "repeat_count": 1,
+      "badge": "important",
+      "answer_en": "**Definition**\n\nParliamentary Democracy is a form of government where the executive derives its democratic legitimacy from its ability to command the confidence of the legislature, typically a parliament, and is also held accountable to that parliament.\n\n**Key Characteristics**\n- **Dual Executive**: Presence of a nominal head of state (e.g., President) and a real executive head (e.g., Prime Minister).\n- **Collective Responsibility**: The Council of Ministers is collectively responsible to the lower house of the legislature.\n- **Fusion of Powers**: Close relationship between the executive and legislative branches.\n\n**Conclusion**\nIt ensures greater accountability of the government to elected representatives of the people.",
+      "answer_hinglish": "**Simple Summary**\n\nParliamentary Democracy woh system hai jisme government (executive) ko parliament ka support chahiye hota hai kaam karne ke liye.\n\n**Key Points**\n- Yahan do head hote hain: Nominal (President) aur Real (Prime Minister).\n- Council of Ministers parliament ke prati jawabdeh hoti hai.\n- Executive aur Legislature mein close connection hota hai.\n\n**Memory Hook**\nPM and Parliament power partnership.\n\n**Exam Tip**\nDefine clearly and mention India as a prime example."
+    },
+    {
+      "id": "A5",
+      "section": "A",
+      "marks": 4,
+      "question_en": "Single citizenship",
+      "question_hi": "एकल नागरिकता",
+      "years": [
+        2022
+      ],
+      "repeat_count": 1,
+      "badge": "important",
+      "answer_en": "**Definition**\n\nSingle Citizenship is a constitutional provision where all citizens owe allegiance only to the Union or nation as a whole, rather than to individual states or provinces within a federal setup.\n\n**Key Features**\n- **Uniform Rights**: Guarantees equal civil and political rights across the entire territory of the nation.\n- **Promotes National Unity**: Discourages regionalism and parochial tendencies by treating every citizen equally regardless of the state they reside in.\n\n**Conclusion**\nIt acts as a strong cementing force for integrity and integration in diverse federations like India.",
+      "answer_hinglish": "**Simple Summary**\n\nSingle Citizenship ka matlab hai ki aap sirf poore desh (nation) ke citizen hain, kisi alag state ke alag se nahi.\n\n**Key Points**\n- India mein USA ki tarah dual citizenship nahi hai.\n- Yeh desh mein national unity aur brotherhood promote karta hai.\n- Sabhi citizens ko poore country mein equal rights milte hain.\n\n**Memory Hook**\nOne Nation, One Citizenship.\n\n**Exam Tip**\nContrast briefly with dual citizenship in the USA for extra marks."
+    }
+  ],
+  "aliases": [
+    "103",
+    "BL-103",
+    "NS-3346",
+    "178203",
+    "NP-3346"
+  ]
+}

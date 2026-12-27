@@ -1,0 +1,242 @@
+{
+  "course": "BALLB",
+  "semester": 2,
+  "code": "BL-2002",
+  "title": "Sociology-II",
+  "paper_code": "NP-3350 / NP-3350(N) / NS-3350",
+  "max_marks": 100,
+  "years_covered": [
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "status": "Rolling Top-5 (2022–2026)",
+  "questions": [
+    {
+      "id": "C1",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Discuss the social impact of Urbanization in India.",
+      "question_hi": "भारत में नगरीकरण के सामाजिक प्रभाव की विवेचना कीजिये।",
+      "years": [
+        2022,
+        2025,
+        2026
+      ],
+      "repeat_count": 3,
+      "badge": "high-chance",
+      "answer_en": "**Introduction**\nUrbanization is the process of population concentration in urban settlements, accompanied by a shift in economic activities from agriculture to industry, trade, and services. In India, rapid industrialization and economic liberalization have accelerated urbanization, leaving profound social impacts on traditional family structures, values, and legal institutions.\n\n**1. Meaning of Urbanization**\n- Urbanization involves physical expansion of cities, demographic shifts from rural to urban areas, and the adoption of urban lifestyles, values, and occupational patterns.\n\n**2. Positive Social Impacts of Urbanization**\n- **Decline of Rigid Caste Barriers:** Cities provide anonymity, reducing the visibility of traditional caste prejudices and rigid occupational restrictions.\n- **Empowerment of Women:** Greater access to education and employment in urban centers promotes gender equality and independence.\n- **Rise of Nuclear Families:** Urban housing constraints and employment mobility encourage the transition from joint families to nuclear households.\n- **Modernization and Rational Outlook:** Exposure to diverse cultures fosters scientific temper, secularism, and individual liberty.\n\n**3. Negative Social Impacts and Challenges**\n- **Growth of Slums and Poverty:** Unplanned urban migration leads to overcrowded slums lacking basic sanitation, clean water, and healthcare.\n- **Rise in Crime and Anonymity:** Urban anonymity weakens informal social controls (family and community pressure), often resulting in higher crime rates.\n- **Alienation and Stress:** Fast-paced urban life frequently leads to psychological stress, social isolation, and loss of community support systems.\n- **Environmental Degradation:** Industrial pollution, traffic congestion, and waste management crises threaten public health.\n\n**4. Legal and Policy Responses**\n- Urban governance is regulated through constitutional amendments (74th Constitutional Amendment Act, 1992), establishing Municipalities for local self-government.\n- Enactments like the Real Estate (Regulation and Development) Act (RERA) and urban planning legislations regulate orderly city development.\n\n**Conclusion**\nUrbanization is an inevitable engine of economic growth that simultaneously dismantles archaic social shackles while creating complex infrastructural and moral challenges. Effective legal planning and welfare policies are essential to ensure sustainable urban growth.",
+      "answer_hinglish": "**2-Minute Breakdown**\n**Simple Summary:** Urbanization is the shift from villages to cities, bringing modern values, gender empowerment, and caste erosion, alongside slums and traffic crises.\n- **Positive Impacts:** Caste barriers weaken, women's empowerment, social mobility, scientific outlook.\n- **Negative Impacts:** Slums, pollution, psychological stress, overburdened civic infrastructure.\n**Memory Hook:** 'Cities bring freedom from caste, but burden us with slums.'\n**Exam Tip:** Structure your answer with clear headings for positive impacts (social liberation) and negative impacts (structural challenges)."
+    },
+    {
+      "id": "C2",
+      "section": "C",
+      "marks": 20,
+      "question_en": "What is Communalism? Explain its causes and consequences for Indian Society.",
+      "question_hi": "सामप्रदायिकता किसे कहते हैं? भारतीय समाज इसके कारणों एवं परिणामों की व्याख्या कीजिये।",
+      "years": [
+        2023,
+        2024,
+        2026
+      ],
+      "repeat_count": 3,
+      "badge": "high-chance",
+      "answer_en": "**Introduction**\nCommunalism is a destructive ideology that emphasizes loyalty and allegiance to one's own religious community over and above the nation or humanity as a whole. In a pluralistic society like India, communalism poses a severe threat to secularism, national integration, rule of law, and social harmony.\n\n**1. Meaning and Definition of Communalism**\n- Communalism is characterized by the belief that people following the same religion share common secular interests (political, economic, social) which are distinct and often opposed to those of followers of other religions.\n- It distorts religious faith into political mobilization and hostility against other groups.\n\n**2. Causes of Communalism in India**\n- **Historical Factors:** British colonial policy of \"Divide and Rule,\" separate electorates introduced under the Morley-Minto Reforms, and the partition trauma.\n- **Political Opportunism:** Vote-bank politics, appeasement, and mobilization of masses along religious lines during elections.\n- **Social and Economic Disparities:** Uneven economic development, poverty, and unemployment make youth vulnerable to religious radicalization.\n- **Role of Extremist Ideologies:** Propagation of supremacist narratives and intolerance by fringe religious outfits.\n- **Media and Misinformation:** Sensationalism and social media propagation of fake news inciting communal passions.\n\n**3. Consequences of Communalism**\n- **Loss of Life and Property:** Riots, violence, and destruction of public and private assets lead to humanitarian crises.\n- **Threat to Secularism:** Undermines the basic structure of the Constitution, which guarantees secularism and equality under Article 25-28.\n- **Social Polarization:** Deepens distrust and hatred between communities, eroding the secular fabric of composite culture (*Ganga-Jamuni tehzeeb*).\n- **Impact on National Integration:** Weakens the sovereign integrity of the nation by encouraging separatist tendencies.\n\n**4. Legal and Constitutional Safeguards**\n- The Constitution of India guarantees freedom of religion under Article 25 while prohibiting discrimination on grounds of religion under Article 15.\n- Penal provisions under the Indian Penal Code (now Section 196 BNS (formerly Section 153A IPC)) penalize promoting enmity between different groups on grounds of religion.\n\n**Conclusion**\nCommunalism is a cancer eating into the pluralistic foundation of Indian democracy. Combating it requires stringent enforcement of criminal law, political integrity, promotion of inter-faith dialogue, and a rigorous commitment to constitutional secularism.",
+      "answer_hinglish": "**2-Minute Breakdown**\n- **Simple Summary:** Communalism tab hota hai jab log apne religious group ko desh ya insaniyat se upar rakhne lagte hain aur doosre dharmo ke khilaf nafrat failate hain.\n- **Key Points:**\n  - Causes: British 'Divide & Rule', Vote-bank politics, Poverty, Misuse of Social Media.\n  - Consequences: Riots, loss of life, threat to secularism, social division.\n  - Legal control: Section 196 BNS (formerly Section 153A IPC) - promoting enmity between groups.\n- **Memory Hook:** \"Religion + Politics + Hatred = Communalism.\"\n- **Exam Tip:** Constitutional provisions (Article 25, Article 15) aur penal sections zaroor likhein."
+    },
+    {
+      "id": "C3",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Explain the characteristics and differences between Caste and Class.",
+      "question_hi": "जाति व वर्ग की विशेषताएँ लिखिए व इनके मध्य के अन्तर को बताइये।",
+      "years": [
+        2022,
+        2024,
+        2025
+      ],
+      "repeat_count": 3,
+      "badge": "high-chance",
+      "answer_en": "**Introduction**\nIn the sociological study of social stratification, caste and class represent two distinct systems of ranking human groups within society. While caste is largely a closed, hereditary system historically prominent in traditional societies like India, class is an open, achievement-based system characteristic of modern, industrial societies. Understanding both concepts is fundamental to exploring law, social justice, and inequality under the Indian legal system.\n\n**1. Meaning and Characteristics of Caste**\n- **Hereditary Status:** Membership in a caste is determined strictly by birth and cannot be changed during a lifetime.\n- **Endogamy:** Strict social rules mandate marriage within one's own caste group, preserving purity and boundaries.\n- **Hierarchy and Pollution:** Society is vertically arranged, with traditional notions of ritual purity and pollution defining social interactions.\n- **Fixed Occupational Roles:** Castes were traditionally linked to specific hereditary occupations, limiting social mobility.\n\n**2. Meaning and Characteristics of Class**\n- **Achieved Status:** Social class is primarily determined by economic standing, education, occupation, and personal achievement.\n- **Fluidity and Openness:** Movement between classes (upward or downward social mobility) is theoretically and practically possible.\n- **Economic Basis:** Classes are categorized primarily on wealth, property ownership, and capital rather than ritual purity.\n- **Absence of Strict Restrictions:** Inter-class dining and intermarriage are legally and socially permissible in modern legal frameworks.\n\n**3. Key Differences Between Caste and Class**\n- **Basis of Membership:** Caste depends on birth (ascription), whereas class depends on economic and personal achievements.\n- **Degree of Mobility:** Caste is a closed system with near-zero mobility; class is an open system with high mobility.\n- **Social Control:** Caste relies on religious sanctions and customary traditions; class relies on economic power and legal contracts.\n- **Legal Recognition:** While caste discrimination is strictly prohibited under Article 15 of the Constitution of India, class inequalities are regulated through taxation, labor laws, and welfare legislations.\n\n**4. Sociological Significance in the Legal Framework**\n- The Indian Constitution recognizes past atrocities and systemic disadvantages rooted in caste, establishing affirmative action policies (reservations under Articles 15(4) and 16(4)).\n- Class-based inequalities, while not granted constitutional reservations, are addressed via socio-economic welfare directives under Part IV (Directive Principles of State Policy).\n\n**5. Landmark Constitutional Context**\n- In the landmark judgment of *Indra Sawhney v. Union of India (1992)*, the Supreme Court extensively examined caste as a predominant indicator of backwardness and social stratification, balancing it with economic criteria.\n\n**Conclusion**\nCaste and class reflect the evolving nature of human stratification. While caste emphasizes traditional social hierarchy and ascribed identity, class highlights modern economic mobility. Legal systems in democratic societies continually strive to dismantle oppressive caste barriers while mitigating economic class disparities through statutory rights and welfare mechanisms.",
+      "answer_hinglish": "**2-Minute Breakdown**\n- **Simple Summary:** Caste and Class dono social stratification ke do tareeqe hain. Caste birth-based aur closed hai (jise badla nahi ja sakta), jabki Class wealth aur achievement-based aur open hai (jisme tarakki karke upar ja sakte hain).\n- **Key Points:**\n  - Caste = Birth, Endogamy (same group marriage), Hereditary occupation, No mobility.\n  - Class = Wealth, Education, Open mobility, Achievement.\n  - Constitutional touch: Article 15 caste discrimination ban karta hai; Indra Sawhney case me caste ko backwardness ka base mana gaya.\n- **Memory Hook:** \"Caste is by blood (closed), Class is by wallet (open).\"\n- **Exam Tip:** Difference table format me likhein aur Article 15 aur Indra Sawhney case zaroor mention karein."
+    },
+    {
+      "id": "C4",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Define Social Change and explain the various factors of social change.",
+      "question_hi": "सामाजिक परिवर्तन को परिभाषित कीजिए तथा सामाजिक परिवर्तन के विभिन्न कारकों को स्पष्ट कीजिए।",
+      "years": [
+        2023,
+        2025
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Introduction**\nSocial change refers to significant alterations in social structures, cultural norms, values, and institutional behavior over time. Society is dynamic, and law acts both as an instrument and a product of social change. To understand the legal system, one must analyze the driving forces that alter societal frameworks.\n\n**1. Definition of Social Change**\n- According to Kingsley Davis, \"Social change means only such alterations as occur in social organization—that is, the structure and functions of society.\"\n- MacIver and Page define it as a change in social relationships and social structures.\n\n**2. Technological Factors**\n- Technological advancements revolutionize lifestyles, employment patterns, and human interactions.\n- Innovations like the internet, artificial intelligence, and transport infrastructure break traditional barriers and create new legal challenges (e.g., cyber laws, privacy rights).\n\n**3. Economic Factors**\n- Economic systems, industrialization, and capitalism alter class structures and occupational mobility.\n- Shift from agrarian economies to industrial and service-oriented economies leads to urbanization, changing family structures from joint to nuclear.\n\n**4. Cultural and Ideological Factors**\n- Ideas, philosophies, religious reforms, and rational thinking transform public morality and legal standards.\n- Movements advocating gender equality, human rights, and secularism reshape laws and constitutional jurisprudence.\n\n**5. Biological and Demographic Factors**\n- Changes in population size, birth rates, mortality rates, and migration directly impact societal needs and resource allocation.\n- Population growth prompts new legislation on housing, employment, resource management, and family planning.\n\n**6. Legal and Political Factors**\n- State policies, democratic governance, and legislative enactments actively engineer social change.\n- Landmark legislations abolishing untouchability, child marriage, and ensuring women's property rights demonstrate how law drives societal transformation.\n\n**Conclusion**\nSocial change is a multidimensional process propelled by technological, economic, cultural, and political forces. Law plays a pivotal role in this dynamic by institutionalizing progressive values and regulating disruptive shifts in society.",
+      "answer_hinglish": "**2-Minute Breakdown**\n- **Simple Summary:** Social change ka matlab hai samaj ke structure, values aur rules me waqt ke sath aane wala badlaav. Yeh akela factor se nahi hota balki kai factors milke ise chalate hain.\n- **Key Points:**\n  - Technology (Internet, AI, Cyber laws).\n  - Economy (Industrialization, urbanization, joint to nuclear family).\n  - Culture & Ideology (Equality, rights, reform movements).\n  - Demography (Population growth and migration).\n  - Law & Politics (Government policies and progressive statutes).\n- **Memory Hook:** \"TED-L\" = Technology, Economy, Demography, Law/Culture.\n- **Exam Tip:** Kingsley Davis ki definition se shuru karein aur point-wise explanation dein."
+    },
+    {
+      "id": "C5",
+      "section": "C",
+      "marks": 20,
+      "question_en": "What do you understand by Legal System? Explain the Evolution of Legal System.",
+      "question_hi": "विधिक व्यवस्था से आप क्या समझते हैं ? विधिक व्यवस्था के उद्विकास को स्पष्ट कीजिए।",
+      "years": [
+        2023
+      ],
+      "repeat_count": 1,
+      "badge": "important",
+      "answer_en": "**Introduction**\nA legal system is an institutional framework of rules, procedures, courts, and enforcement agencies through which law is created, interpreted, and applied in a society. Sociology of law examines how legal systems evolve alongside societal transformations from primitive customs to modern codified laws.\n\n**1. Meaning of Legal System**\n- A legal system comprises substantive laws, procedural mechanisms, judicial institutions, and enforcement machinery (police, prisons).\n- It acts as an instrument of social control, dispute resolution, and social engineering.\n\n**2. Evolution of Legal System: Primitive Stage**\n- In primitive societies, there were no codified laws, courts, or police forces.\n- Social order was maintained entirely through unwritten customs, taboos, folkways, and kinship obligations.\n- Dispute resolution relied heavily on blood feuds, tribal councils, or mediation by elders.\n\n**3. Transition to Patriarchal and Feudal Systems**\n- With the rise of settled agriculture and property ownership, family heads and tribal chiefs assumed judicial authority.\n- Feudal systems introduced customary laws enforced by local lords, monarchs, or religious clerics (e.g., Canon law in medieval Europe, Dharmaśāstras in ancient India).\n\n**4. Emergence of State-Enforced and Codified Law**\n- As societies grew complex and commercialized, centralized states emerged.\n- Customary laws were codified into written statutes (e.g., Code of Hammurabi, Roman Law, Ancient Indian Legal texts).\n- Creation of formal courts, professional judges, and law enforcement agencies.\n\n**5. Modern Legal Systems**\n- Characterized by constitutionalism, separation of powers, codification, and rule of law.\n- Major contemporary legal families include Common Law (judge-made precedent), Civil Law (codified statutes), and Socialist/Religious legal systems.\n\n**6. Interaction between Society and Legal Evolution**\n- Roscoe Pound’s theory of \"Social Engineering\" highlights how modern legal systems consciously adapt to changing social demands and economic pressures.\n\n**Conclusion**\nThe evolution of the legal system mirrors the journey of human civilization from informal customary practices to sophisticated constitutional frameworks designed to guarantee justice, equity, and order.",
+      "answer_hinglish": "**2-Minute Breakdown**\n- **Simple Summary:** Legal system ek aisa framework hai jisme rules, courts, aur police milkar samaj me order banate hain. Iska vikas primitive customs se shuru hokar modern codified constitutions tak pahuncha hai.\n- **Key Points:**\n  - Stage 1 (Primitive): Custom, taboos, tribal councils, blood feuds.\n  - Stage 2 (Feudal/Religious): Kings, feudal lords, religious laws (Dharmaśāstras).\n  - Stage 3 (Modern): Codification, formal courts, separation of powers, rule of law.\n- **Memory Hook:** \"Customs $\\rightarrow$ Codes $\\rightarrow$ Constitutions.\"\n- **Exam Tip:** Roscoe Pound ke social engineering concept ko zaroor add karein."
+    },
+    {
+      "id": "B1",
+      "section": "B",
+      "marks": 10,
+      "question_en": "What is Westernization? What type of change has it brought in Indian Society?",
+      "question_hi": "पश्चिमीकरण से आप क्या समझते हैं? इसने भारतीय समाज में किस प्रकार का परिवर्तन उत्पन्न किया है?",
+      "years": [
+        2022,
+        2023,
+        2025,
+        2026
+      ],
+      "repeat_count": 4,
+      "badge": "sure-shot",
+      "answer_en": "**Introduction**\nCoined by sociologist M.N. Srinivas, \"Westernization\" describes the changes brought about in Indian society and culture as a result of over two centuries of British rule and subsequent exposure to Western technology, science, education, and values.\n\n**Definition and Characteristics**\n- M.N. Srinivas defined Westernization as \"changes brought about in Indian society and culture as a result of over a century of British rule, the term subsuming changes occurring at different levels... technology, institutions, ideology, and values.\"\n- It is ethical-neutral, meaning it does not imply that Western culture is superior or inferior, but rather represents a historical process of cultural diffusion.\n\n**Impact on Indian Society**\n- **Education and Science:** Spread of secular, scientific education and establishment of modern universities.\n- **Legal and Political System:** Adoption of democracy, rule of law, constitutionalism, and individual rights.\n- **Social Reforms:** Eradication of social evils like Sati, child marriage, and untouchability through legislative intervention.\n- **Diet, Dress, and Lifestyle:** Changes in clothing (Western attire), food habits, and lifestyle preferences among urban and rural populations.\n\n**Conclusion**\nWesternization transformed traditional Indian society by introducing rationalism, human rights, and legal equality, bridging the gap between traditional social structures and modern democratic ideals.",
+      "answer_hinglish": "**2-Minute Breakdown**\n- **Simple Summary:** M.N. Srinivas ke anusar, British rule ki wajah se Indian society me jo changes aaye (jaise education, science, dress, law), unhe Westernization kehte hain.\n- **Key Points:**\n  - Coined by: M.N. Srinivas.\n  - Impact: Scientific education, democratic legal system, social reform laws, lifestyle changes.\n- **Memory Hook:** \"Srinivas = Westernization = British impact on lifestyle & law.\"\n- **Exam Tip:** M.N. Srinivas ka naam zaroor mention karein."
+    },
+    {
+      "id": "B2",
+      "section": "B",
+      "marks": 10,
+      "question_en": "Define Sanskritization. How has it effected Indian Society?",
+      "question_hi": "संस्कृतिकरण की परिभाषा दीजिए। इसने भारतीय समाज को कैसे प्रभावित किया है? व्याख्या कीजिए।",
+      "years": [
+        2024,
+        2025,
+        2026
+      ],
+      "repeat_count": 3,
+      "badge": "high-chance",
+      "answer_en": "**Introduction**\nAlso coined by M.N. Srinivas, \"Sanskritization\" is the process by which lower castes or tribes adopt the customs, rituals, beliefs, and lifestyle of higher, twice-born (*dvija*) castes in order to elevate their social status in the caste hierarchy.\n\n**Definition**\n- M.N. Srinivas defined it as \"a process by which a low Hindu caste or tribal or other group changes its customs, ritual, ideology, and way of life in the direction of a high and frequently, 'twice-born' caste.\"\n\n**Effects on Indian Society**\n- **Social Mobility:** Allowed lower-caste groups to claim higher social status over generations.\n- **Cultural Homogenization:** Spread upper-caste Hindu traditions, vegetarianism, and rituals across diverse regional groups.\n- **Paradoxical Result:** While it elevated individual groups, it did not challenge or dismantle the overall caste hierarchy itself.\n\n**Conclusion**\nSanskritization represents a form of internal cultural mobility in traditional Indian society, demonstrating that caste hierarchy, while rigid, permitted localized claims to higher social standing.",
+      "answer_hinglish": "**2-Minute Breakdown**\n- **Simple Summary:** Sanskritization ek aisi process hai jisme lower caste ke log higher caste ke customs, rituals aur lifestyle ko apna kar apni social status sudharna chahte hain.\n- **Key Points:**\n  - Coined by: M.N. Srinivas.\n  - Effect: Social mobility milti hai par caste system khatam nahi hota.\n- **Memory Hook:** \"Imitate the upper caste $\\rightarrow$ Claim higher status.\"\n- **Exam Tip:** Srinivas ki definition aur limitation zaroor likhein."
+    },
+    {
+      "id": "B3",
+      "section": "B",
+      "marks": 10,
+      "question_en": "What is Jajmani system? Discuss its merits and demerits.",
+      "question_hi": "जजमानी व्यवस्था क्या है? इसके गुणों एवं अवगुणों की विवेचना कीजिए।",
+      "years": [
+        2024,
+        2025,
+        2026
+      ],
+      "repeat_count": 3,
+      "badge": "high-chance",
+      "answer_en": "**Introduction**\nThe Jajmani system is a traditional economic and social institution in rural India wherein lower-caste service providers (such as carpenters, potters, barbers, and agricultural laborers) provide hereditary services to upper-caste landowners (*jajmans*) in exchange for agricultural produce, grains, or cash.\n\n**Merits of Jajmani System**\n- **Economic Security:** Guaranteed employment and livelihood security for service castes throughout the year.\n- **Social Harmony:** Promoted interdependence, cooperation, and stability within village communities.\n- **Hereditary Continuity:** Preserved traditional skills and crafts across generations.\n\n**Demerits of Jajmani System**\n- **Exploitation and Bondage:** Upper castes exploited lower castes, leading to economic subjugation and bonded labor.\n- **Reinforcement of Caste Hierarchy:** Locked individuals into rigid hereditary roles, preventing social mobility.\n- **Decline with Modernization:** Market economies, cash currency, and land reforms gradually dismantled this system.\n\n**Conclusion**\nWhile the Jajmani system once ensured village self-sufficiency and economic security, its exploitative nature and caste-based rigidity made it incompatible with modern constitutional guarantees of equality and human dignity.",
+      "answer_hinglish": "**2-Minute Breakdown**\n- **Simple Summary:** Jajmani system ek traditional rural system hai jisme lower castes landlords (Jajmans) ko services dete hain aur badle me anaj ya paise paate hain.\n- **Key Points:**\n  - Merits: Economic security, village cooperation, traditional skill preservation.\n  - Demerits: Exploitation, caste rigidity, bonded labor.\n- **Memory Hook:** \"Jajman (Master) + Kamin (Servant) = Traditional Rural Barter.\"\n- **Exam Tip:** Merits aur demerits ko points me likhkar conclude karein."
+    },
+    {
+      "id": "B4",
+      "section": "B",
+      "marks": 10,
+      "question_en": "Discuss the origin of Legal Profession in India.",
+      "question_hi": "भारत में विधिक पेशे के उद्भव की व्याख्या कीजिए।",
+      "years": [
+        2023,
+        2024
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Introduction**\nThe legal profession in India has evolved significantly from ancient royal courts and religious arbitrators to a structured, statutory profession regulated under modern legislation.\n\n**Evolution of Legal Profession**\n- **Ancient and Medieval Period:** Disputes were settled by Panchayats, kings, or religious scholars (*Dharmanashashtris*). There were no professional lawyers.\n- **British Colonial Period:** The Mayor’s Courts (1726) introduced British common law procedures, requiring trained legal practitioners.\n- **Indian Bar Committees and Advocates Act, 1961:** Post-independence, the Advocates Act, 1961 unified the bar across India and established the Bar Council of India (BCI).\n\n**Conclusion**\nThe legal profession today is a vital pillar of the administration of justice, bound by professional ethics and statutory regulation under the Advocates Act, 1961.",
+      "answer_hinglish": "**2-Minute Breakdown**\n- **Simple Summary:** India me legal profession pehle panchayat aur king courts se chalta tha, phir British rule me Mayor courts aayi, aur aaj Advocate Act 1961 ke through Bar Council ise regulate karti hai.\n- **Key Points:**\n  - Ancient: Panchayats & Kings.\n  - British: Mayor's Courts (1726).\n  - Modern: Advocates Act, 1961 & Bar Council of India.\n- **Memory Hook:** \"Panchayats $\\rightarrow$ Mayor Courts $\\rightarrow$ Advocates Act 1961.\"\n- **Exam Tip:** Advocates Act, 1961 aur Bar Council ka zikr zaroor karein."
+    },
+    {
+      "id": "A1",
+      "section": "A",
+      "marks": 4,
+      "question_en": "What is Westernization?",
+      "question_hi": "पश्चिमीकरण से क्या तात्पर्य है?",
+      "years": [
+        2022,
+        2025,
+        2026
+      ],
+      "repeat_count": 3,
+      "badge": "high-chance",
+      "answer_en": "**Definition**\nWesternization is a term coined by M.N. Srinivas to describe the changes brought about in Indian society and culture as a result of British rule and exposure to Western technology, science, education, and values.",
+      "answer_hinglish": "**2-Minute Breakdown**\n- **Simple Summary:** British rule ki wajah se Indian society me education, science, aur lifestyle me jo badlaav aaye, use Westernization kehte hain (Given by M.N. Srinivas)."
+    },
+    {
+      "id": "A2",
+      "section": "A",
+      "marks": 4,
+      "question_en": "Who gave the theory of Division of Labour?",
+      "question_hi": "श्रम विभाजन की अवधारणा किसने दी?",
+      "years": [
+        2022,
+        2024,
+        2026
+      ],
+      "repeat_count": 3,
+      "badge": "high-chance",
+      "answer_en": "**Definition**\nThe theory of Division of Labour in sociology was propounded by **Émile Durkheim** in his monumental work *The Division of Labour in Society* (1893), distinguishing between mechanical and organic solidarity.",
+      "answer_hinglish": "**2-Minute Breakdown**\n- **Simple Summary:** Sociology me 'Division of Labour' ki famous theory **Émile Durkheim** ne apni book me di thi."
+    },
+    {
+      "id": "A3",
+      "section": "A",
+      "marks": 4,
+      "question_en": "What is Regionalism?",
+      "question_hi": "क्षेत्रवाद से क्या तात्पर्य है?",
+      "years": [
+        2022,
+        2026
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Definition**\nRegionalism is excessive attachment to a particular region or state over the nation as a whole, often leading to demands for autonomy, linguistic chauvinism, and threats to national integration.",
+      "answer_hinglish": "**2-Minute Breakdown**\n- **Simple Summary:** Jab log apne desh se zyada apne region ya state se lagav rakhne lagte hain aur national unity ke khilaf demand karte hain, use regionalism kehte hain."
+    },
+    {
+      "id": "A4",
+      "section": "A",
+      "marks": 4,
+      "question_en": "What is Legitimacy?",
+      "question_hi": "वैधता से आप क्या समझते हैं?",
+      "years": [
+        2022,
+        2024
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Definition**\nLegitimacy refers to the popular acceptance of an authority, law, or regime as right, just, and proper, forming the moral foundation of obedience in legal and political systems.",
+      "answer_hinglish": "**2-Minute Breakdown**\n- **Simple Summary:** Jab log kisi authority, law ya government ko sahi aur nyaysangat mante hain, to use legitimacy kehte hain."
+    },
+    {
+      "id": "A5",
+      "section": "A",
+      "marks": 4,
+      "question_en": "What is Social Change?",
+      "question_hi": "सामाजिक परिवर्तन किसे कहते हैं?",
+      "years": [
+        2024
+      ],
+      "repeat_count": 1,
+      "badge": "important",
+      "answer_en": "**Definition**\nSocial change refers to alterations in social structures, institutions, cultural values, and human relationships over time, transforming the way society functions.",
+      "answer_hinglish": "**2-Minute Breakdown**\n- **Simple Summary:** Samaj ke structure, rules aur values me waqt ke sath hone wale badlaav ko social change kehte hain."
+    }
+  ],
+  "aliases": [
+    "NS-3350",
+    "202",
+    "BL-202",
+    "NP-3350",
+    "NP-3350(N)"
+  ]
+}

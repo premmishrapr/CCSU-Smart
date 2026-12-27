@@ -1,0 +1,82 @@
+{
+  "code": "BL-2004",
+  "display_code": "BL-2004",
+  "course": "BALLB",
+  "semester": 2,
+  "title": "ECONOMICS - II (Economic Problems and Politics in India)",
+  "archived_year": 2018,
+  "archived_at": "2026-12-27",
+  "reason": "Rolled out of Top-5 latest years window",
+  "questions": [
+    {
+      "id": "C6",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Write a detailed appraisal of economic reforms of India and discuss the structural reforms undertaken in the Indian economy after 1991.",
+      "question_hi": "भारत के आर्थिक सुधारों का विस्तृत मूल्यांकन लिखिए और 1991 के पश्चात् भारतीय अर्थव्यवस्था में किए गए संरचनात्मक सुधारों की चर्चा कीजिए।",
+      "years": [
+        2017,
+        2018,
+        2019
+      ]
+    },
+    {
+      "id": "C7",
+      "section": "C",
+      "marks": 20,
+      "question_en": "What are multinational corporations? Critically examine their impact on the expansion of the Indian economy.",
+      "question_hi": "बहुराष्ट्रीय निगम क्या हैं? भारतीय अर्थव्यवस्था के विस्तार में उनके प्रभाव का आलोचनात्मक परीक्षण कीजिए।",
+      "years": [
+        2017,
+        2018
+      ]
+    },
+    {
+      "id": "C8",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Describe the current scenario of Indian agriculture. What are the steps taken by the government for the betterment of the agricultural situation?",
+      "question_hi": "भारतीय कृषि के वर्तमान परिदृश्य का वर्णन कीजिए। सरकार द्वारा स्थिति सुधारने के लिए क्या कदम उठाए गए हैं?",
+      "years": [
+        2017,
+        2018,
+        2019
+      ]
+    },
+    {
+      "id": "B5",
+      "section": "B",
+      "marks": 10,
+      "question_en": "What are the problems of agricultural marketing in India? Suggest measures for improving the agricultural marketing system.",
+      "question_hi": "भारत में कृषि विपणन की क्या समस्याएँ हैं? कृषि विपणन व्यवस्था को सुधारने के लिए उपाय सुझाइए।",
+      "years": [
+        2017,
+        2018,
+        2019
+      ]
+    },
+    {
+      "id": "B6",
+      "section": "B",
+      "marks": 10,
+      "question_en": "Evaluate the role of land reforms in alleviating poverty and reducing inequalities in India.",
+      "question_hi": "भारत में निर्धनता निवारण एवं असमानता कम करने में भूमि सुधार की भूमिका का मूल्यांकन कीजिए।",
+      "years": [
+        2017,
+        2018,
+        2019
+      ]
+    },
+    {
+      "id": "B7",
+      "section": "B",
+      "marks": 10,
+      "question_en": "Define industrial sickness. What are its causes and remedial measures taken by the government?",
+      "question_hi": "औद्योगिक रुग्णता को परिभाषित कीजिए। इसके क्या कारण हैं? भारत सरकार द्वारा औद्योगिक रुग्णता के लिए किए गए उपचारात्मक उपाय क्या हैं?",
+      "years": [
+        2017,
+        2018
+      ]
+    }
+  ]
+}

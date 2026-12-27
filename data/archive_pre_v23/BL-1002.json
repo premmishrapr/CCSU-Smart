@@ -1,0 +1,237 @@
+{
+  "course": "BALLB",
+  "semester": 1,
+  "code": "BL-1002",
+  "title": "Sociology-I",
+  "paper_code": "NS-3345",
+  "max_marks": 100,
+  "years_covered": [
+    2019,
+    2020,
+    2021,
+    2023,
+    2025
+  ],
+  "status": "Auto-Processed via Gemini 2.5 Flash",
+  "questions": [
+    {
+      "id": "C1",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Define Society. How human society is different from animal society? Explain.",
+      "question_hi": "समाज की परिभाषा दीजिए। मानव समाज पशु समाज से किस प्रकार भिन्न है? व्याख्या कीजिए।",
+      "years": [
+        2019,
+        2020,
+        2023,
+        2025
+      ],
+      "repeat_count": 4,
+      "badge": "sure-shot",
+      "answer_en": "**Introduction**\n\nSociety is not merely a group of individuals, but a complex web of social relationships, institutions, and mutual interactions. According to MacIver and Page, \"Society is a web of social relationships.\" Human society possesses culture, language, accumulated knowledge, and institutional frameworks that distinguish it fundamentally from animal groupings.\n\n**1. Nature of Communication and Language**\n* Human society utilizes complex, structured, symbolic language capable of expressing abstract concepts, past events, and future planning.\n* Animal societies rely on instinctual signals, pheromones, calls, and body movements restricted to immediate environmental stimuli.\n\n**2. Culture and Cumulative Tradition**\n* Human beings create, preserve, and transmit culture across generations through socialization, written records, laws, and educational institutions.\n* Animals operate primarily on biological instinct with little capacity for cumulative cultural evolution or technological progress.\n\n**3. Social Institutions and Norms**\n* Human society is governed by formal laws, moral codes, religious beliefs, political structures, and economic systems.\n* Animal societies lack codified laws, moral responsibility, courts, and state apparatus, functioning purely on dominance hierarchies and survival instincts.\n\n**4. Division of Labour and Economic Organization**\n* Humans exhibit advanced specialization, professional roles, trade, and property rights organized through contractual and legal frameworks.\n* Animal division of labour is biologically predetermined (such as in ants and bees) rather than based on choice, skill acquisition, or economic exchange.\n\n**5. Consciousness and Agency**\n* Humans possess self-consciousness, abstract thought, conscience, and moral agency, enabling them to reflect upon and alter their social environment.\n* Animals act in response to biological drives and environmental conditioning without reflective self-awareness or ethical deliberation.\n\n**Landmark Case Laws / Examples**\n* Sociological studies by anthropologists like Margaret Mead and Emile Durkheim highlight how human social structure relies heavily on collective representations and shared moral consciousness, exemplified by statutory frameworks under Indian jurisprudence like the Constitution of India, which organizes human co-existence and rights.\n\n**Conclusion**\n\nIn summation, while animal groups are driven by biological necessities and instinctual cooperation, human society is an evolving matrix of conscious culture, normative regulation, and institutionalized relationships.",
+      "answer_hinglish": "**Simple Summary**\nSociety ka matlab sirf logon ka group nahi hai, balki social relationships ka ek network hai. Human society aur animal society mein zameen-aasmaan ka farq hota hai.\n\n* Humans ke paas complex language aur culture hota hai jo generations tak pass hota hai.\n* Animals instinct aur biological drives par chalte hain, unke paas laws ya courts nahi hote.\n* Humans mein division of labour skill aur choice par based hota hai, jabki insects mein yeh biological hota hai.\n\n**Memory Hook**\n\"Culture, Conscience, and Codes\" (Human society = Culture + Conscience + Codes, Animal society = Instinct).\n\n**Exam Tip**\nMacIver and Page ki definition zaroor likhein aur points mein difference explain karein."
+    },
+    {
+      "id": "C2",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Define family and explain its types.",
+      "question_hi": "परिवार को परिभाषित कीजिए तथा इसके विभिन्न प्रकारों का उल्लेख कीजिए।",
+      "years": [
+        2020,
+        2023,
+        2025
+      ],
+      "repeat_count": 3,
+      "badge": "high-chance",
+      "answer_en": "**Introduction**\n\nFamily is universally recognized as the foundational primary group in human society. Derived from the Roman word *famulus*, meaning a servant or household, family provides the basic framework for biological reproduction, socialization, and economic security. According to Nimkoff, \"Family is a more or less durable association of husband and wife, with or without children, or of a man or woman alone, with children.\"\n\n**1. Nuclear Family**\n* Consists of a husband, wife, and their unmarried children.\n* Characterized by close emotional bonds, geographical mobility, and independent living arrangements, dominating modern industrial societies.\n\n**2. Joint and Extended Family**\n* Includes parents, children, spouses of children, and other blood relatives living under one roof or sharing a common hearth and budget.\n* Predominant in traditional agrarian societies like rural India, providing robust social security and collective child-rearing.\n\n**3. Patriarchal and Matriarchal Families**\n* In patriarchal families, authority, descent, and inheritance flow through the male line.\n* In matriarchal families, authority and descent are traced through the mother, as observed among specific tribal communities like the Khasis of Meghalaya.\n\n**4. Patrilocal and Matrilocal Families**\n* Patrilocal families require the wife to reside with or near her husband's parental household.\n* Matrilocal families require the husband to reside with or near his wife's parental household.\n\n**5. Monogamous and Polygamous Families**\n* Monogamous families are based on the marriage of one man to one woman, forming the legal standard in modern statutory laws.\n* Polygamous families involve multiple spouses, subdivided into polygyny (one husband, multiple wives) and polyandry (one wife, multiple husbands).\n\n**Landmark Case Laws / Examples**\n* Legal recognition of family structures in India is reinforced through statutes such as the Hindu Marriage Act, 1955 and judicial precedents like *Badri Prasad v. Director of Consolidation (1978)*, where the Supreme Court emphasized the legal presumption of marriage arising from long-term cohabitation within a family setup.\n\n**Conclusion**\n\nFamily remains the bedrock of social order. Its diverse structural forms adapt continuously to changing economic, legal, and cultural imperatives across different societies.",
+      "answer_hinglish": "**Simple Summary**\nFamily social structure ka sabse important pillar hai. Yeh reproduction, child-rearing, aur primary socialization ka center hai.\n\n* Nuclear family mein parents aur unke unmarried bachhe hote hain.\n* Joint/Extended family mein kai generations ek sath rehti hain.\n* Authority ke basis par patriarchal (pita pradhan) aur matriarchal (mata pradhan) hoti hain.\n\n**Memory Hook**\n\"N-J-P-M\" (Nuclear, Joint, Patriarchal, Matriarchal types yaad rakhne ke liye).\n\n**Exam Tip**\nNursery of social citizens kehte hain family ko; Nimkoff ki definition aur Hindu Marriage Act ka reference zaroor dein."
+    },
+    {
+      "id": "C3",
+      "section": "C",
+      "marks": 20,
+      "question_en": "What is Kinship? Discuss its importance for society.",
+      "question_hi": "नातेदारी किसे कहते हैं? समाज के लिए इसके महत्व की विवेचना कीजिए।",
+      "years": [
+        2023,
+        2025
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Introduction**\n\nKinship refers to a system of social relationships connected by blood (consanguinity) and marriage (affinity). It forms the structural skeleton of primitive and traditional societies and continues to exert profound influence in modern legal and social frameworks. According to Robin Fox, kinship is simply \"studies in which we deal with the facts of life and death and the continuity of life.\"\n\n**1. Consanguineal Kinship**\n* Based on blood ties between biological parents and children, or among siblings.\n* Forms the permanent core of family structures and descent systems.\n\n**2. Affinal Kinship**\n* Based on marriage ties, linking individuals and their respective kin groups.\n* Creates alliances between different families, clans, and social strata.\n\n**3. Regulation of Marital Behaviour (Incest Taboo)**\n* Kinship systems establish rules defining prohibited sexual and marital partners through incest taboos.\n* Ensures social harmony and prevents intra-familial conflict by encouraging exogamy.\n\n**4. Socialization and Mutual Support**\n* Provides a ready-made network of mutual economic aid, emotional support, and shared responsibilities during crises.\n* Acts as the primary agency for transmitting cultural values, traditions, and social standing.\n\n**5. Inheritance and Succession of Property**\n* Determines rules of property inheritance, lineage tracing, and succession to social or political offices.\n* Directly intersects with civil jurisprudence regarding succession rights.\n\n**Landmark Case Laws / Examples**\n* In Indian statutory law, kinship terms and prohibited degrees of relationship are strictly codified under statutes such as Section 3(f) of the Hindu Marriage Act, 1955, and succession rights are governed by the Hindu Succession Act, 1956, where prohibited degrees prevent incestuous unions.\n\n**Conclusion**\n\nKinship is not merely a biological fact but a socially recognized network of rights and obligations that maintains social solidarity and continuity across generations.",
+      "answer_hinglish": "**Simple Summary**\nKinship (naate-daari) blood aur marriage ke relation par based hoti hai. Yeh batati hai ki kaun kiska rishtedaar hai.\n\n* Consanguineal kinship blood relations (jaise mata-pita, bhai-behen) se banti hai.\n* Affinal kinship marriage ke baad banti hai (jaise pati-patni, sasural wale).\n* Yeh marriage rules (incest taboos) aur property inheritance decide karne mein help karti hai.\n\n**Memory Hook**\n\"Blood + Marriage = Kinship System.\"\n\n**Exam Tip**\nConsanguineal aur Affinal terms zaroor mention karein, aur Hindu Marriage Act ke prohibited degrees ka example dein."
+    },
+    {
+      "id": "C4",
+      "section": "C",
+      "marks": 20,
+      "question_en": "'We belong to Association and not to Institutions'. Explain this statement with examples.",
+      "question_hi": "हम समितियों के सदस्य होते हैं, संस्थाओं के नहीं? मैकाइवर के इस कथन को उदाहरण सहित स्पष्ट कीजिए।",
+      "years": [
+        2019,
+        2020,
+        2021
+      ],
+      "repeat_count": 3,
+      "badge": "high-chance",
+      "answer_en": "**Introduction**\n\nThe famous sociological maxim \"We are not members of institutions, we are members of associations\" was propounded by renowned sociologists R.M. MacIver and Charles H. Page. To understand this statement, one must comprehend the fundamental distinction between an 'association' and an 'institution'. While associations represent human beings organized for the pursuit of specific interests, institutions represent the established rules, procedures, and modes of procedure through which those interests are pursued.\n\n**Definition and Nature of Associations**\n\n- An association is a concrete group of people organized for a collective purpose or shared objective.\n- It has a definite membership, a physical structure, and can act collectively as a unit.\n- Examples of associations include a trade union, a cricket club, a political party, or a university.\n- Because associations are made up of human beings, individuals can hold direct membership in them.\n\n**Definition and Nature of Institutions**\n\n- An institution is not a group of people, but rather an abstract system of rules, norms, values, and procedures.\n- It represents the \"how\" of social life—the established ways of doing things.\n- Examples include marriage, caste, religion, property, and the legal system.\n- Since institutions are abstract frameworks of rules rather than bodies of people, humans cannot hold direct membership in them; rather, we participate in them through associations.\n\n**Key Differences Between Association and Institution**\n\n- **Concreteness vs. Abstraction:** Associations are tangible groups of people; institutions are intangible sets of rules and organized procedures.\n- **Membership:** We join associations (e.g., becoming a member of the Bar Association), whereas we participate in institutions (e.g., participating in the institution of marriage or property).\n- **Structure:** Associations have physical addresses, officers, and bylaws; institutions function through socially sanctioned codes and traditions.\n- **Interdependence:** An association always requires institutions to function effectively (e.g., a court association uses the institution of law and judicial procedure).\n\n**Examples Illustrating the Maxim**\n\n- **Family:** The family as a household or kin group is an association, but marriage and kinship rules governing it constitute an institution.\n- **Educational Sector:** A college or university is an association of teachers and students, but the examination system, degree-granting procedures, and syllabus are institutions.\n- **Legal System:** The Supreme Court Bar Association is an association, while the adversarial legal process and trial procedure represent legal institutions.\n\n**Conclusion**\n\nMacIver and Page's assertion clearly highlights that human beings form and join associations to achieve their goals, and these associations operate according to standardized institutional frameworks. Therefore, while we hold membership in concrete associations, we merely observe, practice, or abide by abstract institutions.",
+      "answer_hinglish": "**Simple Summary**\nMacIver aur Page ka yeh statement batata hai ki hum logon ke group yani 'Associations' ke member bante hain, jaise ki club ya college, lekin 'Institutions' (jo rules aur laws hote hain, jaise marriage ya property) ke member nahi bante, balki unme participate karte hain.\n\n- **Association:** Yeh logon ka ek group hota hai jiska koi common goal hota hai (e.g., Bar Association, Sports Club).\n- **Institution:** Yeh rules, regulations aur procedures ka system hota hai (e.g., Marriage, Caste system, Law).\n- **Key Difference:** Aap kisi Association ko join kar sakte ho, par aap kisi Institution ke 'member' nahi ban sakte, aap sirf uske rules follow karte ho.\n\n**Memory Hook**\nAssociation = Admiyon ka Adda (Group of people). Institution = Ideology ya Rules (System of rules).\n\n**Exam Tip**\nMacIver and Page ka naam zaroor likhein aur 2-3 clear examples (jaise College vs. Education system) dekar difference explain karein."
+    },
+    {
+      "id": "C5",
+      "section": "C",
+      "marks": 20,
+      "question_en": "What is 'Social Control'? Write different 'institutions' of it.",
+      "question_hi": "सामाजिक नियंत्रण क्या है? इसकी विभिन्न संस्थाओं के बारे में लिखिए।",
+      "years": [
+        2019,
+        2020,
+        2021
+      ],
+      "repeat_count": 3,
+      "badge": "high-chance",
+      "answer_en": "**Introduction**\n\nSocial control is a vital sociological concept that refers to the mechanisms, strategies, and processes by which society maintains order, conformity, and social cohesion. It ensures that individuals adhere to social norms, values, and laws, thereby preventing deviance and chaos. Renowned sociologists like E.A. Ross have extensively analyzed how society regulates human behavior through various formal and informal institutions.\n\n**Meaning and Definition of Social Control**\n\n- Social control comprises the social and cultural forces that compel individuals to conform to the accepted ways of their group.\n- It acts as a corrective mechanism to handle anti-social behavior and deviance.\n- It operates at both conscious and unconscious levels within human societies.\n- Its ultimate objective is the preservation of social equilibrium and peaceful coexistence.\n\n**Informal Institutions of Social Control**\n\n- **Family:** The primary and most intimate agency of social control where a child learns basic values, obedience, and moral restraint.\n- **Religion:** Imposes control through the fear of divine retribution, concepts of sin and virtue, and moral codes.\n- **Morality and Custom:** Unwritten social traditions and norms that dictate everyday acceptable behavior without requiring state coercion.\n- **Public Opinion:** The collective sentiment of society that deters individuals from deviant acts due to the fear of social ridicule or ostracization.\n\n**Formal Institutions of Social Control**\n\n- **Law:** The most organized and rigid instrument of formal social control enforced by the sovereign state through codified statutes.\n- **State and Government:** Maintains order through administrative machinery, police forces, and penal systems.\n- **Education:** Schools and universities instill civic duty, discipline, and respect for laws among the youth.\n- **Judiciary:** Enforces justice and punishes violations, ensuring state-backed sanctions (governed by procedural laws such as CrPC / BNSS).\n\n**Distinction Between Formal and Informal Control**\n\n- **Informal Controls:** Based on custom, emotion, and public pressure (e.g., gossip, norms, shame); highly effective in primary groups.\n- **Formal Controls:** Based on explicit rules, written laws, and state machinery (e.g., police, courts, prisons); essential for complex modern societies.\n\n**Conclusion**\n\nSocial control is indispensable for the survival of human society. While informal institutions regulate our moral conduct from childhood, formal institutions like law and the state step in when informal mechanisms fail, ensuring a balanced, orderly, and lawful legal order.",
+      "answer_hinglish": "**Simple Summary**\nSocial control ka matlab hai woh tarike aur rules jinke zariye society mein shanti aur discipline banaya rakha jata hai taaki log rules tod kar chaos na failayein.\n\n- **Informal Control:** Family, religion, customs, aur public opinion jo bina kisi court ya police ke humare behavior ko control karte hain.\n- **Formal Control:** Law, state, police, aur judiciary jo written rules aur punishments ke zariye control maintain karte hain.\n- **Importance:** Yeh society mein harmony aur cooperation ensure karta hai.\n\n**Memory Hook**\nInformal = Inner feeling & family pressure. Formal = Police, Court & Law.\n\n**Exam Tip**\nSocial control ko define karne ke baad uske do main types (Formal aur Informal institutions) ko headings banakar explain karein."
+    },
+    {
+      "id": "B1",
+      "section": "B",
+      "marks": 10,
+      "question_en": "Distinguish between achieved and ascribed social status giving suitable examples.",
+      "question_hi": "उपयुक्त उदाहरण देते हुए अर्जित एवं प्रदत्त सामाजिक प्रस्थिति में अन्तर बताइए।",
+      "years": [
+        2020,
+        2025
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Introduction**\n\nIn sociology, social status refers to the position or rank that an individual occupies within a social structure. Status determines an individual's rights, duties, privileges, and social obligations. Ralph Linton famously categorized social status into two primary types: Ascribed Status and Achieved Status, which form the bedrock of social stratification.\n\n**Meaning and Characteristics of Ascribed Status**\n\n- **Definition:** Ascribed status is assigned to an individual involuntarily by birth or through biological traits, without any personal effort or merit.\n- **Determinants:** Factors such as age, sex, race, caste, and inherited family background determine ascribed status.\n- **Rigidity:** It is generally fixed, rigid, and resistant to change throughout a person's life.\n- **Example:** Being born into a particular royal family or a specific caste automatically assigns a social standing.\n\n**Meaning and Characteristics of Achieved Status**\n\n- **Definition:** Achieved status is earned or attained by an individual through personal skills, abilities, competition, effort, and choices.\n- **Determinants:** Factors such as education, occupation, wealth, talent, and hard work determine achieved status.\n- **Flexibility:** It is dynamic, flexible, and open to upward or downward social mobility.\n- **Example:** Becoming a judge, a doctor, an IAS officer, or a criminal lawyer through competitive exams and professional degrees.\n\n**Key Differences Between Ascribed and Achieved Status**\n\n- **Basis:** Ascribed status is based on birth and biology; achieved status is based on merit and performance.\n- **Effort:** Ascribed status requires no personal effort; achieved status demands active exertion and skill.\n- **Mobility:** Ascribed status is static; achieved status permits social mobility.\n\n**Conclusion**\n\nWhile traditional societies relied heavily on ascribed statuses (such as rigid caste systems), modern democratic societies increasingly emphasize achieved statuses, promoting meritocracy, equal opportunity, and individual legal rights.",
+      "answer_hinglish": "**Simple Summary**\nSocial status ka matlab hai society mein aapka rank ya position. Ralph Linton ne ise do parts mein divide kiya hai:\n\n- **Ascribed Status:** Jo status hamein by birth ya kismat se milta hai, jismein humari koi mehnat nahi hoti (e.g., Gender, Race, Caste).\n- **Achieved Status:** Jo status hum apni mehnat, padhai, ya talent se khud earn karte hain (e.g., Doctor, Judge, Lawyer).\n- **Key Difference:** Ascribed matlab 'mila hua' (by birth); Achieved matlab 'kamaya hua' (by effort).\n\n**Memory Hook**\nAscribed = Born with it. Achieved = Worked for it.\n\n**Exam Tip**\nRalph Linton ka naam mention karein aur dono ke 2-2 clear legal/social examples (jaise Judge banna vs. Caste) zaroor dein."
+    },
+    {
+      "id": "B2",
+      "section": "B",
+      "marks": 10,
+      "question_en": "Explain the characteristics of Joint Family.",
+      "question_hi": "संयुक्त परिवार की विशेषताएँ बताइये।",
+      "years": [
+        2021,
+        2023,
+        2025
+      ],
+      "repeat_count": 3,
+      "badge": "high-chance",
+      "answer_en": "**Introduction**\n\nThe joint family system is a traditional cornerstone of Indian society, representing a social unit where multiple generations live together under one roof, sharing a common kitchen, common property, and common social obligations. Rooted in agrarian structures and ancient traditions, it provides deep emotional, financial, and social security to its members.\n\n**1. Large Size and Multi-Generational Structure**\n- Consists of members belonging to three or more generations, including grandparents, parents, children, uncles, aunts, and cousins.\n- Members trace their descent from a common ancestor, creating an extended kinship network.\n\n**2. Common Residence and Hearth**\n- All family members typically live in a single large ancestral house.\n- They share a common kitchen (chulha), symbolizing economic unity and collective sustenance.\n\n**3. Joint Property and Ownership**\n- Ownership of ancestral property is vested collectively in the coparcenership (traditionally male heads, though modified by modern statutes like the Hindu Succession (Amendment) Act, 2005).\n- The Karta manages the family finances and property as a trustee rather than an absolute owner.\n\n**4. Authority of the Karta**\n- The senior-most male member, known as the Karta, exercises supreme authority over familial decision-making, discipline, and economic management.\n- His decisions are traditionally binding, though modern legal developments require financial accountability.\n\n**Conclusion**\n\nWhile urbanization and industrialization have led to the rise of nuclear families, the joint family remains a vital institution shaping Indian social values, mutual aid, and familial solidarity.",
+      "answer_hinglish": "**Simple Summary:** Joint family ek aisi traditional family system hai jisme teen ya usse zyada generations ek hi ghar me rehti hain, common kitchen share karti hain aur property bhi joint hoti hai.\n- **Multi-Generational:** Dada-dadi, mata-pita, bachche aur rishtedaar sab ek sath rehte hain.\n- **Common Hearth & Property:** Ek hi chulhe par khana banta hai aur ancestral property par sabka collective right hota hai jise Karta manage karta hai.\n- **Karta's Authority:** Ghar ka sabse senior male member (Karta) sare financial aur major decisions leta hai.\n- **Memory Hook:** \"Joint Family = 3 Generations + 1 Kitchen + 1 Karta\"\n- **Exam Tip:** Introduction me joint family ki definition likho, 4 key points headings ke sath do aur Hindu Succession Act 2005 ka mention zaroor karo."
+    },
+    {
+      "id": "B3",
+      "section": "B",
+      "marks": 10,
+      "question_en": "Explain Durkheim's theory of social control.",
+      "question_hi": "दुर्र्खीम के सामाजिक नियंत्रण के सिद्धान्त का वर्णन करें।",
+      "years": [
+        2019,
+        2020
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Introduction**\n\nEmile Durkheim, a founding father of modern sociology, approached social control not merely through state laws or police coercion, but through the lens of collective conscience, social solidarity, and moral regulation. In his sociological framework, social control is the mechanism by which society maintains equilibrium, order, and social cohesion.\n\n**1. Collective Conscience and Moral Rules**\n- Durkheim emphasized that social control is rooted in the \"collective conscience\"—the shared beliefs, morals, and ideas of a community.\n- Society exerts moral pressure on individuals to conform to established norms, ensuring social solidarity.\n\n**2. Mechanical Solidarity and Repressive Law**\n- In traditional, pre-industrial societies characterized by mechanical solidarity, social control is maintained through repressive law.\n- Deviations from societal norms are viewed as offenses against the collective conscience itself, inviting severe, punitive community sanctions.\n\n**3. Organic Solidarity and Restitutive Law**\n- In modern, industrialized societies based on division of labor and organic solidarity, social control shifts toward restitutive law.\n- Laws focus on restoring the status quo and contractual obligations rather than inflicting moral punishment.\n\n**Conclusion**\n\nDurkheim's theory demonstrates that social control is fundamentally a moral phenomenon essential for preventing anomie (normlessness) and maintaining social integration.\n\n*(Note: For statutory frameworks of penal social control in modern India, refer to substantive penal measures under Section 103 BNS (formerly Section 302 IPC) and procedural safeguards under Section 173 BNSS (formerly Section 154 CrPC).)*",
+      "answer_hinglish": "**Simple Summary:** Emile Durkheim ke mutabiq, social control koi sirf police ya court ka darr nahi hai, balki yeh society ke shared moral values aur 'collective conscience' par based hota hai.\n- **Collective Conscience:** Society ke common beliefs aur rules jo har individual par moral pressure banaye rakhte hain.\n- **Mechanical vs. Organic Solidarity:** Purane samaj me repressive laws se control hota tha; modern society me division of labor aur restitutive laws ke zariye balance banta hai.\n- **Anomie Prevention:** Durkheim kehte hain ki agar social control weak ho jaye toh society me anomie (normlessness) fail jati hai.\n- **Memory Hook:** \"Durkheim = Collective Conscience + Solidarity (Mechanical/Organic) + Restitutive Law\"\n- **Exam Tip:** Durkheim ke key terms jaise collective conscience aur anomie ko zaroor underline karein aur modern legal correlation me BNS/IPC sections ka reference dein."
+    },
+    {
+      "id": "B4",
+      "section": "B",
+      "marks": 10,
+      "question_en": "What are the features of tribal society?",
+      "question_hi": "जनजाति समाज की विशेषताएँ क्या हैं?",
+      "years": [
+        2020,
+        2023
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Introduction**\n\nA tribal society is a distinct, relatively closed social group bound together by ties of blood, common language, territory, and a distinct culture. In India, Scheduled Tribes (STs) represent indigenous communities with unique socio-cultural patterns that differentiate them from mainstream caste-based agrarian societies.\n\n**1. Definite Common Territory**\n- Tribal communities typically inhabit a specific geographical region, often hilly or forested areas, which isolates them and fosters strong regional identity.\n- Their lifestyle, economy, and spirituality are deeply intertwined with their natural habitat.\n\n**2. Common Language and Culture**\n- Tribes possess their own distinct dialects or languages, often unwritten, which reinforce internal solidarity.\n- Their customs, folklore, traditional music, and dance forms are distinct and passed down through generations.\n\n**3. Simple Technology and Economy**\n- Traditional tribal economies rely heavily on primary occupations such as food gathering, hunting, fishing, shifting cultivation, and forest produce collection.\n- Due to limited technological advancement, surplus production is minimal.\n\n**4. Kinship-Based Organization**\n- Kinship and blood ties form the bedrock of tribal social structure, often organized into clans and totems.\n- Social stratification is minimal compared to the Hindu caste system, reflecting an egalitarian ethos.\n\n**Conclusion**\n\nTribal societies represent a unique tapestry of culture and ecological harmony. While modernization and constitutional protections (such as the Fifth and Sixth Schedules of the Indian Constitution) are integrating them into the national mainstream, preserving their distinct identity remains a paramount socio-legal challenge.",
+      "answer_hinglish": "**Simple Summary:** Tribal society ek aisi community hai jo jungle ya pahado me rehti hai, jinki apni common language, culture aur kinship ties hoti hain aur jo mainstream society se thoda alag hoti hain.\n- **Definite Territory & Habitat:** Yeh ek specific geographical area (jaise forest ya hills) me rehte hain.\n- **Egalitarian Structure:** Caste system ki tarah yahan zyadatar inequality nahi hoti; sab equal hote hain aur kinship/clans par society chalti hai.\n- **Simple Economy:** Inka guzara zyadatar hunting, gathering, agriculture aur forest products par hota hai.\n- **Memory Hook:** \"Tribes = Jungle Habitat + Clan Kinship + Egalitarian Society\"\n- **Exam Tip:** Tribes ki 4 main characteristics likhiye aur Constitution ke Fifth/Sixth Schedule ka mention zaroor kariye taki answer legal perspective se bhi rich lage."
+    },
+    {
+      "id": "A1",
+      "section": "A",
+      "marks": 4,
+      "question_en": "What is Role?",
+      "question_hi": "भूमिका किसे कहते हैं?",
+      "years": [
+        2019,
+        2021
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Definition of Role**\nA role is the dynamic or behavioral aspect of status. When an individual occupies a particular status or position in a social structure, they are expected to perform certain rights and duties. This socially expected behavior pattern constitutes a social role.\n\n**Key Characteristics of Role**\n* **Behavioral Dimension:** Status is what a person holds, whereas a role is what a person does.\n* **Normative Expectations:** Society assigns specific norms, duties, and obligations to every role.\n* **Relational Nature:** A role always exists in relation to a counter-role, such as teacher-student or parent-child.\n\n**Conclusion**\nThus, roles are essential building blocks of social interaction that maintain social order and predictability.",
+      "answer_hinglish": "**Simple Summary:** Role status ka dynamic form hai; yaani kisi position par reh kar aap jo kaam karte hain aur jo expectations hoti hain.\n\n* Status matlab position, role matlab action.\n* Har role ke saath kuch duties aur norms jude hote hain.\n* Yeh relational hote hain jaise doctor-patient.\n\n**Memory Hook:** \"Status is your seat, Role is your act.\"\n**Exam Tip:** 4 marks ke liye definition aur 2-3 points likhna kaafi hai."
+    },
+    {
+      "id": "A2",
+      "section": "A",
+      "marks": 4,
+      "question_en": "Differentiate between caste and class.",
+      "question_hi": "जाति तथा वर्ग में अन्तर कीजिए।",
+      "years": [
+        2019,
+        2023
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Definition and Differentiation**\nCaste and class are both systems of social stratification, but they differ fundamentally in their basis of formation, mobility, and openness.\n\n**Key Differences**\n* **Basis of Membership:** Caste is determined strictly by birth (ascribed status), whereas class is determined largely by wealth, occupation, and education (achieved status).\n* **Social Mobility:** Caste systems are generally closed with rigid boundaries preventing upward movement, while class systems are open, allowing individuals to change their social standing.\n* **Endogamy:** Caste enforces strict marriage within the same group, whereas class does not have rigid matrimonial restrictions.\n\n**Conclusion**\nWhile caste is a traditional feature primarily prominent in South Asian societies, class is a universal characteristic of modern industrial societies.",
+      "answer_hinglish": "**Simple Summary:** Caste aur Class dono social stratification ke tareeqe hain, par caste birth se milti hai jabki class aapke kaam aur paise se.\n\n* Caste = Ascribed by birth; Class = Achieved by effort.\n* Caste mein mobility nahi hoti, class mein upar-neeche ja sakte hain.\n* Caste mein endogamy (same group mein shaadi) zaroori hoti hai.\n\n**Memory Hook:** \"Caste by Birth, Class by Worth.\"\n**Exam Tip:** Difference table ki jagah bullet points mein likhein taaki examiner ko clear points dikhein."
+    },
+    {
+      "id": "A3",
+      "section": "A",
+      "marks": 4,
+      "question_en": "Differentiate between Society and a Society.",
+      "question_hi": "समाज तथा एक समाज में अन्तर लिखिए।",
+      "years": [
+        2019,
+        2020
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Definition and Distinction**\nIn sociology, a precise distinction is made between 'Society' and 'a society'. While society refers to the abstract network of social relationships, a society refers to a concrete, distinct group of people.\n\n**Key Differences**\n* **Abstract vs. Concrete:** Society is intangible and abstract consisting of rules, institutions, and interactions; 'a society' is tangible and concrete representing a specific population.\n* **Scope:** Society is all-encompassing across human history and geography; 'a society' is limited to a specific territory and group (e.g., Indian society).\n* **Visibility:** You cannot touch or point to society, but you can see and identify members of a specific society.\n\n**Conclusion**\nMacIver and Page famously noted that society is a web of social relationships, whereas 'a society' denotes the web-weaver or the organized group itself.",
+      "answer_hinglish": "**Simple Summary:** Society ek abstract web of relationships hai, jabki 'a society' ek specific logon ka group ya community hai.\n\n* Society dikhti nahi (abstract hai), 'a society' ground par logo ka group hai.\n* Society ka daayra bahut bada hai, 'a society' ek particular area tak limited hoti hai.\n* MacIver & Page ke anusar society social relationships ka jaal hai.\n\n**Memory Hook:** \"Society is the web, a society is the spiders.\"\n**Exam Tip:** MacIver and Page ka reference zaroor dein marks ache milenge."
+    },
+    {
+      "id": "A4",
+      "section": "A",
+      "marks": 4,
+      "question_en": "What do you understand by Social stratification?",
+      "question_hi": "सामाजिक स्तरीकरण से आप क्या समझते हैं?",
+      "years": [
+        2025
+      ],
+      "repeat_count": 1,
+      "badge": "important",
+      "answer_en": "**Definition of Social Stratification**\n\nSocial stratification refers to the hierarchical arrangement of individuals and groups into distinct social categories or strata based on factors like wealth, power, and prestige. It represents systemic inequalities in society where access to resources and rewards is unequally distributed.\n\n* **Key Characteristics**: It is universal, structural, persists across generations, and is supported by cultural beliefs.\n* **Major Forms**: Prominent systems include caste, class, slavery, and estate systems.\n\n**Conclusion**\nSocial stratification is a permanent feature of all complex societies that shapes individual life chances and social mobility.",
+      "answer_hinglish": "**Simple Summary**: Social stratification ka matlab hai samaj me logon ko alag-alag layers ya ranks me divide karna, jaise wealth, power, ya status ke basis par.\n\n* **Key Points**: Yeh inequality ka system hai jo generations tak chalta hai.\n* **Forms**: Jaise India me Caste system aur West me Class system.\n\n**Memory Hook**: Stratification matlab 'Layers' - jaise zameen ki layers hoti hain, waise hi samaj ki layers.\n**Exam Tip**: Definition likhkar caste aur class ka ek example zaroor dein."
+    },
+    {
+      "id": "A5",
+      "section": "A",
+      "marks": 4,
+      "question_en": "Write the essential elements of community.",
+      "question_hi": "समुदाय के आवश्यक तत्व बताइये।",
+      "years": [
+        2023
+      ],
+      "repeat_count": 1,
+      "badge": "important",
+      "answer_en": "**Essential Elements of Community**\n\nA community is a group of people living in a specific geographical area sharing a sense of belonging, common interests, and collective social life. \n\n* **Group of People**: A physical collection of individuals living together.\n* **Definite Locality**: A specific geographic territory or area where members reside.\n* **We-Feeling (Community Sentiment)**: Psychological bond and mutual interdependence among members.\n\n**Conclusion**\nWithout a definite locality and the psychological element of 'we-feeling', a mere collection of individuals cannot form a true community.",
+      "answer_hinglish": "**Simple Summary**: Community ek aisi jagah aur logon ka group hai jahan sabhi log ek hi area me milkar rehte hain aur unme aapas me dharmo, vicharo ya culture ka strong connection hota hai.\n\n* **Group of People & Area**: Log hone chahiye aur ek fix jagah honi chahiye.\n* **We-Feeling**: 'Hum sab ek hain' wali bhavna hona zaroori hai.\n\n**Memory Hook**: Community = Area + People + We-Feeling.\n**Exam Tip**: Community aur Association me difference yaad rakhein, community ke liye territory mandatory hai."
+    }
+  ],
+  "aliases": [
+    "NS-3345",
+    "102",
+    "BL-102"
+  ]
+}

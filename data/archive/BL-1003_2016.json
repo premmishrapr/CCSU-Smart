@@ -1,0 +1,99 @@
+{
+  "code": "BL-1003",
+  "display_code": "BL-1003",
+  "course": "BALLB",
+  "semester": 1,
+  "title": "Political Science-I (Political Theory-I)",
+  "archived_year": 2016,
+  "archived_at": "2026-12-27",
+  "reason": "Rolled out of Top-5 latest years window",
+  "questions": [
+    {
+      "id": "C3",
+      "section": "C",
+      "marks": 20,
+      "question_en": "What do you understand by the concept of 'sovereignty'? Critically analyse John Austin's theory of sovereignty.",
+      "question_hi": "'प्रभुत्व' की अवधारणा से आप क्या समझते हैं? जॉन ऑस्टिन के संप्रभुता के सिद्धांत का आलोचनात्मक विश्लेषण कीजिए।",
+      "years": [
+        2016,
+        2017,
+        2018
+      ]
+    },
+    {
+      "id": "C4",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Define Law with its main features. Discuss the different kinds and sources of law.",
+      "question_hi": "कानून को उसकी मुख्य विशेषताओं के साथ परिभाषित कीजिए। कानून के विभिन्न प्रकारों और स्रोतों की चर्चा कीजिए।",
+      "years": [
+        2016,
+        2017,
+        2018
+      ]
+    },
+    {
+      "id": "B3",
+      "section": "B",
+      "marks": 10,
+      "question_en": "Discuss the scope of Political Science.",
+      "question_hi": "राजनीति विज्ञान के क्षेत्र की विवेचना कीजिए।",
+      "years": [
+        2016,
+        2017,
+        2018
+      ]
+    },
+    {
+      "id": "B4",
+      "section": "B",
+      "marks": 10,
+      "question_en": "Differentiate between State and Society.",
+      "question_hi": "राज्य और समाज में अंतर स्पष्ट कीजिए।",
+      "years": [
+        2016,
+        2017,
+        2018
+      ]
+    },
+    {
+      "id": "A1",
+      "section": "A",
+      "marks": 4,
+      "question_en": "Explain Political Science",
+      "question_hi": "राजनीति विज्ञान की व्याख्या कीजिए",
+      "years": [
+        2016,
+        2017,
+        2018,
+        2022
+      ]
+    },
+    {
+      "id": "A2",
+      "section": "A",
+      "marks": 4,
+      "question_en": "Public opinion",
+      "question_hi": "लोकमत",
+      "years": [
+        2016,
+        2017,
+        2018,
+        2022
+      ]
+    },
+    {
+      "id": "A5",
+      "section": "A",
+      "marks": 4,
+      "question_en": "Types of power",
+      "question_hi": "शक्ति के प्रकार",
+      "years": [
+        2016,
+        2017,
+        2018,
+        2022
+      ]
+    }
+  ]
+}

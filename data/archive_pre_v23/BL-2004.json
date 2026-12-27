@@ -1,0 +1,277 @@
+{
+  "course": "BALLB",
+  "semester": 2,
+  "code": "BL-2004",
+  "title": "ECONOMICS - II (Economic Problems and Politics in India)",
+  "paper_code": "NP-3352 / NP-3352(N) / NS-3352",
+  "max_marks": 100,
+  "years_covered": [
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "status": "Rolling Top-5 (2022–2026)",
+  "questions": [
+    {
+      "id": "C1",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Critically discuss the structural changes in the Indian economy in the post-1991 period.",
+      "question_hi": "वर्ष 1991 के बाद भारतीय अर्थव्यवस्था में हुए संरचनात्मक परिवर्तनों की आलोचनात्मक विवेचना कीजिए।",
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "repeat_count": 5,
+      "badge": "sure-shot",
+      "answer_en": "**Introduction**\n\nThe year 1991 marks a watershed moment in modern Indian economic history, characterized by a severe balance of payments crisis that forced the nation to abandon the inward-looking license-permit raj in favor of sweeping economic reforms known as LPG (Liberalization, Privatization, and Globalization).\n\n**1. Shift from Agriculture to Service-Led Growth**\n- The share of the service sector expanded dramatically, becoming the largest contributor to the Gross Domestic Product (GDP).\n- Traditional dominance of primary agriculture sharply declined in relative GDP share while industrial and IT sectors surged.\n\n**2. Liberalization of Industrial and Trade Policies**\n- Dismantling of industrial licensing requirements except for strategic and environmental sectors.\n- Reduction in peak import tariffs and removal of quantitative restrictions, integrating India into global trade.\n\n**3. Surge in Foreign Direct Investment (FDI) and Capital Inflows**\n- Opening up of domestic sectors to foreign equity participation, boosting foreign exchange reserves.\n- Transition from foreign aid reliance to commercial capital flows and robust portfolio investments.\n\n**4. Privatization and Disinvestment of Public Sector Undertakings**\n- Transfer of management control and equity dilution in loss-making or non-strategic public enterprises.\n- Fostering competitive efficiency and reducing fiscal burdens on the central government exchequer.\n\n**5. Financial Sector and Banking Reforms**\n- Introduction of prudential norms, capital adequacy ratios, and deregulation of interest rates.\n- Entry of new-generation private sector and foreign banks, modernizing payment and settlement systems.\n\n**6. Critical Evaluation and Structural Bottlenecks**\n- Widening regional disparities between coastal trading states and agrarian interior states.\n- Jobless growth phenomenon where GDP surged faster than formal employment generation.\n\n**Landmark Case Laws/Examples**\n- Landmark Supreme Court rulings upholding economic policy privatization frameworks and regulatory authority interventions (e.g., Telecom and Power sector reforms).\n\n**Conclusion**\n\nThe 1991 structural reforms transformed India into one of the fastest-growing major economies, though inclusive growth and rural employment generation remain critical challenges requiring persistent policy fine-tuning.",
+      "answer_hinglish": "**2-Minute Breakdown**\n\n**Simple Summary**\nIn 1991, India faced a severe financial crisis and introduced LPG (Liberalization, Privatization, Globalization), completely changing how our economy works.\n\n*   **Key Changes:** Service sector boom, foreign investment inflows, removal of license raj, and banking modernization.\n*   **Critical Evaluation:** Brought high GDP growth and foreign reserves, but created income inequality and uneven regional development.\n\n**Memory Hook**\nRemember **L-P-G & S**: **L**iberalization, **P**rivatization, **G**lobalization, **S**ervice sector boom.\n\n**Exam Tip**\nBalance your answer: show both positive achievements (forex reserves, IT boom) and negative criticisms (inequality, agrarian distress)."
+    },
+    {
+      "id": "C2",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Discuss the major problems of Indian agriculture and suggest remedial measures to overcome these problems.",
+      "question_hi": "भारतीय कृषि की मुख्य समस्याओं की विवेचना कीजिए तथा इन समस्याओं के समाधान के उपाय सुझाइये।",
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "repeat_count": 5,
+      "badge": "sure-shot",
+      "answer_en": "**Introduction**\n\nAgriculture is the backbone of the Indian economy, engaging a major share of the workforce and contributing significantly to food security. However, despite its vital role, Indian agriculture faces profound structural, institutional, and technical challenges that hinder its optimal productivity and growth.\n\n**1. Sub-division and Fragmentation of Land Holdings**\n- Continuous division of ancestral land leads to uneconomic operational holdings.\n- Makes modern mechanization, fencing, and efficient irrigation difficult and costly.\n\n**2. Over-dependence on Monsoon**\n- A large portion of cultivated land relies heavily on erratic seasonal rainfall.\n- Droughts or unseasonal floods frequently ruin crop yields, causing severe agrarian distress.\n\n**3. Inadequate Agricultural Credit and Indebtedness**\n- Small and marginal farmers often depend on informal moneylenders charging exorbitant interest rates.\n- Institutional credit gaps lead to chronic debt traps among rural farming communities.\n\n**4. Deficient Storage, Marketing, and Transport Infrastructure**\n- Lack of cold storage and warehousing forces distress selling immediately after harvest.\n- Exploitative middlemen in Agricultural Produce Market Committees (APMCs) erode farmers' fair share.\n\n**5. Low Productivity and Technological Backwardness**\n- Limited adoption of high-yielding certified seeds and modern precision farming tools.\n- Inadequate soil health management leads to declining fertility and micro-nutrient depletion.\n\n**6. Comprehensive Remedial Measures**\n- Strengthening institutional credit through Kisan Credit Cards (KCC) and priority sector lending.\n- Expanding micro-irrigation systems under Pradhan Mantri Krishi Sinchayee Yojana (PMKSY).\n- Upgrading rural infrastructure through the Agriculture Infrastructure Fund (AIF) and expanding e-NAM electronic trading portals.\n\n**Landmark Case Laws/Examples**\n- Supreme Court directions in progressive public interest litigations regarding farmer suicides and debt relief frameworks.\n- Implementation of PM-KISAN direct income support scheme providing guaranteed financial assistance.\n\n**Conclusion**\n\nOvercoming agrarian distress requires a holistic paradigm shift encompassing institutional reforms, robust risk-mitigation infrastructure, and technology-driven interventions to ensure sustainable farmers' welfare and rural prosperity.",
+      "answer_hinglish": "**2-Minute Breakdown**\n\n**Simple Summary**\nIndian agriculture forms the core of our economy but suffers from tiny land plots, rain dependency, poor credit, and bad marketing networks.\n\n*   **Key Problems:** Fragmented land, weak monsoon dependency, moneylender traps, and lack of storage.\n*   **Key Solutions:** Better institutional loans, PM Krishi Sinchayee Yojana, e-NAM market portals, and direct income support (PM-KISAN).\n\n**Memory Hook**\nThink of **F-R-I-S-K**: **F**ragmentation, **R**ain dependency, **I**ndebtedness, **S**torage shortage, **K**hata (Credit issues).\n\n**Exam Tip**\nAlways classify your points into Institutional, Technological, and Infrastructural categories to impress the examiner."
+    },
+    {
+      "id": "C3",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Examine the role of Multinational Corporations (MNCs) in the Indian economy. What is the policy of the government regarding multinational corporations?",
+      "question_hi": "भारत के विशेष संदर्भ में बहुराष्ट्रीय निगमों की भूमिका की विवेचना करें। बहुराष्ट्रीय निगमों के सम्बन्ध में सरकारी नीति क्या है?",
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "repeat_count": 5,
+      "badge": "sure-shot",
+      "answer_en": "**Introduction**\n\nMultinational Corporations (MNCs) are corporate enterprises that manage production establishments or deliver services in multiple countries. Following the 1991 economic reforms, MNCs have played a transformative role in integrating India into global production and supply networks.\n\n**1. Positive Role of MNCs in India**\n- Inflow of foreign direct investment (FDI), bridging domestic savings and investment gaps.\n- Transfer of cutting-edge technology, advanced managerial skills, and global best practices.\n- Generation of high-value direct and indirect employment in IT, manufacturing, and service sectors.\n- Enhancement of export competitiveness and integration of Indian industries into Global Value Chains (GVCs).\n\n**2. Negative Impacts and Concerns**\n- Repatriation of profits back to home countries, putting pressure on foreign exchange reserves.\n- Potential displacement and crowding out of domestic small and medium enterprises (MSMEs).\n- Environmental degradation risks and excessive resource extraction in host regions.\n- Transfer pricing manipulations and aggressive tax avoidance strategies.\n\n**3. Evolution of Government Policy Towards MNCs**\n- Pre-1991 restrictive regime under FERA (Foreign Exchange Regulation Act), capping foreign equity ownership.\n- Post-1991 liberalized regime under FEMA (Foreign Exchange Management Act) and automatic route FDI approvals.\n- Current proactive policy stance promoting 'Make in India' and inviting global manufacturing giants with production-linked incentives (PLI).\n\n**Landmark Case Laws/Examples**\n- Supreme Court rulings on Vodafone international tax arbitration case and regulatory oversight on transfer pricing.\n\n**Conclusion**\n\nMNCs act as vital engines of technological modernization and capital accumulation. However, regulatory frameworks must ensure a level playing field to protect domestic interests and national sovereignty.",
+      "answer_hinglish": "**2-Minute Breakdown**\n\n**Simple Summary**\nMNCs are giant global companies operating in India, bringing foreign money, advanced technology, and jobs, but also posing competition risks to local firms.\n\n*   **Role:** FDI inflow, tech transfer, export boost, and job creation.\n*   **Govt Policy:** Shifted from strict FERA controls to liberal FEMA rules and modern 'Make in India' incentives.\n\n**Memory Hook**\nThink of **F-T-E**: **F**DI inflow, **T**ech transfer, **E**mployment generation.\n\n**Exam Tip**\nMention both the positive contributions and the negative concerns (like profit repatriation) to present a balanced evaluation."
+    },
+    {
+      "id": "C4",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Explain the foreign trade policy of India. What are some recent government measures taken to promote foreign trade?",
+      "question_hi": "भारत की विदेश व्यापार नीति की व्याख्या कीजिए तथा विदेशी व्यापार को बढ़ावा देने के लिए हाल ही में सरकार द्वारा क्या कदम उठाए गए हैं?",
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "repeat_count": 5,
+      "badge": "sure-shot",
+      "answer_en": "**Introduction**\n\nForeign Trade Policy (FTP) refers to the strategic policy framework set by the government to regulate, promote, and facilitate imports and exports of goods and services. India's FTP aims to integrate the domestic economy globally, boost foreign exchange earnings, and foster export-led growth.\n\n**1. Key Objectives of India's Foreign Trade Policy**\n- Accelerating economic growth through global market integration.\n- Expanding export baskets by encouraging value-added manufacturing and high-tech sectors.\n- Enhancing ease of doing business for exporters by slashing compliance costs and paperwork.\n\n**2. Evolution and Features of Recent Trade Policy Frameworks**\n- Shift from export subsidies to WTO-compliant, tax-remission schemes.\n- Promotion of district-level export hubs to boost local manufacturing and grassroots exports.\n\n**3. Recent Government Measures to Promote Foreign Trade**\n- Introduction of Foreign Trade Policy (FTP) 2023, focusing on process re-engineering and amnesty schemes.\n- Implementation of Production-Linked Incentive (PLI) schemes across key manufacturing sectors.\n- Expansion of Free Trade Agreements (FTAs) with major economic blocs (e.g., UAE, Australia).\n- Strengthening trade infrastructure through PM Gati Shakti National Master Plan.\n\n**Landmark Case Laws/Examples**\n- WTO dispute resolution rulings and India's alignment of export incentive schemes with global trade norms.\n\n**Conclusion**\n\nIndia's dynamic foreign trade policy combined with infrastructure initiatives like PM Gati Shakti positions the nation to achieve ambitious export targets and enhance global economic standing.",
+      "answer_hinglish": "**2-Minute Breakdown**\n\n**Simple Summary**\nForeign Trade Policy sets the rules for how India buys from and sells to the world, focusing on boosting exports and easing trade.\n\n*   **Key Steps:** FTP 2023 roadmap, PLI manufacturing schemes, Free Trade Agreements, and Gati Shakti logistics.\n*   **Goal:** Make India a reliable global manufacturing and export hub.\n\n**Memory Hook**\nRemember **P-F-E**: **P**LI schemes, **F**ree trade agreements, **E**ase of doing business.\n\n**Exam Tip**\nHighlight the latest FTP 2023 features to score top marks in your evaluation."
+    },
+    {
+      "id": "C5",
+      "section": "C",
+      "marks": 20,
+      "question_en": "What do you understand by industrial sickness? Explain its causes and remedial measures to tackle this problem.",
+      "question_hi": "औद्योगिक रुग्णता से आपका क्या अभिप्राय है? इसके प्रमुख कारण और सुधार के उपाय भी बताइये।",
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "repeat_count": 5,
+      "badge": "sure-shot",
+      "answer_en": "**Introduction**\n\nIndustrial sickness refers to a condition where an industrial unit fails to generate adequate internal resources, incurs continuous financial losses, and struggles to meet its financial obligations towards creditors, workers, and statutory authorities. In India, it remains a persistent challenge affecting industrial productivity and employment.\n\n**1. Definition and Criteria of Industrial Sickness**\n- Traditionally characterized by persistent cash losses and erosion of net worth.\n- Inability to pay debts, resulting in NPA (Non-Performing Asset) accumulation in commercial banks.\n\n**2. Internal Causes of Industrial Sickness**\n- Poor corporate governance, incompetent management, and family feuds in business operations.\n- Flawed initial project appraisal, under-estimation of capital requirements, and poor financial planning.\n- Obsolescence of machinery, lack of modernization, and low capacity utilization.\n\n**3. External Causes of Industrial Sickness**\n- Unfavorable government policies, erratic power supply, and infrastructural bottlenecks.\n- Sudden changes in consumer preferences, acute demand contraction, and aggressive foreign competition.\n- Credit squeeze, delayed working capital disbursement, and high cost of borrowing.\n\n**4. Socio-Economic Impact of Sickness**\n- Large-scale unemployment, wage arrears, and distress among industrial workers.\n- Loss of scarce public capital blocked in locked-up bank loans and idle factory assets.\n\n**5. Remedial Measures and Government Interventions**\n- Corporate debt restructuring (CDR) and resolution mechanisms under the Insolvency and Bankruptcy Code (IBC).\n- Facilitating timely technological up-gradation through credit-linked capital subsidy schemes.\n\n**Landmark Case Laws/Examples**\n- Implementation and judicial oversight of the Insolvency and Bankruptcy Code (IBC, 2016) for corporate rescue and liquidation.\n\n**Conclusion**\n\nIndustrial sickness drains economic vitality. Addressing it requires proactive financial health monitoring, swift restructuring frameworks under the IBC, and modernization support for MSMEs.",
+      "answer_hinglish": "**2-Minute Breakdown**\n\n**Simple Summary**\nIndustrial sickness happens when factories continuously lose money, fail to pay loans, and eventually shut down.\n\n*   **Causes:** Poor management, old machinery, power cuts, heavy debts, and market competition.\n*   **Remedies:** Corporate restructuring, IBC (Insolvency and Bankruptcy Code), and modernizing equipment.\n\n**Memory Hook**\nRemember **M-D-M**: **M**anagement failure, **D**ebt accumulation, **M**achinery obsolescence.\n\n**Exam Tip**\nAlways separate causes into Internal (inside the factory) and External (outside environment) for maximum marks."
+    },
+    {
+      "id": "B1",
+      "section": "B",
+      "marks": 10,
+      "question_en": "What are Trade Unions? Explain their importance in maintaining industrial relations.",
+      "question_hi": "ट्रेड यूनियन क्या हैं? औद्योगिक संबंध बनाए रखने में उनका महत्व समझाइए।",
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "repeat_count": 5,
+      "badge": "sure-shot",
+      "answer_en": "**Introduction**\n\nTrade unions are voluntary associations of workers formed to protect and promote their economic, social, and professional interests through collective bargaining. They are regulated in India under the Trade Unions Act, 1926.\n\n**Role in Industrial Relations**\n- Collective Bargaining: Negotiating fair wages, working hours, and safe conditions with employers.\n- Dispute Resolution: Acting as intermediaries in resolving grievances and preventing strikes or lockouts.\n- Welfare Promotion: Ensuring social security, compensation, and health benefits for workers.\n- Discipline and Productivity: Fostering worker discipline, skill training, and cooperative dialogue.\n\n**Conclusion**\n\nStrong and responsible trade unions are indispensable for maintaining industrial peace, ensuring fair labor standards, and fostering sustainable economic growth.",
+      "answer_hinglish": "**2-Minute Breakdown**\n\n**Simple Summary**\nTrade unions are worker associations that negotiate with management for better wages, safety, and working conditions.\n\n*   **Importance:** Collective bargaining, dispute resolution, worker welfare, and industrial peace.\n*   **Regulated by:** Trade Unions Act, 1926.\n\n**Memory Hook**\nRemember **B-W-P**: **B**argaining power, **W**elfare protection, **P**eace maintenance.\n\n**Exam Tip**\nMention collective bargaining as the single most critical function of trade unions."
+    },
+    {
+      "id": "B2",
+      "section": "B",
+      "marks": 10,
+      "question_en": "What are cooperative societies? Explain with appropriate examples.",
+      "question_hi": "सहकारी समितियाँ क्या हैं? उचित उदाहरण सहित समझाइए।",
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "repeat_count": 5,
+      "badge": "sure-shot",
+      "answer_en": "**Introduction**\n\nA cooperative society is a voluntary association of individuals who come together on the basis of equality to promote their common economic and social interests. Guided by the motto 'each for all and all for each,' they are governed by the Cooperative Societies Act.\n\n**Key Features**\n- Voluntary membership and democratic management ('one member, one vote').\n- Service motive rather than profit maximization.\n- Mutual help and limited liability.\n\n**Examples in India**\n- AMUL (Anand Milk Union Limited): A legendary dairy cooperative empowering millions of rural dairy farmers.\n- IFFCO (Indian Farmers Fertiliser Cooperative): Providing quality fertilizers and agricultural inputs to farmers.\n\n**Conclusion**\n\nCooperative societies play a crucial role in preventing exploitation, mobilizing rural savings, and promoting inclusive socio-economic development.",
+      "answer_hinglish": "**2-Minute Breakdown**\n\n**Simple Summary**\nCooperatives are voluntary self-help groups where members work together for mutual economic benefit rather than pure profit.\n\n*   **Features:** Democratic control (one man, one vote), service motive.\n*   **Examples:** AMUL (milk) and IFFCO (fertilizers).\n\n**Memory Hook**\nThink of **AMUL**: **A**ll **M**embers **U**nited for **L**ivelihood.\n\n**Exam Tip**\nAlways quote AMUL or IFFCO as prime Indian examples to secure full marks."
+    },
+    {
+      "id": "B3",
+      "section": "B",
+      "marks": 10,
+      "question_en": "What do you mean by sole-proprietorship and partnership? Mention the differences and similarities between them.",
+      "question_hi": "एकल-स्वामित्व एवं साझेदारी से क्या अभिप्राय है? एकल-स्वामित्व एवं साझेदारी में अंतरों एवं समानताओं का उल्लेख कीजिए।",
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "repeat_count": 5,
+      "badge": "sure-shot",
+      "answer_en": "**Introduction**\n\nSole proprietorship and partnership are traditional forms of business organizations suited for small and medium-scale commercial ventures.\n\n**Sole Proprietorship**\nA business owned, managed, and controlled by a single individual who bears all risks and reaps all profits.\n\n**Partnership**\nA formal relation between two or more persons who agree to share profits of a business carried on by all or any of them acting for all, governed by the Indian Partnership Act, 1932.\n\n**Similarities**\n- Ease of formation and minimal legal formalities.\n- Unlimited liability of owners/partners for business debts.\n- Lack of separate legal corporate entity distinct from members.\n\n**Differences**\n- Membership: Single person vs. Minimum 2 and maximum up to statutory limits.\n- Capital raising: Limited to owner's personal capacity vs. Pooled resources from multiple partners.\n- Decision making: Absolute sole discretion vs. Collective consultation and mutual agency.",
+      "answer_hinglish": "**2-Minute Breakdown**\n\n**Simple Summary**\nSole proprietorship is a one-man business, while partnership involves two or more people sharing profits and risks.\n\n*   **Similarities:** Easy to start, unlimited liability, no separate legal identity.\n*   **Differences:** Number of members, capital size, and decision-making control.\n\n**Memory Hook**\nThink of **1 vs. Many**: 1 owner for proprietorship, 2+ partners for partnership.\n\n**Exam Tip**\nUse a tabular comparison format for similarities and differences to score full marks."
+    },
+    {
+      "id": "B4",
+      "section": "B",
+      "marks": 10,
+      "question_en": "What is the difference between Foreign Direct Investment (FDI) and Foreign Portfolio Investment (FPI)?",
+      "question_hi": "विदेशी प्रत्यक्ष निवेश (FDI) और विदेशी पोर्टफोलियो निवेश (FPI) में क्या अन्तर है?",
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "repeat_count": 5,
+      "badge": "sure-shot",
+      "answer_en": "**Introduction**\n\nForeign capital inflows are vital for developing economies like India. They are broadly categorized into Foreign Direct Investment (FDI) and Foreign Portfolio Investment (FPI).\n\n**Foreign Direct Investment (FDI)**\n- Involves direct investment in physical assets, machinery, or establishing business operations in a host country.\n- Provides investors with management control and active operational participation.\n- Long-term investment horizon, highly stable and resilient during market volatility.\n\n**Foreign Portfolio Investment (FPI)**\n- Involves purchase of financial securities like shares, bonds, and debentures in capital markets.\n- Does not grant management control or active participation in business operations.\n- Highly liquid, short-term capital ('hot money'), prone to quick withdrawal during market fluctuations.\n\n**Key Differences**\n- Control: Active management control vs. Passive financial investment.\n- Stability: Highly stable long-term capital vs. Volatile short-term capital.",
+      "answer_hinglish": "**2-Minute Breakdown**\n\n**Simple Summary**\nFDI means investing directly in factories and businesses with management control, while FPI means buying stocks and bonds without management control.\n\n*   **FDI:** Long-term, stable, active management.\n*   **FPI:** Short-term, liquid, passive investment.\n\n**Memory Hook**\nRemember **FDI = Factory Direct Investment** (stable), **FPI = Paper Investment** (volatile).\n\n**Exam Tip**\nClearly highlight the control aspect and stability factor as the core differentiators."
+    },
+    {
+      "id": "A1",
+      "section": "A",
+      "marks": 4,
+      "question_en": "Explain the concept of Disguised Unemployment in Agriculture.",
+      "question_hi": "कृषि में छिपी बेरोजगारी की अवधारणा को समझाइए।",
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "repeat_count": 5,
+      "badge": "sure-shot",
+      "answer_en": "**Definition**\nDisguised unemployment is a phenomenon where more people are engaged in an activity (especially agriculture) than actually required. Their marginal productivity is zero, meaning if some workers are withdrawn, total output remains unchanged.",
+      "answer_hinglish": "**2-Minute Breakdown**\n\n**Simple Summary**\nDisguised unemployment happens when 5 people do a job that only 2 people can handle. The extra 3 look employed but add zero output."
+    },
+    {
+      "id": "A2",
+      "section": "A",
+      "marks": 4,
+      "question_en": "What do you mean by Privatization?",
+      "question_hi": "निजीकरण से आप क्या समझते हो?",
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "repeat_count": 5,
+      "badge": "sure-shot",
+      "answer_en": "**Definition**\nPrivatization refers to the transfer of ownership, management, and control of public sector enterprises and government undertakings to private sector entities, aimed at improving operational efficiency and reducing fiscal deficits.",
+      "answer_hinglish": "**2-Minute Breakdown**\n\n**Simple Summary**\nPrivatization means handing over government-owned companies to private business owners to improve efficiency."
+    },
+    {
+      "id": "A3",
+      "section": "A",
+      "marks": 4,
+      "question_en": "What do you mean by sub-division and fragmentation of land holdings?",
+      "question_hi": "भूमिजोत के उप-विभाजन एवं अपखण्डन से आपका क्या अभिप्राय है?",
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "repeat_count": 5,
+      "badge": "sure-shot",
+      "answer_en": "**Sub-division**\nSub-division refers to the splitting of ancestral agricultural land among legal heirs upon inheritance, resulting in progressively smaller farm plots.\n\n**Fragmentation**\nFragmentation occurs when a single farmer's landholding gets split into several non-contiguous, scattered plots across different locations, reducing operational efficiency and increasing cultivation costs.",
+      "answer_hinglish": "**2-Minute Breakdown**\n\n**Simple Summary**\nSub-division means splitting a farm among heirs, while fragmentation means owning small, scattered plots instead of one single farm.\n\n*   **Impact:** Makes farming expensive and difficult to irrigate or mechanize."
+    },
+    {
+      "id": "A4",
+      "section": "A",
+      "marks": 4,
+      "question_en": "What is Special Economic Zone (SEZ)?",
+      "question_hi": "विशेष आर्थिक क्षेत्र क्या है?",
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "repeat_count": 5,
+      "badge": "sure-shot",
+      "answer_en": "**Definition**\nA Special Economic Zone (SEZ) is a specially designated duty-free enclave within a country subject to more liberal economic laws, tax incentives, and world-class infrastructure than domestic tariff areas, primarily created to boost exports and attract foreign investments.",
+      "answer_hinglish": "**2-Minute Breakdown**\n\n**Simple Summary**\nAn SEZ is a tax-free business hub created to attract foreign companies and boost exports with zero bureaucratic red tape."
+    },
+    {
+      "id": "A5",
+      "section": "A",
+      "marks": 4,
+      "question_en": "Write a short note on NABARD.",
+      "question_hi": "नाबार्ड पर संक्षिप्त टिप्पणी लिखें।",
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "repeat_count": 5,
+      "badge": "sure-shot",
+      "answer_en": "**Introduction**\nNABARD (National Bank for Agriculture and Rural Development) was established in 1982 on the recommendation of the B. Sivaraman Committee as an apex development bank for promoting sustainable agriculture and rural development in India.",
+      "answer_hinglish": "**2-Minute Breakdown**\n\n**Simple Summary**\nNABARD is the top apex bank in India that funds agriculture, rural banks, and cottage industries."
+    }
+  ],
+  "aliases": [
+    "NS-3352",
+    "204",
+    "BL-204",
+    "NP-3352",
+    "NP-3352(N)"
+  ]
+}

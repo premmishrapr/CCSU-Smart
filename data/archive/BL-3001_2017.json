@@ -1,0 +1,84 @@
+{
+  "code": "BL-3001",
+  "display_code": "BL-3001",
+  "course": "BALLB",
+  "semester": 3,
+  "title": "General English-III (Communication Skills)",
+  "archived_year": 2017,
+  "archived_at": "2026-12-27",
+  "reason": "Rolled out of Top-5 latest years window",
+  "questions": [
+    {
+      "id": "C6",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Discuss the main theme and character analysis of the story 'The Lament' by Anton P. Chekhov.",
+      "question_hi": "एंथोन चेखव की कहानी 'द लैमेंट' (The Lament) के मुख्य विषय और चरित्र विश्लेषण पर चर्चा करें।",
+      "years": [
+        2014,
+        2017,
+        2019,
+        2022
+      ]
+    },
+    {
+      "id": "B5",
+      "section": "B",
+      "marks": 10,
+      "question_en": "What is a Bibliography? Explain its types and how a working bibliography is compiled.",
+      "question_hi": "Bibliography kya hoti hai, iske types aur ise kaise banaya jata hai?",
+      "years": [
+        2016,
+        2017,
+        2021,
+        2022,
+        2023
+      ]
+    },
+    {
+      "id": "B8",
+      "section": "B",
+      "marks": 10,
+      "question_en": "What is the difference between a Dictionary and an Encyclopaedia?",
+      "question_hi": "शब्दकोश (Dictionary) और विश्वकोश (Encyclopaedia) में क्या अंतर है?",
+      "years": [
+        2017,
+        2018,
+        2022
+      ]
+    },
+    {
+      "id": "A6",
+      "section": "A",
+      "marks": 4,
+      "question_en": "What is Phonetics? Name its main branches.",
+      "question_hi": "ध्वनि विज्ञान (Phonetics) क्या है? इसकी मुख्य शाखाओं के नाम लिखिए।",
+      "years": [
+        2017,
+        2022
+      ]
+    },
+    {
+      "id": "A7",
+      "section": "A",
+      "marks": 4,
+      "question_en": "What are Diphthongs? Give examples.",
+      "question_hi": "द्विस्वर (Diphthongs) क्या हैं? उदाहरण दीजिए।",
+      "years": [
+        2017,
+        2022
+      ]
+    },
+    {
+      "id": "A9",
+      "section": "A",
+      "marks": 4,
+      "question_en": "Define Communication and describe its process.",
+      "question_hi": "संचार (Communication) को परिभाषित करें और इसकी प्रक्रिया का वर्णन करें।",
+      "years": [
+        2017,
+        2022
+      ]
+    }
+  ]
+}

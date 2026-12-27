@@ -1,0 +1,231 @@
+{
+  "course": "BALLB",
+  "semester": 2,
+  "code": "BL-2003",
+  "title": "POLITICAL SCIENCE-II",
+  "paper_code": "NP-3351 / NP-3351(N) / NS-3351",
+  "max_marks": 100,
+  "years_covered": [
+    2019,
+    2021,
+    2022,
+    2024,
+    2025
+  ],
+  "status": "Auto-Processed via Gemini 2.5 Flash",
+  "questions": [
+    {
+      "id": "C1",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Discuss the purpose, functions and the principal organs of the United Nations.",
+      "question_hi": "संयुक्त राष्ट्र संघ के उद्देश्यों, कार्यों तथा प्रमुख अंगों की विवेचना कीजिए।",
+      "years": [
+        2019,
+        2022,
+        2024,
+        2025
+      ],
+      "repeat_count": 4,
+      "badge": "sure-shot",
+      "answer_en": "**Introduction** The United Nations (UN) was established on October 24, 1945, following the failure of the League of Nations, to maintain international peace and security and foster cooperation among nations. **Purpose and Objectives** The primary goals include: 1. Maintaining international peace and security. 2. Developing friendly relations among nations based on equal rights. 3. Achieving international cooperation in solving economic, social, and humanitarian problems. 4. Serving as a center for harmonizing the actions of nations. **Functions of the UN** The functions involve: 1. Conflict prevention and peacekeeping operations. 2. Promotion of human rights and fundamental freedoms. 3. Providing humanitarian aid and disaster relief. 4. Promoting sustainable development and environmental protection. **Principal Organs** 1. General Assembly: The main deliberative body where all member states are represented. 2. Security Council: Responsible for maintaining peace; has 5 permanent members with veto power. 3. Economic and Social Council (ECOSOC): Coordinates economic and social work. 4. Trusteeship Council: Established to oversee trust territories (currently inactive). 5. International Court of Justice (ICJ): The judicial organ based in The Hague. 6. Secretariat: The administrative wing headed by the Secretary-General. **Examples** The UN's role in the decolonization process and the adoption of the Universal Declaration of Human Rights (1948) are landmark achievements. **Conclusion** Despite criticisms regarding the veto power in the Security Council, the UN remains the most vital platform for global diplomacy and collective security.",
+      "answer_hinglish": "Summary: UN 1945 mein bana tha taaki duniya mein shanti bani rahe aur desh milkar kaam karein. Points: 1. Peace maintain karna. 2. Human rights protect karna. 3. 6 main organs hain (General Assembly, Security Council, ICJ, etc.). 4. Security Council mein 5 permanent members ke paas veto power hoti hai. Memory Hook: 'G-S-E-T-I-S' (General Assembly, Security Council, ECOSOC, Trusteeship, ICJ, Secretariat). Exam Tip: UN ke 6 organs ke naam aur unka basic kaam zaroor likhein, marks milenge."
+    },
+    {
+      "id": "C2",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Write an essay on the prospects and challenges to the creation of a World Government.",
+      "question_hi": "विश्व सरकार की संरचना की संभावनाओं तथा चुनौतियों पर एक निबंध लिखिए।",
+      "years": [
+        2021,
+        2024,
+        2025
+      ],
+      "repeat_count": 3,
+      "badge": "high-chance",
+      "answer_en": "**Introduction** The concept of a World Government envisions a supranational authority with the power to enforce global laws, aiming to replace the anarchic state system with a unified political structure. **Prospects for World Government** 1. Global Governance: Ability to address existential threats like climate change and pandemics effectively. 2. Conflict Resolution: Elimination of war by centralizing military power. 3. Economic Integration: Harmonization of global trade and reduction of inequality. **Challenges to World Government** 1. Sovereignty Concerns: Nations are reluctant to surrender their autonomy to a central body. 2. Cultural Diversity: Difficulty in creating a uniform legal and political framework for diverse civilizations. 3. Democratic Deficit: Risk of an authoritarian global regime lacking local accountability. 4. Geopolitical Rivalry: Deep-seated distrust between major powers like the US, China, and Russia. **Examples** The European Union serves as a limited model of regional integration, yet it faces significant challenges, illustrating the difficulty of scaling such models globally. **Conclusion** While a World Government remains a theoretical ideal for lasting peace, the current international system relies on international law and organizations like the UN, which prioritize cooperation over total integration.",
+      "answer_hinglish": "Summary: World Government ka matlab hai ek aisi global sarkar jo poori duniya ke liye laws banaye. Points: 1. Pros: Climate change aur war jaisi problems khatam ho sakti hain. 2. Cons: Desh apni sovereignty (azadi) nahi chhodna chahte. 3. Cultural differences aur power struggle bade obstacles hain. Memory Hook: 'S-C-D-P' (Sovereignty, Culture, Democracy, Power). Exam Tip: Essay mein 'Sovereignty' aur 'Global Challenges' par focus karein."
+    },
+    {
+      "id": "C3",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Define diplomacy and explain its characteristics.",
+      "question_hi": "कूटनीति को परिभाषित कीजिए तथा इसकी प्रमुख विशेषताओं की व्याख्या कीजिए।",
+      "years": [
+        2019,
+        2022,
+        2024
+      ],
+      "repeat_count": 3,
+      "badge": "high-chance",
+      "answer_en": "**Introduction** Diplomacy is the art and practice of conducting negotiations between representatives of states to manage international relations peacefully. **Definition** According to Satow, diplomacy is the application of intelligence and tact to the conduct of official relations between the governments of independent states. **Characteristics of Diplomacy** 1. Peaceful Negotiation: It prioritizes dialogue over force. 2. Representation: Diplomats act as the official voice of their home country. 3. Confidentiality: Much of diplomatic work occurs behind closed doors to allow for frank discussion. 4. Continuity: It is a permanent process of engagement, not a one-time event. 5. Strategic Communication: Use of persuasion and bargaining to achieve national interests. **Examples** The Vienna Convention on Diplomatic Relations (1961) provides the legal framework for diplomatic immunity, which is essential for the functioning of modern diplomacy. **Conclusion** Diplomacy is the primary tool of foreign policy, acting as a bridge between nations and preventing the escalation of conflicts into wars.",
+      "answer_hinglish": "Summary: Diplomacy ka matlab hai do deshon ke beech baat-cheet aur negotiation ke zariye relations maintain karna. Points: 1. Ye peaceful tareeka hai. 2. Isme 'Tact' aur 'Intelligence' ka use hota hai. 3. Diplomatic immunity ek important part hai. Memory Hook: 'P-R-C-C' (Peaceful, Representation, Confidentiality, Continuity). Exam Tip: 'Diplomacy is the art of the possible' quote zaroor likhein."
+    },
+    {
+      "id": "C4",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Define balance of power and describe the main devices for maintaining it.",
+      "question_hi": "शक्ति संतुलन को परिभाषित कीजिए तथा इसे बनाए रखने के मुख्य उपकरणों का वर्णन कीजिए।",
+      "years": [
+        2019,
+        2021,
+        2022
+      ],
+      "repeat_count": 3,
+      "badge": "high-chance",
+      "answer_en": "**Introduction** Balance of Power is a core concept in International Relations where states seek to prevent any single nation from becoming too powerful to dominate others. It acts as a mechanism to maintain stability and prevent hegemony. **Meaning and Definition** It refers to an equilibrium of power among states. According to Morgenthau, it is a policy aimed at the maintenance of an existing distribution of power. **Devices for Maintaining Balance of Power** 1. Divide and Rule: Powerful states weaken rivals by creating internal divisions. 2. Compensation: Territorial adjustments are made to satisfy competing powers. 3. Armaments: States increase military strength to deter aggression. 4. Alliances: Forming coalitions to counter a stronger adversary. 5. Buffer States: Creating neutral zones between two hostile powers. **Examples** The Cold War era (NATO vs. Warsaw Pact) is a classic example of bipolar balance of power. **Conclusion** While the balance of power has historically prevented total global war, it remains a fragile system that requires constant diplomatic vigilance and strategic alignment.",
+      "answer_hinglish": "Simple Summary: Balance of Power ka matlab hai power ka aisa distribution jisse koi ek desh itna powerful na ho jaye ki dusron ko daba sake. Points: 1. Divide and Rule (dushman ko todna). 2. Armaments (hathiyar badhana). 3. Alliances (doston ka group banana). 4. Buffer States (do dushmanon ke beech neutral area). Memory Hook: 'D-A-A-B' (Divide, Armaments, Alliances, Buffer). Exam Tip: Morgenthau ki definition zaroor likhna, isse marks badhte hain."
+    },
+    {
+      "id": "C5",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Discuss the impact of terrorism on International Relations.",
+      "question_hi": "अंतर्राष्ट्रीय संबंधों पर आतंकवाद के प्रभाव की विवेचना कीजिए।",
+      "years": [
+        2021,
+        2024
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Introduction** Terrorism is the use of violence against civilians to achieve political or ideological goals. It has fundamentally transformed international relations by shifting focus from state-centric security to human security. **Impact on International Relations** 1. Security Paradigm Shift: Nations now prioritize counter-terrorism over traditional border disputes. 2. Global Cooperation: Increased intelligence sharing and extradition treaties between countries. 3. Economic Impact: Higher costs for border security, aviation, and trade monitoring. 4. Human Rights Concerns: Balancing national security with individual civil liberties. 5. Foreign Policy Shifts: Countries align their foreign policies based on a nation's stance on terrorism. **Legal Framework** In India, the Unlawful Activities (Prevention) Act (UAPA) serves as the primary legislation to combat terrorism. **Conclusion** Terrorism has made the world more interconnected in terms of security, forcing nations to collaborate, yet it remains a significant threat to global peace and stability.",
+      "answer_hinglish": "Simple Summary: Terrorism ka matlab hai dar failakar political goals achieve karna. Isne duniya ke relations badal diye hain. Points: 1. Security focus badal gaya hai. 2. Countries ab intelligence share karti hain. 3. Economy par load badha hai security ke karan. 4. Human rights aur security ke beech balance banana mushkil ho gaya hai. Memory Hook: 'S-C-E-H' (Security, Cooperation, Economy, Human Rights). Exam Tip: UAPA act ka zikr zaroor karein, ye Indian context mein important hai."
+    },
+    {
+      "id": "B1",
+      "section": "B",
+      "marks": 10,
+      "question_en": "Write a short note on European Union.",
+      "question_hi": "यूरोपीय संघ पर एक संक्षिप्त टिप्पणी लिखिए।",
+      "years": [
+        2019,
+        2024,
+        2025
+      ],
+      "repeat_count": 3,
+      "badge": "high-chance",
+      "answer_en": "**Introduction** The European Union (EU) is a unique political and economic union of 27 member states located primarily in Europe. It was established by the Maastricht Treaty in 1993. **Key Features** 1. Single Market: Allows free movement of goods, services, capital, and people. 2. Common Currency: The Euro is used by most member states. 3. Political Integration: Common policies on trade, agriculture, and environment. **Conclusion** The EU serves as a model for regional integration, promoting peace and economic prosperity among historically conflicting nations.",
+      "answer_hinglish": "Simple Summary: EU Europe ke 27 deshon ka ek group hai jo milkar trade aur politics handle karte hain. Points: 1. Single Market (free trade). 2. Euro currency. 3. Political unity. Memory Hook: 'S-C-P' (Single market, Currency, Political unity). Exam Tip: Maastricht Treaty ka naam likhna na bhoolein, ye foundation hai."
+    },
+    {
+      "id": "B2",
+      "section": "B",
+      "marks": 10,
+      "question_en": "Discuss the role of World Bank in the context of International Economy.",
+      "question_hi": "अंतर्राष्ट्रीय अर्थव्यवस्था के संदर्भ में विश्व बैंक की भूमिका का वर्णन कीजिए।",
+      "years": [
+        2021,
+        2022,
+        2024
+      ],
+      "repeat_count": 3,
+      "badge": "high-chance",
+      "answer_en": "**Introduction** The World Bank, established in 1944 at the Bretton Woods Conference, serves as a vital international financial institution aimed at reducing poverty and fostering sustainable economic development globally. **Financial Assistance and Loans** The Bank provides low-interest loans, zero-to-low-interest credits, and grants to developing nations for infrastructure, education, and health projects. **Technical Expertise and Policy Advice** Beyond funding, it offers technical assistance and policy guidance to help countries implement structural reforms, improve governance, and stabilize their economies. **Global Economic Stability** By supporting developing economies, the World Bank acts as a stabilizing force in the international economy, preventing financial crises and promoting global trade integration. **Conclusion** The World Bank remains a cornerstone of the international economic order, shifting its focus from post-war reconstruction to modern challenges like climate change and sustainable development.",
+      "answer_hinglish": "World Bank ka main kaam developing countries ko paise aur technical help dena hai taaki poverty kam ho sake. Summary: Ye global economy ko stabilize karta hai. Points: 1. Infrastructure ke liye loans deta hai. 2. Policy advice se governance sudharta hai. 3. Climate change jaise global issues par focus karta hai. Memory Hook: 'Bank for Development'. Exam Tip: Bretton Woods Conference ka zikr zaroor karna."
+    },
+    {
+      "id": "B3",
+      "section": "B",
+      "marks": 10,
+      "question_en": "Write a short note on ideology in the context of International Relations.",
+      "question_hi": "अंतर्राष्ट्रीय संबंधों के संदर्भ में विचारधारा पर एक संक्षिप्त टिप्पणी लिखिए।",
+      "years": [
+        2019,
+        2021,
+        2024
+      ],
+      "repeat_count": 3,
+      "badge": "high-chance",
+      "answer_en": "**Introduction** Ideology in international relations refers to a set of shared beliefs, values, and political doctrines that influence how states perceive the world and conduct their foreign policy. **Determinant of Foreign Policy** Ideologies like Liberalism, Realism, or Socialism dictate a nation's alliances, trade preferences, and stance on international conflicts. **Cold War Context** The most prominent example of ideology shaping global politics was the Cold War, where the world was divided between the Capitalist ideology of the USA and the Communist ideology of the USSR. **Soft Power and Influence** Ideology acts as a tool of soft power, allowing nations to influence others by promoting their values, such as democracy, human rights, or secularism. **Conclusion** While national interest remains the primary driver of state behavior, ideology provides the framework through which states justify their actions and build international legitimacy.",
+      "answer_hinglish": "Ideology ka matlab hai desh ki soch aur values jo unke foreign policy ko drive karti hain. Summary: Ye decide karta hai ki desh kiske saath dosti karega aur kiske saath nahi. Points: 1. Cold War mein Capitalism vs Communism ka clash ideology ki wajah se tha. 2. Ideology soft power ki tarah kaam karti hai. 3. Ye desh ke decisions ko justify karti hai. Memory Hook: 'Ideology = Soch ka chashma'. Exam Tip: Realism aur Liberalism ka example zaroor likhna."
+    },
+    {
+      "id": "A1",
+      "section": "A",
+      "marks": 4,
+      "question_en": "What is meant by the changing nature of Non-Alignment?",
+      "question_hi": "गुट निरपेक्षता के बदलते स्वरूप से क्या तात्पर्य है?",
+      "years": [
+        2021,
+        2022,
+        2024
+      ],
+      "repeat_count": 3,
+      "badge": "high-chance",
+      "answer_en": "**Definition** The changing nature of Non-Alignment refers to the shift from the Cold War-era policy of staying neutral between two power blocs to a more pragmatic, issue-based approach in a multipolar world. **Key Aspects** * Shift from 'Neutrality' to 'Strategic Autonomy' in decision-making. * Focus on South-South cooperation and economic development rather than just political distancing. * Addressing contemporary global challenges like climate change and terrorism. **Conclusion** Non-Alignment has evolved into a policy of maintaining independent foreign policy choices while engaging actively with all global powers.",
+      "answer_hinglish": "Non-Alignment ab sirf 'kisi bloc mein na jana' nahi raha, balki 'apne faisle khud lena' ban gaya hai. Points: 1. Ab focus economic growth par hai. 2. Strategic autonomy main goal hai. 3. Multipolar world mein relevance badh gayi hai. Conclusion: Ye ab ek dynamic aur pragmatic policy hai."
+    },
+    {
+      "id": "A2",
+      "section": "A",
+      "marks": 4,
+      "question_en": "Write a short note on SAARC.",
+      "question_hi": "सार्क (SAARC) पर एक संक्षिप्त टिप्पणी लिखिए।",
+      "years": [
+        2021,
+        2025
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**SAARC Overview**\nThe South Asian Association for Regional Cooperation (SAARC) was established in Dhaka in December 1985. Its member states include Afghanistan, Bangladesh, Bhutan, India, Maldives, Nepal, Pakistan, and Sri Lanka. Its objective is to promote welfare, economic growth, and cultural cooperation in South Asia.",
+      "answer_hinglish": "**2-Minute Breakdown**\n**Simple Summary**: Regional bloc of 8 South Asian nations founded in 1985 to foster economic and cultural cooperation.\n**Exam Tip**: Name at least 4 member states and the founding year (1985)."
+    },
+    {
+      "id": "A3",
+      "section": "A",
+      "marks": 4,
+      "question_en": "Write a short note on ASEAN.",
+      "question_hi": "आसियान (ASEAN) पर एक संक्षिप्त टिप्पणी लिखिए।",
+      "years": [
+        2022,
+        2025
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Definition of ASEAN**\nASEAN (Association of Southeast Asian Nations) is a regional intergovernmental organization established on August 8, 1967, through the Bangkok Declaration.\n\n**Key Objectives**\n* To accelerate economic growth, social progress, and cultural development in the region.\n* To promote regional peace and stability through abiding respect for justice and the rule of law.\n\n**Member States**\n* It comprises ten Southeast Asian nations, including Indonesia, Malaysia, Philippines, Singapore, Thailand, Brunei, Vietnam, Laos, Myanmar, and Cambodia.\n\nIn conclusion, ASEAN serves as a vital platform for fostering regional cooperation and maintaining geopolitical balance in Southeast Asia.",
+      "answer_hinglish": "Summary: ASEAN ek regional group hai jo Southeast Asia ke countries ke beech cooperation badhane ke liye bana hai. Points: 1. 1967 mein Bangkok Declaration se bana. 2. Iska main goal economic growth aur regional peace hai. 3. Ismein total 10 member countries hain. Memory Hook: 'A-S-E-A-N' = Asia Southeast Economic Alliance Network. Exam Tip: Iska full form aur establishment year zaroor likhein."
+    },
+    {
+      "id": "A4",
+      "section": "A",
+      "marks": 4,
+      "question_en": "Explain the meaning of International Court of Justice.",
+      "question_hi": "अंतर्राष्ट्रीय न्यायालय का अर्थ स्पष्ट कीजिए।",
+      "years": [
+        2021,
+        2024
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Meaning of ICJ**\nThe International Court of Justice (ICJ) is the principal judicial organ of the United Nations, established in 1945 by the UN Charter and based in The Hague, Netherlands.\n\n**Core Functions**\n* It settles legal disputes submitted by States in accordance with international law.\n* It provides advisory opinions on legal questions referred to it by authorized UN organs and specialized agencies.\n\n**Composition**\n* The Court consists of 15 judges elected for nine-year terms by the UN General Assembly and the Security Council.\n\nThe ICJ acts as the primary global forum for the peaceful resolution of international conflicts through judicial adjudication.",
+      "answer_hinglish": "Summary: ICJ UN ka main court hai jo countries ke beech ke disputes solve karta hai. Points: 1. Ye The Hague mein located hai. 2. Ismein 15 judges hote hain. 3. Ye legal advice bhi deta hai UN bodies ko. Memory Hook: 'ICJ = International Court of Justice = The Hague'. Exam Tip: Mention karein ki ye UN ka judicial organ hai."
+    },
+    {
+      "id": "A5",
+      "section": "A",
+      "marks": 4,
+      "question_en": "What is the meaning of Disarmament?",
+      "question_hi": "निःशस्त्रीकरण से क्या अभिप्राय है?",
+      "years": [
+        2021,
+        2022
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Definition of Disarmament**\nDisarmament refers to the reduction, limitation, or total elimination of military weapons, including conventional arms and weapons of mass destruction (WMD).\n\n**Objectives**\n* To reduce the risk of armed conflict and prevent the catastrophic consequences of nuclear warfare.\n* To redirect national resources from military spending toward socio-economic development.\n\n**Global Context**\n* International efforts are led by bodies like the UN Office for Disarmament Affairs (UNODA) to promote global security.\n\nDisarmament is an essential process for achieving sustainable global peace and reducing the threat of global annihilation.",
+      "answer_hinglish": "Summary: Disarmament ka matlab hai weapons (hathiyar) ko kam karna ya khatam karna. Points: 1. Iska aim war ka khatra kam karna hai. 2. Nuclear weapons ko hatana iska main focus hota hai. 3. Paisa jo weapons par kharch hota hai, use development mein lagana. Memory Hook: 'Dis-arm' = 'Dis' (remove) + 'arm' (weapons). Exam Tip: Nuclear disarmament ka zikr zaroor karein."
+    }
+  ],
+  "aliases": [
+    "NP-3351",
+    "NP-3351(N)",
+    "BL-203",
+    "203",
+    "NS-3351",
+    "3351",
+    "O-3351"
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "code": "BL-3001",
+  "display_code": "BL-3001",
+  "course": "BALLB",
+  "semester": 3,
+  "title": "General English-III (Communication Skills)",
+  "archived_year": 2016,
+  "archived_at": "2026-12-27",
+  "reason": "Rolled out of Top-5 latest years window",
+  "questions": [
+    {
+      "id": "C7",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Analyze the theme and significance of 'The Gift of the Magi' by O. Henry or 'The Eyes Are Not Here' by Ruskin Bond.",
+      "question_hi": "ओ. हेनरी की कहानी 'द गिफ्ट ऑफ़ द मागी' या रस्किन बॉन्ड की 'द आइज आर नॉट हियर' के विषय और महत्व का विश्लेषण करें।",
+      "years": [
+        2016,
+        2018,
+        2019,
+        2022
+      ]
+    },
+    {
+      "id": "C8",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Discuss the major barriers to effective communication and suggest practical remedial measures to overcome them.",
+      "question_hi": "प्रभावी संचार में आने वाली प्रमुख बाधाओं पर चर्चा करें और उन्हें दूर करने के लिए व्यावहारिक उपाय सुझाएं।",
+      "years": [
+        2014,
+        2016,
+        2018,
+        2022
+      ]
+    },
+    {
+      "id": "C9",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Critically analyze Mulk Raj Anand's short story 'The Barber's Trade Union' and its underlying social themes.",
+      "question_hi": "मल्क राज आनंद की लघु कथा 'द बारबर्स ट्रेड यूनियन' और उसके अंतःस्थ सामाजिक विषयों का आलोचनात्मक विश्लेषण करें।",
+      "years": [
+        2016,
+        2019,
+        2022
+      ]
+    },
+    {
+      "id": "B5",
+      "section": "B",
+      "marks": 10,
+      "question_en": "What is a Bibliography? Explain its types and how a working bibliography is compiled.",
+      "question_hi": "Bibliography kya hoti hai, iske types aur ise kaise banaya jata hai?",
+      "years": [
+        2016,
+        2017,
+        2021,
+        2022,
+        2023
+      ]
+    }
+  ]
+}

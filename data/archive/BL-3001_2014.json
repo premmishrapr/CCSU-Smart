@@ -1,0 +1,72 @@
+{
+  "code": "BL-3001",
+  "display_code": "BL-3001",
+  "course": "BALLB",
+  "semester": 3,
+  "title": "General English-III (Communication Skills)",
+  "archived_year": 2014,
+  "archived_at": "2026-12-27",
+  "reason": "Rolled out of Top-5 latest years window",
+  "questions": [
+    {
+      "id": "C6",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Discuss the main theme and character analysis of the story 'The Lament' by Anton P. Chekhov.",
+      "question_hi": "एंथोन चेखव की कहानी 'द लैमेंट' (The Lament) के मुख्य विषय और चरित्र विश्लेषण पर चर्चा करें।",
+      "years": [
+        2014,
+        2017,
+        2019,
+        2022
+      ]
+    },
+    {
+      "id": "C8",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Discuss the major barriers to effective communication and suggest practical remedial measures to overcome them.",
+      "question_hi": "प्रभावी संचार में आने वाली प्रमुख बाधाओं पर चर्चा करें और उन्हें दूर करने के लिए व्यावहारिक उपाय सुझाएं।",
+      "years": [
+        2014,
+        2016,
+        2018,
+        2022
+      ]
+    },
+    {
+      "id": "C10",
+      "section": "C",
+      "marks": 20,
+      "question_en": "What is an oral presentation? Discuss the essential techniques, structure, and points to keep in mind for an effective oral presentation.",
+      "question_hi": "मौखिक प्रस्तुति (Oral Presentation) क्या है? एक प्रभावी प्रस्तुति के लिए आवश्यक तकनीकों, संरचना और ध्यान रखने योग्य बिंदुओं पर चर्चा करें।",
+      "years": [
+        2014,
+        2018,
+        2022
+      ]
+    },
+    {
+      "id": "A8",
+      "section": "A",
+      "marks": 4,
+      "question_en": "What are Consonants in English phonology?",
+      "question_hi": "English phonology में व्यंजन (Consonants) क्या हैं?",
+      "years": [
+        2014,
+        2022
+      ]
+    },
+    {
+      "id": "A10",
+      "section": "A",
+      "marks": 4,
+      "question_en": "What is the importance of Non-verbal Communication?",
+      "question_hi": "अशाब्दिक संचार (Non-verbal Communication) का क्या महत्व है?",
+      "years": [
+        2014,
+        2022
+      ]
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "code": "BL-1001",
+  "display_code": "BL-1001",
+  "course": "BALLB",
+  "semester": 1,
+  "title": "General English-I",
+  "archived_year": 2017,
+  "archived_at": "2026-12-27",
+  "reason": "Rolled out of Top-5 latest years window",
+  "questions": [
+    {
+      "id": "C5",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Discuss the central idea and plot construction of John Galsworthy's play 'Justice'.",
+      "question_hi": "जॉन गॉल्सवर्दी के नाटक 'जस्टिस' के केंद्रीय विचार और कथानक संरचना की चर्चा कीजिए।",
+      "years": [
+        2016,
+        2017,
+        2018
+      ]
+    }
+  ]
+}

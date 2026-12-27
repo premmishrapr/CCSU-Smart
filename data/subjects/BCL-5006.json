@@ -1,0 +1,226 @@
+{
+  "course": "BCOMLLB",
+  "semester": 5,
+  "code": "BCL-5006",
+  "title": "Law of Crimes: Bharatiya Nyaya Sanhita, 2023 (BNS / IPC)",
+  "paper_code": "NS-3021 / NS-3818",
+  "max_marks": 100,
+  "years_covered": [
+    2021,
+    2023,
+    2024
+  ],
+  "status": "Auto-Processed via Gemini 2.5 Flash",
+  "questions": [
+    {
+      "id": "C1",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Distinguish between common intention and common object with relevant legal provisions.",
+      "question_hi": "सामान्य आशय और सामान्य उद्देश्य के बीच अंतर स्पष्ट कीजिए।",
+      "years": [
+        2021,
+        2023,
+        2024
+      ],
+      "repeat_count": 3,
+      "badge": "high-chance",
+      "answer_en": "**Introduction** Common intention and common object are distinct concepts in criminal law that establish vicarious liability. While common intention requires a prior meeting of minds, common object focuses on membership of an unlawful assembly. **Legal Provisions** Section 3(5) BNS (formerly Section 34 IPC) deals with common intention, while Section 190 BNS (formerly Section 149 IPC) deals with common object. **Common Intention (Section 3(5) BNS)** Requires a pre-arranged plan and active participation. It is a rule of evidence and does not create a specific offense. **Common Object (Section 190 BNS)** Requires membership of an unlawful assembly of five or more persons. It creates a specific substantive offense. **Key Differences** Common intention requires a prior meeting of minds; common object does not. Common intention requires active participation; common object requires mere membership. **Landmark Case Laws** In Barendra Kumar Ghosh v. King Emperor, the court clarified the scope of common intention. In Masalti v. State of U.P., the court explained the requirements for common object. **Conclusion** Both provisions serve to hold individuals liable for acts committed by others, ensuring that participants in a crime cannot escape liability by claiming they did not personally commit the act.",
+      "answer_hinglish": "Summary: Common Intention (Section 3(5) BNS/34 IPC) matlab pehle se plan banakar kaam karna. Common Object (Section 190 BNS/149 IPC) matlab unlawful assembly ka part hona. Points: 1. Intention mein meeting of minds zaroori hai, object mein nahi. 2. Intention mein active participation chahiye, object mein sirf member hona kaafi hai. 3. Intention rule of evidence hai, object substantive offense hai. Memory Hook: 'Intention = Plan, Object = Gang'. Exam Tip: Section numbers zaroor likhein aur BNS/IPC dono mention karein."
+    },
+    {
+      "id": "C2",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Define Criminal Breach of Trust and distinguish it from Dishonest Misappropriation of Property.",
+      "question_hi": "आपराधिक न्यास भंग को परिभाषित कीजिए और इसे संपत्ति के बेईमानी से दुर्विनियोग से अलग कीजिए।",
+      "years": [
+        2021,
+        2024
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Introduction**\n\nChapters dealing with offences against property under the Bharatiya Nyaya Sanhita, 2023 (BNS) [formerly Indian Penal Code, 1860 (IPC)] punish distinct acts of wrongful appropriation. 'Dishonest misappropriation of property' under Section 314 BNS (formerly Section 403 IPC) and 'Criminal breach of trust' under Section 316 BNS (formerly Section 405 IPC) are two distinct crimes where property lawfully or innocently comes into the possession of the offender, but is subsequently converted for personal use fraudulently.\n\n**Dishonest Misappropriation of Property**\n\n- Definition: Section 314 BNS (formerly Section 403 IPC) states that whoever dishonestly misappropriates or converts to their own use any movable property shall be punished.\n- Key Ingredient: The initial possession of the property is acquired innocently, by accident, or lawfully without any criminal intent. The dishonest intent (mens rea) arises *subsequently* after taking possession.\n- Movable Property: This offence applies exclusively to movable property.\n- Example: A finds a valuable ring lying on the road. Knowing whose ring it is not, A takes it with the intention of selling it for personal gain rather than returning it to the owner. This is dishonest misappropriation.\n\n**Criminal Breach of Trust**\n\n- Definition: Section 316 BNS (formerly Section 405 IPC) states that whoever, being in any manner entrusted with property, or with any dominion over property, dishonestly misappropriates or converts to their own use that property, or uses or disposes of that property in violation of any direction of law prescribing the mode in which such trust is to be discharged, commits criminal breach of trust.\n- Key Ingredient: There must be an initial **entrustment** of property or dominion over property. The offender is handed over the property legally or contractually with a fiduciary duty.\n- Scope: It can apply to both movable and immovable property (though interpretation largely focuses on movable assets/funds).\n- Example: A, a warehouse manager, is entrusted with bags of grain for safe custody by B. A sells the grain and pockets the money. This is criminal breach of trust.\n\n**Distinction Between Dishonest Misappropriation and Criminal Breach of Trust**\n\n- **Entrustment vs Finding**: In criminal breach of trust, there is a prior 'entrustment' of property or dominion over it. In misappropriation, the property is usually found accidentally or comes into possession without formal entrustment.\n- **Fiduciary Relationship**: Criminal breach of trust strictly requires a fiduciary or contractual relationship of trust. Misappropriation requires no prior relationship.\n- **Severity of Offence**: Criminal breach of trust is viewed more seriously by the legislature because it involves a breach of confidence reposed in the accused.\n- **Section Numbers**: Misappropriation is governed by Section 314 BNS (formerly Section 403 IPC), whereas Criminal Breach of Trust is governed by Section 316 BNS (formerly Section 405 IPC).\n\n**Landmark Case Laws / Examples**\n\n- *Jaswantrai Manilal Akhaney v. State of Bombay (1956 SC)*: The Supreme Court held that 'entrustment' is the foundational element of criminal breach of trust, and there must be clear evidence of a trust reposed and a subsequent dishonest conversion.\n- *State of Gujarat v. Jaswantlal Nathalal (1968 SC)*: Clarified that the property must be entrusted to the accused so that they hold it in trust for some other person.\n\n**Conclusion**\n\nWhile both offences involve the dishonest conversion of property, the fundamental dividing line is the presence or absence of prior 'entrustment'. Section 314 BNS deals with accidental/innocent possession turning dishonest, while Section 316 BNS penalizes the violation of a sacred trust placed in an individual.",
+      "answer_hinglish": "**Simple Summary**\n\nJab koi kisi aur ki cheez ko chupke se apna bana le, toh woh do tarah ke offences ho sakte hain. Pehla, agar cheez raste mein mili ho aur use beimani se rakh le, toh woh hai **Dishonest Misappropriation** (Section 314 BNS / Section 403 IPC). Doosra, agar kisi ne bharosa karke koi cheez aapko saumpi (entrustment) ho aur aap use hadap lein, toh woh hai **Criminal Breach of Trust** (Section 316 BNS / Section 405 IPC).\n\n- **Misappropriation**: Cheez achanak ya bina entrustment ke hath lagi, aur baad mein intent kharab hua.\n- **Breach of Trust**: Pehle se entrustment (bharosa/contract) tha, aur aapne us bharose ko toda.\n- **Memory Hook**: 'Trust = Breach of Trust (Entrustment); Raste ki cheez = Misappropriation.'\n- **Exam Tip**: Difference likhte waqt 'Entrustment' shabd ka sabse bada role dikhayein kyunki wahi dono ko alag karta hai."
+    },
+    {
+      "id": "C3",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Discuss the law relating to insanity as a general exception.",
+      "question_hi": "विकृत-चित्तता (उन्माद) से संबंधित विधि की विवेचना कीजिए।",
+      "years": [
+        2023,
+        2024
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Introduction** Insanity is a complete defense under criminal law, based on the principle that a person who cannot understand the nature of their act due to mental incapacity should not be held criminally liable. **Legal Provision** Section 22 BNS (formerly Section 84 IPC) provides the defense of unsoundness of mind. **Essential Ingredients** The accused must be of unsound mind at the time of the act. The unsoundness must make the person incapable of knowing the nature of the act or that it is wrong or contrary to law. **Nature of Unsoundness** The law does not define 'insanity' medically; it focuses on the legal incapacity to understand the consequences of one's actions. **Burden of Proof** Under Section 105 of the Indian Evidence Act (now Section 108 BSA), the burden of proving the existence of circumstances bringing the case within the general exception lies on the accused. **Landmark Case Law** In the landmark case of R v. M'Naghten, the 'M'Naghten Rules' were established, which form the basis of Section 22 BNS. In State of Rajasthan v. Shera Ram, the court reiterated that the burden of proof is on the accused. **Conclusion** The defense of insanity is a narrow exception intended to protect those who are truly unable to form the necessary mens rea due to mental illness.",
+      "answer_hinglish": "Summary: Agar koi insaan mental illness ki wajah se ye nahi samajh pa raha ki wo kya kar raha hai, toh wo Section 22 BNS (formerly 84 IPC) ke andar bach sakta hai. Points: 1. Act ke time dimaagi halat kharab honi chahiye. 2. Accused ko ye nahi pata hona chahiye ki uska act galat ya illegal hai. 3. Burden of proof accused par hota hai (Section 108 BSA/105 IEA). Memory Hook: 'M'Naghten Rules = Insanity Defense'. Exam Tip: Medical insanity aur Legal insanity ka farq zaroor samjhayein."
+    },
+    {
+      "id": "C4",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Define crime and its essential elements. Discuss the stages of crime.",
+      "question_hi": "अपराध को परिभाषित कीजिए और इसके आवश्यक तत्वों का वर्णन कीजिए। अपराध की अवस्थाओं की विवेचना कीजिए।",
+      "years": [
+        2021,
+        2023
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Introduction** A crime is an act or omission forbidden by law, which is punishable by the state. It involves a breach of public rights and duties. **Essential Elements** Every crime requires four elements: (1) A human being, (2) Mens rea (guilty mind), (3) Actus reus (guilty act), and (4) Injury to another. **Stages of Crime** There are four stages: (1) Intention: The mental resolve to commit a crime. (2) Preparation: Arranging means for the crime. (3) Attempt: A direct movement towards the commission of the crime. (4) Accomplishment: The actual completion of the act. **Legal Framework** The BNS (formerly IPC) defines various offenses and prescribes punishments. Attempt to commit a crime is punishable under Section 62 BNS (formerly Section 511 IPC). **Mens Rea and Actus Reus** The maxim 'Actus non facit reum nisi mens sit rea' signifies that an act does not make one guilty unless the mind is also guilty. **Conclusion** Understanding the stages of crime is essential for determining criminal liability, as the law generally punishes acts rather than mere thoughts, except in cases of conspiracy or attempt.",
+      "answer_hinglish": "Summary: Crime wo act hai jo law mana karta hai. Iske 4 elements hain: Human, Mens Rea, Actus Reus, aur Injury. Stages: 1. Intention (sochna), 2. Preparation (taiyari), 3. Attempt (koshish), 4. Accomplishment (poora karna). Points: 1. Sirf sochne se crime nahi hota. 2. Attempt (Section 62 BNS/511 IPC) punishable hai. 3. Mens Rea (guilty mind) hona zaroori hai. Memory Hook: 'I-P-A-A' (Intention, Preparation, Attempt, Accomplishment). Exam Tip: Mens Rea ka matlab aur importance zaroor likhein."
+    },
+    {
+      "id": "C5",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Explain the law relating to Abetment with examples.",
+      "question_hi": "दुष्प्रेरण से संबंधित विधि की उदाहरण सहित विवेचना कीजिए।",
+      "years": [
+        2021,
+        2023
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Introduction** Abetment is defined under Section 45 BNS (formerly Section 107 IPC). It refers to the act of instigating, engaging in a conspiracy, or intentionally aiding a person to commit an offense. It is a substantive offense in itself, regardless of whether the main crime is committed. **Modes of Abetment** 1. Instigation: Provoking or inciting someone to commit a crime. 2. Conspiracy: Entering into a criminal agreement to perform an illegal act. 3. Intentional Aid: Providing the means or facilitating the commission of the crime. **Essential Ingredients** 1. Mens Rea: The abettor must have the intention to facilitate the crime. 2. Actus Reus: There must be an act of instigation or aid. 3. Independence: The abettor is liable even if the principal offender is not convicted. **Liability of the Abettor** Under Section 47 BNS (formerly Section 109 IPC), if the act abetted is committed in consequence of the abetment, the abettor is liable for the same punishment as the principal offender. **Landmark Case Laws** In *Queen Empress v. Mohit Pandey*, the court held that mere presence at the scene is not abetment; active participation or instigation is required. In *State of Bihar v. Laloo Prasad*, the court clarified that conspiracy requires a meeting of minds. **Conclusion** Abetment serves as a deterrent against those who orchestrate crimes from the shadows. It ensures that the mastermind behind a criminal act is held equally accountable under the law.",
+      "answer_hinglish": "Abetment ka matlab hai kisi ko crime karne ke liye uksana ya help karna. Summary: 1. Instigation (uksana), 2. Conspiracy (saajish), 3. Aid (madad). Section 45 BNS (formerly 107 IPC) iske main sections hain. Memory Hook: 'Uksana, Saajish, aur Madad'—ye teen words yaad rakho. Exam Tip: Hamesha mention karo ki abettor tab bhi liable hai agar main crime na ho, bas uski 'intent' honi chahiye."
+    },
+    {
+      "id": "B1",
+      "section": "B",
+      "marks": 10,
+      "question_en": "Explain the criminal liability of children below the age of 7 and 12 years.",
+      "question_hi": "7 वर्ष से कम आयु और 12 वर्ष से कम आयु के बच्चों के आपराधिक दायित्व की व्याख्या कीजिए।",
+      "years": [
+        2021,
+        2024
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Legal Provisions** The criminal liability of children is governed by Section 20 BNS (formerly Section 82 IPC) and Section 21 BNS (formerly Section 83 IPC). **Children Under 7 Years** Under Section 20 BNS, nothing is an offense which is done by a child under 7 years of age. This is based on the principle 'doli incapax', meaning a child lacks the mental capacity to form criminal intent. **Children Between 7 and 12 Years** Under Section 21 BNS, an act done by a child above 7 but under 12 is not an offense if the child has not attained sufficient maturity of understanding to judge the nature and consequences of their conduct. **Conclusion** The law presumes that children lack the 'mens rea' necessary for criminal liability, providing them absolute immunity below 7 and conditional immunity between 7 and 12.",
+      "answer_hinglish": "Bachon ke liye law bahut protective hai. Summary: 1. Under 7 years: Absolute immunity (Section 20 BNS/82 IPC). 2. 7 to 12 years: Conditional immunity (Section 21 BNS/83 IPC) agar bachha samajhdaar nahi hai. Memory Hook: '7 is absolute, 12 is conditional'. Exam Tip: 'Doli incapax' term zaroor likhna, iska matlab hai 'incapable of forming intent'."
+    },
+    {
+      "id": "B2",
+      "section": "B",
+      "marks": 10,
+      "question_en": "Distinguish between wrongful restraint and wrongful confinement.",
+      "question_hi": "सदोष अवरोध और सदोष परिरोध में अंतर स्पष्ट कीजिए।",
+      "years": [
+        2021,
+        2023
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Wrongful Restraint** Defined under Section 140 BNS (formerly Section 339 IPC), it occurs when a person is voluntarily obstructed from proceeding in any direction in which they have a right to proceed. It is a partial restriction on movement. **Wrongful Confinement** Defined under Section 141 BNS (formerly Section 340 IPC), it is a more serious offense where a person is wrongfully restrained in such a manner as to prevent them from proceeding beyond certain circumscribing limits. It is a total restriction on movement. **Key Differences** 1. Scope: Restraint is partial; Confinement is total. 2. Severity: Confinement is considered a graver offense as it involves keeping a person within defined boundaries. 3. Punishment: Confinement carries a higher penalty due to the deprivation of liberty. **Conclusion** While both offenses violate personal liberty, the distinction lies in the degree of restriction imposed on the victim's freedom of movement.",
+      "answer_hinglish": "Wrongful Restraint vs Confinement. Summary: Restraint (Section 140 BNS/339 IPC) matlab rasta rokna (partial). Confinement (Section 141 BNS/340 IPC) matlab ek room ya area mein band kar dena (total). Memory Hook: 'Restraint = Rasta, Confinement = Cage'. Exam Tip: Difference table format mein likhna aur sections zaroor quote karna."
+    },
+    {
+      "id": "B3",
+      "section": "B",
+      "marks": 10,
+      "question_en": "Define kidnapping and abduction and distinguish between them.",
+      "question_hi": "व्यपहरण और अपहरण को परिभाषित कीजिए और इनमें अंतर स्पष्ट कीजिए।",
+      "years": [
+        2021,
+        2023
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Introduction** Kidnapping and abduction are distinct offences against the human body under the Bharatiya Nyaya Sanhita (BNS), 2023. While kidnapping involves taking a person out of lawful guardianship, abduction involves the use of force or deceit to compel a person to move. **Definition of Kidnapping** Under Section 137 BNS (formerly Section 359 IPC), kidnapping is classified into two types: kidnapping from India and kidnapping from lawful guardianship. It involves the removal of a minor (under 16 for boys, 18 for girls) or a person of unsound mind without the consent of their guardian. **Definition of Abduction** Under Section 139 BNS (formerly Section 362 IPC), abduction occurs when a person is compelled by force or deceitful means to go from any place. Unlike kidnapping, abduction can be committed against a person of any age. **Key Distinctions** * Kidnapping is always against a minor or person of unsound mind; abduction applies to any person. * Kidnapping is a complete offence the moment the person is taken; abduction is a continuing offence. * Consent of the victim is irrelevant in kidnapping; in abduction, the use of force or deceit is the primary element. **Conclusion** While kidnapping focuses on the violation of guardianship, abduction focuses on the violation of individual liberty through coercion.",
+      "answer_hinglish": "Summary: Kidnapping minor ko bina permission le jana hai, abduction kisi ko bhi force se move karna hai. Points: 1. Kidnapping (Section 137 BNS/359 IPC) sirf minors ya unsound mind ke liye hai. 2. Abduction (Section 139 BNS/362 IPC) kisi bhi age ke person ke sath ho sakta hai. 3. Kidnapping mein guardian ki consent zaroori hai, abduction mein force/deceit zaroori hai. Memory Hook: Kidnapping = Guardianship violation; Abduction = Forceful movement. Exam Tip: Always mention that kidnapping is a specific offence, while abduction is a general offence involving force."
+    },
+    {
+      "id": "A1",
+      "section": "A",
+      "marks": 4,
+      "question_en": "Define Hurt.",
+      "question_hi": "उपहति को परिभाषित कीजिए।",
+      "years": [
+        2023,
+        2024
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Definition of Hurt**\n\nUnder **Section 115(1) BNS (formerly Section 319 IPC)**, whoever causes bodily pain, disease, or infirmity to any person is said to cause hurt. The definition is wide enough to encompass any physical discomfort or mental disorder caused through physical impact, provided it causes temporary impairment of physical or mental health.\n\n* **Bodily Pain:** Any physical injury resulting in pain, such as a slap, punch, or bruise.\n* **Disease:** Transmitting or causing a bodily illness or infection.\n* **Infirmity:** Temporary mental or physical weakness or functional impairment of an organ.\n\n**Conclusion:** Hurt forms the baseline for lesser physical offenses, distinguishing simple assaults from grievous bodily harm.",
+      "answer_hinglish": "**Simple Summary:** Jab koi vyakti kisi ko sharirik dard (bodily pain), bimari (disease), ya ashakti (infirmity) deta hai, toh use 'Hurt' yaani upahati kaha jata hai **Section 115(1) BNS (formerly Section 319 IPC)** ke tahat.\n\n* **Pain:** Chot lagne par dard hona.\n* **Disease:** Bimari failana.\n* **Infirmity:** Sharirik ya mansik kamzori.\n\n**Memory Hook:** Hurt = H se Harm aur Pain jo temporary hota hai.\n\n**Exam Tip:** Hurt simple physical injury hai; agar yeh permanent ho jaye toh yeh Grievous Hurt (**Section 117 BNS / Section 320 IPC**) ban jaati hai."
+    },
+    {
+      "id": "A2",
+      "section": "A",
+      "marks": 4,
+      "question_en": "Define Forgery.",
+      "question_hi": "कूट रचना को परिभाषित कीजिए।",
+      "years": [
+        2021,
+        2023
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Definition of Forgery** Forgery is defined under Section 336 BNS (formerly Section 463 IPC). It involves making a false document or part of a document with the intent to cause damage or injury to the public or any person. **Key Elements** * Making a false document or electronic record. * Dishonest or fraudulent intent. * Intent to support a claim or title, or to cause someone to part with property. Forgery is a serious offence against property and public trust, punishable under Section 338 BNS (formerly Section 465 IPC).",
+      "answer_hinglish": "Summary: Jab koi galat document banata hai taaki kisi ko dhoka de sake, use forgery kehte hain. Points: 1. Section 336 BNS (formerly 463 IPC) ke under aata hai. 2. Intent 'dishonest' ya 'fraudulent' hona chahiye. 3. Isme document ya electronic record dono shamil hain. Exam Tip: Forgery ke liye 'false document' ka hona zaroori hai, sirf signature copy karna kafi nahi hai."
+    },
+    {
+      "id": "A3",
+      "section": "A",
+      "marks": 4,
+      "question_en": "Define Abettor.",
+      "question_hi": "अभिप्रेरक (दुष्प्रेरक) कौन होता है?",
+      "years": [
+        2024
+      ],
+      "repeat_count": 1,
+      "badge": "important",
+      "answer_en": "**Definition of an Abettor**\n\nAn abettor is a person who instigates the commission of an offense, engages in a conspiracy for its commission, or intentionally aids an illegal act by an act or illegal omission under **Section 45 BNS (formerly Section 107 IPC)**. The abettor is liable for criminal abetment regardless of whether the act abetted is committed or not, provided the requisite criminal intent is present.\n\n* **Instigation:** Pushing, encouraging, or provoking someone actively to commit a crime.\n* **Conspiracy:** Entering into an agreement with one or more persons to do or get an illegal act done.\n* **Intentional Aid:** Providing logistical support, weapons, or vital information to facilitate the crime.\n\n**Conclusion:** An abettor shares constructive criminal liability for the offenses that naturally flow from their abetment.",
+      "answer_hinglish": "**Simple Summary:** Abettor wo vyakti hota hai jo kisi crime ko karne ke liye kisi ko uksata hai (instigate karta hai), criminal conspiracy mein shamil hota hai, ya intentionally help ya aid karta hai **Section 45 BNS (formerly Section 107 IPC)** ke antargat.\n\n* **Instigation:** Kisi ko crime ke liye bhadkana.\n* **Conspiracy:** Saazish rachna.\n* **Aid:** Illegal act mein madad karna.\n\n**Memory Hook:** Abettor = Actor behind the crime (Jo peeche se uksata hai).\n\n**Exam Tip:** Hamesha yaad rakhein ki abetment ke liye crime ka execute hona zaroori nahi hai, instigation apne aap mein offence ban sakta hai."
+    },
+    {
+      "id": "A4",
+      "section": "A",
+      "marks": 4,
+      "question_en": "Define Conspiracy.",
+      "question_hi": "षड्यंत्र को परिभाषित कीजिए।",
+      "years": [
+        2023
+      ],
+      "repeat_count": 1,
+      "badge": "important",
+      "answer_en": "**Definition of Conspiracy** Criminal Conspiracy is defined under Section 61 BNS (formerly Section 120A IPC). It occurs when two or more persons agree to do, or cause to be done, an illegal act or an act which is not illegal by illegal means. **Key Elements** * Agreement between two or more persons. * The object of the agreement must be an illegal act or a legal act done by illegal means. * No overt act is required for the offence to be complete, provided the agreement exists. Criminal conspiracy is a substantive offence under the BNS.",
+      "answer_hinglish": "Summary: Jab do ya do se zyada log milkar koi illegal kaam karne ka plan banate hain, use conspiracy kehte hain. Points: 1. Section 61 BNS (formerly 120A IPC) mein defined hai. 2. Sirf agreement hona hi kaafi hai, kaam hona zaroori nahi. 3. Illegal act ya legal act by illegal means dono cover hote hain. Exam Tip: Conspiracy mein 'meeting of minds' (agreement) sabse important element hai."
+    },
+    {
+      "id": "A5",
+      "section": "A",
+      "marks": 4,
+      "question_en": "What is Mens Rea?",
+      "question_hi": "दुराशय (Mens Rea) क्या है?",
+      "years": [
+        2021
+      ],
+      "repeat_count": 1,
+      "badge": "important",
+      "answer_en": "**Definition of Mens Rea**\nMens Rea is a Latin legal maxim meaning 'guilty mind'. It is the fundamental principle of criminal law that a person cannot be held criminally liable unless they had a blameworthy state of mind at the time of committing the actus reus (guilty act).\n\n**Key Characteristics**\n* It signifies the intention, knowledge, or recklessness required to commit a crime.\n* It distinguishes between an accidental act and a criminal act.\n* Under the Bharatiya Nyaya Sanhita (BNS), the requirement of mens rea is embedded in terms like 'intentionally', 'knowingly', or 'voluntarily'.\n\n**Legal Context**\nWhile the BNS does not define 'mens rea' as a single term, it is inherent in the definitions of offences, such as Section 103 BNS (formerly Section 302 IPC) regarding murder, which requires the 'intention' to cause death. In *State of Maharashtra v. Mayer Hans George*, the Supreme Court emphasized that mens rea is an essential element of a crime unless expressly excluded by the statute.",
+      "answer_hinglish": "Mens Rea ka matlab hota hai 'guilty mind' yaani apradh karne ka irada. Criminal law ka basic rule hai: 'Actus non facit reum nisi mens sit rea' (sirf act karne se koi apradhi nahi banta, jab tak uska irada galat na ho).\n\n* Iska matlab hai ki accused ko pata hona chahiye ki wo kya kar raha hai.\n* Ye intention, knowledge, ya recklessness ko cover karta hai.\n* BNS mein ise 'intentionally' ya 'knowingly' jaise words se dikhaya gaya hai, jaise Section 103 BNS (formerly Section 302 IPC) mein murder ke liye intention zaroori hai.\n\nMemory Hook: 'M' se Mens Rea, 'M' se Mind. Agar mind guilty nahi, toh crime nahi.\nExam Tip: Hamesha mention karein ki mens rea tabhi zaroori hai jab statute mein 'intentionally' ya 'voluntarily' jaise words use huye ho."
+    }
+  ],
+  "aliases": [
+    "506",
+    "BCL-506",
+    "IPC",
+    "BNS",
+    "Indian Penal Code",
+    "Law of Crimes",
+    "Bharatiya Nyaya Sanhita",
+    "BL-6001",
+    "2093",
+    "6114",
+    "2086N",
+    "BCL-5006",
+    "NS-3818",
+    "NS-3021",
+    "3021"
+  ]
+}

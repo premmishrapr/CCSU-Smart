@@ -1,0 +1,50 @@
+{
+  "code": "BL-3001",
+  "display_code": "BL-3001",
+  "course": "BALLB",
+  "semester": 3,
+  "title": "General English-III (Communication Skills)",
+  "archived_year": 2019,
+  "archived_at": "2026-12-27",
+  "reason": "Rolled out of Top-5 latest years window",
+  "questions": [
+    {
+      "id": "C6",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Discuss the main theme and character analysis of the story 'The Lament' by Anton P. Chekhov.",
+      "question_hi": "एंथोन चेखव की कहानी 'द लैमेंट' (The Lament) के मुख्य विषय और चरित्र विश्लेषण पर चर्चा करें।",
+      "years": [
+        2014,
+        2017,
+        2019,
+        2022
+      ]
+    },
+    {
+      "id": "C7",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Analyze the theme and significance of 'The Gift of the Magi' by O. Henry or 'The Eyes Are Not Here' by Ruskin Bond.",
+      "question_hi": "ओ. हेनरी की कहानी 'द गिफ्ट ऑफ़ द मागी' या रस्किन बॉन्ड की 'द आइज आर नॉट हियर' के विषय और महत्व का विश्लेषण करें।",
+      "years": [
+        2016,
+        2018,
+        2019,
+        2022
+      ]
+    },
+    {
+      "id": "C9",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Critically analyze Mulk Raj Anand's short story 'The Barber's Trade Union' and its underlying social themes.",
+      "question_hi": "मल्क राज आनंद की लघु कथा 'द बारबर्स ट्रेड यूनियन' और उसके अंतःस्थ सामाजिक विषयों का आलोचनात्मक विश्लेषण करें।",
+      "years": [
+        2016,
+        2019,
+        2022
+      ]
+    }
+  ]
+}

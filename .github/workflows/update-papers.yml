@@ -1,0 +1,98 @@
+name: Rolling Top-5 Question Paper Updater
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "incoming_papers/**"
+      - "!incoming_papers/processed/**"
+      - "!incoming_papers/README.md"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Run in dry-run mode (no file mutations or PR)"
+        required: false
+        default: "false"
+        type: choice
+        options: ["false", "true"]
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  update-top5:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Set up Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Install Python dependencies
+        run: pip install -r scripts/requirements.txt
+
+      - name: Check GEMINI_API_KEY secret
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          if [ -z "$GEMINI_API_KEY" ]; then
+            echo "::error::GEMINI_API_KEY repository secret is not configured."
+            exit 1
+          fi
+
+      - name: Run Rolling Top-5 updater
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          if [ "${{ github.event.inputs.dry_run }}" = "true" ]; then
+            python scripts/update_top5_papers.py --dry-run
+          else
+            python scripts/update_top5_papers.py
+          fi
+
+      - name: Validate JSON, SEO pages, and JS syntax
+        if: github.event.inputs.dry_run != 'true'
+        run: |
+          python -c "
+          import json, pathlib
+          for fp in sorted(pathlib.Path('data/subjects').glob('*.json')):
+              json.loads(fp.read_text(encoding='utf-8'))
+          json.loads(pathlib.Path('data/catalog.json').read_text(encoding='utf-8'))
+          print('All JSON files valid.')
+          "
+          python scripts/build_seo_pages.py
+          node --check app.js
+          node --check sw.js
+
+      - name: Open review Pull Request (never overwrite main directly)
+        if: github.event.inputs.dry_run != 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ -z "$(git status --porcelain)" ]; then
+            echo "No changes produced."
+            exit 0
+          fi
+          BRANCH="auto/top5-papers-${{ github.run_id }}"
+          git config user.name "ccsu-smart-bot"
+          git config user.email "ccsu-smart-bot@users.noreply.github.com"
+          git checkout -b "$BRANCH"
+          git add data/ incoming_papers/ subject/ ballb/ llb/ bcomllb/ sitemap.xml robots.txt sw.js
+          git commit -m "chore(papers): rolling Top-5 update (run ${{ github.run_id }})"
+          git push origin "$BRANCH"
+          gh pr create \
+            --base main \
+            --head "$BRANCH" \
+            --title "Rolling Top-5 question paper update (run ${{ github.run_id }})" \
+            --body "Automated extraction from \`incoming_papers/\`. Please verify extracted questions, dual 2023/old Act citations (where applicable), archived oldest-year snapshots in \`data/archive/\`, and SEO diff before merging and deploying to Firebase Hosting."

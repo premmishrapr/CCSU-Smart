@@ -1,0 +1,155 @@
+{
+  "code": "BL-2002",
+  "display_code": "BL-2002",
+  "course": "BALLB",
+  "semester": 2,
+  "title": "Sociology-II",
+  "archived_year": 2017,
+  "archived_at": "2026-12-27",
+  "reason": "Rolled out of Top-5 latest years window",
+  "questions": [
+    {
+      "id": "C3",
+      "section": "C",
+      "marks": 20,
+      "question_en": "What is Communalism? Explain its causes and consequences for Indian Society.",
+      "question_hi": "सामप्रदायिकता किसे कहते हैं? भारतीय समाज इसके कारणों एवं परिणामों की व्याख्या कीजिये।",
+      "years": [
+        2017,
+        2019,
+        2023,
+        2024,
+        2026
+      ]
+    },
+    {
+      "id": "C5",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Discuss the social impact of Urbanization in India.",
+      "question_hi": "भारत में नगरीकरण के सामाजिक प्रभाव की विवेचना कीजिये।",
+      "years": [
+        2017,
+        2018,
+        2022,
+        2025,
+        2026
+      ]
+    },
+    {
+      "id": "C6",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Define class. How class is different from caste? Give examples.",
+      "question_hi": "वर्ग की परिभाषा दीजिए। वर्ग, जाति से किस प्रकार भिन्न है? उदाहरण दीजिए।",
+      "years": [
+        2017,
+        2019
+      ]
+    },
+    {
+      "id": "C7",
+      "section": "C",
+      "marks": 20,
+      "question_en": "What is Jajmani system? Discuss its merits and demerits.",
+      "question_hi": "जजमानी व्यवस्था क्या है? इसके गुणों एवं अवगुणों की विवेचना कीजिए।",
+      "years": [
+        2017,
+        2018,
+        2019
+      ]
+    },
+    {
+      "id": "C8",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Critically examine Weber's views on the bases of legitimacy.",
+      "question_hi": "वैधता के आधारों के बारे में वेबर के विचारों का आलोचनात्मक परीक्षण कीजिए।",
+      "years": [
+        2017,
+        2018
+      ]
+    },
+    {
+      "id": "B5",
+      "section": "B",
+      "marks": 10,
+      "question_en": "Discuss the place of tribals in Indian society.",
+      "question_hi": "भारतीय समाज में आदिवासियों के स्थान की विवेचना कीजिए।",
+      "years": [
+        2017
+      ]
+    },
+    {
+      "id": "B6",
+      "section": "B",
+      "marks": 10,
+      "question_en": "Why Sanskritization leads to only positional change and not structural change?",
+      "question_hi": "संस्कृतिकरण से केवल पदमूलक न कि सांस्कृतिक परिवर्तन क्यों होते हैं ?",
+      "years": [
+        2017
+      ]
+    },
+    {
+      "id": "B7",
+      "section": "B",
+      "marks": 10,
+      "question_en": "How can Casteism be eradicated in Indian society?",
+      "question_hi": "भारतीय समाज में जातिवाद को कैसे समाप्त किया जा सकता है?",
+      "years": [
+        2017
+      ]
+    },
+    {
+      "id": "A6",
+      "section": "A",
+      "marks": 4,
+      "question_en": "Who are Scheduled Castes?",
+      "question_hi": "अनुसूचित जातियाँ किसे कहते हैं ?",
+      "years": [
+        2017
+      ]
+    },
+    {
+      "id": "A7",
+      "section": "A",
+      "marks": 4,
+      "question_en": "Distinguish between Custom and Law.",
+      "question_hi": "प्रथा एवं विधि में भेद स्पष्ट कीजिए।",
+      "years": [
+        2017,
+        2018
+      ]
+    },
+    {
+      "id": "A8",
+      "section": "A",
+      "marks": 4,
+      "question_en": "Define profession.",
+      "question_hi": "वृत्ति की परिभाषा दीजिए।",
+      "years": [
+        2017
+      ]
+    },
+    {
+      "id": "A9",
+      "section": "A",
+      "marks": 4,
+      "question_en": "Who has said that 'Caste is a closed class'?",
+      "question_hi": "किसने कहा है कि 'जाति एक बन्द वर्ग है'?",
+      "years": [
+        2017
+      ]
+    },
+    {
+      "id": "A10",
+      "section": "A",
+      "marks": 4,
+      "question_en": "Write down the name of book written by T. B. Bottomore.",
+      "question_hi": "टी.बी. बॉटोमोर द्वारा लिखित पुस्तक का नाम लिखिए।",
+      "years": [
+        2017
+      ]
+    }
+  ]
+}

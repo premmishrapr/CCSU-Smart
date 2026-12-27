@@ -1,0 +1,78 @@
+{
+  "code": "BL-6006",
+  "display_code": "BL-6006",
+  "course": "BALLB",
+  "semester": 6,
+  "title": "Environmental Law",
+  "archived_year": 2019,
+  "archived_at": "2026-12-27",
+  "reason": "Rolled out of Top-5 latest years window",
+  "questions": [
+    {
+      "id": "C1",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Discuss the role of Public Interest Litigation in the protection of environment with the help of decided cases.",
+      "question_hi": "पर्यावरण संरक्षण में लोक हित वाद की भूमिका की विवेचना कीजिए। निर्णित वादों की सहायता से उत्तर लिखिए।",
+      "years": [
+        2019,
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ]
+    },
+    {
+      "id": "C4",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Discuss the constitutional provisions relating to the protection of the environment in India.",
+      "question_hi": "भारतीय संविधान के अंतर्गत पर्यावरण संरक्षण संबंधी प्रावधानों की विवेचना कीजिए।",
+      "years": [
+        2019,
+        2022,
+        2024,
+        2025
+      ]
+    },
+    {
+      "id": "B2",
+      "section": "B",
+      "marks": 10,
+      "question_en": "Discuss the provisions of Section 133 of Cr.P.C. in relation to environmental protection.",
+      "question_hi": "पर्यावरण संरक्षण के संदर्भ में दण्ड प्रक्रिया संहिता (Cr.P.C.) की धारा 133 के उपबन्धों की व्याख्या कीजिए।",
+      "years": [
+        2019,
+        2022,
+        2024
+      ]
+    },
+    {
+      "id": "A1",
+      "section": "A",
+      "marks": 4,
+      "question_en": "What do you mean by Acid Rain?",
+      "question_hi": "अम्लीय वर्षा से आप क्या समझते हैं?",
+      "years": [
+        2019,
+        2023,
+        2025,
+        2026
+      ]
+    },
+    {
+      "id": "A2",
+      "section": "A",
+      "marks": 4,
+      "question_en": "Define Environment.",
+      "question_hi": "पर्यावरण को परिभाषित कीजिए।",
+      "years": [
+        2019,
+        2022,
+        2023,
+        2025
+      ]
+    }
+  ]
+}

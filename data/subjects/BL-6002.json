@@ -1,0 +1,243 @@
+{
+  "course": "BALLB",
+  "semester": 6,
+  "code": "BL-6002",
+  "title": "FAMILY LAW-II (Muslim Law)",
+  "paper_code": "2089N / 2096 / 6117 / NS-3447",
+  "max_marks": 100,
+  "years_covered": [
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "status": "Auto-Processed via Gemini 2.5 Flash",
+  "questions": [
+    {
+      "id": "C1",
+      "section": "C",
+      "marks": 20,
+      "question_en": "What are the various sources of Muslim Law? Discuss the role of Quran as a primary source of Muslim law.",
+      "question_hi": "मुस्लिम विधि के विभिन्न स्रोतों का वर्णन कीजिए। मुस्लिम विधि में कुरान की एक प्रमुख स्रोत के रूप में व्याख्या कीजिए।",
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "repeat_count": 4,
+      "badge": "sure-shot",
+      "answer_en": "**Introduction**\nMuslim Law (Shariat) governs the personal matters of Muslims in India. Unlike codified statutes, Islamic jurisprudence is derived from diverse foundational sources categorized into primary and secondary sources.\n\n**1. The Quran as the Primary Source**\n- The Quran is the supreme and paramount source of Islamic law, believed by Muslims to be the direct word of God revealed to Prophet Muhammad.\n- It contains approximately 6,000 verses, out of which about 80 deal strictly with legal injunctions regarding marriage, inheritance, divorce, and contracts.\n\n**2. Sunna and Hadith (Traditions of the Prophet)**\n- Sunna represents the practice and path of the Prophet, while Hadith comprises his recorded sayings and approvals.\n- They supplement the Quran by explaining ambiguous verses and providing concrete precedents for legal administration.\n\n**3. Ijma (Consensus of Jurists)**\n- When both Quran and Sunna are silent on a matter, Ijma refers to the unanimous agreement of Islamic jurists (Mujtahids) of a particular age on a legal question.\n\n**4. Qiyas (Analogical Deduction)**\n- Qiyas involves analogical reasoning where a rule from an existing text (Quran or Sunna) is applied to a new situation having the same effective cause (Illat).\n\n**5. Shias and Sunnis Divergence in Sources**\n- While Sunnis accept Ijma and Qiyas extensively, Shia jurisprudence places greater emphasis on traditions reported by the Prophet’s family (Ahl al-Bayt) and rejects analogical deduction in favor of reason (Aql).\n\n**Landmark Case Laws/Examples**\nIn *Abdul Fata v. Rasamaya Dhur Choudhury*, the Privy Council emphasized the divine nature of Islamic legal sources and the limitation of judicial interpretation contrary to established texts.\n\n**Conclusion**\nThe sources of Muslim law present a harmonious blend of divine revelation and juristic reasoning, providing a comprehensive framework for personal status governance.",
+      "answer_hinglish": "**2-Minute Breakdown**\n- **Simple Summary**: Muslim law sources are split into primary (Quran, Hadith) and secondary (Ijma, Qiyas).\n- Quran is God's direct word; Sunna/Hadith are Prophet's actions/words.\n- Ijma is jurists' consensus; Qiyas is analogical deduction.\n- **Memory Hook**: \"Q-S-I-Q\" -> Quran, Sunna, Ijma, Qiyas.\n- **Exam Tip**: Emphasize that Quran is the supreme legal authority but contains limited direct legal verses."
+    },
+    {
+      "id": "C2",
+      "section": "C",
+      "marks": 20,
+      "question_en": "What are the essential elements of a valid Muslim marriage (Nikah)? Explain its legal nature and effects.",
+      "question_hi": "मुस्लिम विवाह (निकाह) के आवश्यक तत्वों की व्याख्या कीजिए। इसकी विधिक प्रकृति एवं प्रभावों को समझाइये।",
+      "years": [
+        2022,
+        2023,
+        2025
+      ],
+      "repeat_count": 3,
+      "badge": "high-chance",
+      "answer_en": "**Introduction**\nUnder Muslim law, marriage (Nikah) is defined as a contract for the purpose of legalizing sexual intercourse and procreation of children. It forms the foundation of Muslim family life and imposes reciprocal rights and duties.\n\n**1. Essential Elements of Nikah**\n- **Proposal and Acceptance (Offer and Acceptance):** There must be a clear proposal (*Ijab*) by or on behalf of one party and acceptance (*Qabul*) by the other in the same meeting (*Majlis*).\n- **Competent Parties:** Both parties must have attained puberty (usually presumed at 15 years under Muslim law) and be of sound mind.\n- **Free Consent:** Consent must be voluntary, uninfluenced by coercion, fraud, or mistake.\n- **Witnesses:** For Sunnis, the presence of at least two sane, adult male witnesses (or one male and two females) is mandatory for validity, while Shias do not require witnesses at the time of contract.\n\n**2. Legal Nature of Muslim Marriage**\n- Jurists like Abdul Rahim describe Nikah as a civil contract (*Aqd*) rather than a sacrament, because it is brought about by offer and acceptance and creates mutual civil rights.\n- However, it has religious and spiritual dimensions as it is recommended by the Prophet.\n\n**3. Legal Effects and Consequences**\n- Sexual intercourse between the parties becomes lawful.\n- The wife becomes entitled to claim Dower (*Mahr*) and maintenance (*Nafaqah*).\n- Mutual rights of inheritance arise between husband and wife.\n- Prohibited degrees of relationship apply to prevent marriage.\n\n**Landmark Case Laws/Examples**\nIn *Abdul Kadir v. Salima* (1886), Justice Mahmood classically observed that Muslim marriage is essentially in the nature of a civil contract.\n\n**Conclusion**\nNikah balances contractual freedom with sacred societal obligations, maintaining strict safeguards for women's financial and personal security.",
+      "answer_hinglish": "**2-Minute Breakdown**\n- **Simple Summary**: Nikah is a civil contract requiring proposal, acceptance, competent sane/pubescent parties, and witnesses (Sunni).\n- Creates mutual rights like Mahr, maintenance, and inheritance.\n- **Memory Hook**: \"PAC-W\" -> Proposal, Acceptance, Competence, Witnesses.\n- **Exam Tip**: Quote Justice Mahmood from *Abdul Kadir v. Salima* for maximum marks."
+    },
+    {
+      "id": "C3",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Define Waqf and explain its essential elements. How can a private waqf (Waqf-al-aulad) be established?",
+      "question_hi": "वक्फ को परिभाषित कीजिए। वैध वक्फ के आवश्यक तत्वों की व्याख्या कीजिए। एक निजी वक्फ (वक्फ-अल-औलाद) कैसे स्थापित किया जाता है?",
+      "years": [
+        2022,
+        2023,
+        2024,
+        2026
+      ],
+      "repeat_count": 4,
+      "badge": "sure-shot",
+      "answer_en": "**Introduction**\nWaqf is a unique institution under Muslim law involving the permanent dedication of movable or immovable property for religious, charitable, or pious purposes as recognized by Islamic law.\n\n**1. Definition and Essentials of Waqf**\n- Defined under Section 3(r) of the Waqf Act, 1995 as the permanent dedication by a person professing Islam of any movable or immovable property for any purpose recognized by Muslim law as pious, religious, or charitable.\n- **Essentials:**\n  - Permanent dedication of property.\n  - Competent wakif (dedicator of sound mind and majority).\n  - Subject matter must belong to the wakif.\n  - Object must be pious, religious, or charitable.\n\n**2. Establishment of Waqf-al-Aulad (Private Waqf)**\n- A Waqf-al-Aulad is a waqf created primarily for the benefit of the wakif’s family, children, and descendants, with an ultimate dedication to poor people or charitable causes.\n- Historically controversial, it received legislative protection under the Mussalman Wakf Validating Act, 1913, which permitted creation of waqfs for family maintenance provided there is an ultimate gift to charity.\n\n**3. Role of Mutawalli**\n- A Mutawalli is the manager or superintendent of the waqf property, not an owner. He is appointed by the wakif, court, or Waqf Board.\n\n**Landmark Case Laws/Examples**\nIn *Malkin v. Mumtaz Bibi*, the Privy Council held that a family waqf is valid if the ultimate benefit goes to charity, overcoming the strict ruling in *Abdul Fata v. Rasamaya*.\n\n**Conclusion**\nWaqf safeguards community welfare and family continuity through pious endowments, strictly governed by statutory Waqf Boards today.",
+      "answer_hinglish": "**2-Minute Breakdown**\n- **Simple Summary**: Waqf is permanent dedication of property for charitable/religious goals.\n- Waqf-al-aulad supports family first, with ultimate charity.\n- **Memory Hook**: \"P-O-S-C\" -> Permanent, Owner, Subject, Charity.\n- **Exam Tip**: Always mention the Mussalman Wakf Validating Act, 1913 when discussing family waqfs."
+    },
+    {
+      "id": "C4",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Discuss in detail the various schools of Muslim Law and their primary points of divergence.",
+      "question_hi": "मुस्लिम विधि की विभिन्न शाखाओं (स्कूलों) एवं उनके मुख्य मतभेदों की विस्तृत व्याख्या कीजिए।",
+      "years": [
+        2022,
+        2024,
+        2025
+      ],
+      "repeat_count": 3,
+      "badge": "high-chance",
+      "answer_en": "**Introduction**\nIslamic law is categorized into various schools of thought (*Madhhabs*) that emerged due to differences in juristic interpretation, methodology, and socio-political context following the Prophet's demise.\n\n**1. Sunni Schools of Law**\n- **Hanafi School:** Founded by Imam Abu Hanifa, it is the most dominant school in India. It places great reliance on custom (*Urf*) and juristic preference (*Istihsan*) alongside tradition.\n- **Maliki School:** Founded by Imam Malik in Medina, heavily relying on the living traditions and practices of the people of Medina.\n- **Shafi'i School:** Founded by Imam Shafi'i, who bridged traditionalists and rationalists, strictly prioritizing Hadith over local custom.\n- **Hanbali School:** Founded by Imam Ahmad bin Hanbal, known for strict literalism and adherence to strict traditional texts.\n\n**2. Shia Schools of Law**\n- **Ithna Ashari (Twelver Shia):** The principal Shia school in India, believing in twelve infallible Imams. They accept temporary marriage (*Muta*) and strict inheritance rules.\n- **Ismaili (Seveners) and Zaydi Schools:** Other Shia sub-sects with distinct governance on imamate and family rights.\n\n**3. Major Points of Divergence**\n- Witnesses in marriage (Sunnis require witnesses; Shias do not).\n- Validity of Muta marriage (recognized by Shias, void for Sunnis).\n- Rules of inheritance and pre-emption rights.\n\n**Landmark Case Laws/Examples**\nIn matters of succession and marriage, Indian courts apply the personal law of the respective school to which the litigant belongs.\n\n**Conclusion**\nDiversity in schools of Muslim law demonstrates the dynamic and adaptable nature of Islamic jurisprudence across different cultures.",
+      "answer_hinglish": "**2-Minute Breakdown**\n- **Simple Summary**: Muslim law splits into Sunni (Hanafi, Maliki, Shafi'i, Hanbali) and Shia (Twelver, etc.).\n- Hanafi is most popular in India.\n- **Memory Hook**: \"H-M-S-H\" for Sunnis -> Hanafi, Maliki, Shafi'i, Hanbali.\n- **Exam Tip**: Highlight Hanafi dominance in Indian courts."
+    },
+    {
+      "id": "C5",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Define 'Hiba' (Gift) in detail. Differentiate it from a 'Will' (Wasiyat) under Muslim Law.",
+      "question_hi": "हिबा (दान) को विस्तार से परिभाषित कीजिए। मुस्लिम विधि के अंतर्गत 'हिबा' एवं 'वसीयत' में अंतर स्पष्ट कीजिए।",
+      "years": [
+        2022,
+        2023,
+        2026
+      ],
+      "repeat_count": 3,
+      "badge": "high-chance",
+      "answer_en": "**Introduction**\nUnder Muslim law, property transfer can take inter vivos forms like Hiba (gift) or testamentary forms like Wasiyat (will). Both are subject to distinct strictures and limitations.\n\n**1. Definition and Essentials of Hiba (Gift)**\n- Defined as an unconditional transfer of property made immediately and without any exchange (*Iwad*).\n- **Essentials:**\n  - Declaration of gift by the donor (*Ijab*).\n  - Acceptance of gift by the donee (*Qabul*).\n  - Delivery of possession (*Qabza*) — actual or constructive.\n\n**2. Definition and Limits of Will (Wasiyat)**\n- A Wasiyat is a testamentary disposition of property taking effect after death.\n- **Limitations:** A Muslim cannot dispose of more than **one-third** of their net estate by will without the consent of the legal heirs.\n\n**3. Key Differences between Hiba and Will**\n- **Timing:** Hiba operates inter vivos (during life); Will operates post-mortem.\n- **Possession:** Delivery of possession is mandatory for Hiba; not required during lifetime for a Will.\n- **Restrictions on Quantum:** Hiba can cover 100% of property; Will is restricted to 1/3rd without heirs' consent.\n\n**Landmark Case Laws/Examples**\nIn *Sultan Miya v. Ajibunnissa*, the Patna High Court held that a declaration followed by transfer of possession completes Hiba.\n\n**Conclusion**\nHiba encourages immediate generosity during life, whereas Wasiyat manages post-death asset distribution under strict fractional limits.",
+      "answer_hinglish": "**2-Minute Breakdown**\n- **Simple Summary**: Hiba is a gift during lifetime (needs possession delivery); Will is post-death transfer (limited to 1/3rd of property).\n- **Memory Hook**: \"Hiba = Handover now; Will = Wait till death.\"\n- **Exam Tip**: Note the 1/3rd rule for wills to secure high marks."
+    },
+    {
+      "id": "B1",
+      "section": "B",
+      "marks": 10,
+      "question_en": "Explain Pre-emption ('Haq-e-Shufa') under Muslim Law.",
+      "question_hi": "मुस्लिम विधि के अंतर्गत 'अग्रक्रयाधिकार' (हक-शुफा) की व्याख्या कीजिए।",
+      "years": [
+        2022,
+        2023,
+        2026
+      ],
+      "repeat_count": 3,
+      "badge": "high-chance",
+      "answer_en": "**Introduction**\nPre-emption (*Haq-e-Shufa*) is the right of a co-owner or neighbor to acquire immovable property sold to a stranger, preventing unwanted intruders into shared property.\n\n**1. Definition and Classification**\n- It is a right which the owner of certain immovable property possesses to acquire another immovable property sold to a third person.\n- **Classes of Pre-emptors:**\n  - Co-sharers in the property (*Shafi-i-sharik*).\n  - Participators in immunities and appendages (*Shafi-i-khalit*).\n  - Owners of adjacent properties (*Shafi-i-jar*).\n\n**2. Formalities (Talabs)**\n- **Talab-e-Muwathibat:** Immediate demand upon hearing of the sale.\n- **Talab-e-Ishhad:** Demand with citation of witnesses.\n- **Talab-e-Tamlik:** Demand by filing a formal lawsuit.\n\n**Landmark Case Laws/Examples**\nIn *Gobind Dayal v. Inayatullah*, the Full Bench held pre-emption to be a valid right based on convenience and equity under Muslim jurisprudence.\n\n**Conclusion**\nPre-emption protects domestic harmony and prevents intrusion by strangers into close-knit communities.",
+      "answer_hinglish": "**2-Minute Breakdown**\n- **Simple Summary**: Pre-emption allows co-owners/neighbors first right to buy sold property.\n- Requires three demands (*Talabs*).\n- **Memory Hook**: \"M-I-T\" -> Muwathibat, Ishhad, Tamlik.\n- **Exam Tip**: Explain the three talabs clearly as examiners check for them."
+    },
+    {
+      "id": "B2",
+      "section": "B",
+      "marks": 10,
+      "question_en": "Explain Iddat and its legal significance under Muslim Law.",
+      "question_hi": "मुस्लिम विधि के अंतर्गत 'इद्दत' एवं उसके विधिक महत्व को समझाइए।",
+      "years": [
+        2022,
+        2025
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Introduction**\nIddat is a period of waiting imposed upon a Muslim woman after the termination of her marriage due to divorce or death, during which she cannot remarry.\n\n**1. Objectives and Duration of Iddat**\n- **Objectives:** To ascertain the paternity of the child and to mourn the dissolution of marriage.\n- **Duration:**\n  - By death: 4 months and 10 days.\n  - By divorce: 3 menstrual cycles (or 3 lunar months).\n  - Pregnant wife: Until delivery.\n\n**2. Legal Rights During Iddat**\n- The wife is entitled to maintenance (*Nafaqah*) and shelter from her former husband.\n- Remarriage during Iddat renders the subsequent marriage irregular (*Fasid*).\n\n**Landmark Case Laws/Examples**\nIn *Danial Latifi v. Union of India*, the Supreme Court held that the husband's liability to pay maintenance extends for the entire lifetime or until remarriage, but specifically covers the Iddat period under specific statutory provisions.\n\n**Conclusion**\nIddat ensures biological clarity and provides a cooling-off period honoring marital ties.",
+      "answer_hinglish": "**2-Minute Breakdown**\n- **Simple Summary**: Iddat is a waiting period (3 months or 4 months 10 days) after divorce/death before remarriage.\n- Ensures no paternity confusion.\n- **Memory Hook**: \"4/10 for death, 3 months for divorce.\"\n- **Exam Tip**: Mention the paternity test rationale."
+    },
+    {
+      "id": "B3",
+      "section": "B",
+      "marks": 10,
+      "question_en": "Write a detailed note on Marz-Ul-Maut (Death-Bed Illness) and its legal effects.",
+      "question_hi": "मर्ज-उल-मौत (संकटकालीन बीमारी) पर एक विस्तृत टिप्पणी लिखिए और इसके विधिक प्रभाव समझाइये।",
+      "years": [
+        2023
+      ],
+      "repeat_count": 1,
+      "badge": "important",
+      "answer_en": "**Introduction**\nMarz-Ul-Maut refers to a death-bed illness characterized by subjective apprehension of death and objective physical incapacity.\n\n**1. Essential Conditions**\n- Illness must be fatal or result in death.\n- There must be a subjective apprehension of imminent death in the patient's mind.\n- There must be external indicia of incapacity to attend ordinary pursuits.\n\n**2. Legal Effects on Transactions**\n- Dispositions made during Marz-Ul-Maut are subject to the restrictions of a will (maximum one-third).\n- Gifts made during this illness cannot be given preferentially to an heir without consent.\n\n**Landmark Case Laws/Examples**\nIn *Abdul Hafiz v. Sahib Bi*, courts evaluated whether sudden stroke symptoms met the rigorous test of apprehension of death.\n\n**Conclusion**\nMarz-Ul-Maut protects heirs from fraudulent property transfers made under the shadow of death.",
+      "answer_hinglish": "**2-Minute Breakdown**\n- **Simple Summary**: Death-bed illness gifts/transfers are treated like wills (capped at 1/3rd).\n- **Memory Hook**: \"Death-bed = Will rules apply.\"\n- **Exam Tip**: Focus on the subjective fear of death test."
+    },
+    {
+      "id": "B4",
+      "section": "B",
+      "marks": 10,
+      "question_en": "What grounds are available for dissolution of marriage to a Muslim wife under the Dissolution of Muslim Marriages Act, 1939?",
+      "question_hi": "मुस्लिम विवाह विच्छेद अधिनियम, 1939 के अंतर्गत एक मुस्लिम पत्नी को विवाह विच्छेद हेतु कौन-से आधार उपलब्ध हैं?",
+      "years": [
+        2024,
+        2026
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Introduction**\nThe Dissolution of Muslim Marriages Act, 1939 enabled Muslim wives to seek judicial divorce on various statutory grounds, overcoming the rigidities of classical Hanafi law.\n\n**1. Key Statutory Grounds**\n- **Whereabouts Unknown:** Husband's whereabouts are not known for 4 years.\n- **Failure to Maintain:** Husband fails to provide maintenance for 2 years.\n- **Imprisonment:** Husband sentenced to imprisonment for 7 years or more.\n- **Failure to Perform Marital Obligations:** Without reasonable cause for 3 years.\n- **Cruelty:** Physical, mental, or habitual cruelty.\n\n**2. Significance**\nIt gave women statutory autonomy to exit broken marriages through court decrees.\n\n**Landmark Case Laws/Examples**\nIn *Itwari v. Asmat* and subsequent rulings, courts emphasized that cruelty includes mental harassment and denial of dignity.\n\n**Conclusion**\nThe 1939 Act reformed Muslim personal law by empowering women with independent judicial divorce remedies.",
+      "answer_hinglish": "**2-Minute Breakdown**\n- **Simple Summary**: Act of 1939 lets Muslim wives divorce husbands for desertion, no maintenance, imprisonment, or cruelty.\n- **Memory Hook**: \"4 years missing, 2 years no food/money, 7 years jail.\"\n- **Exam Tip**: Memorize at least 4 statutory grounds."
+    },
+    {
+      "id": "A1",
+      "section": "A",
+      "marks": 4,
+      "question_en": "Define 'Option of Puberty' (Khiyar-ul-Bulugh).",
+      "question_hi": "‘यौवनावस्था के विकल्प’ (खियार-उल-बुलुग) को परिभाषित करें।",
+      "years": [
+        2022,
+        2025
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Introduction**\nOption of Puberty (*Khiyar-ul-Bulugh*) is the right of a minor given in marriage by a guardian other than the father or paternal grandfather to repudiate the marriage upon attaining puberty.\n\n**1. Key Principles**\n- Can be exercised before turning 18 years of age.\n- If consummation has taken place with consent after puberty, the right is lost.\n\n**Conclusion**\nIt protects minors from forced child marriages.",
+      "answer_hinglish": "**2-Minute Breakdown**\n- **Simple Summary**: Minor married off by guardian can cancel marriage upon reaching puberty.\n- **Memory Hook**: Puberty = Power to repudiate."
+    },
+    {
+      "id": "A2",
+      "section": "A",
+      "marks": 4,
+      "question_en": "Define Muta Marriage.",
+      "question_hi": "'मुता विवाह' को परिभाषित करें।",
+      "years": [
+        2022,
+        2024
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Introduction**\nMuta marriage is a temporary marriage contracted for a fixed period for a specified dower, recognized exclusively under Shia law.\n\n**1. Key Features**\n- Period and dower must be stipulated at inception.\n- Does not confer mutual inheritance rights unless specially agreed.\n\n**Conclusion**\nIt is a unique form of temporary union under Ithna Ashari law.",
+      "answer_hinglish": "**2-Minute Breakdown**\n- **Simple Summary**: Temporary marriage for fixed time (Shia law only).\n- **Memory Hook**: Muta = Temporary."
+    },
+    {
+      "id": "A3",
+      "section": "A",
+      "marks": 4,
+      "question_en": "Who is a Mutawalli?",
+      "question_hi": "'मुतवल्ली' कौन होता है?",
+      "years": [
+        2023,
+        2024
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Introduction**\nA Mutawalli is the manager, superintendent, or custodian of a Waqf property.\n\n**1. Legal Status**\n- He is a trustee of management, not the owner of the property.\n- Appointed by wakif, court, or Waqf board.\n\n**Conclusion**\nHe administers waqf assets for pious and charitable purposes.",
+      "answer_hinglish": "**2-Minute Breakdown**\n- **Simple Summary**: Manager of Waqf property, not owner.\n- **Memory Hook**: Mutawalli = Manager."
+    },
+    {
+      "id": "A4",
+      "section": "A",
+      "marks": 4,
+      "question_en": "Write a note on Zihar.",
+      "question_hi": "‘जिहार’ पर टिप्पणी लिखिए।",
+      "years": [
+        2023,
+        2026
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Introduction**\nZihar is a form of constructive divorce where a husband compares his wife to his mother or other prohibited female relations.\n\n**1. Legal Consequence**\n- Cohabitation becomes unlawful until expiation (*Kaffara*) is performed by fasting or feeding the poor.\n\n**Conclusion**\nIt is an ancient pre-Islamic custom regulated strictly in Islamic jurisprudence.",
+      "answer_hinglish": "**2-Minute Breakdown**\n- **Simple Summary**: Comparing wife to mother makes marital relations unlawful until expiation.\n- **Memory Hook**: Zihar = Mother comparison."
+    },
+    {
+      "id": "A5",
+      "section": "A",
+      "marks": 4,
+      "question_en": "Define Maher (Dower).",
+      "question_hi": "'मेहर' को परिभाषित कीजिए।",
+      "years": [
+        2024,
+        2026
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Introduction**\nMaher (Dower) is a sum of money or other property which the wife is entitled to receive from the husband in consideration of marriage.\n\n**1. Nature**\n- It is an essential obligation and a mark of respect for the wife.\n- Can be prompt (*Muajjal*) or deferred (*Muwajjal*).\n\n**Conclusion**\nMaher provides financial security to Muslim women upon marriage or dissolution.",
+      "answer_hinglish": "**2-Minute Breakdown**\n- **Simple Summary**: Dower is mandatory money/property given by husband to wife at marriage.\n- **Memory Hook**: Maher = Wife's financial right."
+    }
+  ],
+  "aliases": [
+    "602",
+    "BL-602",
+    "NS-3447",
+    "2096",
+    "6117",
+    "2089N"
+  ]
+}

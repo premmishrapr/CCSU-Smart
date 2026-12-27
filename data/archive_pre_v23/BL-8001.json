@@ -1,0 +1,232 @@
+{
+  "course": "BALLB",
+  "semester": 8,
+  "code": "BL-8001",
+  "title": "Administrative Law",
+  "paper_code": "NS-3529",
+  "max_marks": 100,
+  "years_covered": [
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "status": "Auto-Processed via Gemini 2.5 Flash",
+  "questions": [
+    {
+      "id": "C1",
+      "section": "C",
+      "marks": 20,
+      "question_en": "What is the doctrine of Separation of Powers? How far is this doctrine followed in the Indian Constitution?",
+      "question_hi": "शक्ति पृथक्करण का सिद्धान्त क्या है? भारत के संविधान में इस सिद्धान्त का अनुसरण किस सीमा तक किया जाता है?",
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "repeat_count": 5,
+      "badge": "sure-shot",
+      "answer_en": "**Introduction**\n\nThe doctrine of Separation of Powers divides the government into three separate branches—legislative, executive, and judicial—each with distinct powers and responsibilities. Formulated by French philosopher Montesquieu, its primary objective is to prevent the concentration of absolute power in a single authority, thereby safeguarding individual liberty and preventing tyranny.\n\n**1. Meaning and Core Principles of Separation of Powers**\n\n* **Three distinct organs:** The legislature makes laws, the executive enforces them, and the judiciary interprets them.\n* **No overlapping membership:** A person belonging to one organ should not be a member of any other organ.\n* **No encroachment:** One organ should not exercise the functions assigned to another organ.\n\n**2. Strict Separation vs. Functional Overlap**\n\n* Absolute separation is impractical in modern democratic governance.\n* A system of checks and balances is essential to ensure mutual accountability and prevent administrative deadlocks.\n* Parliamentary systems, such as India and the UK, feature an inherent overlap where members of the executive (ministers) are also members of the legislature.\n\n**3. Position under the Indian Constitution**\n\n* **Absence of rigid separation:** The Constitution of India does not formally adopt the strict American model of separation of powers.\n* **Distribution of functions:** Articles 50, 73, 162, and 245–255 clearly delineate the respective spheres of competence for the legislature, executive, and judiciary.\n* **Checks and Balances:** The judiciary possesses the power of judicial review to invalidate unconstitutional legislation, while the legislature can amend laws to overcome judicial pronouncements.\n\n**4. Judicial Approach and Landmark Rulings**\n\n* In **Ram Jawaya Kapur v. State of Punjab (1955)**, the Supreme Court held that the Indian Constitution does not contemplate a rigid separation of powers, though each organ has its assigned sphere.\n* In **Kesavananda Bharati v. State of Kerala (1973)**, the Supreme Court established that the separation of powers is an intrinsic part of the basic structure of the Indian Constitution.\n\n**Conclusion**\n\nWhile India does not follow a strict, water-tight separation of powers, the doctrine operates effectively through a harmonious blending of functions reinforced by an active system of checks and balances. This structural arrangement preserves democratic accountability while preventing arbitrary exercise of power.",
+      "answer_hinglish": "**2-Minute Breakdown**\n\n* **Simple Summary:** Power separation means dividing government into 3 parts (Law-making, Executing, Judging) so no single body becomes a dictator.\n* **Key Points:**\n  - Montesquieu gave this theory.\n  - India has *no rigid separation* like the USA; instead, we have overlapping functions with checks and balances.\n  - *Ram Jawaya Kapur case* confirms India's flexible approach.\n  - *Kesavananda Bharati case* held that separation of powers is part of the Basic Structure.\n* **Memory Hook:** \"India = Flexible Triad (Legislature + Executive + Judiciary) with Checks & Balances.\"\n* **Exam Tip:** Always mention that while absolute separation is absent, the *Basic Structure* doctrine prevents any organ from destroying the balance."
+    },
+    {
+      "id": "C2",
+      "section": "C",
+      "marks": 20,
+      "question_en": "What is Public Interest Litigation? Explain about its origin and development. Refer to decided cases.",
+      "question_hi": "लोकहित वाद क्या है? इसकी उत्पत्ति और विकास के बारे में व्याख्या कीजिए। निर्णित वादों का हवाला दीजिए।",
+      "years": [
+        2022,
+        2024,
+        2026
+      ],
+      "repeat_count": 3,
+      "badge": "high-chance",
+      "answer_en": "**Introduction**\n\nPublic Interest Litigation (PIL) represents a monumental judicial innovation in India that relaxed the traditional rule of *locus standi*, enabling courts to champion the rights of the marginalized, poor, and unrepresented. It transformed the judiciary from a passive arbiter of private disputes into an active protector of collective social rights.\n\n**1. Origin and Evolution of PIL in India**\n\n* **Traditional rule:** Historically, only an aggrieved person whose personal legal right was infringed could approach a court of law (*locus standi*).\n* **Emergency era aftermath:** Following the human rights abuses during the Emergency (1975–77), the Supreme Court recognized the need to open access to justice for bonded laborers, prisoners, and destitutes.\n* **Judicial activism:** Justices P.N. Bhagwati and V.R. Krishna Iyer pioneered the PIL movement in the late 1970s and early 1980s.\n\n**2. Key Characteristics of PIL**\n\n* **Relaxation of Locus Standi:** Any public-spirited individual or social action group can file a petition on behalf of victims unable to approach the court themselves.\n* **Epistolary Jurisdiction:** Courts have accepted letters, postcards, and newspaper reports as formal writ petitions.\n* **Expanded Scope of Fundamental Rights:** Articles 14, 19, and 21 were expansively interpreted to include the right to livelihood, clean environment, speedy trial, and shelter.\n\n**3. Landmark Case Laws**\n\n* In **Hussainara Khatoon v. State of Bihar (1979)**, the Supreme Court entertained a PIL regarding undertrial prisoners languishing in jails, establishing the right to a speedy trial as part of Article 21.\n* In **Bandhua Mukti Morcha v. Union of India (1984)**, the Court addressed the plight of bonded laborers, laying down comprehensive procedural guidelines for the enforcement of labor rights.\n* In **MC Mehta v. Union of India (Oleum Gas Leak Case, 1987)**, environmental PILs paved the way for strict liability and compensation principles.\n\n**Conclusion**\n\nPublic Interest Litigation has democratized access to justice in India, bridging the gap between constitutional promises and socio-economic realities. While occasional misuse ('public publicity litigation') requires judicial caution, PIL remains an indispensable instrument of social justice and executive accountability.",
+      "answer_hinglish": "**2-Minute Breakdown**\n\n* **Simple Summary:** PIL allows any social-minded citizen to approach courts on behalf of poor or oppressed people who cannot fight for themselves.\n* **Key Points:**\n  - Relaxes *locus standi* (who can file a case).\n  - Started by Justices P.N. Bhagwati & V.R. Krishna Iyer in the late 1970s.\n  - Postcards and letters can become court cases (Epistolary jurisdiction).\n  - Landmark cases: *Hussainara Khatoon* (speedy trial) and *Bandhua Mukti Morcha* (bonded labor).\n* **Memory Hook:** \"PIL = Postcard Justice for the Powerless.\"\n* **Exam Tip:** Mention both the positive impact on social justice and the judicial caution against frivolous petitions."
+    },
+    {
+      "id": "C3",
+      "section": "C",
+      "marks": 20,
+      "question_en": "What do you mean by Administrative Tribunal? What are its characteristics? Comment on the working and constitutional validity of Central Administrative Tribunals.",
+      "question_hi": "प्रशासनिक अधिकरण से आप क्या समझते हैं? इसकी क्या विशेषताएँ हैं? केन्द्रीय प्रशासनिक अधिकरण की कार्यप्रणाली पर टिप्पणी कीजिए।",
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "repeat_count": 5,
+      "badge": "sure-shot",
+      "answer_en": "**Introduction**\n\nAdministrative Tribunals are quasi-judicial bodies established by statute to adjudicate disputes relating to recruitment and conditions of service of persons appointed to public services. They were established to relieve regular courts of mounting backlogs and to provide speedy, specialized justice in administrative matters.\n\n**1. Meaning and Characteristics of Administrative Tribunals**\n\n* **Statutory Origin:** Created under legislative enactments rather than directly by the Constitution (except for specific constitutional provisions like Article 323A/323B).\n* **Quasi-Judicial Nature:** They possess trappings of a court—power to summon witnesses, examine evidence, and pass binding orders—but are not bound by strict rules of the Civil Procedure Code or Evidence Act.\n* **Expertise:** Composed of both judicial members and administrative experts who understand technical government functioning.\n\n**2. Constitutional Provisions: Articles 323A and 323B**\n\n* Added by the 42nd Constitutional Amendment Act, 1976.\n* **Article 323A:** Empowers Parliament to create tribunals for public service matters of the Union and States.\n* **Article 323B:** Empowers legislatures to create tribunals for other matters such as taxation, labor, land reforms, and elections.\n\n**3. Working and Constitutional Validity of Central Administrative Tribunal (CAT)**\n\n* Established under the Administrative Tribunals Act, 1985.\n* **Working:** CAT exercises original jurisdiction over service matters of central government employees. It follows natural justice principles and ensures inexpensive dispute resolution.\n* **Constitutional Challenge:** In **L. Chandra Kumar v. Union of India (1997)**, the Supreme Court upheld the constitutional validity of CATs under Articles 323A and 323B, but struck down provisions excluding the power of High Courts under Article 226/227 of judicial review, declaring judicial review as part of the basic structure.\n\n**Conclusion**\n\nAdministrative tribunals like CAT play a vital role in unclogging regular judicial dockets. While they offer speed and technical expertise, ensuring their independence from executive interference remains crucial for maintaining public trust.",
+      "answer_hinglish": "**2-Minute Breakdown**\n\n* **Simple Summary:** Tribunals are special courts set up to handle government employee service disputes without burdening normal courts.\n* **Key Points:**\n  - Introduced via 42nd Amendment (Articles 323A & 323B).\n  - CAT set up under Administrative Tribunals Act, 1985.\n  - *L. Chandra Kumar case (1997)* upheld CAT validity but ruled that High Court judicial review under Article 226 cannot be taken away.\n* **Memory Hook:** \"CAT = Civil Servant's Fast-Track Court backed by Art 323A.\"\n* **Exam Tip:** Emphasize that tribunals are not substitutes for High Courts' judicial review powers."
+    },
+    {
+      "id": "C4",
+      "section": "C",
+      "marks": 20,
+      "question_en": "With the help of decided cases, discuss the 'Rule against Bias' and 'Audi Alteram Partem' under Natural Justice.",
+      "question_hi": "निर्णित वादों की सहायता से प्राकृतिक न्याय के 'पूर्वाग्रह के विरुद्ध नियम' ('Rule against Bias') और 'सुने जाने के अधिकार' ('Audi Alteram Partem') की व्याख्या कीजिए।",
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "repeat_count": 4,
+      "badge": "sure-shot",
+      "answer_en": "**Introduction**\n\nNatural justice (Lex Naturalis) comprises fundamental procedural safeguards ensuring fairness in administrative decision-making. Though uncodified, these principles are rooted in common law and constitutional fairness (Articles 14 and 21). Its two core pillars are the Rule against Bias and Audi Alteram Partem.\n\n**1. The Rule Against Bias (Nemo judex in causa sua)**\n\n* **Meaning:** No person shall be a judge in their own cause. Justice must not only be done but manifestly and undoubtedly be seen to be done.\n* **Types of Bias:**\n  - **Pecuniary Bias:** Any financial interest, however small, disqualifies a judge.\n  - **Personal Bias:** Enmity, family relationship, or professional association with a party.\n  - **Subject-matter Bias:** Direct connection to the issue under adjudication.\n* **Landmark Cases:** \n  - In **A.K. Kraipak v. Union of India (1970)**, a selection board member was himself a candidate for promotion; the Supreme Court quashed the selection, holding that likelihood of bias vitiates administrative action.\n  - In **Manak Lal v. Dr. Prem Chand (1957)**, the Supreme Court held that justice must be rooted in confidence, which is destroyed if a member has a conflicting professional interest.\n\n**2. Audi Alteram Partem (Right to a Fair Hearing)**\n\n* **Meaning:** The rule requires that no person shall be condemned or penalized without being given a fair opportunity to present their case.\n* **Components of Fair Hearing:**\n  - Right to notice of charges.\n  - Right to present evidence and cross-examine witnesses.\n  - Right to legal representation where necessary.\n  - Right to a reasoned decision (*speaking orders*).\n* **Landmark Cases:**\n  - In **Maneka Gandhi v. Union of India (1978)**, the Supreme Court held that the procedure under Article 21 must be just, fair, and reasonable, incorporating audi alteram partem into administrative and executive actions.\n  - In **Mohinder Singh Gill v. Chief Election Commissioner (1978)**, the Court emphasized that fairness is a prime requirement of democratic governance.\n\n**Conclusion**\n\nNatural justice acts as a vital check against arbitrary administrative power. Adherence to the rule against bias ensures impartiality, while audi alteram partem guarantees meaningful participation for affected parties.",
+      "answer_hinglish": "**2-Minute Breakdown**\n\n* **Simple Summary:** Natural justice has 2 main rules: 1. Judge cannot be biased (Nemo judex), and 2. Hear the other side before deciding (Audi alteram partem).\n* **Key Points:**\n  - *Bias types:* Financial, personal, or subject-related.\n  - *A.K. Kraipak case:* Selection cancelled because a board member was also a candidate.\n  - *Maneka Gandhi case:* Fair hearing is part of Article 21 right to life.\n* **Memory Hook:** \"No Bias + Fair Hearing = True Natural Justice.\"\n* **Exam Tip:** Clearly distinguish between pecuniary and personal bias with case citations."
+    },
+    {
+      "id": "C5",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Explain with examples the necessity and constitutionality of Delegated Legislation. Discuss various methods of parliamentary control over it.",
+      "question_hi": "प्रत्यायोजित विधान की आवश्यकता और संविधानशीलता की उदाहरण सहित व्याख्या कीजिए। इस पर संसदीय नियंत्रण की विधियों की विवेचना कीजिए।",
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "repeat_count": 5,
+      "badge": "sure-shot",
+      "answer_en": "**Introduction**\n\nDelegated legislation (subordinate legislation) refers to rules, regulations, and bylaws framed by executive authorities under powers delegated to them by the legislature. Given the complex socio-economic demands of the modern welfare state, the legislature cannot possibly draft every technical rule, making delegation both necessary and constitutionally permissible.\n\n**1. Necessity of Delegated Legislation**\n\n* **Pressure on Parliamentary Time:** Legislatures lack the time to debate minute administrative details for every statute.\n* **Technical Complexity:** Modern laws involving taxation, atomic energy, environmental pollution, and public health require expert technical knowledge.\n* **Flexibility and Emergency:** Rapid adjustments and emergency responses (e.g., lockdown guidelines or pandemic regulations) cannot wait for prolonged legislative sessions.\n\n**2. Constitutionality of Delegated Legislation**\n\n* **Permissible Delegation:** The legislature can delegate rule-making power provided it lays down the essential legislative policy and standards (the 'policy and guideline' test).\n* **The Doctrine of Excessive Delegation:** Essential legislative functions—such as declaring a policy, determining legislative intent, and enacting core laws—cannot be delegated.\n* **Landmark Ruling:** In **In re Delhi Laws Act (1951)**, the Supreme Court held that the legislature cannot abdicate its essential legislative function, but delegation of non-essential subordinate details is valid.\n\n**3. Methods of Parliamentary Control**\n\n* **Direct Control:** \n  - **Laying on the table:** Rules framed must be placed before Parliament for approval or annulment.\n  - **Negative and Affirmative resolution procedures.**\n* **Committee Control:** \n  - **Committee on Subordinate Legislation:** Scrutinizes rules to ensure they do not exceed delegated authority, impose retrospective taxation, or violate fundamental rights.\n\n**Conclusion**\n\nDelegated legislation is an administrative necessity, provided it operates within constitutional boundaries. Robust parliamentary and judicial oversight ensures that executive rule-making does not degenerate into unchecked bureaucratic lawmaking.",
+      "answer_hinglish": "**2-Minute Breakdown**\n\n* **Simple Summary:** Parliament passes basic laws and gives rule-making power to ministers/experts (Delegated Legislation). Parliament controls this through committees.\n* **Key Points:**\n  - *Why needed?* Lack of time, technical complexity, emergency needs.\n  - *Constitutional limit:* Essential legislative function cannot be delegated (*Delhi Laws Act case*).\n  - *Control:* Parliamentary committees scrutinize all subordinate rules.\n* **Memory Hook:** \"Parliament makes the skeleton; Executive adds the flesh via Delegated Legislation.\"\n* **Exam Tip:** Mention the difference between permissible delegation of details and impermissible delegation of core policy."
+    },
+    {
+      "id": "B1",
+      "section": "B",
+      "marks": 10,
+      "question_en": "Explain the liability of the government for torts committed by its servants in the course of their employment.",
+      "question_hi": "सरकारी कर्मचारी द्वारा नियोजन काल में की गई दुष्कृतियों के प्रति सरकार का क्या उत्तरदायित्व है?",
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "repeat_count": 5,
+      "badge": "sure-shot",
+      "answer_en": "**Introduction**\n\nGovernment tortious liability deals with the extent to which the State can be sued for civil wrongs committed by its officers and employees during the discharge of official duties. Unlike Britain or the USA, India has no comprehensive statutory enactment governing state tort liability.\n\n**1. Constitutional Provision: Article 300**\n\n* Article 300 of the Constitution of India provides that the Union of India or a State may sue or be sued in relation to their affairs in the same manner as the Dominion of India and the corresponding provinces could have been sued prior to the Constitution.\n* This provision retains the historical position under Section 65 of the Government of India Act, 1858.\n\n**2. Sovereign vs. Non-Sovereign Functions**\n\n* **Sovereign Functions:** Traditional functions associated with state sovereignty (e.g., defense, maintenance of law and order, police action). The government is immune from tortious liability for acts done in the exercise of sovereign functions.\n* **Non-Sovereign Functions:** Commercial, welfare, or administrative activities undertaken by the government. The state is liable for torts committed by its servants in these capacities, similar to a private employer.\n\n**3. Landmark Judicial Rulings**\n\n* In **State of Rajasthan v. Vidyawati (1962)**, the Supreme Court held the state liable when a government jeep driver negligently caused an accident while returning from a workshop, ruling that driving a jeep is not a sovereign function.\n* In **kasturi Lal v. State of U.P. (1965)**, police seized gold from a citizen under suspicion of being stolen, and it was misappropriated by police officials. The Supreme Court held that the power to arrest and search is a sovereign function, granting immunity to the state. However, this narrow immunity has been heavily criticized and largely bypassed in later human rights compensation cases under Article 21.",
+      "answer_hinglish": "**2-Minute Breakdown**\n\n* **Simple Summary:** Can you sue the government for staff mistakes? Yes, but *only* if the act was a non-sovereign (commercial/welfare) function, not a sovereign (defense/police) duty.\n* **Key Points:**\n  - Governed by Article 300 of the Constitution.\n  - *Vidyawati case:* State liable for jeep accident (non-sovereign).\n  - *Kasturi Lal case:* State not liable for police gold theft (sovereign function).\n* **Memory Hook:** \"Sovereign = No Liability; Welfare/Commercial = Full Liability.\"\n* **Exam Tip:** Note that while *Kasturi Lal* gave sovereign immunity, modern Supreme Court awards compensation directly under Article 21 for custodial deaths/torture."
+    },
+    {
+      "id": "B2",
+      "section": "B",
+      "marks": 10,
+      "question_en": "Discuss the scope of Writ of Certiorari and point out the difference between Writ of Certiorari and Writ of Prohibition.",
+      "question_hi": "उत्प्रेषण याचिका के विस्तार की विवेचना कीजिये। उत्प्रेषण याचिका एवं प्रतिषेध याचिका में अन्तर स्पष्ट कीजिए।",
+      "years": [
+        2022,
+        2023,
+        2024
+      ],
+      "repeat_count": 3,
+      "badge": "high-chance",
+      "answer_en": "**Introduction**\n\nUnder Articles 32 and 226 of the Constitution, the Supreme Court and High Courts are empowered to issue prerogative writs. Certiorari and Prohibition are judicial control mechanisms designed to prevent inferior courts and tribunals from exceeding jurisdiction or committing grave legal errors.\n\n**1. Scope of the Writ of Certiorari**\n\n* **Meaning:** 'Certiorari' means 'to be certified'. It is issued by a superior court to an inferior court, tribunal, or quasi-judicial authority to quash an order already passed, or to certify the records for review.\n* **Grounds for Issue:**\n  - Excess of jurisdiction or absence of jurisdiction.\n  - Error of law apparent on the face of the record.\n  - Violation of principles of natural justice.\n* **Landmark Case:** In **Syed Yakoob v. K.S. Radhakrishnan (1964)**, the Supreme Court clarified that certiorari cannot be issued to correct mere errors of factual appreciation unless the error of law is glaring and apparent on the record.\n\n**2. Difference Between Certiorari and Prohibition**\n\n* **Stage of Action:** \n  - *Prohibition* is preventive; it is issued while proceedings are still pending before the inferior tribunal to stop them from exceeding jurisdiction.\n  - *Certiorari* is both preventive and curative; it is issued after the order or judgment has already been passed to quash it.\n* **Against Whom Issued:** \n  - Both lie against judicial and quasi-judicial bodies, but Certiorari can occasionally extend to administrative bodies affecting civil rights, whereas Prohibition is strictly confined to judicial and quasi-judicial adjudication.\n\n**Conclusion**\n\nBoth writs serve as formidable instruments of judicial control, ensuring that inferior adjudicatory bodies remain within their lawful bounds and adhere to procedural fairness.",
+      "answer_hinglish": "**2-Minute Breakdown**\n\n* **Simple Summary:** *Prohibition* stops a lower court from making a mistake *before* the judgment; *Certiorari* quashes the bad judgment *after* it is delivered.\n* **Key Points:**\n  - Prohibition = Preventative action during proceedings.\n  - Certiorari = Curative action to quash illegal orders.\n  - Ground: Jurisdiction excess or violation of natural justice.\n* **Memory Hook:** \"Prohibition = Stop now! Certiorari = Cancel that order!\"\n* **Exam Tip:** Emphasize that Certiorari requires a completed order or glaring error of law on record."
+    },
+    {
+      "id": "B3",
+      "section": "B",
+      "marks": 10,
+      "question_en": "Comment upon the institution of Lokayukta. Explain its functions and powers.",
+      "question_hi": "लोकायुक्त संस्था पर टिप्पणी कीजिए। इसके कार्यों और शक्तियों का वर्णन कीजिए।",
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "repeat_count": 5,
+      "badge": "sure-shot",
+      "answer_en": "**Introduction**\n\nThe institution of Lokayukta is an anti-corruption and grievance-redressal ombudsman established at the state level in India. Inspired by the Scandinavian Ombudsman model, it was recommended by the Administrative Reforms Commission (ARC) to investigate allegations of corruption and maladministration against public functionaries.\n\n**1. Origin and Establishment**\n\n* Maharashtra was the first state to enact a Lokayukta Act in 1971, followed by several other states including Uttar Pradesh, Karnataka, and Bihar.\n* Designed to provide an independent, speedy, and inexpensive forum for citizens to complain against administrative corruption.\n\n**2. Functions of Lokayukta**\n\n* To investigate grievances and allegations of corruption, nepotism, abuse of power, or maladministration against ministers, legislators, bureaucrats, and local government officials.\n* To recommend remedial measures, prosecution, or disciplinary action against guilty public servants.\n\n**3. Powers of Lokayukta**\n\n* **Suo Motu Inquiry:** Power to initiate investigations on its own motion or upon receiving complaints from citizens.\n* **Summoning Powers:** Possesses civil court powers to summon witnesses, examine documents, and requisition public records.\n* **Limitations:** Most state Lokayuktas lack independent prosecution machinery, have advisory rather than binding recommendations, and often exclude the Chief Minister or judiciary from their immediate jurisdiction.\n\n**Conclusion**\n\nThe Lokayukta serves as a vital watchdog against administrative corruption. However, its effectiveness depends heavily on financial autonomy, tenure security, and statutory teeth granted by state legislatures.",
+      "answer_hinglish": "**2-Minute Breakdown**\n\n* **Simple Summary:** Lokayukta is the state-level anti-corruption watchdog (Ombudsman) that investigates corruption charges against netas and babus.\n* **Key Points:**\n  - Recommended by Administrative Reforms Commission (ARC).\n  - Maharashtra was first to set it up (1971).\n  - Has civil court powers to summon witnesses and inspect files.\n* **Memory Hook:** \"Lokayukta = State Anti-Corruption Watchdog.\"\n* **Exam Tip:** Mention that while they investigate efficiently, their recommendations are mostly advisory in many states."
+    },
+    {
+      "id": "A1",
+      "section": "A",
+      "marks": 4,
+      "question_en": "Define Administrative Law.",
+      "question_hi": "प्रशासनिक विधि को परिभाषित कीजिए।",
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "repeat_count": 5,
+      "badge": "sure-shot",
+      "answer_en": "**Definition**\n\nAdministrative law is that branch of public law which deals with the organization, powers, functions, and duties of administrative authorities, and provides mechanisms for controlling administrative action and safeguarding citizens' rights against bureaucratic abuse.\n\n**Key Jurist View**\n\nAccording to Ivor Jennings, \"Administrative law is the law relating to the administration. It determines the organization, powers, and duties of administrative authorities.\"",
+      "answer_hinglish": "**2-Minute Breakdown**\n\n* **Simple Summary:** Law that controls government departments and protects citizens from officer high-handedness.\n* **Key Points:** Governs public power, delegated legislation, and tribunals.\n* **Memory Hook:** \"Admin Law = Rules for Government Officers.\""
+    },
+    {
+      "id": "A2",
+      "section": "A",
+      "marks": 4,
+      "question_en": "Explain the term 'Droit Administratif'.",
+      "question_hi": "वाक्यांश 'ड्राइट एडमिनिस्ट्रेटिफ' की व्याख्या कीजिए।",
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "repeat_count": 5,
+      "badge": "sure-shot",
+      "answer_en": "**Meaning**\n\n'Droit Administratif' is a French term denoting the system of administrative law operative in France. It governs the relations between the state administration and private citizens, administered by separate administrative courts (*Conseil d'État*) rather than ordinary civil courts.\n\n**Core Principle**\n\nIt balances the efficient functioning of public administration with the protection of individual citizen rights through specialized administrative tribunals.",
+      "answer_hinglish": "**2-Minute Breakdown**\n\n* **Simple Summary:** French administrative law system handled by special government courts (*Conseil d'État*).\n* **Key Points:** Separate courts for disputes between citizens and government officials in France.\n* **Memory Hook:** \"Droit Administratif = French Special Admin Courts.\""
+    },
+    {
+      "id": "A3",
+      "section": "A",
+      "marks": 4,
+      "question_en": "What is the Writ of Mandamus?",
+      "question_hi": "परमदेश याचिका क्या है?",
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "repeat_count": 4,
+      "badge": "sure-shot",
+      "answer_en": "**Definition**\n\n'Mandamus' means 'We Command'. It is a judicial writ issued by a superior court to a lower court, tribunal, government official, or public corporation, ordering them to perform a public duty which they have failed or refused to perform.\n\n**Essential Condition**\n\nThe petitioner must possess a legal right to compel the performance of a public duty, and the duty must be mandatory rather than discretionary.",
+      "answer_hinglish": "**2-Minute Breakdown**\n\n* **Simple Summary:** 'We Command' order issued to a public official to do their legal duty.\n* **Key Points:** Cannot be issued against private individuals or the President/Governors for official acts.\n* **Memory Hook:** \"Mandamus = Command to perform duty.\""
+    },
+    {
+      "id": "A4",
+      "section": "A",
+      "marks": 4,
+      "question_en": "What is the Doctrine of Legitimate Expectation?",
+      "question_hi": "'वैध-उम्मीद' का सिद्धान्त क्या है?",
+      "years": [
+        2022,
+        2024,
+        2025,
+        2026
+      ],
+      "repeat_count": 4,
+      "badge": "sure-shot",
+      "answer_en": "**Definition**\n\nThe doctrine of legitimate expectation protects a citizen's reasonable expectation of receiving a benefit or fair hearing from a public authority, based on past practice, explicit promises, or established custom.\n\n**Legal Effect**\n\nIf a public authority decides to alter a policy or withdraw a benefit, it must accord a fair hearing to affected parties, preventing arbitrary executive reversals.",
+      "answer_hinglish": "**2-Minute Breakdown**\n\n* **Simple Summary:** If government promises something or has a regular practice, citizens can legally expect it to continue.\n* **Key Points:** Prevents arbitrary backtracking by public authorities without hearing.\n* **Memory Hook:** \"Legitimate Expectation = Promised fairness protection.\""
+    }
+  ],
+  "aliases": [
+    "801",
+    "BL-801",
+    "NS-3529"
+  ]
+}

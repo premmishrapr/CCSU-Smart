@@ -1,0 +1,223 @@
+{
+  "course": "BALLB",
+  "semester": 8,
+  "code": "BL-8003",
+  "title": "INTELLECTUAL PROPERTY LAW",
+  "paper_code": "NP-3531 / NS-3531",
+  "max_marks": 100,
+  "years_covered": [
+    2017,
+    2018,
+    2023,
+    2024,
+    2026
+  ],
+  "status": "Auto-Processed via Gemini 2.5 Flash",
+  "questions": [
+    {
+      "id": "C1",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Define Intellectual Property Right and explain its nature. Why is an intellectual asset referred to as intellectual property and why is it necessary to protect it?",
+      "question_hi": "बौद्धिक संपदा अधिकार को परिभाषित कीजिए एवं इसकी प्रकृति को समझाइए। बौद्धिक संपदा को बौद्धिक संपत्ति क्यों कहा जाता है? इसकी संरक्षा क्यों आवश्यक है?",
+      "years": [
+        2017,
+        2018,
+        2023,
+        2024,
+        2026
+      ],
+      "repeat_count": 5,
+      "badge": "sure-shot",
+      "answer_en": "**Introduction** Intellectual Property Rights (IPR) refer to legal rights granted to individuals for their creative work, encompassing inventions, literary works, and symbols. **Nature of IPR** IPR is intangible, territorial, and negative in nature, granting the owner the right to exclude others from unauthorized use. **Why Intellectual Property?** It is termed 'intellectual' because it originates from human intellect and 'property' because it is a proprietary asset that can be bought, sold, or licensed. **Necessity of Protection** Protection is essential to: 1. Incentivize innovation by ensuring economic rewards. 2. Promote fair competition in the market. 3. Prevent unauthorized exploitation of creative efforts. 4. Facilitate technology transfer and economic growth. **Legal Framework** In India, IPR is governed by the Patents Act 1970, Copyright Act 1957, and Trademarks Act 1999. **Landmark Case Law** In *Manu Bhandari v. Kala Vikas Pictures*, the court emphasized the moral rights of authors, reinforcing the need for IPR protection. **Conclusion** IPR serves as a cornerstone for a knowledge-based economy, balancing private rights with public interest.",
+      "answer_hinglish": "Summary: IPR wo legal rights hain jo aapki creativity (inventions, art) ko protect karte hain. Isse 'Intellectual Property' isliye kehte hain kyunki ye dimaag se nikli cheez hai aur ek asset ki tarah bik ya lease ho sakti hai. Points: 1. Innovation badhane ke liye. 2. Chori rokne ke liye. 3. Economic growth ke liye. Memory Hook: 'IPR = Brain + Asset'. Exam Tip: IPR ke nature ko 'Intangible' aur 'Territorial' zaroor likhna."
+    },
+    {
+      "id": "C2",
+      "section": "C",
+      "marks": 20,
+      "question_en": "What do you mean by design? What is the procedure for registration of design? What design cannot be registered? What is the evidentiary value of a registered design?",
+      "question_hi": "डिजाइन से आप क्या समझते हैं? डिजाइन के रजिस्ट्रेशन की क्या प्रक्रिया है? वे कौन से डिजाइन हैं जो पंजीकृत नहीं किए जा सकते हैं? पंजीकृत डिजाइन का साक्ष्य में क्या महत्व है?",
+      "years": [
+        2017,
+        2018,
+        2024
+      ],
+      "repeat_count": 3,
+      "badge": "high-chance",
+      "answer_en": "**Definition of Design** Under Section 2(d) of the Designs Act 2000, 'design' means only the features of shape, configuration, pattern, ornament, or composition of lines or colors applied to any article by any industrial process. **Registration Procedure** 1. Filing an application with the Controller of Designs. 2. Examination of the application for novelty and originality. 3. Addressing objections if any. 4. Registration and issuance of a certificate. **Non-Registrable Designs** Designs that are not new, are contrary to public order/morality, or contain scandalous matter cannot be registered. **Evidentiary Value** A registered design serves as prima facie evidence of the owner's right to the design in legal proceedings, shifting the burden of proof to the challenger. **Conclusion** Registration provides a monopoly for 10 years (extendable to 15), protecting the aesthetic value of industrial products.",
+      "answer_hinglish": "Summary: Design ka matlab hai kisi product ka look (shape, pattern, color). Registration ke liye design naya aur original hona chahiye. Points: 1. Application file karo. 2. Controller check karega. 3. Agar sab sahi hai, to certificate milega. Non-registrable: Jo pehle se exist karta ho ya jo immoral ho. Memory Hook: 'Design = Look & Feel'. Exam Tip: Section 2(d) Designs Act 2000 zaroor mention karna."
+    },
+    {
+      "id": "C3",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Explain various modes of transfer of Patent Rights.",
+      "question_hi": "पेटेंट राइट्स के अन्तरण के विभिन्न तरीकों का वर्णन कीजिए।",
+      "years": [
+        2017,
+        2026
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Introduction** Patent rights are proprietary rights that can be transferred to ensure commercial exploitation. **Modes of Transfer** 1. **Assignment:** The patentee transfers ownership rights to another person (assignee) through a written agreement. 2. **Licensing:** The patentee retains ownership but grants permission to another to use, make, or sell the invention under specific terms. 3. **Transmission by Operation of Law:** Occurs through inheritance or bankruptcy, where rights pass to legal heirs or creditors. 4. **Mortgage:** A patent can be used as collateral to secure a loan. **Legal Requirements** Under the Patents Act 1970, all assignments must be in writing and registered with the Patent Office to be valid. **Conclusion** Transfer of patent rights is crucial for the commercialization of technology, allowing inventors to monetize their research through partnerships or sales.",
+      "answer_hinglish": "Summary: Patent rights ko transfer karne ke main tareeke hain Assignment (ownership transfer) aur Licensing (sirf use karne ki permission). Points: 1. Assignment: Poora haq bech dena. 2. License: Sirf use karne ka contract. 3. Operation of Law: Inheritance ya bankruptcy. Memory Hook: 'Assignment = Sale, License = Rent'. Exam Tip: Likho ki transfer hamesha written agreement mein hona chahiye."
+    },
+    {
+      "id": "C4",
+      "section": "C",
+      "marks": 20,
+      "question_en": "What do you mean by 'Patent Right'? What are its salient features? What inventions are patentable and what not? Discuss in detail.",
+      "question_hi": "पेटेंट अधिकार से आप क्या समझते हैं? इसकी प्रमुख विशेषताएं क्या हैं? कौन आविष्कार पेटेंट योग्य होते हैं और कौन से नहीं? विस्तार से समझाइए।",
+      "years": [
+        2018,
+        2024
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Introduction** Patent right is a statutory monopoly granted by the government to an inventor for a limited period, allowing them to exclude others from making, using, or selling their invention. It is governed by the Patents Act, 1970. **Salient Features** 1. Territoriality: Patent rights are valid only within the country of grant. 2. Exclusivity: The patentee has the sole right to commercialize the invention. 3. Limited Duration: Generally granted for 20 years from the filing date. 4. Disclosure: The inventor must disclose the invention details to the public. 5. Transferability: Patents can be assigned or licensed to others. **Patentable Inventions** Under Section 3 and 4, an invention must be: 1. Novel (New). 2. Involve an inventive step (Non-obvious). 3. Capable of industrial application. **Non-Patentable Inventions** 1. Frivolous inventions or those contrary to public order/morality. 2. Discovery of a scientific principle or living thing in nature. 3. Traditional knowledge. 4. Methods of agriculture or horticulture. 5. Surgical or diagnostic methods for humans/animals. **Landmark Case Laws** In Novartis v. Union of India (2013), the Supreme Court clarified the 'evergreening' of patents, emphasizing that mere discovery of a new form of a known substance without enhanced efficacy is not patentable. **Conclusion** Patent law balances the inventor's incentive with public interest, ensuring technological progress while preventing monopolies on basic discoveries.",
+      "answer_hinglish": "Simple Summary: Patent ek legal right hai jo inventor ko milta hai taaki koi aur unka invention copy na kar sake. Points: 1. 20 saal ki protection milti hai. 2. Invention naya aur useful hona chahiye. 3. Nature ki cheezein ya traditional knowledge patent nahi ho sakti. Memory Hook: 'N-I-A' (Novelty, Inventive step, Application). Exam Tip: Novartis case ka zikr zaroor karna, ye 'evergreening' of patent ko rokne ke liye famous hai."
+    },
+    {
+      "id": "C5",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Explain Biological Diversity Act, 2002.",
+      "question_hi": "जैव विविधता अधिनियम, 2002 के बारे में व्याख्या कीजिए।",
+      "years": [
+        2018,
+        2023
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Introduction** The Biological Diversity Act, 2002 was enacted to implement the Convention on Biological Diversity (CBD). Its primary objective is the conservation of biological diversity, sustainable use of its components, and fair and equitable sharing of benefits arising from the use of biological resources. **Key Objectives** 1. Conservation: Protecting endangered species and habitats. 2. Sustainable Use: Ensuring resources are not depleted. 3. Benefit Sharing: Ensuring local communities get a share of profits from commercial use of their traditional knowledge. **Institutional Structure** 1. National Biodiversity Authority (NBA): Regulates access to biological resources at the national level. 2. State Biodiversity Boards (SBB): Manage biodiversity at the state level. 3. Biodiversity Management Committees (BMC): Local-level bodies responsible for documenting traditional knowledge in People's Biodiversity Registers (PBR). **Prohibitions and Regulations** 1. Foreigners/Non-residents require prior approval from NBA to access biological resources. 2. Indian citizens must inform the SBB before accessing resources for commercial purposes. **Landmark Case Laws** In Divya Pharmacy v. Union of India (2018), the Uttarakhand High Court upheld the authority of the NBA to demand benefit-sharing from Indian companies using biological resources. **Conclusion** The Act is a landmark legislation that empowers local communities and ensures that India's rich biological heritage is protected against biopiracy.",
+      "answer_hinglish": "Simple Summary: Ye act India ki biodiversity (plants, animals, microbes) ko bachane aur unke resources ka sahi istemal karne ke liye hai. Points: 1. NBA (National level) aur SBB (State level) bodies banayi gayi hain. 2. Local communities ko benefit milna chahiye agar unka knowledge use ho raha hai. 3. Foreigners ko access ke liye permission leni padti hai. Memory Hook: 'C-S-B' (Conservation, Sustainable use, Benefit sharing). Exam Tip: Divya Pharmacy case mention karna, ye benefit-sharing par landmark judgement hai."
+    },
+    {
+      "id": "B1",
+      "section": "B",
+      "marks": 10,
+      "question_en": "What was intended to be achieved by the Trade and Merchandise Marks Act, 1958? Explain.",
+      "question_hi": "ट्रेड और मर्चेंडाइज मार्क्स अधिनियम, 1958 से क्या आशय पूर्ण करने का आशय था? चर्चा करें।",
+      "years": [
+        2018,
+        2024
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Introduction** The Trade and Merchandise Marks Act, 1958 was enacted to provide for the registration and better protection of trademarks and to prevent the use of fraudulent marks on merchandise. **Objectives** 1. Protection of Traders: To protect the reputation of a business by preventing others from using similar marks. 2. Consumer Protection: To prevent deception of the public by ensuring they know the true origin of goods. 3. Legal Remedy: To provide a mechanism for registration and legal action against infringement. **Key Provisions** 1. Registration: It established a system for registering trademarks to gain legal ownership. 2. Infringement: It defined what constitutes infringement and provided remedies like injunctions and damages. 3. Passing Off: It protected unregistered trademarks through common law actions of passing off. **Conclusion** While now replaced by the Trade Marks Act, 1999, the 1958 Act laid the foundation for modern trademark jurisprudence in India, emphasizing the importance of brand identity and consumer trust.",
+      "answer_hinglish": "Simple Summary: 1958 ka act trademarks ko register karne aur unhe protect karne ke liye laya gaya tha. Points: 1. Business ki goodwill bachana. 2. Customers ko dhokha (deception) se bachana. 3. Infringement ke khilaf legal action lena. Memory Hook: 'Brand-Trust-Law'. Exam Tip: Ye yaad rakhein ki ab ye act 1999 ke act se replace ho chuka hai, lekin iska base 1958 act hi tha."
+    },
+    {
+      "id": "B2",
+      "section": "B",
+      "marks": 10,
+      "question_en": "Doctrine of concurrent user. Explain.",
+      "question_hi": "सद्भावनापूर्वक समवर्ती उपयोग का सिद्धान्त। वर्णन कीजिए।",
+      "years": [
+        2018,
+        2024
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Introduction** The doctrine of concurrent user under Section 12 of the Trade Marks Act, 1999, allows the Registrar to permit the registration of identical or similar trademarks by more than one proprietor if they have used the marks honestly and concurrently. **Conditions for Concurrent Registration** 1. Honest concurrent use: The applicant must prove that the use of the mark was bona fide and not intended to deceive. 2. Duration and extent: The Registrar considers the length of time the mark has been used and the geographical area of operation. 3. Likelihood of confusion: The Registrar must be satisfied that the concurrent use will not cause public confusion. **Procedural Requirements** The applicant must file an application under Section 12, providing evidence of use, such as invoices, advertisements, and sales figures. The Registrar may impose limitations on the geographical area or the nature of goods/services to protect the public interest. **Conclusion** This doctrine balances the rights of multiple honest traders, ensuring that competition remains fair while preventing consumer deception in the marketplace.",
+      "answer_hinglish": "Summary: Jab do log ek hi jaisa trademark honest tareeke se use kar rahe ho, toh law unhe register karne ki permission deta hai. Points: 1. Use honest hona chahiye, dusre ko dhokha dene ke liye nahi. 2. Registrar check karta hai ki kitne time se use ho raha hai. 3. Public confusion nahi honi chahiye. Memory Hook: 'Concurrent' matlab 'Saath-saath' chalne wala honest business. Exam Tip: Section 12 of Trade Marks Act zaroor mention karein."
+    },
+    {
+      "id": "B3",
+      "section": "B",
+      "marks": 10,
+      "question_en": "Write a note on 'Berne Convention Country'.",
+      "question_hi": "बर्न कन्वेंशन राष्ट्र पर एक टिप्पणी लिखिए।",
+      "years": [
+        2017,
+        2018
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Introduction** The Berne Convention for the Protection of Literary and Artistic Works (1886) is the primary international treaty governing copyright. A 'Berne Convention Country' refers to any nation that is a signatory to this convention. **Core Principles** 1. National Treatment: Member countries must grant the same copyright protection to foreign authors as they grant to their own nationals. 2. Automatic Protection: Copyright protection must not be conditional upon compliance with any formality (like registration). 3. Independence of Protection: The enjoyment and exercise of rights are independent of the existence of protection in the country of origin. **Significance for India** India is a member of the Berne Convention. This ensures that Indian authors receive copyright protection in all other member countries without needing separate registrations in each jurisdiction. **Conclusion** The Berne Convention creates a global standard for copyright, fostering international cooperation and protecting the intellectual property of creators across borders.",
+      "answer_hinglish": "Summary: Berne Convention ek international agreement hai jo copyright ko protect karta hai. Jo desh iske member hain, unhe 'Berne Convention Country' kehte hain. Points: 1. National Treatment: Foreign authors ko apne desh ke authors jaisa hi treat karo. 2. Automatic Protection: Copyright ke liye registration zaroori nahi hai, kaam banate hi mil jata hai. 3. Global Reach: Ek desh mein copyright matlab sabhi member deshon mein protection. Memory Hook: 'Berne' = 'Born' (Kaam paida hote hi copyright mil gaya). Exam Tip: 'Automatic Protection' aur 'National Treatment' keywords zaroor likhein."
+    },
+    {
+      "id": "A1",
+      "section": "A",
+      "marks": 4,
+      "question_en": "What do you mean by infringement of Trademark?",
+      "question_hi": "व्यापार चिह्न उल्लंघन से आप क्या समझते हैं?",
+      "years": [
+        2024,
+        2026
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Definition and Meaning**\\n\\nInfringement of a trade mark is a statutory civil and criminal wrong governed by Section 29 of the Trade Marks Act, 1999. It refers to the unauthorized use of a mark that is identical or deceptively similar to an already registered trade mark, committed in the course of trade in relation to identical or similar goods or services, causing confusion among consumers.\\n\\n**Essential Ingredients of Infringement**\\n\\n* **Unauthorized Use:** The impugned mark must be used by a person who is neither the registered proprietor nor a permitted user under the Act.\\n* **Course of Trade:** The infringing mark must be used as a trade mark or commercial identifier during commerce.\\n* **Likelihood of Confusion:** The mark must be identical or deceptively similar to the registered mark, leading the ordinary public to confuse or associate it with the registered brand.\\n\\n**Landmark Case**\\n\\nIn *Kaviraj Pandit Durga Dutt Sharma v. Navaratna Pharmaceutical Laboratories (1965)*, the Supreme Court held that in an infringement action, the plaintiff only needs to establish that the defendant's mark is deceptively similar to their registered mark; the defense of absence of deceptive intent is not available.\\n\\n**Conclusion**\\n\\nTrademark infringement strictly protects the proprietary goodwill of the registered owner and prevents consumer deception under statutory provisions.",
+      "answer_hinglish": "**Simple Summary**\\nTrademark infringement ka matlab hota hai kisi registered trade mark ko bina permission ke use karna, jisse market me confusion create ho.\\n\\n* **Section 29 Rules:** Trade Marks Act, 1999 ke Section 29 ke mutabiq unauthorized vyakti dwara identical ya confusing mark use karna infringement hai.\\n* **No Need to Prove Actual Loss:** Bas mark ka similar hona aur consumer confusion ka risk hona hi infringement establish karne ke liye kaafi hai.\\n* **Remedies:** Court se Injunction (stay order), Damages ya Profits of accounts milte hain.\\n\\n**Memory Hook**\\nTRADEMARK = COPY kiya + CONFUSION create kiya = INFRINGEMENT under Section 29.\\n\\n**Exam Tip**\\nSection 29 cite karein aur mention karein ki unregistered mark par Passing Off lagta hai, infringement sirf Registered Mark ke liye hota hai."
+    },
+    {
+      "id": "A2",
+      "section": "A",
+      "marks": 4,
+      "question_en": "Patent in bio-technology.",
+      "question_hi": "जैव तकनीक में पेटेंट।",
+      "years": [
+        2017,
+        2024
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Patent in Biotechnology** Biotechnology patents cover inventions related to living organisms, genetic sequences, and biological processes. Under Section 3(j) of the Patents Act, 1970, plants, animals, and seeds are generally excluded from patentability. However, genetically modified microorganisms and biotechnological processes are patentable. **Key Aspects** 1. Novelty and Inventive Step: The invention must be a non-obvious advancement in biological science. 2. Industrial Application: It must have a practical utility in medicine, agriculture, or industry. Biotechnology patents are essential for incentivizing research in vaccines and sustainable agriculture.",
+      "answer_hinglish": "Summary: Biotech patents living organisms ya genetic modifications par milte hain. Points: 1. Plants aur animals patent nahi ho sakte (Section 3j). 2. Microorganisms aur lab-made processes patent ho sakte hain. 3. Invention naya aur useful hona chahiye. Conclusion: Biotech patents medical aur agriculture field mein innovation ko badhava dete hain."
+    },
+    {
+      "id": "A3",
+      "section": "A",
+      "marks": 4,
+      "question_en": "Paris Convention, 1883.",
+      "question_hi": "पेरिस अभिसमय, 1883।",
+      "years": [
+        2018,
+        2024
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Introduction and Significance**\\n\\nThe Paris Convention for the Protection of Industrial Property, signed on 20 March 1883, is one of the earliest and most foundational multilateral treaties on intellectual property. Administered by the World Intellectual Property Organization (WIPO), it applies to industrial property in the widest sense, including patents, trademarks, industrial designs, utility models, and the repression of unfair competition.\\n\\n**Core Pillars of the Paris Convention**\\n\\n* **National Treatment:** Member states must grant the same IP protection to nationals of other contracting states as they grant to their own nationals (Article 2).\\n* **Right of Priority:** An applicant who files a patent or trademark application in one member country has a priority period (12 months for patents, 6 months for trademarks) to file in other member countries while retaining the original filing date (Article 4).\\n* **Independence of Patents:** Patents granted in different member states for the same invention are completely independent of each other regarding grant, revocation, and duration.\\n\\n**Conclusion**\\n\\nThe Paris Convention established the fundamental bedrock for global cross-border industrial property filings and protection.",
+      "answer_hinglish": "**Simple Summary**\\nParis Convention 1883 international IP law ka sabse pehla aur sabse important treaty hai, jo patents aur trademarks jaise industrial property ko globally protect karta hai.\\n\\n* **National Treatment:** Member desho ko videshi applicants ko bhi wahi rights dene honge jo wo apne deshvasiyon ko dete hain.\\n* **Right of Priority:** Agar aapne India me Patent file kiya, to agle 12 months ke andar kisi doosre member country me file karne par wahi pehli wali priority date mil jaati hai.\\n* **Independence Rule:** Ek desh me patent cancel hone ka matlab ye nahi ki doosre desh me bhi cancel ho jayega.\\n\\n**Memory Hook**\\nPARIS 1883 = National Treatment + Priority Period (12 months Patents / 6 months Trademarks).\\n\\n**Exam Tip**\\n'Right of Priority' aur 'National Treatment' ke points ko underline karke highlight karein."
+    },
+    {
+      "id": "A4",
+      "section": "A",
+      "marks": 4,
+      "question_en": "What do you mean by TRIPS?",
+      "question_hi": "ट्रिप्स से आप क्या समझते हैं?",
+      "years": [
+        2017,
+        2018
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Definition of TRIPS** The Agreement on Trade-Related Aspects of Intellectual Property Rights (TRIPS) is an international legal agreement between all the member nations of the World Trade Organization (WTO). It sets down minimum standards for the regulation by national governments of many forms of intellectual property (IP) as applied to nationals of other WTO member nations. **Key Objectives** * To reduce distortions and impediments to international trade. * To ensure that measures and procedures to enforce intellectual property rights do not themselves become barriers to legitimate trade. * To establish a multilateral framework of principles, rules, and disciplines dealing with international trade in counterfeit goods. **Conclusion** TRIPS serves as the most comprehensive multilateral agreement on intellectual property, bridging the gap between trade and IP protection globally.",
+      "answer_hinglish": "Simple Summary: TRIPS WTO ka ek international agreement hai jo IP rights ke liye minimum standards set karta hai. Points: 1. Ye global trade mein IP protection ko standardize karta hai. 2. Iska aim counterfeit goods ko rokna aur innovation ko promote karna hai. 3. Sabhi WTO members ko iske rules follow karne padte hain. Memory Hook: TRIPS = Trade + IP Standards. Exam Tip: TRIPS ko 'Global IP Rulebook' ki tarah yaad rakhein."
+    },
+    {
+      "id": "A5",
+      "section": "A",
+      "marks": 4,
+      "question_en": "What is the term of copyright in an anonymous works?",
+      "question_hi": "अनाम वाली कृतियों में प्रतिलिप्याधिकार की अवधि क्या होती है?",
+      "years": [
+        2017,
+        2018
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Term of Copyright for Anonymous Works** Under the Copyright Act, 1957, the term of copyright for anonymous or pseudonymous works is governed by Section 23. **Key Provisions** * The copyright subsists until the expiry of sixty years from the beginning of the calendar year next following the year in which the work is first published. * If the identity of the author is disclosed before the expiry of the said period, the term of copyright shall be sixty years from the beginning of the calendar year next following the year in which the author dies. **Conclusion** The law provides a fixed protection period of 60 years from publication for anonymous works to balance public interest with the author's rights.",
+      "answer_hinglish": "Simple Summary: Agar author ka naam hidden (anonymous) hai, toh copyright 60 saal tak rehta hai. Points: 1. Calculation publication ke agle saal se shuru hoti hai. 2. Agar 60 saal khatam hone se pehle author ka naam reveal ho jaye, toh copyright author ki death ke 60 saal baad tak extend ho jata hai. Memory Hook: Anonymous = 60 years from publication. Exam Tip: Section 23 mention karna zaroori hai."
+    }
+  ],
+  "aliases": [
+    "803",
+    "BL-803",
+    "NS-3531",
+    "NP-3531"
+  ]
+}

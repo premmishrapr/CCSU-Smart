@@ -1,0 +1,266 @@
+{
+  "course": "BALLB",
+  "semester": 6,
+  "code": "BL-6001",
+  "title": "Law of Crimes: Bharatiya Nyaya Sanhita, 2023 (BNS / IPC)",
+  "paper_code": "2086N / 2093 / 6114 / NS-3441 / NS-3446 / NS-3815",
+  "max_marks": 100,
+  "years_covered": [
+    2021,
+    2022,
+    2024,
+    2025,
+    2026
+  ],
+  "status": "Auto-Processed via Gemini 2.5 Flash",
+  "questions": [
+    {
+      "id": "C1",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Discuss the essential elements of a crime under the Indian Penal Code and Bharatiya Nyaya Sanhita. Distinguish clearly between 'Culpable Homicide' and 'Murder'.",
+      "question_hi": "भारतीय दण्ड संहिता और भारतीय न्याय संहिता के अंतर्गत अपराध के आवश्यक तत्वों की चर्चा कीजिए। 'सदोप मानव वध' और 'हत्या' के बीच स्पष्ट भेद कीजिए।",
+      "years": [
+        2021,
+        2022,
+        2024,
+        2025,
+        2026
+      ],
+      "repeat_count": 5,
+      "badge": "sure-shot",
+      "answer_en": "**Introduction**\nCrime is an act committed in violation of a public law forbidding or commanding it. Under Section 2(1) of the Bharatiya Nyaya Sanhita, 2023 (BNS) [formerly Section 40 IPC], an 'offence' denotes a thing made punishable by the Sanhita. Understanding the foundational elements of crime and the critical distinction between culpable homicide and murder forms the bedrock of criminal jurisprudence.\n\n**1. Essential Elements of a Crime**\nEvery crime requires four distinct elements: (i) A human being under a legal obligation; (ii) Mens rea or a guilty mind; (iii) Actus reus or an overt illegal act; and (iv) Injury or harm caused to another human being or society. Absence of any single element negates criminal liability.\n\n**2. Stages of Crime**\nCommission of an offense passes through four stages: Intention (mens rea), Preparation (not punishable generally), Attempt (punishable under Section 62 BNS / Section 511 IPC), and Accomplishment or Completion of the crime.\n\n**3. Meaning of Culpable Homicide**\nDefined under Section 100 BNS [formerly Section 299 IPC], culpable homicide involves causing death by doing an act with the intention of causing death, or with the intention of causing such bodily injury as is likely to cause death, or with the knowledge that the act is likely to cause death.\n\n**4. Meaning of Murder**\nDefined under Section 101 BNS [formerly Section 300 IPC], all murder is culpable homicide, but not all culpable homicide is murder. Murder requires a higher degree of probability of death or specific malicious intent under aggravated clauses.\n\n**5. Key Distinctions**\nCulpable homicide has a wider connotation and lesser severity of intention, whereas murder is an aggravated form with specific severe exceptions. The degree of bodily injury intended distinguishes the two.\n\n**Landmark Case Laws and Examples**\nIn *Reg vs. Govinda*, the Supreme Court illustrated the fine distinction between intention to cause bodily injury likely to cause death versus injury sufficient in the ordinary course of nature to cause death.\n\n**Conclusion**\nThe meticulous separation between culpable homicide and murder ensures proportional sentencing and aligns criminal liability with the offender's subjective culpability under modern penal statutes.",
+      "answer_hinglish": "**Simple Summary**\nCrime ke 4 main pillars hote hain: Insan, Guilty Mind (Mens Rea), Illegal Act (Actus Reus), aur Injury. Culpable Homicide (Section 100 BNS / Section 299 IPC) aur Murder (Section 101 BNS / Section 300 IPC) mein sirf intent ki gravedad ka fark hota hai.\n\n**Key Points**\n- **4 Elements**: Human, Intention, Act, Injury.\n- **Culpable Homicide**: Death caused with likelihood or general knowledge.\n- **Murder**: Aggravated form where death is extremely probable or intended with certainty.\n\n**Memory Hook**\n\"All murders are culpable homicides, but not all culpable homicides are murders.\"\n\n**Exam Tip**\nComparison table draw karein aur *Reg v. Govinda* ka case zaroor cite karein."
+    },
+    {
+      "id": "C2",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Explain the General Exceptions under the Indian Penal Code and BNS with special reference to Mistake of Fact, Insanity, and Private Defence.",
+      "question_hi": "तथ्य की भूल, विकृतचित्तता और प्राइवेट प्रतिरक्षा के विशेष संदर्भ में भारतीय दण्ड संहिता और बीएनएस के अंतर्गत सामान्य अपवादों की व्याख्या कीजिए।",
+      "years": [
+        2021,
+        2022,
+        2024,
+        2025,
+        2026
+      ],
+      "repeat_count": 5,
+      "badge": "sure-shot",
+      "answer_en": "**Introduction**\nGeneral Exceptions enshrined under Chapter III of the Bharatiya Nyaya Sanhita, 2023 (BNS) [formerly Chapter IV, Sections 76 to 106 IPC] exonerate an individual from criminal liability if their act is backed by absence of guilty mind, necessity, mistake, or self-preservation.\n\n**1. Concept of General Exceptions**\nThese exceptions are grafted into every penal definition. When an accused pleads an exception, the general burden of proof regarding mens rea shifts or operates within statutory presumptions under the Bharatiya Sakshya Adhiniyam, 2023 (BSA) [formerly Indian Evidence Act].\n\n**2. Mistake of Fact (Section 14 BNS / Section 76 & 79 IPC)**\nMistake of fact is a valid defense, whereas mistake of law is no excuse (*ignorantia juris non excusat*). An act done by a person bound or justified by law under a bonafide mistake of fact believing himself bound by law does not constitute an offense.\n\n**3. Private Defence of Person and Property (Sections 34 to 44 BNS / Sections 96 to 106 IPC)**\nEvery person has a right to defend their own body and property, and that of others, against any offense affecting the human body or property. This right is preventive, not punitive.\n\n**4. Extent of Causing Death in Private Defence**\nUnder Section 38 BNS [formerly Section 100 IPC], the right of private defence of the body extends to voluntarily causing death if the offense causes reasonable apprehension of death, grievous hurt, rape, kidnapping, or acid attack.\n\n**5. Limitations on Private Defence**\nPrivate defence commences as soon as a reasonable apprehension of danger arises and ceases when the danger ends. It must be proportionate to the injury threatened and should never exceed the necessity.\n\n**Landmark Case Laws and Examples**\nIn *State of Madhya Pradesh v. Rameshwar*, the court held that the right of private defence cannot be used as a shield for aggression or revenge.\n\n**Conclusion**\nGeneral exceptions safeguard innocent actors and validate self-preservation, ensuring that criminal law remains just, rational, and humane.",
+      "answer_hinglish": "**Simple Summary**\nGeneral Exceptions (BNS Chapter III / IPC Chapter IV) aise defenses hain jahan galti, majboori ya self-defence ki wajah se criminal liability nahi banti. Mistake of fact allowed hai par mistake of law nahi.\n\n**Key Points**\n- **Mistake of Fact**: Bonafide belief of being bound by law (Section 14 BNS / Section 76 IPC).\n- **Private Defence**: Right to protect body and property (Sections 34-44 BNS / Sections 96-106 IPC).\n- **Limit**: Proportionate force; can extend to causing death under grave threat.\n\n**Memory Hook**\n\"Fact excuse karega, Law nahi; aur Self-Defence attack ke liye nahi, protection ke liye hai.\"\n\n**Exam Tip**\nMistake of fact aur mistake of law ka latin maxim (*Ignorantia juris non excusat*) zaroor likhein."
+    },
+    {
+      "id": "C3",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Define Criminal Conspiracy and Abetment. Distinguish between 'Common Intention' and 'Common Object'.",
+      "question_hi": "आपराधिक षड्यंत्र और दुष्प्रेरण को परिभाषित कीजिए। 'सामान्य आशय' और 'सामान्य उद्देश्य' के बीच अंतर स्पष्ट कीजिए।",
+      "years": [
+        2021,
+        2022,
+        2024,
+        2025,
+        2026
+      ],
+      "repeat_count": 5,
+      "badge": "sure-shot",
+      "answer_en": "**Introduction**\nInchoate and secondary crimes such as abetment, criminal conspiracy, and joint liability doctrines (common intention and common object) form the core of collective criminal accountability under the BNS and IPC.\n\n**1. Abetment (Section 45 BNS / Section 107 IPC)**\nA person abets the doing of a thing when they instigate a person to do that thing, engage in conspiracy with one or more persons for its doing, or intentionally aid the doing of that act.\n\n**2. Criminal Conspiracy (Section 61 BNS / Section 120A IPC)**\nCriminal conspiracy requires an agreement between two or more persons to do an illegal act, or an act which is not illegal by illegal means, accompanied by an overt act in furtherance thereof.\n\n**3. Common Intention (Section 3(5) BNS / Section 34 IPC)**\nSection 34 embodies joint liability where a criminal act is done by several persons in furtherance of the common intention of all. Every such person is liable for the act in the same manner as if it were done by them alone.\n\n**4. Common Object (Section 190 BNS / Section 149 IPC)**\nSection 149 deals with unlawful assembly where every member is guilty of an offense committed in prosecution of the common object of that assembly, requiring five or more persons.\n\n**5. Critical Distinctions**\nCommon intention requires prior meeting of minds and pre-arranged plan, whereas common object arises out of membership in an unlawful assembly without necessarily requiring prior planning.\n\n**Landmark Case Laws and Examples**\nIn *Barendra Kumar Ghosh v. Emperor*, the Privy Council elaborately explained that 'they also serve who only stand and wait', establishing the scope of joint liability.\n\n**Conclusion**\nThese provisions ensure that masterminds, conspirators, and secondary participants who do not directly strike the final blow are held equally accountable under law.",
+      "answer_hinglish": "**Simple Summary**\nAbetment matlab uksana ya madad karna (Section 45 BNS / 107 IPC). Conspiracy matlab milkar shadyantra rachna. Common Intention (Sec 3(5) BNS / 34 IPC) mein pre-planned meeting of minds hoti hai, jabki Common Object (Sec 190 BNS / 149 IPC) unlawful assembly ke common goal par depend karta hai.\n\n**Key Points**\n- **Abetment**: Instigation, Conspiracy, Aid.\n- **Common Intention**: Prior concert / exact plan.\n- **Common Object**: Unlawful assembly goal (5+ persons).\n\n**Memory Hook**\n\"Section 34 needs prior planning; Section 149 needs 5+ members sharing an unlawful object.\"\n\n**Exam Tip**\n*Barendra Kumar Ghosh* case ('Post Office case') ka reference zaroor dein."
+    },
+    {
+      "id": "C4",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Examine the offenses relating to property, specifically distinguishing between Theft, Extortion, Robbery, and Dacoity.",
+      "question_hi": "संपत्ति से संबंधित अपराधों का परीक्षण कीजिए, विशेष रूप से चोरी, उगाही, लूट और डकैती के बीच अंतर स्पष्ट कीजिए।",
+      "years": [
+        2021,
+        2022,
+        2024,
+        2025,
+        2026
+      ],
+      "repeat_count": 5,
+      "badge": "sure-shot",
+      "answer_en": "**Introduction**\nOffenses against property constitute a major chapter in criminal law. The BNS and IPC systematically categorize property crimes based on the degree of force, deception, consent, and number of participants involved.\n\n**1. Theft (Section 303 BNS / Section 378 IPC)**\nTheft involves dishonest moving of movable property out of the possession of any person without that person's consent, in order to take it.\n\n**2. Extortion (Section 308 BNS / Section 383 IPC)**\nExtortion occurs when a person intentionally puts any person in fear of injury to deliver property or valuable security, extracting consent through fear or coercion.\n\n**3. Robbery (Section 310 BNS / Section 390 IPC)**\nRobbery is an aggravated form of either theft or extortion. Theft is robbery if, in order to commit it, the offender voluntarily causes or attempts to cause death, hurt, or wrongful restraint.\n\n**4. Dacoity (Section 310(2) & 311 BNS / Section 391 IPC)**\nDacoity is committed when five or more persons conjointly commit or attempt to commit robbery, or where the total number of persons conjointly committing or attempting robbery is five or more.\n\n**5. Comparative Analysis**\nWhile theft is silent taking, extortion involves forced delivery. Robbery adds imminent fear or violence to theft/extortion, and dacoity scales up robbery by requiring a minimum of five perpetrators.\n\n**Landmark Case Laws and Examples**\nIn *Pyare Lal Bhargava v. State of Rajasthan*, the unauthorized removal of a file from an office to help someone was held to constitute theft of movable property.\n\n**Conclusion**\nClear statutory boundaries between these offenses prevent judicial ambiguity and ensure graded punishment commensurate with the violence and scale of property crimes.",
+      "answer_hinglish": "**Simple Summary**\nProperty crimes mein grading hoti hai: Theft (chori - bina consent ke uthana), Extortion (dara kar property lena), Robbery (theft/extortion + violence), aur Dacoity (robbery by 5+ persons).\n\n**Key Points**\n- **Theft**: Moving movable property without consent.\n- **Extortion**: Putting in fear to deliver property.\n- **Robbery**: Theft + Violence or fear of instant death/hurt.\n- **Dacoity**: Robbery by 5 or more persons conjointly.\n\n**Memory Hook**\n\"All dacoities are robberies, but all robberies are not dacoities; theft becomes robbery if violence is added.\"\n\n**Exam Tip**\nEk flow-chart banayein jo Theft se Dacoity tak progression dikhaye."
+    },
+    {
+      "id": "C5",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Discuss the provisions relating to Dowry Death under the IPC and Bharatiya Nyaya Sanhita. State its essential ingredients and legal consequences.",
+      "question_hi": "भारतीय दण्ड संहिता और भारतीय न्याय संहिता के अंतर्गत दहेज मृत्यु से संबंधित प्रावधानों की चर्चा कीजिए। इसके आवश्यक तत्वों और कानूनी परिणामों का उल्लेख कीजिए।",
+      "years": [
+        2022,
+        2024,
+        2025,
+        2026
+      ],
+      "repeat_count": 4,
+      "badge": "sure-shot",
+      "answer_en": "**Introduction**\nDowry death is a heinous social evil penalized severely under criminal law to curb the menace of dowry harassment. It is embodied under Section 80 of the Bharatiya Nyaya Sanhita, 2023 (BNS) [formerly Section 304B IPC].\n\n**1. Essential Ingredients of Dowry Death**\nTo successfully invoke Section 80 BNS (304B IPC), the prosecution must prove: (i) The death of a woman was caused by burns or bodily injury or occurred under abnormal circumstances; (ii) Such death occurred within seven years of her marriage; (iii) Soon before her death, she was subjected to cruelty or harassment by her husband or his relatives; (iv) Such cruelty or harassment was in connection with any demand for dowry.\n\n**2. Statutory Presumption as to Dowry Death**\nUnder Section 113B of the Indian Evidence Act [now Section 117 of the Bharatiya Sakshya Adhiniyam, 2023], if it is shown that soon before death the woman was subjected to cruelty or harassment in connection with dowry demands, the court shall presume that such persons caused the dowry death.\n\n**3. Legal Consequences and Punishment**\nWhoever commits dowry death shall be punished with imprisonment for a term which shall not be less than seven years but which may extend to imprisonment for life.\n\n**4. Distinction from Murder (Section 101 BNS / Section 300 IPC)**\nUnlike regular murder where explicit pre-planned murderous intent must be proved by the prosecution, dowry death operates on a statutory presumption where the burden shifts onto the accused to disprove complicity once foundational facts are established.\n\n**Landmark Case Laws and Examples**\nIn *Kamesh Panjiyar v. State of Bihar*, the Supreme Court elaborated on the expression 'soon before death', emphasizing that there must be a proximate and live link between the cruelty and the consequential death.\n\n**Conclusion**\nStrict statutory provisions and shift of evidentiary burden underline the legislature's commitment to eradicating dowry harassment and protecting women within matrimonial homes.",
+      "answer_hinglish": "**Simple Summary**\nDowry death (Section 80 BNS / Section 304B IPC) tab hoti hai jab shaadi ke 7 saal ke andar aurat ki unnatural death ho aur death se pehle use dowry ke liye harass kiya gaya ho. Isme court presumption leti hai ki husband/relatives guilty hain jab tak woh prove na karein.\n\n**Key Points**\n- **Timeframe**: Within 7 years of marriage.\n- **Condition**: Unnatural death + prior dowry harassment.\n- **Punishment**: Minimum 7 years up to life imprisonment.\n\n**Memory Hook**\n\"7 years + Unnatural Death + Dowry Harassment = Statutory Dowry Death.\"\n\n**Exam Tip**\n'Soon before death' phrase ki judicial interpretation aur *Kamesh Panjiyar* case zaroor mention karein."
+    },
+    {
+      "id": "B1",
+      "section": "B",
+      "marks": 10,
+      "question_en": "Explain the concept of 'Mens Rea' (Guilty Mind) and its exceptions under criminal law.",
+      "question_hi": "आपराधिक विधि के अंतर्गत 'दुराशय' (Mens Rea) की अवधारणा और इसके अपवादों की व्याख्या कीजिए।",
+      "years": [
+        2021,
+        2022,
+        2024,
+        2025,
+        2026
+      ],
+      "repeat_count": 5,
+      "badge": "sure-shot",
+      "answer_en": "**Introduction**\n\nMens Rea, or a 'guilty mind', is a fundamental principle of criminal jurisprudence expressed in the maxim 'actus non facit reum nisi mens sit rea' (an act does not make a person guilty unless the mind is also guilty). Under the Bharatiya Nyaya Sanhita, 2023 (BNS), which replaces the Indian Penal Code, 1860 (IPC), criminal liability generally requires both a physical act (actus reus) and a mental element (mens rea). While the term is not explicitly defined in a single provision, it is embedded across various sections through words like 'intention', 'knowledge', 'fraudulently', or 'voluntarily'.\n\n**Concept and Evolution of Mens Rea**\n\n* Origin: Derived from English common law, emphasizing moral blameworthiness.\n* Requirement: The accused must possess a guilty intent or guilty knowledge at the time of committing the prohibited act.\n* Application in BNS: General exceptions under Chapter V of BNS (Sections 14 to 44, formerly Sections 76 to 106 IPC) negate mens rea, such as infancy or insanity.\n\n**Exceptions to Mens Rea (Strict Liability)**\n\n* Public Welfare Offences: Offences involving statutory crimes where the legislature excludes mens rea to ensure strict regulatory compliance (e.g., food adulteration, environmental laws).\n* Public Nuisance: Certain acts affecting public safety where proof of intent is not mandatory.\n* Minor Infractions: Petty statutory violations penalized purely on the commission of the prohibited act.\n\n**Landmark Case Laws**\n\n* State of Maharashtra v. Mayer Hans George (AIR 1965 SC 722): The Supreme Court held that in certain regulatory statutes, the doctrine of strict liability applies, and mens rea may be excluded by necessary implication.\n* Nathulal v. State of Madhya Pradesh (AIR 1966 SC 43): Held that mens rea is an essential ingredient of a criminal offence unless explicitly or implicitly excluded by the statute.\n\n**Conclusion**\n\nIn summary, while mens rea remains a cornerstone of criminal justice ensuring that only the morally blameworthy are punished, modern legislation empowers the state to enact strict liability laws without proof of a guilty mind to protect public interest and welfare.",
+      "answer_hinglish": "**Simple Summary**\nMens Rea ka matlab hota hai 'guilty mind' yaaniki apradh karne ki gandi niyat. Criminal law ka yeh basic rule hai ki koi act tab tak crime nahi ban sakta jab tak uske peeche dimaag ya intention guilty na ho.\n\n* **Maxims & Rules:** 'Actus non facit reum nisi mens sit rea' — matlab act akela crime nahi banata jab tak mind bhi guilty na ho.\n* **BNS Provisions:** BNS 2023 ke General Exceptions (Sections 14-44, purane IPC ke Sections 76-106) mein bataya gaya hai ki agar dimaag nahi chal raha (jaise madness ya bachpan), toh mens rea nahi hoga.\n* **Exceptions (Strict Liability):** Kuch jagah mens rea ki zaroorat nahi hoti, jaise food safety ya environmental laws, jahan sirf act pakda jata hai.\n* **Memory Hook:** Yaad rakho 'Mind + Act = Crime'. Bina Mind ke crime nahi, bas kuch strict laws ko chhod kar.\n* **Exam Tip:** Yeh maxim zaroor likh kar aana aur State of Maharashtra v. Mayer Hans George ka case cite karna full marks ke liye."
+    },
+    {
+      "id": "B2",
+      "section": "B",
+      "marks": 10,
+      "question_en": "What is Attempt to Commit an Offence? Discuss the provisions regarding attempt and its punishment.",
+      "question_hi": "अपराध करने का प्रयास क्या है? प्रयास से संबंधित प्रावधानों और उसके दंड की चर्चा कीजिए।",
+      "years": [
+        2021,
+        2022,
+        2024,
+        2025,
+        2026
+      ],
+      "repeat_count": 5,
+      "badge": "sure-shot",
+      "answer_en": "**Introduction**\n\nAn attempt to commit an offence is an intermediate stage in the commission of a crime, falling between intention and the actual completion of the crime. Under the Bharatiya Nyaya Sanhita, 2023 (BNS), attempts are punishable because the offender has taken concrete steps toward breaking the law, causing social alarm and danger, even if the final crime could not be consummated due to unforeseen interruptions. Section 62 of BNS (formerly Section 511 IPC) provides the general punishment for attempts where no specific punishment is provided.\n\n**Essentials of Criminal Attempt**\n\n* Guilty Intention: There must be a clear intention to commit a specific crime.\n* Preparatory Act vs. Attempt: Preparation is not punishable, but an attempt begins when preparation is past and the overt act towards commission is undertaken.\n* Proximity: The act must be sufficiently proximate to the actual commission of the offence.\n\n**Statutory Provisions under BNS**\n\n* Specific Attempts: Various provisions in BNS punish specific attempts directly, such as Attempt to Murder under Section 109 BNS (formerly Section 307 IPC) and Attempt to Commit Culpable Homicide under Section 110 BNS (formerly Section 308 IPC).\n* General Provision: Section 62 BNS (formerly Section 511 IPC) punishes attempts to commit offences punishable with imprisonment for life or other imprisonments, extending up to one-half of the longest term provided for that offence.\n\n**Landmark Case Laws**\n\n* State of Maharashtra v. Mohd. Yakub (1983) 3 SCC 57: The Supreme Court clarified the distinction between preparation and attempt, holding that an attempt begins when the culprit takes actual steps towards the commission of the crime, leaving no room for turning back voluntarily.\n* Abhayanand Mishra v. State of Bihar (AIR 1961 SC 1698): Held that if a person does an act with the intent to commit an offence and the act goes beyond mere preparation, it constitutes an attempt.\n\n**Conclusion**\n\nCriminal attempts threaten public security and are rightly punished under BNS. By drawing a clear line between mere preparation and an actionable attempt, the law balances individual liberty with societal protection against criminal designs.",
+      "answer_hinglish": "**Simple Summary**\nJab koi vyakti koi crime karne ki poori koshish karta hai aur raste mein ruk jata hai ya pakda jata hai (jaise chorori ki koshish), toh use 'Attempt' kehte hain.\n\n* **Preparation vs Attempt:** Taiyari (preparation) crime nahi hai, par jab aap usko execute karne ke liye pehla kadam utha lete ho, toh woh 'Attempt' ban jata hai.\n* **BNS Provisions:** Section 62 BNS (purana Section 511 IPC) general attempt ki punishment deta hai (maximum punishment ka aadha). Kuch specific attempts ke liye alag sections hain jaise Section 109 BNS (purana Section 307 IPC - Attempt to Murder).\n* **Landmark Case:** Abhayanand Mishra v. State of Bihar mein bataya gaya tha ki jab preparation khatam ho aur execution shuru ho jaye, tab attempt banta hai.\n* **Memory Hook:** 'Plan -> Preparation -> Attempt -> Crime'. Attempt tab shuru hota hai jab aap wapas nahi mud sakte.\n* **Exam Tip:** Section 62 BNS aur Section 109 BNS ka comparison zaroor mention karna, examiner impress ho jayega."
+    },
+    {
+      "id": "B3",
+      "section": "B",
+      "marks": 10,
+      "question_en": "Define Defamation and state its exceptions under the law of crimes.",
+      "question_hi": "मानहानि को परिभाषित कीजिए और अपराध विधि के अंतर्गत इसके अपवादों का उल्लेख कीजिए।",
+      "years": [
+        2021,
+        2022,
+        2024,
+        2025,
+        2026
+      ],
+      "repeat_count": 5,
+      "badge": "sure-shot",
+      "answer_en": "**Introduction**\n\nDefamation is an injury to a person's reputation, lowering their estimation in the eyes of right-thinking members of society. Under the Bharatiya Nyaya Sanhita, 2023 (BNS), defamation is penalized to protect individual dignity and social harmony. Codified under Section 356 BNS (formerly Section 499 IPC), defamation can be made either orally, by spoken words, through signs, or via visible representations like printing, pictures, or electronic communication.\n\n**Essentials of Defamation**\n\n* Making or Publishing: The imputation must be made or published by the accused concerning the complainant.\n* Intention or Knowledge: It must be done with the intention to cause harm, or with knowledge/reason to believe that it will harm the reputation of the person.\n* Form: Can be spoken, written, or through electronic and visible representations.\n\n**Exceptions to Defamation under BNS**\n\n* Truth for Public Good: Imputation of truth which is published for the public good.\n* Public Conduct of Public Servants: Opinions expressed in good faith regarding the public conduct of government officials.\n* Conduct of Persons in Public Questions: Expression of opinions regarding anyone touching a public question in good faith.\n* Reports of Court Proceedings: Publication of substantially true reports of court proceedings.\n\n**Landmark Case Laws**\n\n* Subramanian Swamy v. Union of India (2016) 7 SCC 221: The Supreme Court upheld the constitutional validity of criminal defamation under Section 499/500 IPC (now Section 356/357 BNS), holding that the right to freedom of speech and expression under Article 19(1)(a) is subject to reasonable restrictions under Article 19(2) to protect reputation.\n* Shatrughan Prasad Sinha v. Rajendra Prasad Sinha (1996) 6 SCC 34: Emphasized that the imputation must clearly lower the moral or intellectual character of the complainant in the estimation of the public.\n\n**Conclusion**\n\nDefamation laws balance the fundamental right to free speech with the equally vital right to personal reputation and dignity. Section 356 BNS provides robust protection against malicious attacks while its well-defined exceptions protect honest criticism and public accountability.",
+      "answer_hinglish": "**Simple Summary**\nJab aap kisi ki izzat ya reputation ko public mein kharab karte ho galat baat bolkar ya likhkar, toh use defamation (manhani) kehte hain.\n\n* **BNS Provision:** Section 356 BNS (purana Section 499 IPC) defamation ko define karta hai, aur Section 357 BNS (purana Section 500 IPC) iski punishment deta hai.\n* **Exceptions:** Har criticism defamation nahi hota. Agar sach baat public good ke liye boli gayi ho, ya court ki true news ho, ya public servant ke kaam par fair comment ho, toh exception milta hai.\n* **Landmark Case:** Subramanian Swamy v. Union of India mein Supreme Court ne kaha ki Free Speech ka matlab yeh nahi ki aap kisi ki reputation kharab karo.\n* **Memory Hook:** 'Words + Intention to Harm Reputation = Defamation'.\n* **Exam Tip:** Section 356 BNS likhkar uske 4-5 main exceptions zaroor point format mein likhein."
+    },
+    {
+      "id": "A1",
+      "section": "A",
+      "marks": 4,
+      "question_en": "Explain 'Common Intention' under criminal law.",
+      "question_hi": "आपराधिक विधि के अंतर्गत 'सामान्य आशय' को समझाइए।",
+      "years": [
+        2021,
+        2022,
+        2024,
+        2025,
+        2026
+      ],
+      "repeat_count": 5,
+      "badge": "sure-shot",
+      "answer_en": "**Definition and Statutory Provision**\n\nCommon intention under criminal law refers to a pre-arranged plan, meeting of minds, and concerted action by two or more persons to commit a criminal act. Under the new criminal code, it is governed by Section 3(5) of the Bharatiya Nyaya Sanhita, 2023 (formerly Section 34 of the Indian Penal Code, 1860).\n\n**Key Ingredients**\n\n* **Pre-arranged Plan:** There must be a prior meeting of minds and a pre-arranged plan among the accused persons.\n* **Act Done in Furtherance:** The criminal act must be done by all the persons in furtherance of the common intention.\n* **Joint Liability:** Every person who shares the common intention is liable for the ultimate criminal act as if it were done by them alone.\n\n**Conclusion**\n\nCommon intention establishes constructive joint liability where direct participation in the final fatal blow is not mandatory, provided active participation in the plan is proved.",
+      "answer_hinglish": "**Simple Summary:** Section 3(5) BNS (formerly Section 34 IPC) kehta hai ki jab do ya do se zyada log milkar ek pehle se tay plan ke mutabiq koi jurm karte hain, toh sabhi par barabar liability aati hai.\n\n* **Meeting of Minds:** Logo ke beech pehle se aapas mein salah ya plan hona zaroori hai.\n* **Joint Liability:** Agar plan ke mutabiq kaam kiya gaya hai, toh har ek accused utna hi zimmedar hai jitna ki main offender.\n\n**Memory Hook:** \"Common Intention matlab Teamwork in Crime - Ek ne goli chalayi toh sabhi phase.\"\n\n**Exam Tip:** BNS Section 3(5) aur IPC Section 34 dono likhna exam mein full marks dilayega."
+    },
+    {
+      "id": "A2",
+      "section": "A",
+      "marks": 4,
+      "question_en": "Differentiate between Kidnapping and Abduction.",
+      "question_hi": "व्यपहरण और अपहरण में अंतर स्पष्ट कीजिए।",
+      "years": [
+        2021,
+        2022,
+        2024,
+        2025,
+        2026
+      ],
+      "repeat_count": 5,
+      "badge": "sure-shot",
+      "answer_en": "**Introduction**\nKidnapping (Section 137 BNS / Section 359 IPC) and Abduction (Section 140 BNS / Section 362 IPC) are offenses against personal liberty.\n\n**Key Differences**\nKidnapping involves minors or persons of unsound mind taken from lawful guardianship without consent. Abduction involves forcible compulsion or deceitful means to move any person regardless of age.\n\n**Conclusion**\nKidnapping is a substantive offense by itself, whereas abduction is generally punishable only when accompanied by specific criminal intent.",
+      "answer_hinglish": "**Simple Summary**\nKidnapping minors ki hoti hai (lawful guardian se lejana). Abduction kisi bhi umar ke vyakti ka force ya deceit se apharan karna hai.\n\n**Key Points**\n- Kidnapping = Minors / Unsound mind.\n- Abduction = Force / Fraud on anyone."
+    },
+    {
+      "id": "A3",
+      "section": "A",
+      "marks": 4,
+      "question_en": "Define Theft and state its essential ingredients.",
+      "question_hi": "चोरी को परिभाषित कीजिए और इसके आवश्यक तत्वों को बताइए।",
+      "years": [
+        2021,
+        2022,
+        2024,
+        2025,
+        2026
+      ],
+      "repeat_count": 5,
+      "badge": "sure-shot",
+      "answer_en": "**Introduction**\nTheft is defined under Section 303 BNS [formerly Section 378 IPC].\n\n**Essential Ingredients**\n(i) Dishonest intention to take; (ii) Movable property; (iii) Out of possession of another person; (iv) Without consent; (v) Moving of property in order to such taking.\n\n**Conclusion**\nIt protects peaceful possession of movable assets in society.",
+      "answer_hinglish": "**Simple Summary**\nBina consent ke kisi ki movable property ko dishonest intention se hatana theft (Section 303 BNS / 378 IPC) hai.\n\n**Key Points**\n- Movable property only.\n- Without consent.\n- Dishonest intent."
+    },
+    {
+      "id": "A4",
+      "section": "A",
+      "marks": 4,
+      "question_en": "What is 'Dacoity'? How many persons are required for it?",
+      "question_hi": "'डकैती' क्या है? इसके लिए कितने व्यक्तियों की आवश्यकता होती है?",
+      "years": [
+        2021,
+        2022,
+        2024,
+        2025,
+        2026
+      ],
+      "repeat_count": 5,
+      "badge": "sure-shot",
+      "answer_en": "**Introduction**\nDacoity is defined under Section 310(2) & 311 BNS [formerly Section 391 IPC].\n\n**Requirement**\nWhen five or more persons conjointly commit or attempt to commit robbery, such commission is called dacoity.\n\n**Conclusion**\nIt represents an aggravated form of robbery due to collective numbers and organized violence.",
+      "answer_hinglish": "**Simple Summary**\nJab 5 ya usse zyada log milkar robbery karein toh woh dacoity (Section 310(2) BNS / 391 IPC) kehlati hai.\n\n**Key Points**\n- Minimum 5 persons.\n- Conjointly committing robbery."
+    },
+    {
+      "id": "A5",
+      "section": "A",
+      "marks": 4,
+      "question_en": "Explain the concept of Voyeurism under modern criminal law.",
+      "question_hi": "आधुनिक आपराधिक विधि के अंतर्गत दृश्यरतिकता (Voyeurism) की अवधारणा को समझाइए।",
+      "years": [
+        2025,
+        2026
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Definition and Statutory Provision**\n\nVoyeurism is a modern criminal law offence involving the act of watching, capturing, or recording a person engaging in a private act without their consent under circumstances where they would normally have an expectation of privacy. It is punishable under Section 77 of the Bharatiya Nyaya Sanhita, 2023 (formerly Section 354C of the Indian Penal Code, 1860).\n\n**Key Ingredients**\n\n* **Private Act:** The victim must be engaged in a private act which would not ordinarily be seen in public.\n* **Lack of Consent:** The act is captured, watched, or disseminated without the explicit consent of the victim.\n* **Breach of Privacy:** It grossly violates the bodily privacy and dignity of an individual, particularly women.\n\n**Conclusion**\n\nVoyeurism is a serious invasion of personal privacy in the digital age, heavily penalized under modern criminal jurisprudence to protect individual dignity.",
+      "answer_hinglish": "**Simple Summary:** Section 77 BNS (formerly Section 354C IPC) kehta hai ki agar koi kisi aisi vyakti ko private moment mein bina consent dekhta hai, recording karta hai ya share karta hai jahan privacy ki ummeed ho, toh woh voyeurism ka apradh hai.\n\n* **Private Act:** Aisi activity jo aam taur par public mein nahi ki jaati.\n* **No Consent:** Bina victim ki marzi ke recording ya dekhna.\n\n**Memory Hook:** \"Chhup kar private moments record karna matlab Voyeurism - BNS Section 77.\"\n\n**Exam Tip:** Yeh modern criminal law ka topic hai, isme digital privacy aur consent par zor dein."
+    }
+  ],
+  "aliases": [
+    "IPC",
+    "BNS",
+    "Indian Penal Code",
+    "Law of Crimes",
+    "Bharatiya Nyaya Sanhita",
+    "BL-6001",
+    "2093",
+    "6114",
+    "2086N",
+    "NS-3441",
+    "BL-5006",
+    "NS-3815",
+    "601",
+    "BL-601",
+    "NS-3446",
+    "2093/6114/2086N"
+  ]
+}

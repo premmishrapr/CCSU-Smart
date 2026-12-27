@@ -1,0 +1,65 @@
+{
+  "completed_subjects": {
+    "LLB_BNS-IPC": {
+      "completed_at": "2026-12-26T14:06:17",
+      "papers_considered": 5
+    },
+    "LLB_BNSS-CRPC": {
+      "completed_at": "2026-12-26T14:06:47",
+      "papers_considered": 5
+    },
+    "LLB_BSA-IEA": {
+      "completed_at": "2026-12-26T14:07:19",
+      "papers_considered": 5
+    },
+    "LLB_S5_NS-3442": {
+      "completed_at": "2026-12-26T14:07:50",
+      "papers_considered": 5
+    },
+    "LLB_S3_13177": {
+      "completed_at": "2026-12-26T14:08:19",
+      "papers_considered": 5
+    },
+    "LLB_S3_13176": {
+      "completed_at": "2026-12-26T15:50:55",
+      "papers_considered": 5
+    },
+    "LLB_S3_13175": {
+      "completed_at": "2026-12-26T15:51:26",
+      "papers_considered": 5
+    },
+    "LLB_S3_13178": {
+      "completed_at": "2026-12-26T15:51:55",
+      "papers_considered": 5
+    },
+    "LLB_S1_11200": {
+      "completed_at": "2026-12-26T15:52:25",
+      "papers_considered": 5
+    },
+    "LLB_S1_11204": {
+      "completed_at": "2026-12-26T15:52:55",
+      "papers_considered": 5
+    },
+    "LLB_S1_11202": {
+      "completed_at": "2026-12-26T15:53:25",
+      "papers_considered": 5
+    },
+    "LLB_S1_11201": {
+      "completed_at": "2026-12-26T15:53:56",
+      "papers_considered": 5
+    },
+    "LLB_S5_12251": {
+      "completed_at": "2026-12-26T15:54:27",
+      "papers_considered": 5
+    },
+    "LLB_S5_12255": {
+      "completed_at": "2026-12-26T15:54:57",
+      "papers_considered": 5
+    },
+    "LLB_S3_13179": {
+      "completed_at": "2026-12-26T15:55:27",
+      "papers_considered": 5
+    }
+  },
+  "updated_at": "2026-12-26T15:55:27"
+}

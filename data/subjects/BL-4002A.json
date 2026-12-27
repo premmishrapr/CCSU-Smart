@@ -1,0 +1,249 @@
+{
+  "course": "BALLB",
+  "semester": 4,
+  "code": "BL-4002A",
+  "title": "LAW AND MEDIA-II",
+  "paper_code": "NS-3437",
+  "max_marks": 100,
+  "years_covered": [
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "status": "Auto-Processed via Gemini 2.5 Flash",
+  "questions": [
+    {
+      "id": "C1",
+      "section": "C",
+      "marks": 20,
+      "question_en": "What is the concept and importance of media ethics? Discuss the various ethical issues in entertainment.",
+      "question_hi": "मीडिया आचार शास्त्र की अवधारणा एवं महत्व क्या है? मनोरंजन में विभिन्न नैतिक मुद्दों की विवेचना कीजिए।",
+      "years": [
+        2022,
+        2026
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Introduction**\nMedia ethics forms the moral backbone of journalistic and entertainment content, governing the boundary between public interest and personal intrusion. In contemporary society, media is not just an informational medium but a powerful entertainment powerhouse. Therefore, ethical governance ensures that creative freedom does not override human dignity, social harmony, and legal boundaries.\n\n**1. Definition and Core Concept of Media Ethics**\nMedia ethics comprises the moral principles and values that guide media practitioners in their professional conduct. It involves truthfulness, accuracy, objectivity, impartiality, fairness, and accountability to the public. It distinguishes between what media outlets *can* legally publish or broadcast and what they *should* ethically present.\n\n**2. Importance of Ethics in Media and Entertainment**\nEthics acts as a self-regulatory mechanism preventing state censorship while protecting citizens from malicious defamation, sensationalism, and privacy invasion. In the entertainment sector, ethical standards maintain cultural sensitivities, prevent psychological harm to vulnerable audiences, and uphold professional integrity across films, television, and digital streaming platforms.\n\n**3. Key Ethical Issues in Modern Entertainment**\nModern entertainment is plagued by ethical dilemmas such as the promotion of explicit violence, vulgarity, objectification of women, and invasive reality TV formats. Reality shows frequently compromise participants' mental well-being for TRP ratings, crossing ethical boundaries into psychological exploitation and voyeurism.\n\n**4. Sensationalism, Yellow Journalism, and Voyeurism**\nMedia houses often resort to yellow journalism, sensationalizing trivial matters and intruding upon private grief (e.g., high-profile criminal trials or celebrity deaths) for commercial gains. This violates fundamental privacy norms and distorts public perception.\n\n**5. Regulatory Frameworks and Self-Regulation**\nWhile statutory bodies like the Press Council of India and the Central Board of Film Certification (CBFC) regulate content, entertainment platforms largely rely on self-regulation codes such as the Digital Media Ethics Code under IT Rules, 2021, to curb obscene and unethical broadcasts.\n\n**Landmark Case Laws/Examples**\nIn **R. Rajagopal v. State of Tamil Nadu (1941 equivalent principles / Auto Shanker Case)**, the Supreme Court established that the right to privacy is a fundamental right, and media cannot publish private details without consent. Similarly, guidelines under the Cinematograph Act, 1952 govern ethical boundaries in cinema.\n\n**Conclusion**\nMedia ethics is indispensable for maintaining a healthy democracy. While creative freedom under Article 19(1)(a) is sacrosanct, reasonable restrictions under Article 19(2) and ethical self-restraint are essential to balance free speech with social responsibility.",
+      "answer_hinglish": "**2-Minute Breakdown**\n**Simple Summary**: Media ethics means the moral rules that media and entertainment channels must follow so they do not hurt society, privacy, or human dignity for money or TRPs.\n- **Concept**: Truth, fairness, and responsibility in broadcasting.\n- **Entertainment Issues**: Vulgarity, violence, fake reality shows, and privacy invasion.\n- **Self-Regulation**: Industry codes and IT Rules to prevent vulgarity.\n- **Memory Hook**: \"TRP greed breaks ethics, privacy needs protection.\"\n- **Exam Tip**: Always link media ethics with Article 19(1)(a) and reasonable restrictions under Article 19(2)."
+    },
+    {
+      "id": "C2",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Critically analyze the Cinematograph Act, 1952 and explain its key provisions including film certification.",
+      "question_hi": "सिनेमैटोग्राफ अधिनियम, 1952 का समालोचनात्मक विश्लेषण कीजिए तथा फिल्म प्रमाणन सहित इसके मुख्य प्रावधानों को समझाइए।",
+      "years": [
+        2022,
+        2026
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Introduction**\nMotion pictures are a powerful medium of mass communication capable of influencing public morality and behavior. To regulate public exhibitions of films and prevent the dissemination of obscene, communal, or anti-social content, the Parliament enacted the Cinematograph Act, 1952. It establishes the Central Board of Film Certification (CBFC) for film censorship and certification.\n\n**1. Object and Scope of the Cinematograph Act, 1952**\nThe primary objective of the Act is to ensure that films exhibited in public satisfy basic standards of morality, public order, and decency. It applies across India and provides a centralized mechanism for examining and certifying films before public exhibition.\n\n**2. Constitution and Role of the Censor Board (CBFC)**\nUnder Section 3 of the Act, the Central Government constitutes the Central Board of Film Certification, consisting of members and a chairperson. The Board evaluates films and grants certificates based on uniform guidelines issued under Section 5B, ensuring that films do not undermine state security, public order, decency, or morality.\n\n**3. Categories of Film Certification**\nThe CBFC issues distinct categories of certificates:\n- **U**: Unrestricted public exhibition.\n- **UA**: Unrestricted public exhibition with parental guidance for children below 12 years.\n- **A**: Restricted to adult audiences.\n- **S**: Restricted to specialized audiences (e.g., doctors, scientists).\n\n**4. Principles for Certification (Section 5B)**\nA film shall not be certified for public exhibition if, in the opinion of the authority, the film or any part of it is against the interests of the sovereignty and integrity of India, security of the State, friendly relations with foreign States, public order, decency, or morality, or involves defamation or contempt of court.\n\n**5. Powers of Revision and Central Government Control**\nThe Central Government possesses revisionary powers under Section 6 to review any order passed by the Board or Appellate Tribunal, ensuring executive oversight over certification decisions in matters of national security or public harmony.\n\n**Landmark Case Laws/Examples**\nIn **K.A. Abbas v. Union of India (1970)**, the Supreme Court upheld the constitutional validity of pre-censorship of films under the Cinematograph Act, holding that cinema possesses unique mass impact and requires special regulatory measures distinct from print media.\n\n**Conclusion**\nThe Cinematograph Act, 1952 strikes a fine balance between artistic expression and social control. Amendments over time have modernized certification categories, ensuring digital and theatrical content aligns with changing societal norms.",
+      "answer_hinglish": "**2-Minute Breakdown**\n**Simple Summary**: The Cinematograph Act, 1952 is the law that controls movies in India through the Censor Board (CBFC), giving certificates (U, UA, A) before public screening.\n- **CBFC**: Central Board of Film Certification checks movies.\n- **Section 5B**: Rules on decency, sovereignty, and public order.\n- **Case Law**: *K.A. Abbas v. UOI* confirmed pre-censorship is valid for films.\n- **Memory Hook**: \"Cinematograph Act 1952 = CBFC Certificate check before movie release.\"\n- **Exam Tip**: Mention categories (U, UA, A) and explain why cinema needs pre-censorship due to mass visual impact."
+    },
+    {
+      "id": "C3",
+      "section": "C",
+      "marks": 20,
+      "question_en": "What are the legal restrictions on freedom of speech and expression under the Indian Constitution with special reference to media?",
+      "question_hi": "मीडिया के विशेष संदर्भ में भारतीय संविधान के अंतर्गत वाक् और अभिव्यक्ति की स्वतंत्रता पर क्या कानूनी प्रतिबंध हैं?",
+      "years": [
+        2022,
+        2026
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Introduction**\nFreedom of speech and expression is the cornerstone of any democratic society, enshrined under Article 19(1)(a) of the Indian Constitution. Though media is not explicitly mentioned as a separate entity in the Constitution, it forms an integral part of this freedom as the 'fourth estate'. However, absolute freedom leads to anarchy; hence, Article 19(2) imposes reasonable restrictions on this right.\n\n**1. Scope of Freedom of Speech and Expression (Article 19(1)(a))**\nArticle 19(1)(a) guarantees all citizens the right to freedom of speech and expression. This includes the right to propagate one's views, freedom of the press, circulation, broadcasting, and commercial advertising, enabling citizens and media houses to inform, educate, and critique public policies.\n\n**2. Doctrine of Reasonable Restrictions (Article 19(2))**\nThe freedom granted under Article 19(1)(a) is not absolute. Article 19(2) empowers the State to enact laws imposing reasonable restrictions in the interests of specific grounds:\n- Sovereignty and integrity of India\n- Security of the State\n- Friendly relations with foreign States\n- Public order\n- Decency or morality\n- Contempt of court\n- Defamation\n- Incitement to an offence\n\n**3. Media-Specific Restrictions and Laws**\nMedia houses operate under strict statutory controls to prevent misuse of freedom. Key legal restrictions include:\n- **Defamation**: Civil and criminal laws penalizing false statements damaging reputation.\n- **Contempt of Court Act, 1971**: Prohibiting media trials and commentary that prejudice ongoing judicial proceedings.\n- **Official Secrets Act, 1923**: Restricting publication of sensitive state intelligence and defense secrets.\n- **Indecent Representation of Women (Prohibition) Act, 1986**: Banning vulgar or indecent portrayal of women in media.\n\n**4. Test of 'Reasonableness'**\nRestrictions imposed by the State must be reasonable, proportionate, and procedurally fair. Arbitrary or excessive censorship is struck down by the judiciary as violative of constitutional guarantees.\n\n**Landmark Case Laws/Examples**\nIn **Romesh Thappar v. State of Madras (1950)**, the Supreme Court held that freedom of the press is included in freedom of speech and expression. In **Saran v. Union of India**, the courts reiterated that media cannot claim immunity from general laws applicable to citizens.\n\n**Conclusion**\nMedia freedom is vital for democracy, but it comes with corresponding duties. Reasonable restrictions under Article 19(2) ensure that free speech does not degenerate into hate speech, defamation, or a threat to national security.",
+      "answer_hinglish": "**2-Minute Breakdown**\n**Simple Summary**: Media gets its freedom from Article 19(1)(a), but this freedom is not absolute. Article 19(2) allows the government to put reasonable restrictions for safety, morality, and court orders.\n- **Article 19(1)(a)**: Free speech and press freedom.\n- **Article 19(2)**: 8 grounds for restriction (security, public order, defamation, etc.).\n- **Media Laws**: Defamation, Contempt of Court, Official Secrets Act.\n- **Memory Hook**: \"19(1)(a) gives speech wings, 19(2) clips wings reasonably.\"\n- **Exam Tip**: List all 8 grounds under Article 19(2) clearly in bullet points."
+    },
+    {
+      "id": "C4",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Write an essay on Prasar Bharati Act, 1990 and evaluate its autonomy and functioning.",
+      "question_hi": "प्रसार भारती अधिनियम, 1990 पर एक निबंध लिखिए तथा इसकी स्वायत्तता और कामकाज का मूल्यांकन कीजिए।",
+      "years": [
+        2022,
+        2026
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Introduction**\nBefore 1990, electronic media in India, specifically Doordarshan and All India Radio (AIR), functioned as direct mouthpieces of the Central Government. To transform state-controlled broadcasting into an autonomous public service broadcaster responsive to public needs, Parliament enacted the Prasar Bharati (Broadcasting Corporation of India) Act, 19 previamente in 1990, which came into effect in 1997.\n\n**1. Objectives and Establishment of Prasar Bharati**\nThe Prasar Bharati Act established a statutory autonomous corporation named Prasar Bharati. Its primary objective is to organize and conduct public broadcasting services to inform, educate, and entertain the public, ensuring a balanced coverage of diverse viewpoints without government bias.\n\n**2. Composition and Structure**\nPrasar Bharati is governed by a Board consisting of a Chairperson, an Executive Member (CEO), a Member (Finance), a Member (Personnel), six Part-time Members, representatives of the Ministries of Information and Broadcasting, and employee representatives. This multi-tier structure was designed to insulate broadcasting from political interference.\n\n**3. Autonomy: Promise vs. Reality**\nWhile the Act legally granted financial and functional autonomy, complete independence has faced hurdles. Financial dependence on government grants, bureaucratic appointments, and political pressures have often compromised its true public service broadcaster status, making it resemble a government department rather than an independent BBC-like corporation.\n\n**4. Role in Public Broadcasting and Digital Era**\nDespite challenges, Prasar Bharati plays an indispensable role in reaching rural and remote areas where commercial private channels fail to penetrate. It operates DD News, DD National, and AIR networks, providing educational programs, disaster alerts, and cultural heritage promotion.\n\n**Landmark Case Laws/Examples**\nIn **Secretary, Ministry of Information and Broadcasting v. Cricket Association of Bengal (CAB Case / 1995)**, the Supreme Court famously declared that airwaves are public property and that public broadcasting must be free from governmental monopoly, directly paving the way for autonomous broadcasting bodies like Prasar Bharati.\n\n**Conclusion**\nThe Prasar Bharati Act, 1990 was a visionary legislative step toward independent public broadcasting. However, structural and financial reforms are urgently required to grant it true operational autonomy in the competitive digital media era.",
+      "answer_hinglish": "**2-Minute Breakdown**\n**Simple Summary**: Prasar Bharati Act 1990 created an autonomous body for Doordarshan and All India Radio so news and broadcasts are fair, not controlled directly by politicians.\n- **Board**: Chairperson, CEO, and members.\n- **Goal**: Public service broadcasting, education, and rural reach.\n- **Problem**: Lack of financial independence and government control.\n- **Memory Hook**: \"Prasar Bharati = Autonomous Radio & TV, but government purse strings tight.\"\n- **Exam Tip**: Emphasize the CAB Case (1995) regarding airwaves as public property."
+    },
+    {
+      "id": "C5",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Explain the role of ASCI in regulating advertisements and discuss the ethics and legal controls governing commercial advertising in India.",
+      "question_hi": "विज्ञापनों को विनियमित करने में एएससीआई (ASCI) की भूमिका स्पष्ट कीजिए तथा भारत में व्यावसायिक विज्ञापनों को नियंत्रित करने वाले नैतिक और कानूनी नियंत्रणों की चर्चा कीजिए।",
+      "years": [
+        2022,
+        2026
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Introduction**\nCommercial advertising is vital for modern economic growth, but deceptive, misleading, or offensive ads can severely harm consumer welfare and public morality. In India, advertising is regulated through a combination of statutory laws and robust self-regulatory mechanisms spearheaded by the Advertising Standards Council of India (ASCI).\n\n**1. Role of ASCI in Self-Regulation**\nEstablished in 1985, the Advertising Standards Council of India (ASCI) is a voluntary self-regulatory organization of advertisers, advertising agencies, and media. ASCI's Consumer Complaints Council (CCC) examines complaints against misleading, indecent, harmful, or unfair advertisements, ensuring compliance with its comprehensive Advertising Code.\n\n**2. Core Principles of the ASCI Code**\nASCI's code mandates that advertisements must be truthful, avoid misleading claims, respect public decency, refrain from promoting harmful substances (like tobacco or unauthorized drugs), and not exploit children's vulnerabilities.\n\n**3. Legal Controls Governing Commercial Advertising**\nIn addition to ASCI's self-regulation, several statutory laws govern advertising in India:\n- **Consumer Protection Act, 2019**: Penalizes misleading advertisements and endorsers under stringent guidelines enforced by the Central Consumer Protection Authority (CCPA).\n- **Cable Television Networks (Regulation) Act, 1995**: Imposes Advertising Codes prohibiting ads for liquor, tobacco, and unsafe products on TV.\n- **Drugs and Magic Remedies (Objectionable Advertisements) Act, 1954**: Bans misleading claims regarding miracle cures.\n- **Trademark Act, 1999 & Copyright Act, 1957**: Protects intellectual property rights in advertising campaigns.\n\n**4. Ethics in Advertising**\nEthical advertising requires honesty, transparency, and social responsibility. Pufferies are permissible, but false factual claims constitute fraud and breach consumer trust.\n\n**Landmark Case Laws/Examples**\nIn **Tata Press Ltd. v. Mahanagar Telephone Nigam Ltd. (1995)**, the Supreme Court held that commercial speech is protected under Article 19(1)(a) of the Constitution, provided it is truthful and not deceptive.\n\n**Conclusion**\nASCI's self-regulatory framework, backed by statutory enforcement under the Consumer Protection Act, 2019, ensures that commercial advertising remains ethical, transparent, and consumer-friendly.",
+      "answer_hinglish": "**2-Minute Breakdown**\n**Simple Summary**: ASCI is a self-body that checks false ads. Alongside ASCI, laws like the Consumer Protection Act 2019 punish fake and misleading advertisements.\n- **ASCI**: Consumer Complaints Council checks complaints.\n- **Statutory Laws**: Consumer Protection Act 2019, Cable TV Act 1995.\n- **Case Law**: *Tata Press v. MTNL* protects truthful commercial speech.\n- **Memory Hook**: \"ASCI stops fake ads, Consumer Protection Act punishes them.\"\n- **Exam Tip**: Mention CCPA (Central Consumer Protection Authority) under the 2019 Act."
+    },
+    {
+      "id": "C6",
+      "section": "C",
+      "marks": 20,
+      "question_en": "What is trial by Media? Explain the influence on Adjudicators by media trial? Is there any law against Media trial? Explain with relevant provisions.",
+      "question_hi": "मीडिया द्वारा विचारण से आप क्या समझते हैं? मीडिया द्वारा विचारण का न्यायकर्ताओं पर क्या प्रभाव पड़ता है? क्या मीडिया विचारण के विरुद्ध कोई प्रभावी विधि है? संबंधित प्रावधानों के साथ स्पष्ट कीजिए।",
+      "years": [
+        2024,
+        2025
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Introduction**\n\nTrial by media refers to the impact of television, print, and digital media coverage on a person's reputation by creating a widespread perception of guilt or innocence before a court of law has rendered a verdict. In constitutional democracies, administration of justice is exclusively the domain of independent courts. However, aggressive media trials often usurp this judicial role, raising fundamental questions about the balance between freedom of speech and expression under Article 19(1)(a) of the Constitution of India and the right to a fair trial, which is an integral facet of the right to life under Article 21.\n\n**Impact of Media Trial on Adjudicators**\n\nJudges and jurors are human and operate within society, making them susceptible to the pervasive influence of continuous, sensationalized media reporting. The primary impacts include:\n- **Creation of Public Pressure:** Relentless media campaigns create an overwhelming public sentiment that demands conviction, placing indirect psychological pressure on judges to conform to popular opinion.\n- **Pre-judging the Issue:** Media channels often present unverified evidence, confessions, and police leaks as absolute truths, which can unconsciously bias the perception of the adjudicator.\n- **Erosion of Judicial Objectivity:** Sensationalism tends to distract from legal technicalities and rules of evidence, substituting emotional appeals for constitutional jurisprudence.\n- **Reputational Risk for Judges:** Judges who deliver acquittals contrary to public frenzy whipped up by media trials often face character assassination and social trolling on digital platforms.\n\n**Constitutional and Statutory Provisions Against Media Interference**\n\nWhile freedom of the press is vital, it is not absolute and is subject to reasonable restrictions under Article 19(2) in the interest of contempt of court, decency, or public order. The legal framework against unwarranted media trials comprises:\n- **Contempt of Courts Act, 1971:** Section 2 defines criminal contempt as the publication of any matter or doing of any act which prejudices or interferes with the due course of any judicial proceeding. Media coverage that pronounces an accused guilty before trial constitutes criminal contempt.\n- **Constitution of India (Article 129 and 215):** The Supreme Court and High Courts are courts of record and possess inherent powers to punish for contempt of themselves, enabling them to curb media broadcasts that obstruct justice.\n- **Sub-judice Rule:** Established journalistic ethics and guidelines by the Press Council of India prohibit reporting that prejudices the trial of a pending case.\n\n**Landmark Case Laws and Judicial Observations**\n\nThe Indian judiciary has repeatedly cautioned media houses against transgressing their boundaries and interfering with fair trials:\n- **In Re: P.C. Sen (AIR 1970 SC 1821):** The Supreme Court held that any speech or writing calculated to prejudice a pending trial and influence the court constitutes contempt of court.\n- **Saibal Kumar Gupta v. B.K. Sen (AIR 1958 SC 1472):** The apex court noted that media trials should not be allowed to substitute regular judicial proceedings, as it strikes at the root of the rule of law.\n- **People's Union for Civil Liberties v. Union of India (2004):** The court emphasized that the right to a fair trial is absolute and cannot be compromised by media sensationalism.\n- **Reliance Petrochemicals Ltd. v. Proprietors of Indian Express Newspapers (1988):** The Supreme Court held that when the administration of justice is hampered by media publications, restrictions can be placed on publication to protect the fairness of the trial.\n\n**Conclusion**\n\nTrial by media poses a serious threat to the independence of the judiciary and the constitutional right of an accused to a fair trial. While investigative journalism plays a crucial watchdog role in society, it must operate within the boundaries of the law and respect the cardinal principle of criminal jurisprudence that an accused is presumed innocent until proven guilty in a court of law, not in a television studio.",
+      "answer_hinglish": "**Simple Summary**\nTrial by media matlab jab news channels ya social media kisi accused ko court ka verdict aane se pehle hi guilty ya innocent declare kar dete hain. Yeh judicial independence aur fair trial ke right ko destroy karta hai.\n\n- **Impact on Judges:** Media ke continuous pressure aur public hysteria ki wajah se judges ka subconscious mind affect ho sakta hai.\n- **Contempt of Court:** Contempt of Courts Act, 1971 ke under pending cases par biased media coverage karna criminal contempt hai.\n- **Landmark Case:** In Re: P.C. Sen case mein supreme court ne bola ki judicial proceedings ko influence karne waale publications contempt hain.\n- **Article 19(2):** Press ki freedom absolute nahi hai; ispar fair trial aur contempt ke grounds par reasonable restrictions lag sakti hain.\n\n**Memory Hook**\n'Media = Trial' means 'Justice = Denied'. Yaad rakho Contempt of Courts Act aur Article 21 (Fair Trial).\n\n**Exam Tip**\nArticle 19(1)(a) vs Article 21 ka conflict mention karo aur Contempt of Courts Act ka section 2 zaroor likho."
+    },
+    {
+      "id": "B1",
+      "section": "B",
+      "marks": 10,
+      "question_en": "Explain the role of the Press Council in maintaining freedom and responsibility of Press.",
+      "question_hi": "प्रेस की स्वतंत्रता और जिम्मेदारी को बनाए रखने में प्रेस काउंसिल की भूमिका को समझाइए।",
+      "years": [
+        2022,
+        2026
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Introduction**\nThe Press Council of India (PCI), established under the Press Council Act, 1978, acts as a statutory watchdog to preserve the freedom of the press and maintain and improve the standards of newspapers and news agencies in India.\n\n**Role in Maintaining Freedom and Responsibility**\n- **Guardian of Freedom**: It protects journalists and media houses from unwarranted governmental or external interference, upholding Article 19(1)(a).\n- **Enforcer of Ethics**: It formulates a strict journalistic code of conduct against sensationalism, paid news, and invasion of privacy.\n- **Adjudication**: It hears complaints against newspapers for ethical breaches and vice versa.\n- **Self-Regulation**: Operates without punitive penal powers, relying on moral censure and public reprimand.\n\n**Conclusion**\nThe Press Council serves as a vital bridge between press freedom and social accountability.",
+      "answer_hinglish": "**2-Minute Breakdown**\n**Simple Summary**: Press Council of India (PCI) protects press freedom and ensures journalists act responsibly through self-regulation.\n- **Key Role**: Moral watchdog, code of conduct enforcement.\n- **Power**: Censure and warning (no jail power).\n- **Memory Hook**: \"PCI = Watchdog for press freedom and ethics.\"\n- **Exam Tip**: Mention Press Council Act 1978."
+    },
+    {
+      "id": "B2",
+      "section": "B",
+      "marks": 10,
+      "question_en": "What do you understand by ethical issues in entertainment and reality shows?",
+      "question_hi": "मनोरंजन और रियलिटी शो में नैतिक मुद्दों से आप क्या समझते हैं?",
+      "years": [
+        2022,
+        2026
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Introduction**\nEntertainment media, particularly reality shows and digital streaming, frequently grapple with ethical dilemmas concerning human dignity, privacy, and psychological exploitation for commercial gain.\n\n**Key Ethical Issues**\n- **Voyeurism and Humiliation**: Scripted fights, emotional breakdowns, and public shaming of contestants for high TRP ratings.\n- **Child Participants**: Exposing minors to intense competitive stress, adult themes, and grueling schedules.\n- **Vulgarity and Obscenity**: Broadcasting suggestive language and explicit body gestures violating broadcasting codes.\n- **Privacy Intrusion**: Crossing boundaries into personal lives of participants and celebrities.\n\n**Conclusion**\nStrict adherence to broadcasting self-regulatory guidelines is imperative to curb unethical exploitation in entertainment.",
+      "answer_hinglish": "**2-Minute Breakdown**\n**Simple Summary**: Reality shows trade human emotions and dignity for TRPs, raising serious ethical issues.\n- **Issues**: Humiliation, child exploitation, vulgarity, privacy breach.\n- **Memory Hook**: \"TRPs over ethics = reality show trauma.\"\n- **Exam Tip**: Discuss how psychological pressure on contestants violates basic ethical norms."
+    },
+    {
+      "id": "B3",
+      "section": "B",
+      "marks": 10,
+      "question_en": "Explain the impact of violence and vulgarity in Films and Web Series.",
+      "question_hi": "फिल्मों और वेब सीरीज में हिंसा और अश्लीलतता के प्रभाव को समझाइए।",
+      "years": [
+        2022,
+        2026
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Introduction**\nWith the boom of OTT platforms and cinema, the portrayal of explicit violence and vulgarity has surged, triggering intense debates regarding its societal impact.\n\n**Impact of Violence and Vulgarity**\n- **Desensitization**: Constant exposure to graphic violence normalizes aggressive behavior, especially among young minds.\n- **Moral Degradation**: Unchecked vulgarity undermines cultural decency and promotes objectification of women.\n- **Crime Imitation**: Vulnerable individuals occasionally imitate cinematic crime patterns.\n- **Positive Counter-argument**: Artistic freedom allows realistic depiction of social evils and crime gritty realities.\n\n**Conclusion**\nBalanced classification, parental controls, and statutory oversight are essential to mitigate harmful impacts while preserving creative expression.",
+      "answer_hinglish": "**2-Minute Breakdown**\n**Simple Summary**: Too much violence and vulgarity in movies/OTT affects youth behavior and social morality.\n- **Impact**: Desensitization, crime imitation, objectification of women.\n- **Control**: Certification, OTT self-regulation.\n- **Memory Hook**: \"Screen violence normalizes real violence.\"\n- **Exam Tip**: Discuss OTT web series lacking pre-censorship compared to theatrical films."
+    },
+    {
+      "id": "B4",
+      "section": "B",
+      "marks": 10,
+      "question_en": "\"Whether is it permissible to impose pre-censorship on the newspapers in India\". Explain the above statement with supporting arguments.",
+      "question_hi": "\"क्या भारत में समाचार पत्रों पर पूर्व सेंसरशिप लगाना अनुमन्य है?\" उपरोक्त कथन को सम्बन्धित तर्क के साथ स्पष्ट कीजिए।",
+      "years": [
+        2024,
+        2025
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Introduction**\n\nPre-censorship on newspapers refers to a system where the government or an authorized authority reviews news content, articles, or editorials before publication and possesses the power to delete or prohibit material. In India, freedom of the press is not explicitly mentioned as a separate fundamental right in the Constitution, but it is an integral part of the freedom of speech and expression guaranteed under Article 19(1)(a). Consequently, any imposition of pre-censorship on print media is heavily scrutinized by constitutional courts.\n\n**Constitutional Impermissibility and Reasonable Restrictions**\n\nAs a general rule, pre-censorship on newspapers is unconstitutional and impermissible in a democratic setup. However, Article 19(2) allows the State to impose reasonable restrictions in the interests of the sovereignty and integrity of India, security of the State, friendly relations with foreign States, public order, decency, or morality, or in relation to contempt of court, defamation, or incitement to an offence.\n- **Prior Restraint Doctrine:** Courts view prior restraint on publication with utmost suspicion, treating it as an obnoxious form of infringement on free speech.\n- **Emergency Exceptions:** Pre-censorship has historically been challenged during periods of internal emergency, where executive overreach sought to muzzle press freedom.\n\n**Landmark Case Laws**\n\nThe evolution of judicial stance against pre-censorship is anchored in historic rulings:\n- **Romesh Thappar v. State of Madras (1950):** The Supreme Court held that freedom of speech and expression includes freedom of propagation of ideas, which can only be restricted on grounds specifically mentioned in Article 19(2), and pre-censorship of a journal violates this right.\n- **Brij Bhushan v. State of Delhi (1950):** The Supreme Court struck down an order demanding prior submission of material for scrutiny in a Delhi newspaper, holding that imposition of pre-censorship on a journal is a restriction on the liberty of the press which is not justified by Article 19(2).\n\n**Conclusion**\n\nPre-censorship on newspapers strikes at the very root of democratic governance and free flow of information. While freedom of the press carries social responsibilities and can be regulated post-publication through penal laws like defamation or sedition, prior restraint or pre-censorship is generally impermissible unless it falls squarely within the narrow exceptions of Article 19(2).",
+      "answer_hinglish": "**Simple Summary**\nPre-censorship ka matlab hai newspaper publish hone se pehle government ka usko check karna aur objectionable parts ko remove karna. India mein yeh general rule ke taur par unconstitutional hai.\n\n- **Article 19(1)(a):** Press ki freedom speech aur expression ke andar included hai.\n- **Romesh Thappar Case:** Supreme Court ne kaha ki press par prior censorship permissible nahi hai jab tak Article 19(2) ke specific grounds fulfill na ho.\n- **Brij Bhushan Case:** Delhi mein newspaper par pre-censorship order ko court ne unconstitutional declare kiya.\n\n**Memory Hook**\n'Pre-censorship is Prior Restraint' — Romesh Thappar aur Brij Bhushan cases ko yaad rakho.\n\n**Exam Tip**\nArticle 19(1)(a) aur Article 19(2) ke exceptions ko highlight karke apna answer conclude karo."
+    },
+    {
+      "id": "A1",
+      "section": "A",
+      "marks": 4,
+      "question_en": "What is Commercial advertising?",
+      "question_hi": "वाणिज्यिक विज्ञापन क्या है?",
+      "years": [
+        2022
+      ],
+      "repeat_count": 1,
+      "badge": "important",
+      "answer_en": "**Definition**\nCommercial advertising refers to paid announcements disseminated through mass media by identified sponsors to promote the sale, lease, or use of goods, services, or ideas. Protected under Article 19(1)(a) as commercial speech, it must be truthful and non-deceptive.",
+      "answer_hinglish": "**2-Minute Breakdown**\n**Simple Summary**: Paid ads to sell products or services.\n- **Key point**: Protected as commercial speech under Article 19(1)(a) if honest."
+    },
+    {
+      "id": "A2",
+      "section": "A",
+      "marks": 4,
+      "question_en": "What is 'Cinematography'?",
+      "question_hi": "'सिनेमैटोग्राफी' क्या है?",
+      "years": [
+        2022
+      ],
+      "repeat_count": 1,
+      "badge": "important",
+      "answer_en": "**Definition**\nCinematography is the art and technique of motion-picture photography and recording images for films. Legally regulated under the Cinematograph Act, 1952, it encompasses public exhibition, projection of visuals, and film certification.",
+      "answer_hinglish": "**2-Minute Breakdown**\n**Simple Summary**: Art of making and projecting movies.\n- **Legal link**: Regulated by Cinematograph Act 1952."
+    },
+    {
+      "id": "A3",
+      "section": "A",
+      "marks": 4,
+      "question_en": "What is film certification by Censor Board?",
+      "question_hi": "सेेंसर बोर्ड द्वारा फिल्म प्रमाणन क्या है?",
+      "years": [
+        2022
+      ],
+      "repeat_count": 1,
+      "badge": "important",
+      "answer_en": "**Definition**\nFilm certification is the process by which the Central Board of Film Certification (CBFC) examines films prior to public exhibition under the Cinematograph Act, 1952, issuing categories like U, UA, and A to ensure public morality and order.",
+      "answer_hinglish": "**2-Minute Breakdown**\n**Simple Summary**: CBFC checking films and giving U/UA/A certificates before release."
+    },
+    {
+      "id": "A4",
+      "section": "A",
+      "marks": 4,
+      "question_en": "Define obscenity in Media Law.",
+      "question_hi": "मीडिया कानून में अश्लीलता को परिभाषित कीजिए।",
+      "years": [
+        2026
+      ],
+      "repeat_count": 1,
+      "badge": "important",
+      "answer_en": "**Definition**\nObscenity refers to content that depraves and corrupts minds open to immoral influences, lacking serious literary, artistic, or educational value. Governed under Section 292 IPC (now Section 294 BNS / relevant penal provisions) and media statutes.",
+      "answer_hinglish": "**2-Minute Breakdown**\n**Simple Summary**: Content that corrupts public morality and lacks artistic value."
+    },
+    {
+      "id": "A5",
+      "section": "A",
+      "marks": 4,
+      "question_en": "What is the Press Commission of India?",
+      "question_hi": "भारतीय प्रेस आयोग क्या है?",
+      "years": [
+        2022,
+        2024,
+        2025,
+        2026
+      ],
+      "repeat_count": 4,
+      "badge": "sure-shot",
+      "answer_en": "**Definition**\nThe Press Commission of India is a statutory/expert body appointed periodically by the Government to examine the state of the press, working conditions of journalists, freedom of the press, and recommend measures to uphold journalistic standards and ethics.",
+      "answer_hinglish": "**2-Minute Breakdown**\n**Simple Summary**: Expert committee set up to examine press conditions and journalistic standards."
+    }
+  ],
+  "aliases": [
+    "NS-3437",
+    "BL-4002-A",
+    "4002-A",
+    "4002A",
+    "402A",
+    "BL-402A"
+  ]
+}

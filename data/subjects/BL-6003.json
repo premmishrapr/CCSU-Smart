@@ -1,0 +1,228 @@
+{
+  "course": "BALLB",
+  "semester": 6,
+  "code": "BL-6003",
+  "title": "Constitutional Law of India-II",
+  "paper_code": "NP-3448 / NS-3448",
+  "max_marks": 100,
+  "years_covered": [
+    2019,
+    2022,
+    2023,
+    2024,
+    2025
+  ],
+  "status": "Auto-Processed via Gemini 2.5 Flash",
+  "questions": [
+    {
+      "id": "C1",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Discuss the scheme of distribution of legislative powers between the Union and the States. When can the Parliament legislate on a matter in the State list?",
+      "question_hi": "संघ और राज्यों के बीच विधायी शक्तियों के वितरण की योजना की विवेचना कीजिए। संसद राज्य सूची के किसी विषय पर कब विधि बना सकती है?",
+      "years": [
+        2019,
+        2022,
+        2024,
+        2025
+      ],
+      "repeat_count": 4,
+      "badge": "sure-shot",
+      "answer_en": "**Introduction** The Indian Constitution adopts a federal structure with a clear division of legislative powers between the Union and the States, primarily governed by Article 246 and the Seventh Schedule. **The Three-Fold Distribution** The Seventh Schedule contains three lists: (1) Union List (97 items) where Parliament has exclusive power; (2) State List (66 items) where States have exclusive power; and (3) Concurrent List (47 items) where both can legislate. **Parliamentary Power over State List** Parliament can legislate on State List matters under specific circumstances: (1) National Interest (Art. 249), (2) Proclamation of Emergency (Art. 250), (3) Agreement between States (Art. 252), (4) International Treaties (Art. 253), and (5) President's Rule (Art. 356). **Doctrine of Pith and Substance** Courts use this doctrine to determine the true nature of a law if it incidentally encroaches upon another list. **Landmark Case Laws** In *State of Rajasthan v. G. Chawla*, the court held that the legislative power must be interpreted broadly. In *Prafulla Kumar v. Bank of Commerce*, the court emphasized that incidental encroachment does not invalidate a law. **Conclusion** The scheme ensures federal balance while empowering the Union to maintain national integrity during crises.",
+      "answer_hinglish": "Summary: India mein legislative power Seventh Schedule ke teen lists (Union, State, Concurrent) mein banti hai. Parliament normally State list mein interfere nahi karti, par kuch special cases mein kar sakti hai. Points: (1) National interest (Art 249), (2) Emergency (Art 250), (3) States ki request (Art 252), (4) International treaties (Art 253). Memory Hook: 'NE-A-I-P' (National, Emergency, Agreement, International, President's Rule). Exam Tip: Pith and Substance doctrine ka zikr zaroor karna, ye answer ko professional banata hai."
+    },
+    {
+      "id": "C2",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Discuss the procedure for amendment of the Constitution under Article 368 with the help of decided cases.",
+      "question_hi": "निर्णित वादों की सहायता से भारत के संविधान में अनुच्छेद 368 के अंतर्गत संविधान संशोधन की शक्ति एवं प्रक्रिया की विवेचना कीजिए।",
+      "years": [
+        2019,
+        2022,
+        2023,
+        2025
+      ],
+      "repeat_count": 4,
+      "badge": "sure-shot",
+      "answer_en": "**Introduction** Article 368 empowers Parliament to amend the Constitution, ensuring it remains a living document while protecting its core values. **Procedure for Amendment** Amendments are categorized into three: (1) Simple majority, (2) Special majority (2/3rd present and voting + absolute majority), and (3) Special majority plus ratification by half of the State Legislatures. **The Doctrine of Basic Structure** The power to amend is not absolute. The Supreme Court in *Kesavananda Bharati v. State of Kerala (1973)* established that Parliament cannot alter the 'Basic Structure' of the Constitution. **Evolution of Judicial Review** In *Shankari Prasad v. Union of India*, the court initially held that fundamental rights could be amended. However, in *Golaknath v. State of Punjab*, the court restricted this power. Finally, the 24th Amendment and the *Kesavananda* verdict balanced the power. **Landmark Case Laws** *Minerva Mills v. Union of India* reaffirmed that limited amending power is itself a basic feature. **Conclusion** Article 368 is a tool for progress, but the Basic Structure doctrine acts as a necessary check against arbitrary constitutional changes.",
+      "answer_hinglish": "Summary: Art 368 Parliament ko Constitution badalne ki power deta hai, par ye power unlimited nahi hai. Points: (1) Simple majority, (2) Special majority, (3) Special majority + 50% states ki consent. Basic Structure doctrine ka matlab hai ki Parliament Constitution ka 'core' (jaise Democracy, Secularism) nahi badal sakti. Memory Hook: 'K-G-M' (Kesavananda, Golaknath, Minerva Mills). Exam Tip: Kesavananda Bharati case ka naam aur year (1973) bold mein likhna, ye marks badhata hai."
+    },
+    {
+      "id": "C3",
+      "section": "C",
+      "marks": 20,
+      "question_en": "What do you understand by the President's rule under Article 356? Why is it considered to be the most abused provision of the Constitution? Cite examples.",
+      "question_hi": "संविधान के अनुच्छेद 356 के अंतर्गत राष्ट्रपति शासन से आप क्या समझते हैं? इसे संविधान का सबसे दुरुपयोग किया हुआ उपबंध क्यों कहते हैं? उदाहरणों सहित उत्तर दीजिए।",
+      "years": [
+        2019,
+        2023,
+        2025
+      ],
+      "repeat_count": 3,
+      "badge": "high-chance",
+      "answer_en": "**Introduction** Article 356 allows the President to impose 'President's Rule' in a State if the constitutional machinery fails. **Grounds for Imposition** The President acts on the report of the Governor or otherwise if satisfied that the government of the State cannot be carried on in accordance with the Constitution. **Why it is Criticized** It is often called the most abused provision because it has been used frequently to dismiss opposition-led State governments for political gains. **Judicial Intervention** The Supreme Court in *S.R. Bommai v. Union of India (1994)* laid down strict guidelines: (1) The proclamation is subject to judicial review, (2) The floor test in the Assembly is the only way to determine the loss of confidence, and (3) Parliament must approve the proclamation within two months. **Examples of Abuse** The dismissal of the Kerala government in 1959 and various instances in the 1970s and 80s are cited as political misuse. **Conclusion** While necessary for national security, the *Bommai* judgment has successfully curtailed the arbitrary use of Article 356, making it a measure of last resort.",
+      "answer_hinglish": "Summary: Art 356 tab lagta hai jab state government Constitution ke hisaab se nahi chal rahi ho. Isse 'President's Rule' kehte hain. Points: (1) Governor ki report par lagta hai, (2) State assembly dissolve ho sakti hai, (3) S.R. Bommai case ne iska misuse kam kiya. Memory Hook: 'S-R-B' (S.R. Bommai, Review, Balance). Exam Tip: S.R. Bommai case ka zikr zaroor karna, kyunki isi case ne bataya ki court President's Rule ko check kar sakti hai."
+    },
+    {
+      "id": "C4",
+      "section": "C",
+      "marks": 20,
+      "question_en": "What do you mean by 'Parliamentary Privileges'? With the help of decided cases, explain the parliamentary privileges available to members of parliament.",
+      "question_hi": "संसदीय विशेषाधिकार से आप क्या समझते हैं? निर्णित वादों की सहायता से संसद सदस्यों को प्राप्त संसदीय विशेषाधिकारों का वर्णन कीजिए।",
+      "years": [
+        2022,
+        2024,
+        2025
+      ],
+      "repeat_count": 3,
+      "badge": "high-chance",
+      "answer_en": "**Introduction** Parliamentary privileges are special rights, immunities, and exemptions enjoyed by the two Houses of Parliament and their members. These are essential for the effective functioning of the legislature without interference. **Freedom of Speech** Under Article 105, members have absolute freedom of speech in Parliament. No member is liable to any proceedings in any court for anything said or any vote given in Parliament or any committee thereof. **Right to Exclude Strangers** Each House has the power to exclude strangers from its proceedings and hold secret sessions. This ensures that sensitive matters can be discussed without public or media interference. **Right to Regulate Internal Affairs** Each House has the right to regulate its own internal proceedings and punish members or outsiders for contempt or breach of privilege. **Immunity from Arrest** Members are immune from civil arrest during the continuance of a session and for 40 days before and after. This does not apply to criminal matters or preventive detention. **Landmark Case Laws** In M.S.M. Sharma v. Sri Krishna Sinha, the Supreme Court held that privileges of the Indian Parliament are the same as those of the British House of Commons as they existed in 1950. In the Keshav Singh case (Reference under Article 143), the court clarified that judicial review is applicable if privileges conflict with fundamental rights. **Conclusion** Parliamentary privileges are not absolute but are necessary to maintain the dignity and independence of the legislature, balancing the power of the House with the rule of law.",
+      "answer_hinglish": "Summary: Parliamentary privileges wo special rights hain jo MPs ko milte hain taaki wo bina kisi darr ke kaam kar sakein. Points: 1. Freedom of speech (kuch bhi bolo, court case nahi hoga). 2. House ki internal proceedings regulate karna. 3. Civil arrest se immunity (session ke dauran). 4. Strangers ko bahar nikalne ka haq. Memory Hook: 'S-I-R' (Speech, Immunity, Regulation). Exam Tip: M.S.M. Sharma case zaroor mention karna, ye answer ka core hai."
+    },
+    {
+      "id": "C5",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Discuss the composition and powers of the Supreme Court of India.",
+      "question_hi": "भारत के सर्वोच्च न्यायालय के गठन और शक्तियों का वर्णन कीजिए।",
+      "years": [
+        2019,
+        2022,
+        2023
+      ],
+      "repeat_count": 3,
+      "badge": "high-chance",
+      "answer_en": "**Introduction** The Supreme Court of India is the highest judicial forum and the final court of appeal under the Constitution of India. It acts as the guardian of the Constitution. **Composition** Under Article 124, the Supreme Court consists of the Chief Justice of India and such number of other judges as Parliament may prescribe (currently 34). Judges are appointed by the President. **Original Jurisdiction** Under Article 131, the Court has exclusive jurisdiction in disputes between the Government of India and one or more States, or between States. **Appellate Jurisdiction** The Court hears appeals from High Courts in constitutional, civil, and criminal matters under Articles 132, 133, and 134. **Advisory Jurisdiction** Under Article 143, the President may seek the opinion of the Supreme Court on any question of law or fact of public importance. **Power of Judicial Review** The Court has the power to declare any law or executive action unconstitutional if it violates the fundamental rights or the basic structure of the Constitution. **Landmark Case Laws** In Kesavananda Bharati v. State of Kerala, the Court established the 'Basic Structure' doctrine. In A.K. Gopalan v. State of Madras, the Court interpreted the scope of personal liberty. **Conclusion** The Supreme Court is the cornerstone of Indian democracy, ensuring that the rule of law prevails and the Constitution remains supreme.",
+      "answer_hinglish": "Summary: Supreme Court India ki sabse badi court hai jo Constitution ki raksha karti hai. Points: 1. Composition: CJI + 33 Judges. 2. Original Jurisdiction: Centre-State disputes. 3. Appellate: High Court ke decisions ke khilaf appeal. 4. Advisory: President ko advice dena. 5. Judicial Review: Laws ko cancel karna agar wo Constitution ke khilaf ho. Memory Hook: 'O-A-A-J' (Original, Appellate, Advisory, Judicial Review). Exam Tip: Kesavananda Bharati case ka naam likhna mat bhoolna, ye answer ko weight deta hai."
+    },
+    {
+      "id": "B1",
+      "section": "B",
+      "marks": 10,
+      "question_en": "Discuss the doctrine of 'Pith and Substance'.",
+      "question_hi": "सार एवं तत्व के सिद्धांत की विवेचना कीजिए।",
+      "years": [
+        2024,
+        2025
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Definition** The Doctrine of Pith and Substance is used to determine the legislative competence of the Parliament and State Legislatures when there is an overlap between the Union List, State List, and Concurrent List. **Core Principle** If a law is challenged on the ground that it deals with a matter outside the legislature's competence, the court looks at the 'pith and substance' (true nature and character) of the enactment. If the core of the law falls within the jurisdiction of the legislature, it is valid even if it incidentally encroaches upon a matter in another list. **Application** This doctrine prevents the invalidation of laws due to minor or incidental overlaps, ensuring that the legislative intent is not defeated by technicalities. **Case Law** In State of Bombay v. F.N. Balsara, the court upheld the Bombay Prohibition Act, stating that even if it incidentally affected import duties, its pith and substance was 'intoxicating liquors,' which falls under the State List. **Conclusion** This doctrine provides flexibility to the federal structure of India, allowing legislatures to function effectively without being paralyzed by overlapping subject matters.",
+      "answer_hinglish": "Summary: Jab do lists (Union/State) ke beech overlap ho, toh court dekhti hai ki law ka 'main maqsad' (pith and substance) kya hai. Points: 1. Agar main subject sahi list mein hai, toh incidental overlap chalta hai. 2. Ye doctrine legislative competence check karne ke liye hai. 3. Balsara case mein liquor prohibition law ko valid mana gaya tha. Memory Hook: 'Main Matter Matters'. Exam Tip: 'Incidental encroachment' term ka use zaroor karein, examiner ko ye technical word pasand hai."
+    },
+    {
+      "id": "B2",
+      "section": "B",
+      "marks": 10,
+      "question_en": "An analysis of the provisions of the Constitution of India makes it clear that the Prime Minister is the real executive head. Do you agree? Give reasons.",
+      "question_hi": "भारतीय संविधान के प्रावधानों के विश्लेषण से यह स्पष्ट होता है कि प्रधानमंत्री ही वास्तविक कार्यपालिका प्रमुख हैं। क्या आप सहमत हैं? कारण बताइए।",
+      "years": [
+        2024,
+        2025
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Introduction** The Indian Constitution establishes a parliamentary system where the President is the formal head, but the Prime Minister (PM) is the real executive head. **Constitutional Position** Under Article 74, the PM heads the Council of Ministers to aid and advise the President. The President is bound by this advice, making the PM the functional center of power. **Role in Governance** The PM is the leader of the majority party, the chief advisor to the President, and the primary link between the Cabinet and the President. **Policy Formulation** All major policy decisions, including appointments of constitutional authorities and international treaties, are driven by the PM's office. **Landmark Case Law** In *Samsher Singh v. State of Punjab (1974)*, the Supreme Court clarified that the President must act on the advice of the Council of Ministers. **Conclusion** Given the PM's role in policy, cabinet leadership, and legislative control, it is accurate to state that the PM is the real executive head of India.",
+      "answer_hinglish": "Summary: President sirf naam ke head hain, asli power PM ke paas hoti hai. Points: 1. Article 74 ke mutabik President PM ki advice maanne ko majboor hain. 2. PM cabinet ke leader hote hain aur saare major decisions wahi lete hain. 3. PM desh ke spokesperson aur party leader bhi hote hain. Memory Hook: 'PM = Power Manager'. Exam Tip: Samsher Singh case ka zikr zaroor karein, ye answer ko strong banata hai."
+    },
+    {
+      "id": "B3",
+      "section": "B",
+      "marks": 10,
+      "question_en": "Explain the doctrine of Basic Structure.",
+      "question_hi": "आधारभूत ढाँचे के सिद्धांत की व्याख्या कीजिए।",
+      "years": [
+        2019,
+        2022
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Introduction** The Doctrine of Basic Structure is a judicial innovation that limits the Parliament's power to amend the Constitution. **Origin and Evolution** While Article 368 gives Parliament the power to amend, the Court held that this power is not absolute. It cannot alter the 'basic structure' or 'essential features' of the Constitution. **Key Elements** The judiciary has identified features like secularism, federalism, judicial review, and the rule of law as part of the basic structure. **Landmark Case Laws** The doctrine was birthed in *Kesavananda Bharati v. State of Kerala (1973)*, where the court overruled *Golaknath* and established this limitation. It was further reinforced in *Minerva Mills v. Union of India (1980)*. **Conclusion** This doctrine acts as a constitutional safeguard, ensuring that the democratic identity of India remains intact against arbitrary amendments.",
+      "answer_hinglish": "Summary: Parliament Constitution badal sakti hai, par uska 'Basic Structure' nahi tod sakti. Points: 1. Kesavananda Bharati case ne ye doctrine di thi. 2. Basic structure mein secularism, democracy aur judicial review aate hain. 3. Parliament apni power ka misuse karke Constitution ka nature nahi badal sakti. Memory Hook: 'Basic Structure = Constitution ki Foundation'. Exam Tip: Kesavananda Bharati aur Minerva Mills case ka naam zaroor likhein."
+    },
+    {
+      "id": "A1",
+      "section": "A",
+      "marks": 4,
+      "question_en": "What are the grounds on which Financial Emergency may be imposed?",
+      "question_hi": "वित्तीय आपातकाल की उद्घोषणा किन आधारों पर की जा सकती है?",
+      "years": [
+        2024,
+        2025
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Grounds for Financial Emergency** Under Article 360, the President can proclaim a Financial Emergency if they are satisfied that the financial stability or credit of India or any part of its territory is threatened. **Key Implications** 1. Directions may be issued to states to observe canons of financial propriety. 2. Salaries and allowances of persons serving the Union or States, including Judges, may be reduced. 3. Money Bills passed by State Legislatures may be reserved for the President's consideration. **Conclusion** This provision is a unique constitutional tool to protect the nation's economic sovereignty during extreme fiscal crises.",
+      "answer_hinglish": "Summary: Article 360 ke under Financial Emergency tab lagti hai jab desh ki financial stability khatre mein ho. Points: 1. President declare karte hain. 2. Judges aur government employees ki salary kam ki ja sakti hai. 3. State ke money bills ko President ke liye reserve kiya ja sakta hai. Memory Hook: '360 = Financial Zero'. Exam Tip: Article 360 yaad rakhein, ye kabhi declare nahi hui hai."
+    },
+    {
+      "id": "A2",
+      "section": "A",
+      "marks": 4,
+      "question_en": "What do you understand by the doctrine of collective responsibility of the cabinet?",
+      "question_hi": "मंत्रिमंडल के सामूहिक उत्तरदायित्व के सिद्धांत से आप क्या समझते हैं?",
+      "years": [
+        2019,
+        2025
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Definition** The doctrine of collective responsibility, enshrined in Article 75(3) of the Indian Constitution, mandates that the Council of Ministers is collectively responsible to the Lok Sabha. **Key Principles** • All ministers are bound by cabinet decisions, even if they disagree privately. • If a no-confidence motion is passed against the government, the entire Council of Ministers must resign. • It ensures unity and stability in governance. **Conclusion** This principle serves as the bedrock of parliamentary democracy, ensuring the executive remains accountable to the legislature.",
+      "answer_hinglish": "Summary: Cabinet ka har decision sabhi ministers par apply hota hai. Points: 1. Sabhi ministers ko cabinet ke decisions support karne padte hain. 2. Agar Lok Sabha mein no-confidence motion pass hua, toh poori sarkar ko resign karna padta hai. Memory Hook: 'Sink or swim together'. Exam Tip: Article 75(3) zaroor mention karein."
+    },
+    {
+      "id": "A3",
+      "section": "A",
+      "marks": 4,
+      "question_en": "Write a short note on the ordinance making power of the President of India.",
+      "question_hi": "भारत के राष्ट्रपति की अध्यादेश जारी करने की शक्ति पर संक्षिप्त टिप्पणी कीजिए।",
+      "years": [
+        2022,
+        2025
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Definition** Under Article 123, the President of India is empowered to promulgate ordinances when Parliament is not in session. **Key Provisions** • It has the same force and effect as an Act of Parliament. • It must be approved by Parliament within six weeks of its reassembly. • It is subject to judicial review to prevent misuse. **Conclusion** This is an emergency legislative power intended to address urgent situations when the legislature cannot meet.",
+      "answer_hinglish": "Summary: Jab Parliament session mein na ho aur koi urgent law chahiye, toh President ordinance la sakte hain. Points: 1. Article 123 ke under power milti hai. 2. Parliament ke session mein aane ke 6 weeks ke andar ise pass karwana zaroori hai. Memory Hook: '123 - Emergency Law'. Exam Tip: R.C. Cooper v. Union of India case ka reference dein."
+    },
+    {
+      "id": "A4",
+      "section": "A",
+      "marks": 4,
+      "question_en": "What is the doctrine of colourable legislation?",
+      "question_hi": "छद्म विधान का सिद्धांत क्या है?",
+      "years": [
+        2019,
+        2023
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Definition** The doctrine of colourable legislation implies that what the legislature cannot do directly, it cannot do indirectly. **Key Aspects** • It applies to the legislative competence of the legislature under the Seventh Schedule. • If the substance of the law is outside the legislature's power, it is void, even if the form is legal. • It prevents the legislature from bypassing constitutional limitations. **Conclusion** This doctrine ensures that the legislature does not exceed its constitutional boundaries through clever drafting.",
+      "answer_hinglish": "Summary: Jo kaam aap seedhe nahi kar sakte, use ghuma-phira kar bhi nahi kar sakte. Points: 1. Legislative competence check hoti hai. 2. Agar law ka 'substance' galat hai, toh wo invalid hai. Memory Hook: 'Direct vs Indirect'. Exam Tip: K.C. Gajapati Narayan Deo v. State of Orissa case zaroor likhein."
+    },
+    {
+      "id": "A5",
+      "section": "A",
+      "marks": 4,
+      "question_en": "What do you understand by the term 'Parliamentary System'?",
+      "question_hi": "संसदीय प्रणाली से आप क्या समझते हैं?",
+      "years": [
+        2019,
+        2023
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Definition of Parliamentary System**\n\nThe Parliamentary System is a democratic form of government where the executive branch derives its democratic legitimacy from its ability to command the confidence of the legislative branch (the Parliament) and is also held accountable to that legislature.\n\n**Key Characteristics**\n* **Executive-Legislative Fusion:** The executive (Prime Minister and Council of Ministers) is part of the legislature and remains responsible to it.\n* **Collective Responsibility:** The Council of Ministers is collectively responsible to the Lok Sabha, as per Article 75(3) of the Constitution.\n* **Dual Executive:** There is a nominal head (President) and a real head (Prime Minister).\n\nIn conclusion, the Indian Parliamentary system, adopted from the British model, ensures that the government remains answerable to the elected representatives of the people.",
+      "answer_hinglish": "Summary: Parliamentary system wo hai jahan sarkar (executive) parliament ke prati jawabdeh hoti hai. Isme PM aur ministers parliament ke members hote hain.\n\nKey Points:\n* Executive aur Legislature mile hue hote hain.\n* Council of Ministers Lok Sabha ko jawabdeh hoti hai.\n* President sirf naam ka head hota hai, asli power PM ke paas hoti hai.\n\nMemory Hook: 'P' for Parliament, 'P' for PM (Real Head).\n\nExam Tip: Article 75(3) ka zikr zaroor karein, ye collective responsibility ka core hai."
+    }
+  ],
+  "aliases": [
+    "NS-3448",
+    "NP-3448",
+    "3448",
+    "BL-6003",
+    "BL-603",
+    "603"
+  ]
+}

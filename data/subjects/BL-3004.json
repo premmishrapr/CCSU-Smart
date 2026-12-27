@@ -1,0 +1,252 @@
+{
+  "course": "BALLB",
+  "semester": 3,
+  "code": "BL-3004",
+  "title": "Contract-I (General Principles of Contract)",
+  "paper_code": "378205 / 378404 / NS-3403",
+  "max_marks": 100,
+  "years_covered": [
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+  ],
+  "status": "Auto-Processed via Gemini 2.5 Flash",
+  "questions": [
+    {
+      "id": "C1",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Discuss the doctrine of frustration of contract and its exceptions.",
+      "question_hi": "संविदा की विफलता या नैराश्य के सिद्धांत और इसके अपवादों की विवेचना कीजिए।",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "repeat_count": 5,
+      "badge": "sure-shot",
+      "answer_en": "**Introduction** The doctrine of frustration is embodied in Section 56 of the Indian Contract Act, 1872. It states that a contract becomes void if it becomes impossible or unlawful to perform after the contract is made. **Meaning of Frustration** Frustration occurs when an unforeseen event renders the performance of the contract impossible or illegal, destroying the very foundation of the agreement. **Essential Elements** 1. A valid contract must exist. 2. The contract must be yet to be performed. 3. Performance becomes impossible or unlawful due to an event beyond the control of parties. **Exceptions to Frustration** 1. Commercial hardship or difficulty does not amount to frustration. 2. Self-induced frustration by one party is not a valid excuse. 3. Where the contract specifically provides for the contingency. 4. Strikes, lockouts, or civil disturbances that do not make performance impossible. **Landmark Case Laws** In Satyabrata Ghose v. Mugneeram Bangur & Co., the Supreme Court held that the word 'impossible' is not limited to physical impossibility but includes practical impossibility. In Taylor v. Caldwell, the destruction of a music hall was held to frustrate the contract. **Conclusion** The doctrine serves to discharge parties from obligations when the underlying purpose of the contract is fundamentally altered by external, uncontrollable circumstances.",
+      "answer_hinglish": "Simple Summary: Agar contract banne ke baad koi aisi situation aa jaye jisse kaam karna impossible ho jaye, toh contract void ho jata hai. Points: 1. Section 56 ke andar aata hai. 2. Sirf physical hi nahi, practical impossibility bhi count hoti hai. 3. Commercial loss ya mehnga hona frustration nahi hai. Memory Hook: 'Satyabrata Ghose' case yaad rakho, jisme SC ne kaha ki contract ka purpose khatam hona hi frustration hai. Exam Tip: Hamesha likho ki 'Self-induced' frustration valid nahi hota.",
+      "explanation_hi_full": "**Aasaan Bhasha mein Introduction / Core Concept** Hello students! Aaj hum Contract Law ka ek bahut hi important topic discuss karenge—Doctrine of Frustration. Sochiye, aapne kisi ke saath contract kiya ki aap unke hall mein ek concert karenge, lekin concert se pehle hi woh hall aag lagne se jal gaya. Ab aap performance kaise denge? Yahi hai 'Frustration of Contract'. Indian Contract Act, 1872 ki Section 56 ke mutabik, agar contract banne ke baad koi aisi ghatna ho jaye jo aapke control mein nahi hai aur uski wajah se contract perform karna impossible ya illegal ho jaye, toh woh contract 'void' ho jata hai. Iska matlab hai ki parties apni zimmedariyon se free ho jati hain.\n\n**Har Heading & Sub-point ki Poori Explanation** Frustration tabhi apply hota hai jab kuch conditions poori hon: 1. Valid Contract: Pehle ek valid contract hona chahiye. 2. Future Performance: Contract abhi poora hona baaki ho. 3. Unforeseen Event: Koi aisi ghatna jo parties ne sochi nahi thi aur jo unke control se bahar ho. Iske exceptions bhi hain: 1. Commercial Hardship: Agar sirf nuksaan ho raha hai ya kaam mehenga pad raha hai, toh ise frustration nahi maana jayega. 2. Self-induced Frustration: Agar aapne khud hi koi aisi harkat ki jisse contract toot gaya, toh aap frustration ka excuse nahi le sakte. 3. Contractual Provision: Agar contract mein pehle se likha hai ki agar aisa hua toh kya hoga, toh wahi rule apply hoga. 4. Strikes/Lockouts: Agar kaam sirf thoda mushkil hua hai par impossible nahi, toh frustration nahi lagega.\n\n**Sections / Articles & Dual Citations** Is topic ke liye sirf ek hi main section hai: Section 56 of the Indian Contract Act, 1872. Yeh section 'Doctrine of Impossibility' ko define karta hai. Iska seedha matlab hai ki 'law impossible cheezon ko karne ke liye majboor nahi karta'. Agar contract ka foundation hi khatam ho jaye, toh contract void ho jata hai.\n\n**Case Laws ka Matlab** 1. Taylor v. Caldwell (1863): Yeh ek landmark case hai. Isme ek music hall ko concert ke liye rent par liya gaya tha, lekin hall jal gaya. Court ne kaha ki kyunki hall ka hona contract ka foundation tha aur woh khatam ho gaya, isliye contract frustrate ho gaya aur parties free hain. 2. Satyabrata Ghose v. Mugneeram Bangur & Co.: Supreme Court ne clarify kiya ki 'impossible' ka matlab sirf physical impossibility nahi hai. Agar contract ka purpose hi practical taur par khatam ho jaye, toh use bhi frustration mana jayega. Court ne kaha ki frustration tab hota hai jab contract ka 'underlying foundation' hi hil jaye.\n\n**Exam Writing Tip / Conclusion** 20 marks ka answer hai, toh presentation par dhyan dein. Sabse pehle Section 56 likhein aur ise underline karein. Frustration ke essential elements ko points mein likhein. Case laws ke naam bold mein likhein taaki examiner ki nazar turant jaye. Conclusion mein likhein ki yeh doctrine 'fairness' ke principle par based hai taaki kisi party par impossible kaam ka bojh na pade. Keywords jaise 'Void', 'Impossibility', 'Unforeseen Event', aur 'Foundation of Contract' ko zaroor underline karein."
+    },
+    {
+      "id": "C2",
+      "section": "C",
+      "marks": 20,
+      "question_en": "What are the agreements expressly declared void under the Indian Contract Act? Discuss.",
+      "question_hi": "भारतीय संविदा अधिनियम के अंतर्गत किन करारों को अभिव्यक्त रूप से शून्य घोषित किया गया है? विवेचना कीजिए।",
+      "years": [
+        2021,
+        2023,
+        2024,
+        2025
+      ],
+      "repeat_count": 4,
+      "badge": "sure-shot",
+      "answer_en": "**Introduction** The Indian Contract Act, 1872, explicitly declares certain agreements as void under Sections 24 to 30. These agreements are void ab initio, meaning they have no legal effect from the beginning. **Agreements Expressly Declared Void** 1. Agreements in restraint of marriage (Section 26). 2. Agreements in restraint of trade (Section 27). 3. Agreements in restraint of legal proceedings (Section 28). 4. Agreements void for uncertainty (Section 29). 5. Agreements by way of wager (Section 30). **Key Provisions** 1. Restraint of Trade: Any agreement preventing a person from exercising a lawful profession or business is void, subject to exceptions like sale of goodwill. 2. Wager: Agreements based on uncertain events where one party wins and another loses are void. **Legal Consequences** Such agreements cannot be enforced in a court of law. If any consideration was paid, it may be recoverable under Section 65 if the agreement is discovered to be void. **Conclusion** The law declares these agreements void to protect public policy, individual liberty, and to prevent speculative activities that do not contribute to economic growth.",
+      "answer_hinglish": "Simple Summary: Kuch agreements law ki nazar mein shuru se hi 'void' (bekaar) hote hain. Points: 1. Shaadi rokne wale agreements (Section 26). 2. Business ya trade rokne wale (Section 27). 3. Court jane se rokne wale (Section 28). 4. Betting ya wager (Section 30). Memory Hook: 'W-T-M-U' (Wager, Trade, Marriage, Uncertainty). Exam Tip: Section 27 (Restraint of Trade) ka exception 'Sale of Goodwill' zaroor mention karna.",
+      "explanation_hi_full": "**Aasaan Bhasha mein Introduction / Core Concept** Hello students! Aaj hum Indian Contract Act, 1872 ka ek bahut important topic discuss karenge—'Agreements Expressly Declared Void'. Dekhiye, ek valid contract banane ke liye Section 10 ki requirements poori honi chahiye, lekin Act mein kuch aise agreements hain jinhe law ne pehle se hi 'void' yaani 'shunya' declare kar diya hai. Inka matlab hai ki ye agreements shuru se hi (void ab initio) legal nazar mein zero hain. Inhe court mein enforce nahi karaya ja sakta. Law inhe isliye void maanta hai kyunki ye public policy ke khilaaf hote hain ya individual ki freedom ko khatam karte hain.\n\n**Har Heading & Sub-point ki Poori Explanation**\n\n 1.\n\n**Agreements in restraint of marriage (Section 26):**\n\n Har insaan ko shaadi karne ka fundamental right hai. Agar koi agreement kisi ko shaadi karne se rokta hai, toh wo void hai. Example: A ne B se agreement kiya ki wo kabhi shaadi nahi karega, ye agreement void hai. 2.\n\n**Agreements in restraint of trade (Section 27):**\n\n Har kisi ko apna business ya profession karne ki azadi hai. Agar koi agreement kisi ko lawful business karne se rokta hai, toh wo void hai. Iska ek exception hai—'Sale of Goodwill', jahan seller ko kuch had tak restrict kiya ja sakta hai. 3.\n\n**Agreements in restraint of legal proceedings (Section 28):**\n\n Agar koi agreement kisi party ko court jaane se ya legal action lene se rokta hai, toh wo void hai. Aap kisi ko apne legal rights enforce karne se contract ke zariye nahi rok sakte. 4.\n\n**Agreements void for uncertainty (Section 29):**\n\n Agar agreement ki terms clear nahi hain ya unka matlab nahi nikala ja sakta, toh wo void hai. Example: A ne B se kaha ki wo 'kuch oil' khareedega, par kaunsa oil aur kitna, ye clear nahi hai. 5.\n\n**Agreements by way of wager (Section 30):**\n\n Ye 'betting' ya 'juwa' wale agreements hote hain. Jahan jeet-haar uncertain event par depend karti hai, wo void hote hain.\n\n**Sections / Articles & Dual Citations**\n- Section 26: Restraint of marriage.\n- Section 27: Restraint of trade.\n- Section 28: Restraint of legal proceedings.\n- Section 29: Uncertainty.\n- Section 30: Wager (betting).\n- Section 65: Agar agreement void ho jaye, toh jo benefit mila hai use wapas karna padta hai (Restitution).\n\n**Case Laws ka Matlab**\n\n Is topic mein statutory provisions (Sections) zyada important hain. Exam mein aapko Sections par focus karna chahiye. Yaad rakhein, Section 27 (Restraint of Trade) ke liye 'Sale of Goodwill' ka exception zaroor mention karein, kyunki wahi ek valid restriction maani jaati hai.\n\n**Exam Writing Tip / Conclusion**\n\n 20 marks ka answer hai, toh presentation bahut matter karti hai.\n1. Sabse pehle 'Void' aur 'Voidable' ka difference ek line mein likhein.\n2. Saare Sections (26-30) ko headings banakar likhein.\n3. Har point ke saath ek chhota sa example zaroor dein, isse examiner ko lagta hai ki aapko concept samajh aaya hai.\n4. Conclusion mein likhein ki ye provisions public policy aur individual liberty ko protect karne ke liye banaye gaye hain. Keywords jaise 'Void ab initio', 'Public Policy', aur 'Enforceability' ko underline zaroor karein."
+    },
+    {
+      "id": "C3",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Explain the law relating to remedies for breach of contract including damages and quantum meruit.",
+      "question_hi": "संविदा भंग के लिए उपचारों से संबंधित विधि की व्याख्या कीजिए, जिसमें क्षतिपूर्ति और क्वांटम मेरिट शामिल हैं।",
+      "years": [
+        2021,
+        2022,
+        2024,
+        2025
+      ],
+      "repeat_count": 4,
+      "badge": "sure-shot",
+      "answer_en": "**Introduction** When a party fails to perform their contractual obligation, it constitutes a breach. The law provides various remedies to the aggrieved party under Sections 73 to 75 of the Indian Contract Act. **Remedies for Breach** 1. Rescission: The aggrieved party can terminate the contract. 2. Damages: Monetary compensation for the loss suffered (Section 73). 3. Specific Performance: A court order directing the party to perform the act. 4. Injunction: A court order preventing a party from doing a specific act. 5. Quantum Meruit: A claim for 'as much as earned' for work already done. **Damages and Quantum Meruit** 1. Section 73 provides for compensatory damages for losses naturally arising from the breach. 2. Quantum Meruit applies when a party has performed part of the contract and the other party prevents completion. **Landmark Case Laws** Hadley v. Baxendale established the rule that damages are limited to those that were foreseeable at the time of the contract. **Conclusion** Remedies are designed to place the injured party in the position they would have occupied had the contract been performed, ensuring justice and fairness.",
+      "answer_hinglish": "Simple Summary: Jab koi contract tode, toh victim party ko jo compensation ya relief milta hai, use remedies kehte hain. Points: 1. Damages (Section 73) - Paisa maangna. 2. Quantum Meruit - Jitna kaam kiya utna paisa. 3. Specific Performance - Kaam pura karwana. 4. Injunction - Kaam rokna. Memory Hook: 'Hadley v. Baxendale' case yaad rakho, jo damages ke liye famous hai. Exam Tip: Quantum Meruit ka matlab 'as much as earned' zaroor likhna."
+    },
+    {
+      "id": "C4",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Define consideration and discuss the rule 'No consideration, no contract' with its exceptions.",
+      "question_hi": "प्रतिफल को परिभाषित कीजिए और 'प्रतिफल नहीं तो संविदा नहीं' के नियम तथा इसके अपवादों की विवेचना कीजिए।",
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "repeat_count": 4,
+      "badge": "sure-shot",
+      "answer_en": "**Introduction** Consideration is the 'price' paid for the promise. Under Section 2(d) of the Indian Contract Act, 1872, when at the desire of the promisor, the promisee or any other person has done or abstained from doing something, such act or abstinence is called consideration. **The Rule: No Consideration, No Contract** Section 25 of the Act establishes that an agreement made without consideration is void. It ensures that a contract is a bargain, not a mere gratuitous promise. **Exceptions to the Rule** 1. Natural Love and Affection: Agreements in writing and registered, made on account of natural love and affection between parties standing in near relation (Section 25(1)). 2. Past Voluntary Services: A promise to compensate a person who has already voluntarily done something for the promisor (Section 25(2)). 3. Time-Barred Debt: A written promise to pay a debt barred by the law of limitation (Section 25(3)). 4. Agency: No consideration is required to create an agency (Section 185). 5. Completed Gifts: The rule does not apply to gifts actually made. **Landmark Case Laws** In *Currie v. Misa*, consideration was defined as a benefit to one party or a detriment to the other. In *Chinnaya v. Ramayya*, it was held that consideration may move from the promisee or any other person. **Conclusion** Consideration is the essential element that distinguishes a contract from a gift. While the law mandates it, the exceptions under Section 25 provide necessary flexibility for social and commercial realities.",
+      "answer_hinglish": "Simple Summary: Consideration ka matlab hai 'kuch ke badle kuch'. Bina consideration ke contract void hota hai. Exceptions: 1. Love and affection (written/registered). 2. Past voluntary service. 3. Time-barred debt. 4. Agency. 5. Gifts. Memory Hook: 'Price of Promise'. Exam Tip: Section 2(d) aur Section 25 ko zaroor mention karein, ye base hai.",
+      "explanation_hi_full": "**Aasaan Bhasha mein Introduction / Core Concept** Hello students! Aaj hum Contract Act ka sabse important topic padhenge—Consideration. Simple words mein kahein toh, consideration ka matlab hota hai 'kuch ke badle kuch' (Quid Pro Quo). Jab aap kisi se koi promise lete hain, toh uske badle aapko bhi kuch dena padta hai. Agar aapne kisi ko bina kisi fayde ke promise kiya, toh law usse contract nahi maanta. Isliye rule hai 'No consideration, no contract'.\n\n**Har Heading & Sub-point ki Poori Explanation**\n\n Consideration ka matlab hai promisor ki ichha (desire) par promisee ka kuch karna ya na karna. Example: Agar A ne B se kaha ki main tumhe apni car 5 lakh mein bechunga, toh A ke liye 5 lakh aur B ke liye car 'consideration' hai.\n\n**Exceptions to the Rule (Section 25)**\n\n:\n1. Natural Love and Affection: Agar koi agreement written aur registered hai, aur parties ke beech close relation hai, toh consideration ki zaroorat nahi hai. Example: Pita ka bete ko gift dena.\n2. Past Voluntary Services: Agar kisi ne aapke liye pehle hi koi kaam voluntarily kiya hai aur aap baad mein use reward dene ka promise karte hain, toh ye valid hai.\n3. Time-Barred Debt: Agar koi purana udhaar jo limitation period khatam hone ki wajah se legally recover nahi ho sakta, usse dene ka written promise valid hota hai.\n4. Agency: Section 185 ke mutabik, agency create karne ke liye consideration zaroori nahi hai.\n5. Completed Gifts: Jo gift actually deliver ho chuke hain, unpar ye rule apply nahi hota.\n\n**Sections / Articles & Dual Citations**\n- Section 2(d): Consideration ki definition deta hai.\n- Section 25: Batata hai ki bina consideration ke agreement 'void' hota hai.\n- Section 25(1): Natural love and affection wala exception.\n- Section 25(2): Past voluntary services wala exception.\n- Section 25(3): Time-barred debt wala exception.\n- Section 185: Agency ke liye consideration ki zaroorat nahi.\n\n**Case Laws ka Matlab**\n\n 1. Currie v. Misa: Is case mein court ne define kiya ki consideration ka matlab hai ek party ke liye 'benefit' aur dusri party ke liye 'detriment' (nuksan ya obligation).\n2. Chinnaya v. Ramayya: Is case mein court ne clear kiya ki consideration zaroori nahi ki sirf promisee se aaye, ye kisi third party se bhi aa sakta hai. Iska matlab consideration ka 'stranger' hona allowed hai.\n\n**Exam Writing Tip / Conclusion**\n\n 20 marks ka answer hai, toh presentation par dhyan dein. Sabse pehle Section 2(d) ki definition likhein. Phir 'No consideration, no contract' ka rule samjhayein. Exceptions ko headings mein likhein aur har exception ke saath ek chhota example zaroor dein. Case laws ko bold mein likhein taaki examiner ki nazar turant jaye. Conclusion mein likhein ki consideration contract ki 'backbone' hai, jo ise ek legal agreement banata hai, na ki sirf ek social promise."
+    },
+    {
+      "id": "C5",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Explain the essentials of a valid contract and the difference between agreement and contract.",
+      "question_hi": "एक वैध संविदा के आवश्यक तत्वों का वर्णन कीजिए और करार तथा संविदा के बीच अंतर स्पष्ट कीजिए।",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "repeat_count": 4,
+      "badge": "sure-shot",
+      "answer_en": "**Introduction**\nFor any agreement to be recognized as a legally binding contract, it must fulfill specific statutory requirements. Section 10 of the Indian Contract Act, 1872 outlines the core essentials required for validity.\n\n**Essentials of a Valid Contract (Section 10 & General Principles)**\n1.  **Offer and Acceptance:** There must be a lawful proposal by one party and a lawful acceptance by the other.\n2.  **Intention to Create Legal Relations:** Social or domestic agreements without legal intent do not form contracts.\n3.  **Lawful Consideration:** An agreement must be supported by something in return (*quid pro quo*), which must be lawful.\n4.  **Capacity of Parties:** Parties must be competent (major, sound mind, not disqualified by law).\n5.  **Free Consent:** Consent must not be caused by coercion, undue influence, fraud, misrepresentation, or mistake (Section 14).\n6.  **Lawful Object:** The objective of the agreement must not be illegal, immoral, or opposed to public policy (Section 23).\n7.  **Certainty:** Terms of the agreement must be clear and not vague.\n8.  **Possibility of Performance:** The act must be capable of being performed.\n\n**Conclusion**\nA valid contract is built upon these robust pillars specified under Section 10 and judicial precedents. The absence of even a single essential element renders the agreement void or voidable.",
+      "answer_hinglish": "**2-Minute Breakdown**\n*   **Simple Summary:** Ek valid contract tabhi banta hai jab usme offer, acceptance, consideration, free consent, aur lawful object jaise saare zaroori elements maujood hon.\n*   **Key Points:**\n    *   Section 10 is the key section.\n    *   Minimum 2 parties, free consent, and competent parties needed.\n*   **Memory Hook:** \"Offer + Acceptance + Consideration + Free Consent = Valid Contract.\"\n*   **Exam Tip:** Section 10 ke points ko bullet format me likhein taaki examiner ko check karne me asani ho."
+    },
+    {
+      "id": "B1",
+      "section": "B",
+      "marks": 10,
+      "question_en": "Discuss the capacity to contract with special reference to minors and persons of unsound mind.",
+      "question_hi": "नाबालिगों और अस्वस्थ मस्तिष्क वाले व्यक्तियों के संदर्भ में संविदा करने की क्षमता की विवेचना कीजिए।",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "repeat_count": 5,
+      "badge": "sure-shot",
+      "answer_en": "**Capacity to Contract** Under Section 11 of the Indian Contract Act, 1872, every person is competent to contract who is of the age of majority, is of sound mind, and is not disqualified by law. **Minors** A minor (under 18 years) is incompetent to contract. Any agreement with a minor is 'void ab initio'. As held in *Mohori Bibee v. Dharmodas Ghose*, a minor's agreement cannot be enforced. However, a minor can be a beneficiary. **Persons of Unsound Mind** A person is of sound mind if, at the time of making the contract, they are capable of understanding it and forming a rational judgment. Contracts by persons of unsound mind are void. **Conclusion** Capacity is a fundamental requirement. While minors are protected from liability, the law ensures that only those capable of understanding their obligations can enter into binding agreements.",
+      "answer_hinglish": "Simple Summary: Contract karne ke liye major hona aur sound mind hona zaroori hai. Minors ke saath contract 'void ab initio' hota hai (Mohori Bibee case). Sound mind matlab jo contract samajh sake. Memory Hook: 'Minor = No Contract'. Exam Tip: Section 11 zaroor likhein aur Mohori Bibee case ka reference dein."
+    },
+    {
+      "id": "B2",
+      "section": "B",
+      "marks": 10,
+      "question_en": "What is Public Policy? Discuss agreements opposed to public policy.",
+      "question_hi": "लोक नीति क्या है? लोक नीति के विरुद्ध करारों की विवेचना कीजिए।",
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "repeat_count": 4,
+      "badge": "sure-shot",
+      "answer_en": "**Definition of Public Policy** Public Policy refers to the principles under which the freedom of contract is restricted by law for the good of the community. It is based on the maxim 'ex dolo malo non oritur actio' (no action arises from a fraudulent act). **Agreements Opposed to Public Policy** Under Section 23, the object of an agreement is unlawful if it is opposed to public policy. These include: 1. Trading with an enemy. 2. Stifling prosecution. 3. Maintenance and Champerty. 4. Interference with the course of justice. 5. Marriage brokerage contracts. **Legal Effect** Any agreement opposed to public policy is void. The courts do not enforce such agreements because they are harmful to the public interest. **Conclusion** Public policy is a 'horse of unruly nature' (as per *Richardson v. Mellish*). Courts interpret it based on the prevailing social and moral standards to prevent harm to the state and society.",
+      "answer_hinglish": "Simple Summary: Public policy matlab wo kaam jo society ke liye harmful ho. Section 23 ke andar aise agreements void hote hain. Examples: Dushman desh se trade karna, court ke kaam mein rukawat daalna. Memory Hook: 'Public Interest > Private Interest'. Exam Tip: Section 23 ka reference dein aur batayein ki ye 'void' hote hain."
+    },
+    {
+      "id": "B3",
+      "section": "B",
+      "marks": 10,
+      "question_en": "Define Quasi-contracts and explain the provisions related to them.",
+      "question_hi": "कल्प-संविदा (क्वासी-कॉन्ट्रैक्ट) को परिभाषित कीजिए और इससे संबंधित प्रावधानों की व्याख्या कीजिए।",
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "repeat_count": 4,
+      "badge": "sure-shot",
+      "answer_en": "**Introduction** Quasi-contracts are not actual contracts but are obligations imposed by law to prevent unjust enrichment. Under the Indian Contract Act, 1872, these are termed 'Certain Relations Resembling those Created by Contract' (Sections 68-72). **Key Provisions** 1. Section 68: Supply of necessaries to a person incapable of contracting. 2. Section 69: Reimbursement of money paid due by another in which he is interested. 3. Section 70: Obligation of a person enjoying the benefit of a non-gratuitous act. 4. Section 71: Responsibility of a finder of goods. 5. Section 72: Liability of a person to whom money is paid or thing delivered by mistake or under coercion. **Principle of Unjust Enrichment** The core principle is that no person should be allowed to enrich themselves at the expense of another. **Landmark Case Law** In State of West Bengal v. B.K. Mondal & Sons, the Supreme Court held that Section 70 applies where a person lawfully does something for another without intending to do so gratuitously. **Conclusion** Quasi-contracts are based on the equitable doctrine of 'quantum meruit', ensuring justice where no formal agreement exists.",
+      "answer_hinglish": "Simple Summary: Quasi-contract wo hota hai jahan koi formal agreement nahi hota, par law kehta hai ki aapko payment karni padegi taaki kisi ka unfair fayda na ho. Key points: 1. Necessaries supply karna (Sec 68). 2. Kisi aur ka bill pay karna (Sec 69). 3. Kisi ke kaam ka fayda uthana (Sec 70). 4. Khoya hua samaan milna (Sec 71). 5. Galti se paisa milna (Sec 72). Memory Hook: 'Law of Fairness'—agar aapne kisi ka fayda uthaya hai, toh paise dene honge. Exam Tip: Section 68-72 ka reference zaroor dein aur 'Unjust Enrichment' term use karein."
+    },
+    {
+      "id": "A1",
+      "section": "A",
+      "marks": 4,
+      "question_en": "Define free consent and explain when consent is said to be free.",
+      "question_hi": "स्वतंत्र सहमति को परिभाषित कीजिए और समझाइए कि सहमति कब स्वतंत्र मानी जाती है।",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "repeat_count": 5,
+      "badge": "sure-shot",
+      "answer_en": "**Definition** According to Section 13 of the Indian Contract Act, 1872, two or more persons are said to consent when they agree upon the same thing in the same sense (Consensus ad idem). **When Consent is Free** Under Section 14, consent is free when it is not caused by: 1. Coercion (Section 15). 2. Undue Influence (Section 16). 3. Fraud (Section 17). 4. Misrepresentation (Section 18). 5. Mistake (Section 20-22). **Conclusion** If consent is obtained through any of the above factors, the contract becomes voidable at the option of the aggrieved party.",
+      "answer_hinglish": "Simple Summary: Free consent ka matlab hai jab dono parties bina kisi dabav ke ek hi baat par agree karein. Points: 1. Consent tab free nahi hoti jab coercion, fraud, ya undue influence ho. 2. 'Consensus ad idem' matlab 'meeting of minds'. Memory Hook: 'C-U-F-M-M' (Coercion, Undue Influence, Fraud, Misrepresentation, Mistake). Exam Tip: Section 13 aur 14 ka mention zaroor karein, ye marks dilane wale keywords hain."
+    },
+    {
+      "id": "A2",
+      "section": "A",
+      "marks": 4,
+      "question_en": "Distinguish between offer and invitation to offer.",
+      "question_hi": "प्रस्ताव और प्रस्ताव के आमंत्रण के बीच अंतर स्पष्ट कीजिए।",
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "repeat_count": 4,
+      "badge": "sure-shot",
+      "answer_en": "**Definition** An offer (Section 2a) is a final expression of willingness to enter into a contract, whereas an invitation to offer is merely an invitation to others to make an offer. **Key Differences** 1. Intent: An offer shows a clear intent to be bound; an invitation to offer is just a preliminary negotiation. 2. Result: Acceptance of an offer creates a binding contract; acceptance of an invitation only leads to an offer. 3. Example: Display of goods in a shop window is an invitation to offer, not an offer. **Conclusion** The distinction lies in the intention of the parties to create legal relations immediately upon acceptance.",
+      "answer_hinglish": "Simple Summary: Offer wo hai jisse accept karte hi contract ban jaye. Invitation to offer sirf ek 'nautanki' hai jisse aap samne wale ko offer dene ke liye bula rahe ho. Points: 1. Offer = Final commitment. 2. Invitation = Negotiation ki shuruat. 3. Shop window mein price tag 'invitation' hai, 'offer' nahi. Memory Hook: 'Offer = Yes bolte hi deal done; Invitation = Yes bolne par sirf baat shuru hogi'. Exam Tip: 'Carlill v. Carbolic Smoke Ball Co.' ka example yaad rakhein."
+    },
+    {
+      "id": "A3",
+      "section": "A",
+      "marks": 4,
+      "question_en": "Define consideration.",
+      "question_hi": "प्रतिफल को परिभाषित कीजिए।",
+      "years": [
+        2022,
+        2024,
+        2025
+      ],
+      "repeat_count": 3,
+      "badge": "high-chance",
+      "answer_en": "**Introduction**\nConsideration is an essential element for the validity of most contracts, often expressed as 'something in return'.\n\n**Definition (Section 2(d))**\nUnder Section 2(d) of the Indian Contract Act, 1872, consideration is defined as: when, at the desire of the promisor, the promisee or any other person has done or abstained from doing, or does or abstains from doing, or promises to do or to abstain from doing something, such act or abstinence or promise is called a consideration for the promise.\n\n**Conclusion**\nConsideration is the price of the promise and must be lawful and real.",
+      "answer_hinglish": "**2-Minute Breakdown**\n*   **Simple Summary:** Consideration ka matlab hai \"kuch ke badle kuch\" (Quid pro quo).\n*   **Key Points:** Defined under Section 2(d); can move from promisee or any other person.\n*   **Memory Hook:** \"No consideration, no contract (with minor exceptions).\"\n*   **Exam Tip:** Section 2(d) definition ko quotes me likhein."
+    },
+    {
+      "id": "A4",
+      "section": "A",
+      "marks": 4,
+      "question_en": "What is meant by void agreement?",
+      "question_hi": "शून्य करार से आप क्या समझते हैं?",
+      "years": [
+        2022,
+        2024,
+        2025
+      ],
+      "repeat_count": 3,
+      "badge": "high-chance",
+      "answer_en": "**Definition of Void Agreement** A void agreement is defined under Section 2(g) of the Indian Contract Act, 1872, as an agreement not enforceable by law. It lacks legal validity from its inception (void ab initio).\n\n**Key Characteristics**\n* It creates no legal rights or obligations between the parties.\n* It is not enforceable in a court of law.\n* It does not result in a valid contract.\n\n**Examples** Agreements in restraint of trade (Section 27) or agreements by way of wager (Section 30) are void. In conclusion, a void agreement is a nullity that the law refuses to recognize or enforce.",
+      "answer_hinglish": "Simple Summary: Void agreement woh hota hai jo shuruat se hi kanooni taur par valid nahi hota. Isse court enforce nahi kar sakta. Points: 1. Isme koi legal right nahi banta. 2. Yeh shuru se hi 'void ab initio' hota hai. 3. Example: Betting ya wager wale contracts. Memory Hook: 'Void = Zero' (Legal value zero). Exam Tip: Section 2(g) zaroor likhna, yeh definition ka base hai."
+    },
+    {
+      "id": "A5",
+      "section": "A",
+      "marks": 4,
+      "question_en": "What is a standard form of contract?",
+      "question_hi": "मानक रूपी संविदा क्या है?",
+      "years": [
+        2021,
+        2022,
+        2023
+      ],
+      "repeat_count": 3,
+      "badge": "high-chance",
+      "answer_en": "**Definition of Standard Form of Contract** A standard form of contract is a pre-drafted agreement prepared by one party (usually a large corporation) with fixed terms and conditions, which the other party must accept as a 'take-it-or-leave-it' proposition.\n\n**Key Characteristics**\n* No scope for negotiation or bargaining by the weaker party.\n* Terms are often printed in fine print, which the consumer rarely reads.\n* The stronger party holds a dominant position.\n\n**Conclusion** While these contracts are essential for mass-scale business efficiency, courts protect consumers against unfair or unreasonable clauses through the doctrine of 'contra proferentem' and the requirement of reasonable notice.",
+      "answer_hinglish": "Simple Summary: Yeh woh contract hote hain jisme terms pehle se likhe hote hain (jaise insurance ya railway ticket). Aapke paas negotiate karne ka option nahi hota. Points: 1. 'Take it or leave it' basis. 2. Fine print mein terms hote hain. 3. Strong party (company) ka control hota hai. Memory Hook: 'Standard = Fixed' (No bargaining). Exam Tip: 'Contra Proferentem' rule ka mention zaroor karna, yeh answer ko professional banata hai."
+    }
+  ],
+  "aliases": [
+    "304-BCL3004",
+    "304",
+    "BCL-3004",
+    "BCL3004",
+    "BL-304",
+    "NS-3403",
+    "378205",
+    "378404"
+  ]
+}

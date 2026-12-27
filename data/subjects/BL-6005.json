@@ -1,0 +1,224 @@
+{
+  "course": "BALLB",
+  "semester": 6,
+  "code": "BL-6005",
+  "title": "Jurisprudence-II (Legal Concepts)",
+  "paper_code": "NS-3450",
+  "max_marks": 100,
+  "years_covered": [
+    2022,
+    2023,
+    2024
+  ],
+  "status": "Auto-Processed via Gemini 2.5 Flash",
+  "questions": [
+    {
+      "id": "C1",
+      "section": "C",
+      "marks": 20,
+      "question_en": "What do you understand by administration of justice? Discuss the different theories of punishment and criminal justice.",
+      "question_hi": "न्याय प्रशासन से आप क्या समझते हैं? दण्ड के विभिन्न सिद्धांतों और आपराधिक न्याय के सिद्धांतों की विवेचना कीजिए।",
+      "years": [
+        2022,
+        2023,
+        2024
+      ],
+      "repeat_count": 3,
+      "badge": "high-chance",
+      "answer_en": "**Introduction** Administration of justice is the primary function of the state, ensuring the maintenance of order through the application of legal rules. It is divided into civil and criminal justice. **Theories of Punishment** 1. Deterrent Theory: Aims to prevent future crimes by creating fear. 2. Retributive Theory: Based on 'an eye for an eye'; moral justification for vengeance. 3. Preventive Theory: Aims to disable the offender, e.g., imprisonment. 4. Reformative Theory: Focuses on rehabilitating the criminal rather than punishing them. **Criminal Justice System** The system operates through the investigation, trial, and sentencing phases. Under the new laws, the process is streamlined: Section 173 BNSS (formerly Section 154 CrPC) governs the registration of FIRs, while the trial process ensures the rights of the accused are protected. **Landmark Case Laws** In *Bachan Singh v. State of Punjab*, the Supreme Court emphasized the 'rarest of rare' doctrine for capital punishment. **Conclusion** The modern criminal justice system in India is shifting towards a balance between retributive justice and reformative rehabilitation, ensuring that the rule of law prevails.",
+      "answer_hinglish": "Simple Summary: Administration of justice ka matlab hai state dwara law enforce karna. Punishment ke 4 main theories hain: Deterrent (darr), Retributive (badla), Preventive (disable karna), aur Reformative (sudhaar). Criminal justice system ab Section 173 BNSS (formerly Section 154 CrPC) ke under FIR se shuru hota hai. Points: 1. Punishment ka aim sirf badla lena nahi, sudhaar lana bhi hai. 2. Bachan Singh case mein 'rarest of rare' doctrine diya gaya. Memory Hook: D-R-P-R (Deterrent, Retributive, Preventive, Reformative). Exam Tip: Punishment ke theories likhte waqt 'Reformative' ko modern context mein zaroor explain karein."
+    },
+    {
+      "id": "C2",
+      "section": "C",
+      "marks": 20,
+      "question_en": "What do you understand by possession? Discuss the essential elements of possession and various theories relating to it.",
+      "question_hi": "कब्जे से आप क्या समझते हैं? कब्जे के आवश्यक तत्वों और उससे संबंधित विभिन्न सिद्धांतों की विवेचना कीजिए।",
+      "years": [
+        2022,
+        2023,
+        2024
+      ],
+      "repeat_count": 3,
+      "badge": "high-chance",
+      "answer_en": "**Introduction** Possession is a de facto exercise of control over a thing. It is a prima facie evidence of ownership. **Essential Elements** 1. Corpus Possessionis: The physical control or power over the object. 2. Animus Possidendi: The intent to exclude others and exercise control for oneself. **Theories of Possession** 1. Savigny’s Theory: Emphasizes 'corpus' as the primary element. 2. Ihering’s Theory: Argues that possession is a matter of fact, not just intent. 3. Salmond’s Theory: Defines possession as the continuing exercise of a claim to the exclusive use of an object. **Possession in Law** Indian law protects possession even against the owner if taken illegally. Section 145 BNSS (formerly Section 145 CrPC) deals with disputes concerning land or water likely to cause a breach of peace, where possession is the deciding factor. **Landmark Case Laws** In *Nair Service Society Ltd. v. K.C. Alexander*, the court held that possession is good title against all except the true owner. **Conclusion** Possession is a vital legal concept that protects the status quo and prevents self-help, maintaining societal peace.",
+      "answer_hinglish": "Simple Summary: Possession ka matlab hai kisi cheez par physical control hona aur usse control karne ki niyat (intent). Iske do main elements hain: Corpus (physical control) aur Animus (intent). Points: 1. Savigny ke liye physical control zaroori hai. 2. Ihering ke liye 'intent' se zyada 'fact' matter karta hai. 3. Section 145 BNSS (formerly Section 145 CrPC) possession ke disputes ko handle karta hai. Memory Hook: C+A = Possession (Corpus + Animus). Exam Tip: Possession aur Ownership ke beech ka difference zaroor mention karein, possession 'fact' hai aur ownership 'right'."
+    },
+    {
+      "id": "C3",
+      "section": "C",
+      "marks": 20,
+      "question_en": "What do you understand by ownership? What are the essential elements of ownership? Discuss the kinds of ownership.",
+      "question_hi": "स्वामित्व से आप क्या समझते हैं? स्वामित्व के आवश्यक तत्व क्या हैं? स्वामित्व के प्रकारों की विवेचना कीजिए।",
+      "years": [
+        2022,
+        2023,
+        2024
+      ],
+      "repeat_count": 3,
+      "badge": "high-chance",
+      "answer_en": "**Introduction** Ownership is the most complete or supreme right that a person can have over a corporeal thing. It includes the right to use, enjoy, destroy, and alienate the property. **Essential Elements** 1. Right to possess. 2. Right to use and enjoy. 3. Right to consume or destroy. 4. Right to alienate (transfer). 5. Right to exclude others. **Kinds of Ownership** 1. Corporeal and Incorporeal: Ownership of physical objects vs. rights like patents. 2. Sole and Co-ownership: Single owner vs. multiple owners. 3. Trust and Beneficial Ownership: Legal title held by a trustee for the benefit of another. 4. Vested and Contingent: Ownership that is absolute vs. ownership dependent on a future event. **Legal Framework** Ownership is protected under the Constitution of India (Article 300A). In criminal law, theft involves the dishonest taking of property from the possession of another, defined under Section 303 BNS (formerly Section 378 IPC). **Landmark Case Laws** In *State of West Bengal v. Subodh Gopal Bose*, the court discussed the scope of property rights. **Conclusion** Ownership is the ultimate legal relationship between a person and a thing, providing the owner with the widest possible powers under the law.",
+      "answer_hinglish": "Simple Summary: Ownership ka matlab hai kisi cheez par sabse bada legal right. Isme use, transfer, aur destroy karne ki power hoti hai. Points: 1. Ownership ke 5 main rights hote hain (possession, use, destroy, transfer, exclude). 2. Sole vs Co-ownership ka concept important hai. 3. Section 303 BNS (formerly Section 378 IPC) mein property ke against crime (theft) ko define kiya gaya hai. Memory Hook: U-T-D-E (Use, Transfer, Destroy, Exclude). Exam Tip: Ownership aur Possession ka difference table format mein likhein, ye marks score karne mein help karega."
+    },
+    {
+      "id": "C4",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Discuss the legal status of different persons (e.g., Idol, Unborn person, Dead person, Corporations).",
+      "question_hi": "विभिन्न व्यक्तियों (जैसे मूर्ति, अजन्मा व्यक्ति, मृत व्यक्ति, निगम) की विधिक स्थिति की विवेचना कीजिए।",
+      "years": [
+        2022,
+        2023,
+        2024
+      ],
+      "repeat_count": 3,
+      "badge": "high-chance",
+      "answer_en": "Introduction: In jurisprudence, a 'person' is any entity capable of rights and duties. Legal personality is a creation of law, not necessarily biology. 1. Unborn Person: An unborn child has contingent legal personality. Under Section 13 of the Transfer of Property Act, 1882, property can be transferred for the benefit of an unborn person, provided it is vested upon birth. 2. Idol: An idol is a 'juristic person' capable of holding property. In Pramatha Nath Mullick v. Pradyumna Kumar Mullick, the court held that an idol is a legal entity that can sue and be sued through its shebait. 3. Dead Person: A dead person loses legal personality. However, the law protects their reputation (defamation) and ensures their will is executed. They are not 'persons' in the eyes of the law but are 'subjects of legal protection'. 4. Corporations: A corporation is a 'legal person' distinct from its members. In Salomon v. Salomon & Co., the principle of 'separate legal entity' was established, meaning the company has its own rights and liabilities. Conclusion: Legal personality is a functional tool used by the law to assign rights and duties to entities beyond natural human beings to facilitate social and economic order.",
+      "answer_hinglish": "Simple Summary: Law mein 'person' sirf insaan nahi hota, balki koi bhi entity jise law rights aur duties de. 1. Unborn: Inhe property mil sakti hai agar wo paida ho jayein. 2. Idol: Mandir ki murti ko legal person maana jata hai, wo property hold kar sakti hai. 3. Dead: Inki legal personality khatam ho jati hai, par inki respect aur will ka dhyan rakha jata hai. 4. Corporation: Company ek alag legal person hai, members se alag. Memory Hook: 'I-U-D-C' (Idol, Unborn, Dead, Corporation). Exam Tip: Case laws (Salomon v. Salomon aur Pramatha Nath) zaroor likhna, isse marks zyada milte hain."
+    },
+    {
+      "id": "C5",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Define liability. What are the kinds of liability? Discuss the different theories of liability.",
+      "question_hi": "दायित्व को परिभाषित कीजिए। दायित्व के प्रकार क्या हैं? दायित्व के विभिन्न सिद्धांतों की विवेचना कीजिए।",
+      "years": [
+        2022,
+        2024
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Introduction** Liability is the essential condition of the law. In jurisprudence, it refers to the state of being bound by law to do or perform something. Salmond defines it as the bond of necessity that exists between the wrongdoer and the remedy of the wrong. It arises when a legal duty is violated. **1. Kinds of Liability** Liability is primarily classified into two types: (a) Civil Liability: It aims at the enforcement of rights and provides compensation to the aggrieved party. (b) Criminal Liability: It aims at the punishment of the offender for the breach of public duty. **2. Remedial vs. Penal Liability** Remedial liability arises when the law seeks to enforce a specific performance or compensation (e.g., breach of contract). Penal liability arises when the law seeks to punish the offender for a crime (e.g., Section 103 BNS (formerly Section 302 IPC)). **3. Vicarious Liability** This is the liability of one person for the act of another. It is based on the principle 'Qui facit per alium facit per se' (he who acts through another acts himself). Example: An employer is liable for the torts committed by an employee during the course of employment. **4. Strict and Absolute Liability** Strict liability implies liability without fault. In Rylands v. Fletcher, the rule of strict liability was established. Absolute liability, as defined in M.C. Mehta v. Union of India, is a stricter version where no exceptions are allowed for hazardous industries. **5. Theories of Liability** (a) Theory of Remedial Liability: Focuses on restitution and restoring the status quo. (b) Theory of Penal Liability: Focuses on deterrence, retribution, and reformation. **Landmark Case Laws** (i) Rylands v. Fletcher (1868): Established the rule of Strict Liability. (ii) M.C. Mehta v. Union of India (1987): Established the doctrine of Absolute Liability for hazardous enterprises. **Conclusion** Liability is the cornerstone of legal accountability. Whether civil or criminal, it ensures that justice is served by holding individuals responsible for their actions or omissions, thereby maintaining social order.",
+      "answer_hinglish": "Liability ka matlab hai 'legal zimmedari'. Jab aap koi kanooni duty todte hain, toh aap par liability aati hai. Simple words mein, yeh woh bond hai jo wrongdoer ko punishment ya compensation ke liye bandhta hai. **Key Points:** 1. Civil Liability: Compensation dilati hai (e.g., contract todna). 2. Criminal Liability: Punishment milti hai (e.g., Section 103 BNS (formerly Section 302 IPC) mein murder ki saza). 3. Vicarious Liability: Jab aap kisi aur ki galti ke liye zimmedar hote hain (jaise boss employee ke liye). 4. Strict/Absolute Liability: Galti na hone par bhi zimmedari (hazardous industries). **Memory Hook:** 'V-S-A' (Vicarious, Strict, Absolute) - ye teen types yaad rakho. **Exam Tip:** Answer likhte waqt Rylands v. Fletcher aur M.C. Mehta case ka zikr zaroor karna, isse marks badhte hain. Hamesha yaad rakho ki civil mein 'compensation' aur criminal mein 'punishment' main focus hota hai."
+    },
+    {
+      "id": "B1",
+      "section": "B",
+      "marks": 10,
+      "question_en": "What is legislation? Give its kinds.",
+      "question_hi": "विधान क्या है? इसके प्रकार बताइए।",
+      "years": [
+        2022,
+        2023,
+        2024
+      ],
+      "repeat_count": 3,
+      "badge": "high-chance",
+      "answer_en": "Legislation is the primary source of law-making, derived from the Latin words 'legis' (law) and 'latum' (making). It refers to the formal declaration of legal rules by a competent authority. According to Salmond, legislation is the source of law which consists in the declaration of legal rules by a competent authority. **Kinds of Legislation**: 1. Supreme Legislation: Laws enacted by the sovereign power of the state, such as the Parliament of India, which cannot be repealed or controlled by any other legislative body. 2. Subordinate Legislation: Laws made by authorities other than the sovereign, deriving power from the Supreme Legislature, such as rules made by municipal corporations or executive departments. 3. Delegated Legislation: A form of subordinate legislation where the legislature delegates rule-making power to the executive or administrative bodies to handle technical details. **Example**: The Parliament passes the Bharatiya Nyaya Sanhita, 2023 (formerly Indian Penal Code, 1860) as Supreme Legislation, while the government issues specific notifications or rules under it as Delegated Legislation. **Conclusion**: Legislation is the most effective and flexible instrument of law reform, ensuring that laws are clear, accessible, and adaptable to the changing needs of society.",
+      "answer_hinglish": "Legislation ka matlab hai law banane ki process. Simple words mein, jab koi authorized body (jaise Parliament) rules banati hai, toh use legislation kehte hain. **Key Points**: 1. Supreme Legislation: Ye Parliament banati hai, isse upar koi nahi. 2. Subordinate Legislation: Ye local bodies ya executive banate hain, jo Parliament ke under kaam karte hain. 3. Delegated Legislation: Jab Parliament apni power executive ko deti hai rules banane ke liye. **Memory Hook**: 'Supreme' matlab 'Boss' (Parliament), 'Subordinate' matlab 'Assistant' (Local bodies). **Exam Tip**: Hamesha mention karo ki legislation modern legal system ka backbone hai. Example ke liye likho: Bharatiya Nyaya Sanhita, 2023 (formerly Indian Penal Code, 1860) ek Supreme Legislation hai. Answer mein flow maintain rakhna aur headings bold zaroor karna."
+    },
+    {
+      "id": "B2",
+      "section": "B",
+      "marks": 10,
+      "question_en": "Do judges make law or only declare the existing law? Comment.",
+      "question_hi": "क्या न्यायाधीश विधि का निर्माण करते हैं या केवल विद्यमान विधि की घोषणा करते हैं? टिप्पणी कीजिए।",
+      "years": [
+        2022,
+        2024
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Introduction** The debate between declaratory theory and creative theory is central to jurisprudence. While the declaratory theory (Blackstone) suggests judges only discover law, the creative theory (Austin, Salmond) asserts that judges actively shape law through judicial precedents. **Declaratory Theory** This theory posits that judges are merely mouthpieces of the law. They do not create new rules but interpret existing customs or statutes. **Creative Theory** Modern jurists argue that judges fill gaps in legislation. When statutes are silent or ambiguous, judicial interpretation creates new legal principles. **Judicial Precedent** Under Article 141 of the Constitution of India, the law declared by the Supreme Court is binding on all courts. This confirms that judicial decisions act as a source of law. **Landmark Case Laws** In *Golaknath v. State of Punjab*, the Supreme Court exercised creative power to interpret constitutional amendments. In *Vishaka v. State of Rajasthan*, the court laid down guidelines for sexual harassment, effectively creating law where legislation was absent. **Conclusion** Judges do both: they declare existing law and, through interpretation and filling legislative lacunae, act as law-makers.",
+      "answer_hinglish": "Simple Summary: Judges sirf law declare nahi karte, balki gaps fill karke naya law banate bhi hain. Points: 1. Declaratory theory kehti hai judge sirf law discover karte hain. 2. Creative theory kehti hai judge law banate hain (judge-made law). 3. Article 141 ke under SC ka decision law ban jata hai. Memory Hook: 'Judge = Interpreter + Creator'. Exam Tip: Vishaka case ka example zaroor likhna, ye proof hai ki judges law create kar sakte hain."
+    },
+    {
+      "id": "B3",
+      "section": "B",
+      "marks": 10,
+      "question_en": "Write in short about the principle of vicarious liability.",
+      "question_hi": "प्रतिनिधिक उत्तरदायित्व के सिद्धांत के विषय में संक्षेप में लिखिए।",
+      "years": [
+        2022,
+        2023
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Concept of Vicarious Liability** Vicarious liability refers to the legal responsibility of one person for the wrongful acts of another. It is based on the maxim 'Qui facit per alium facit per se' (he who acts through another, acts himself). **Essential Elements** 1. Relationship: There must be a recognized relationship, such as Master-Servant or Principal-Agent. 2. Course of Employment: The act must be committed during the course of employment. **Application in Law** While primarily a tort law concept, it is also recognized in criminal law. For example, Section 154 BNS (formerly Section 153A IPC) or corporate liability cases where the employer is held liable for the acts of employees. **Conclusion** This principle ensures that victims are compensated by those who have the capacity to pay, typically the employer, thereby maintaining social order.",
+      "answer_hinglish": "Simple Summary: Jab ek insaan ki galti ke liye dusra insaan (usually boss) liable hota hai, use vicarious liability kehte hain. Points: 1. Master-Servant relationship hona chahiye. 2. Galti kaam ke dauran (course of employment) honi chahiye. 3. Maxim: 'Qui facit per alium facit per se'. Memory Hook: 'Boss is the Boss of liability'. Exam Tip: Section 154 BNS (formerly Section 153A IPC) ka reference dena mat bhoolna."
+    },
+    {
+      "id": "A1",
+      "section": "A",
+      "marks": 4,
+      "question_en": "Distinguish between Ownership and Possession.",
+      "question_hi": "कब्जा व स्वामित्व में अंतर स्पष्ट करो।",
+      "years": [
+        2022,
+        2024
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Ownership vs Possession** Ownership is the ultimate legal right to a thing, while possession is the physical control over it. **Key Differences** 1. Ownership is a 'de jure' (legal) right, whereas possession is a 'de facto' (physical) control. 2. Ownership includes the right to destroy or alienate, while possession is limited to use. 3. Ownership is a wider concept; possession is a constituent element of ownership. Ownership is the right, possession is the exercise of that right.",
+      "answer_hinglish": "Simple Summary: Ownership matlab 'malikana haq' (legal), aur possession matlab 'kabza' (physical control). Points: 1. Ownership legal right hai, possession physical control hai. 2. Malik ke paas bechne ka haq hota hai, kabzedar ke paas sirf use karne ka. Memory Hook: 'Ownership = Paper, Possession = Physical'. Exam Tip: Ek line mein likho ki har malik ke paas possession ho zaroori nahi, par possession ownership ka evidence ho sakta hai."
+    },
+    {
+      "id": "A2",
+      "section": "A",
+      "marks": 4,
+      "question_en": "Define Ratio decidendi and Obiter dicta.",
+      "question_hi": "विनिश्चय आधार (Ratio decidendi) एवं इतरक्ति (Obiter dicta) को परिभाषित करो।",
+      "years": [
+        2022,
+        2024
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Ratio Decidendi and Obiter Dicta**\n\n**Ratio Decidendi:** It refers to the 'reason for the decision.' It is the legal principle or rule of law upon which a judicial decision is based, which creates a binding precedent for future cases.\n\n**Obiter Dicta:** It refers to 'things said by the way.' These are observations or remarks made by a judge that are not essential to the decision of the case and are not legally binding.\n\n*   Ratio decidendi is binding on lower courts under the doctrine of Stare Decisis.\n*   Obiter dicta has persuasive value but is not mandatory to follow.\n\nIn summary, while the ratio forms the core of the legal precedent, obiter serves as an insightful judicial opinion.",
+      "answer_hinglish": "Simple Summary: Ratio decidendi wo legal reason hai jispe judge ka decision based hota hai, aur Obiter dicta wo baatein hain jo judge ne case ke beech mein kahi, par decision ke liye zaroori nahi thi.\n* Ratio = Binding (zaroori follow karna).\n* Obiter = Persuasive (sirf suggestion jaisa).\nMemory Hook: Ratio = Reason (Binding), Obiter = Other (Optional).\nExam Tip: Hamesha yaad rakhein ki sirf Ratio hi precedent banta hai, Obiter nahi."
+    },
+    {
+      "id": "A3",
+      "section": "A",
+      "marks": 4,
+      "question_en": "Define Personality. Give its kinds.",
+      "question_hi": "व्यक्तित्व को परिभाषित करो। इसके प्रकार भी बताइए।",
+      "years": [
+        2022,
+        2024
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Definition of Personality**\n\nPersonality in jurisprudence refers to the capacity of an entity to be a subject of legal rights and duties. It is a legal construct rather than a biological one.\n\n**Kinds of Personality:**\n*   **Natural Personality:** Attributed to human beings who are born alive and possess legal status.\n*   **Legal (Juristic) Personality:** Attributed to non-human entities like corporations, idols, or registered societies, which are treated as persons by law.\n\nIn conclusion, personality is the legal recognition that allows an entity to sue or be sued in a court of law.",
+      "answer_hinglish": "Simple Summary: Jurisprudence mein personality ka matlab hai wo entity jiske paas legal rights aur duties ho sakein.\n* Natural Person: Hum insaan (human beings).\n* Legal Person: Companies, NGOs, ya mandir ki murti (deity) jinko law ek 'person' maanta hai.\nMemory Hook: Natural = Born, Legal = Created by Law.\nExam Tip: Mention karein ki legal personality ke paas 'sue' karne ka right hota hai."
+    },
+    {
+      "id": "A4",
+      "section": "A",
+      "marks": 4,
+      "question_en": "What is subordinate legislation?",
+      "question_hi": "अधीनस्थ विधान क्या है?",
+      "years": [
+        2022,
+        2023
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Subordinate Legislation**\n\nSubordinate legislation is law-making power exercised by an authority other than the supreme legislature (Parliament), under the authority granted by the supreme legislature.\n\n**Key Characteristics:**\n*   It is derived from the 'Delegated Legislation' power.\n*   It is subject to the control and supervision of the parent Act.\n*   Examples include rules, regulations, bye-laws, and notifications issued by executive bodies.\n\nIn conclusion, subordinate legislation is essential for the efficient administration of complex modern governance where the Parliament cannot handle every minute detail.",
+      "answer_hinglish": "Simple Summary: Jab Parliament ke alawa koi aur authority (jaise government departments) law banati hai, toh use subordinate legislation kehte hain.\n* Ye Parliament ki di hui power se banta hai.\n* Isme rules, regulations aur bye-laws aate hain.\nMemory Hook: Supreme = Parliament, Subordinate = Executive/Delegated.\nExam Tip: Ye zaroor likhein ki ye 'Parent Act' ke andar hi reh kar kaam kar sakta hai."
+    },
+    {
+      "id": "A5",
+      "section": "A",
+      "marks": 4,
+      "question_en": "Is unborn child a legal person?",
+      "question_hi": "क्या अजन्मा बच्चा विधिक व्यक्ति है?",
+      "years": [
+        2022,
+        2023
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Legal Status of Unborn Child**\n\nIn jurisprudence, an unborn child is considered a 'legal person' for limited purposes, provided they are born alive. While they lack full legal personality, the law protects their proprietary and inheritance rights.\n\n* **Conditional Personality:** The law treats an unborn child as a person in existence for the purpose of acquiring property or inheritance, subject to the condition of being born alive.\n* **Protection of Interests:** Legal systems, including Indian law, recognize the unborn child's right to property and protection against harm.\n* **Relevant Provisions:** Under Section 13 of the Transfer of Property Act, 1882, a transfer can be made for the benefit of an unborn person.\n\n**Landmark Case Laws**\nIn *Elliott v. Lord Joicey*, the court emphasized that the legal fiction of treating an unborn child as born is limited to cases where it is for the child's benefit.\n\n**Conclusion**\nThus, an unborn child is a 'juristic person' in a limited sense, primarily to ensure their future rights are secured upon birth.",
+      "answer_hinglish": "**Simple Summary:** Jurisprudence mein unborn child ko 'legal person' maana jaata hai, lekin sirf tab jab wo zinda paida ho (born alive). Ye sirf unke rights aur property protect karne ke liye hai.\n\n* **Conditional Rights:** Unborn child property inherit kar sakta hai, par ye tabhi valid hai agar wo alive birth le.\n* **Legal Fiction:** Law ek 'fiction' create karta hai ki unborn child pehle se exist karta hai taaki uske future interests safe rahein.\n* **Property Law:** Transfer of Property Act ka Section 13 unborn child ko property transfer karne ki permission deta hai.\n\n**Memory Hook:** 'Born alive' is the key—no life, no legal personality.\n\n**Exam Tip:** Mention that this is a 'contingent' personality, not a full-fledged human right status."
+    }
+  ],
+  "aliases": [
+    "NS-3450",
+    "3450",
+    "BL-6005",
+    "BL-605",
+    "605",
+    "Legal Concepts"
+  ]
+}

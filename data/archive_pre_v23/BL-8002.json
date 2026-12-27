@@ -1,0 +1,246 @@
+{
+  "course": "BALLB",
+  "semester": 8,
+  "code": "BL-8002",
+  "title": "Law of Property and Easement",
+  "paper_code": "NS-3530",
+  "max_marks": 100,
+  "years_covered": [
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "status": "Auto-Processed via Gemini 2.5 Flash",
+  "questions": [
+    {
+      "id": "C1",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Define mortgage. Explain the essential of mortgage. How mortgage is effected?",
+      "question_hi": "बन्धक की परिभाषा कीजिये तथा बन्धक के आवश्यक तत्वों का वर्णन कीजिये। बन्धक कैसे सृजित होता है।",
+      "years": [
+        2022,
+        2023,
+        2025
+      ],
+      "repeat_count": 3,
+      "badge": "high-chance",
+      "answer_en": "**Introduction**\n\nUnder the Transfer of Property Act, 1882 (TPA), a mortgage is a transfer of an interest in specific immovable property for the purpose of securing the payment of money advanced or to be advanced by way of loan, an existing or future debt, or the performance of an engagement which may give rise to a pecuniary liability. The transferor is called a mortgagor, the transferee is a mortgagee, the principal money and interest of which payment is secured for the time being are called the mortgage-money, and the instrument (if any) by which the transfer is effected is called a mortgage-deed.\n\n**1. Essential Elements of a Valid Mortgage**\n\n* **Transfer of Interest:** A mortgage does not involve the transfer of absolute ownership; rather, it transfers a limited interest in the immovable property to the mortgagee.\n* **Specific Immovable Property:** The property must be clearly defined, identifiable, and capable of being described so that it can be physically or legally identified.\n* **Securing Payment of Debt:** The primary object must be to secure the repayment of a loan, an existing debt, future advances, or the performance of a monetary obligation.\n* **Parties Involved:** There must be a competent mortgagor (who has title/interest and is legally capable of contracting) and a mortgagee.\n\n**2. How a Mortgage is Effected (Modes of Creation)**\n\n* **By Registered Instrument (Mandatory for High Value):** Under Section 59 of the TPA, where the principal money secured is one hundred rupees or upwards, a mortgage other than a mortgage by deposit of title-deeds can be effected only by a registered instrument signed by the mortgagor and attested by at least two witnesses.\n* **By Deposit of Title-Deeds (Equitable Mortgage):** Under Section 58(f), in specified towns like Kolkata, Mumbai, Chennai, and other notified towns, a mortgage can be created by delivering documents of title to immovable property to a creditor with the intent to create a security thereon.\n* **Where Value is Less than Rs. 100:** A mortgage for a principal sum of less than one hundred rupees may be effected either by a registered instrument or simply by delivery of the property.\n\n**3. Different Kinds of Mortgages Recognized**\n\n* **Simple Mortgage:** Where the mortgagor binds himself personally to pay the mortgage-money without delivering possession, agreeing that the mortgagee shall have the right to cause the property to be sold.\n* **Mortgage by Conditional Sale:** Where the mortgagor ostensibly sells the mortgaged property on condition that on default of payment the sale shall become absolute, or on payment, it shall become void.\n* **Usufructuary Mortgage:** Where the mortgagor delivers possession of the property to the mortgagee, authorising him to retain such possession until payment and to receive rents and profits.\n* **English Mortgage:** Where the mortgagor binds himself to repay the mortgage-money on a certain date and transfers the property absolutely to the mortgagee, subject to re-transfer upon payment.\n\n**Landmark Case Laws / Examples**\n\nIn *Ram Kripal v. Jairam Das*, the Supreme Court held that the intention to create a security over specific immovable property is the hallmark of any mortgage transaction. An example is when 'A' borrows Rs. 50,000 from 'B' and executes a registered mortgage deed pledging his agricultural land as security for repayment.\n\n**Conclusion**\n\nA mortgage is an essential financial and legal tool providing security to lenders while safeguarding equitable rights like redemption for borrowers under the Transfer of Property Act, 1882.",
+      "answer_hinglish": "**Simple Summary**\n\nMortgage matlab ek immovable property par loan ya debt secure karne ke liye limited interest transfer karna. Isme mortgagor (borrower) aur mortgagee (lender) hote hain.\n\n* **Key Essentials:** Immovable property honi chahiye, debt secure karna main aim hona chahiye, aur transfer of interest hota hai ownership ka nahi.\n* **Creation (Section 59):** Agar loan Rs. 100 ya zyada hai, toh registered instrument zaroori hai jo 2 witnesses se attested ho. Kuch cities mein title deeds deposit karke equitable mortgage bhi banti hai.\n* **Types:** Simple mortgage, Usufructuary, English, aur Conditional Sale.\n* **Memory Hook:** \"Money secured, property pledged, registered deeded.\"\n* **Exam Tip:** Section 58 ki definitions aur Section 59 ke registration rules zaroor likhein."
+    },
+    {
+      "id": "C2",
+      "section": "C",
+      "marks": 20,
+      "question_en": "What is easement? What are its essentials? Discuss different modes of creation of easement.",
+      "question_hi": "सुखाधिकार क्या हैं? इसके क्या आवश्यक तत्व हैं? सुखाधिकार अर्जित करने के विभिन्न तरीकों की विवेचना कीजिये।",
+      "years": [
+        2024,
+        2025
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Introduction**\n\nAn easement is a right which the owner of a particular land possesses for the beneficial enjoyment of that land, to do something, or to prevent and forbid something being done, upon certain land belonging to some other person, which is not his own. Governed by the Indian Easements Act, 1882, easements facilitate the peaceful and effective enjoyment of immovable property by resolving conflicting neighborly claims.\n\n**1. Essential Elements of an Easement**\n\n* **Dominant and Servient Heritage:** There must be two distinct properties—the dominant heritage (which enjoys the benefit) and the servient heritage (upon which the obligation is imposed).\n* **Separate Ownership:** The dominant and servient owners must be different persons; an owner cannot have an easement over their own property.\n* **Beneficial Enjoyment:** The right must provide a practical, beneficial enjoyment or utility to the dominant land, such as light, air, or access.\n* **Positive or Negative:** It must permit the dominant owner to do something on the servient land or prevent the servient owner from doing something lawful on their own land.\n\n**2. Modes of Creation of Easement**\n\n* **By Grant:** Created explicitly through an agreement or contract where the owner of the servient heritage grants the right to the dominant owner.\n* **By Necessity (Section 13):** Arises when a property is divided or transferred, and one portion becomes completely inaccessible or unusable without exercising a right over the other portion.\n* **By Quasi-Easements:** Arises when apparent and continuous easements were previously enjoyed over a unified property that later gets divided or separated.\n* **By Prescription (Section 15):** Acquired through peaceable, open, and continuous enjoyment as an easement without interruption for a period of 20 years (or 30 years if government land).\n\n**3. Classification of Easements**\n\n* **Continuous and Discontinuous:** Continuous easements are enjoyed without the immediate act of man (e.g., water flow), while discontinuous require human intervention for enjoyment (e.g., a right of way).\n* **Apparent and Non-Apparent:** Apparent easements are shown by an external sign (e.g., a paved path), whereas non-apparent ones have no external mark (e.g., restriction on building height).\n\n**Landmark Case Laws / Examples**\n\nIn *Champaklal v. Chunibhai*, the court explained that a right of way acquired by continuous use for over 20 years ripens into a legal easement by prescription. For example, walking across a neighbor's vacant plot to reach the main road for 20 continuous years gives a prescriptive right of way.\n\n**Conclusion**\n\nEasements are vital legal mechanisms under the Indian Easements Act, 1882, ensuring harmonious neighborly relations and optimal utilization of landed properties.",
+      "answer_hinglish": "**Simple Summary**\n\nSuखाधिकार (Easement) ek aisa right hai jisme ek property ka malik dusre ki property par kuch karne ya na karne ka haq rakhta hai apni property ke behtar use ke liye.\n\n* **Key Essentials:** Do properties honi chahiye (Dominant aur Servient), owners alag hone chahiye, aur beneficial enjoyment hona chahiye.\n* **Modes of Creation:** Grant (agreement se), Necessity (rasta na hone par), Quasi-easement, aur Prescription (20 saal tak लगातार use karne se).\n* **Memory Hook:** \"Two lands, different hands, 20-year span gives easement hand.\"\n* **Exam Tip:** Indian Easements Act, 1882 ke sections jaise Section 13 (Necessity) aur Section 15 (Prescription) zaroor mention karein."
+    },
+    {
+      "id": "C3",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Explain the doctrine of 'Lis Pendens' and narrate the essential conditions of the application of this doctrine.",
+      "question_hi": "'लंबित वाद' के सिद्धान्त की विवेचना कीजिये तथा इस सिद्धान्त को लागू करने के लिए आवश्यक शर्तों का उल्लेख कीजिये।",
+      "years": [
+        2022,
+        2025
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Introduction**\n\nThe doctrine of *Lis Pendens* is based on the Latin maxim *pendente lite nihil innovetur*, which means during the pendency of a suit, nothing new should be introduced. Enshrined in Section 52 of the Transfer of Property Act, 1882, this doctrine ensures that parties to a pending litigation cannot transfer or alter the suit property to the detriment of the opposite party, thereby maintaining the status quo and binding third parties to the final decree.\n\n**1. Essential Conditions for Application of Lis Pendens**\n\n* **Pendency of a Suit or Proceeding:** There must be a suit or proceeding actively pending in a court of competent jurisdiction.\n* **Contentious Suit:** The suit or proceeding must be contentious in nature, meaning it must directly involve a right to immovable property.\n* **Transfer or Dealings:** During this pendency, the property must be transferred or otherwise dealt with by any party to the litigation.\n* **Impact on Right:** Such transfer or disposition must affect the rights of any other party thereto under any decree or order which may be made in the suit.\n* **Rule of Subordination:** The transfer cannot prejudice the rights of the plaintiff; the pendency operates to make the transferee bound by the court's final judgment.\n\n**2. Purpose and Scope of the Doctrine**\n\n* **Prevention of Endless Litigation:** If parties were allowed to transfer property during a suit, litigation would never end as new purchasers would continuously be impleaded.\n* **Public Policy:** Based on equity, justice, and good conscience, preventing third parties from buying into ongoing litigations blindly.\n* **No Absolute Bar:** Section 52 does not completely bar the transfer of property during a suit; it only makes the transfer subject to the final outcome of the litigation.\n\n**3. Exceptions to Lis Pendens**\n\n* **Court Permission:** A transfer made with the express permission of the court and under its authority is not barred.\n* **Bonafide Auctions / Court Sales:** Court-ordered auctions under specific circumstances may carry different implications, though strict notice rules apply.\n\n**Landmark Case Laws / Examples**\n\nIn the landmark case of *Jayaram Mudaliar v. Ayyaswami*, the Supreme Court held that the principle of *lis pendens* is intended to prevent court decrees from being rendered infructuous by alienation of property pendente lite. For example, if 'A' sues 'B' for title over a house, and 'B' sells it to 'C' while the suit is pending, 'C' will be bound by the court's decision against 'B'.\n\n**Conclusion**\n\nThe doctrine of *Lis Pendens* under Section 52 of the TPA is a vital safeguard ensuring judicial efficacy and protecting litigants from fraudulent mid-lawsuit property alienations.",
+      "answer_hinglish": "**Simple Summary**\n\nLis Pendens matlab \"pending litigation ke dauran kuch naya change mat karo.\" Section 52 TPA kehti hai ki agar court mein property ka case chal raha hai, toh koi bhi party property ko bech ya transfer nahi kar sakti taaki final judgment affect na ho.\n* **Key Conditions:** Suit pending hona chahiye, property immovable honi chahiye, aur transfer se dusri party ke rights affect hone chahiye.\n* **Effect:** Transferee (buyer) bhi court ke final decision se bandha rehta hai.\n* **Memory Hook:** \"Suit in court, property sold short, buyer loses of a sort.\"\n* **Exam Tip:** Latin maxim *pendente lite nihil innovetur* aur Section 52 TPA zaroor likhein."
+    },
+    {
+      "id": "C4",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Define transfer of property and discuss the essentials of a valid transfer.",
+      "question_hi": "सम्पत्ति के अंतरण की परिभाषा कीजिये एवं एक वैध अन्तरण के आवश्यक तत्वों की विवेचना कीजिये।",
+      "years": [
+        2022,
+        2024
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Introduction**\n\nTransfer of property is a core concept under the Transfer of Property Act, 1882. It forms the foundation of commercial and civil transactions involving immovable and movable assets in India. Section 5 of the Transfer of Property Act defines transfer of property as an act by which a living person conveys property, in present or in future, to one or more other living persons, or to himself, or to himself and one or more other living persons.\n\n**Meaning of Living Person**\n\nThe term \"living person\" includes a company, association, or body of individuals, whether incorporated or not. However, this does not apply to transfers to idols or deities unless recognized by specific statutory provisions, as a deity is a juristic person rather than a living person in the strict physical sense.\n\n**Conveyance of Property**\n\nThe act of transfer must involve a conveyance or creation of an interest. A mere agreement to transfer in the future does not amount to a transfer of property unless it meets the requirements of a specific conveyance.\n\n**Essentials of a Valid Transfer**\n\nTo constitute a valid transfer of property under Section 5, several essential conditions must be fulfilled:\n\n- **Competency of Parties:** The transferor must be competent to contract under Section 11 of the Indian Contract Act, 1872 (must be of sound mind, major, and not disqualified by law). The transferee must also be legally capable of holding property.\n- **Subject Matter:** The property must be transferable and capable of being conveyed. Certain properties, such as a mere chance of succession (spes successionis), public offices, or pensions, are non-transferable under Section 6.\n- **Lawful Consideration and Object:** The consideration and object of the transfer must be lawful under Section 23 of the Indian Contract Act, 1872, and not forbidden by law.\n- **Mode of Transfer:** The transfer must be made in the manner prescribed by law, such as through a registered instrument, delivery of possession, or attestation, depending on the nature and value of the property.\n- **Not Opposed to Nature of Interest:** The transfer must not be contrary to the nature of the interest affected or forbidden by law, public policy, or rules against perpetuity.\n\n**Landmark Case Laws and Illustrations**\n\nIn the landmark case of *Nikhileswar v. Sm. Uma Rani (AIR 1983 Cal 243)*, the court held that a transfer must involve a living person and fulfill all statutory parameters of Section 5 to be legally enforceable. Similarly, an oral transfer where writing is mandatory under Section 54 (Sale of Immovable Property) is void.\n\n**Conclusion**\n\nA transfer of property is not merely a physical delivery but a legal transformation of ownership rights. Ensuring all statutory essentials under the Transfer of Property Act, 1882, prevents future litigation and secures clear marketable titles.",
+      "answer_hinglish": "**Simple Summary:** Transfer of property (Section 5 TPA) matlab ek living person se doosre living person ko present ya future me property dena.\n\n**Key Points:**\n- **Living Person:** Isme company ya association bhi aate hain.\n- **Competency:** Transferor contract karne ke layak hona chahiye (major, sound mind).\n- **Valid Subject Matter:** Property transferable honi chahiye (Section 6).\n\n**Memory Hook:** \"Living to Living\" (Section 5) + Competent parties + Lawful object = Valid Transfer.\n\n**Exam Tip:** Section 5 ki exact definition likh kar aana aur \"living person\" me companies/bodies ke inclusion ko mention zaroor karna."
+    },
+    {
+      "id": "C5",
+      "section": "C",
+      "marks": 20,
+      "question_en": "What do you understand by doctrine of notice? To what extend and under what circumstances, registration of a document can amount to notice?",
+      "question_hi": "सूचना के सिद्धान्त से आप क्या समझते हैं? किस सीमा तक तथा किन परिस्थितियों में एक प्रलेख का पंजीयन सूचना समझी जा सकती है?",
+      "years": [
+        2022,
+        2024,
+        2026
+      ],
+      "repeat_count": 3,
+      "badge": "high-chance",
+      "answer_en": "**Introduction**\n\nThe doctrine of notice is a cardinal principle of equity incorporated into the Transfer of Property Act, 1882. It determines whether a transferee takes property subject to prior equitable or legal rights of third parties. Under Section 3 of the Act, a person is said to have \"notice\" of a fact when he actually knows that fact, or when, but for willful abstention from an inquiry or search which he ought to have made, or gross negligence, he would have known it.\n\n**Types of Notice**\n\nThe doctrine broadly categorizes notice into three forms:\n\n- **Actual Notice (Express Notice):** Direct and personal knowledge of a fact acquired by the transferee or their authorized agent during the transaction.\n- **Constructive Notice (Implied Notice):** Knowledge that the law imputes to a person because they ought to have known it, arising from circumstances, possession of land by a tenant, or registration.\n- **Imputed Notice:** Notice derived by an agent during the course of business, which is legally attributed to the principal.\n\n**Registration as Notice**\n\nExplanation I to Section 3 of the Transfer of Property Act governs when registration of a document amounts to notice. Registration is treated as constructive notice under specific conditions:\n\n- **Immovable Property:** The property must be immovable, and the transaction must be one for which registration is compulsory under Section 17 of the Registration Act, 1908.\n- **Completion of Registration:** The document must have been registered in the manner prescribed by the Registration Act.\n- **Filing and Entry:** The instrument must be duly entered in the books kept under Section 51 of the Registration Act.\n\n**Circumstances and Limitations**\n\nRegistration operates as notice only under certain strict circumstances:\n\n- **From the Date of Registration:** Notice starts from the date of registration, not from the date of execution of the document.\n- **Transactions Requiring Compulsory Registration:** Registration serves as notice only for documents whose registration is mandatory, not for optional registrations unless actual knowledge is proved.\n- **Property Description:** The registered document must contain a clear and accurate description of the property so that a prudent purchaser can identify it upon search.\n\n**Landmark Case Laws and Illustrations**\n\nIn *Ramdeni v. Gokul Prasad (1920)*, it was held that registration of a document operates as constructive notice to all subsequent purchasers regarding transactions affecting the property. In *Lala Achal Ram v. Kazim Husain Khan (1905)*, the Privy Council noted that constructive notice applies where a prudent purchaser fails to inspect public registries or make customary inquiries.\n\n**Conclusion**\n\nThe doctrine of notice balances commercial expediency with equity. Registration acts as a public proclamation, protecting prior holders while ensuring subsequent buyers cannot plead absolute ignorance if public records disclose encumbrances.",
+      "answer_hinglish": "**Simple Summary:** Doctrine of notice matlab kisi baat ki jankari hona ya law ke mutabiq jankari honi chahiye thi. Registration tab notice banti hai jab wo compulsory ho aur proper books me enter ho.\n\n**Key Points:**\n- **Actual Notice:** Direct knowledge.\n- **Constructive Notice:** Jab aapko pata hona chahiye tha par aapne ignore kiya.\n- **Registration as Notice:** Section 3 Explanation I kehta hai ki compulsory registered document public notice mana jata hai.\n\n**Memory Hook:** \"Actual, Constructive, Imputed\" + Registration = Public Notice.\n\n**Exam Tip:** Section 3 ka Explanation I zaroor likhein jo batata hai ki kab registration notice ban jati hai."
+    },
+    {
+      "id": "C6",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Define fradulent transfer. What are its essentials elements? Discuss in detail.",
+      "question_hi": "'कपटपूर्ण अन्तरण' की परिभाषा, दीजिए। इसके आवश्यक तत्व क्या है? विस्तार से लिखिए।",
+      "years": [
+        2022,
+        2026
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Introduction**\n\nFraudulent transfer is an act designed to defeat, delay, or defraud creditors or subsequent transferees. Section 53 of the Transfer of Property Act, 1882, governs fraudulent transfers and protects creditors from debtors who attempt to alienate their properties to evade legal liabilities and execution of decrees.\n\n**Meaning and Scope of Section 53**\n\nEvery transfer of immovable property made with intent to defeat or delay creditors is voidable at the option of any creditor so defeated or delayed. The section ensures that debtors cannot unjustly enrich themselves or hide assets behind sham transactions while leaving genuine creditors remediless.\n\n**Essential Elements of Fraudulent Transfer**\n\nTo establish that a transfer is fraudulent under Section 53, the following elements must be satisfied:\n\n- **Transfer of Immovable Property:** The subject matter must be immovable property transferred by a debtor.\n- **Intent to Defeat or Delay:** There must be a specific fraudulent intent to defeat, delay, or defraud creditors. Mere preference of one creditor over another does not amount to fraud.\n- **Voidable Nature:** The transaction is not void ab initio; rather, it is voidable at the option of the affected creditor.\n- **Rights of Good Faith Transferees:** Section 53(2) protects subsequent transferees in good faith and for consideration, ensuring that innocent third parties are not penalized.\n\n**Badges of Fraud**\n\nCourts look into circumstantial evidence known as \"badges of fraud\" to determine fraudulent intent, which include:\n\n- Transfer of property pendente lite (during pending litigation).\n- Secretive transactions or lack of adequate consideration (under-valuation).\n- Retention of possession by the transferor despite formal execution of the sale deed.\n- Transfer of substantially all the debtor's assets, leaving no property to satisfy debts.\n\n**Landmark Case Laws and Illustrations**\n\nIn the landmark case of *Abdul Hakim v. Anand Swarup (AIR 1937 All 55)*, it was held that if a transfer is made to shield property from creditors with a dishonest motive, it falls squarely within the mischief of Section 53. In *Kashi Prasad v. Vallabhdas (1922)*, the court clarified that preference shown to one genuine creditor over another does not constitute a fraudulent transfer unless a secret benefit is reserved for the debtor.\n\n**Conclusion**\n\nSection 53 acts as a vital shield for creditors against fraudulent debtors. By rendering such transfers voidable and protecting bona fide purchasers, it maintains integrity, honesty, and fairness in property dealings.",
+      "answer_hinglish": "**Simple Summary:** Fraudulent transfer (Section 53 TPA) wo hota hai jahan debtor apni property chupane ya creditors ko dhoka dene ke liye transfer karta hai.\n\n**Key Points:**\n- **Voidable Option:** Transaction void nahi hoti, balki creditor ke option par voidable hoti hai.\n- **Badges of Fraud:** Under-valuation, secret transfer, ya litigation ke dauran transfer.\n- **Bona Fide Transferee:** Good faith me kharidne wale innocent buyer ko protection milti hai.\n\n**Memory Hook:** Section 53 = Debtor hiding assets from Creditor = Voidable by Creditor.\n\n**Exam Tip:** Section 53 ke \"Badges of Fraud\" ko bullet points me explain karna examiners ko bohot pasand hai."
+    },
+    {
+      "id": "B1",
+      "section": "B",
+      "marks": 10,
+      "question_en": "Define fradulent transfer. What are its essentials elements?",
+      "question_hi": "कपटपूर्ण अन्तरण की परिभाषा दीजिए। इसके आवश्यक तत्व क्या हैं?",
+      "years": [
+        2025
+      ],
+      "repeat_count": 1,
+      "badge": "important",
+      "answer_en": "**Introduction**\n\nA fraudulent transfer under Section 53 of the Transfer of Property Act, 1882 refers to every transfer of immovable property made with intent to defeat or delay the creditors of the transferor. Such a transfer is voidable at the option of any creditor so defeated or delayed. The primary objective is to prevent debtors from fraudulently hiding their assets to cheat legal creditors.\n\n**Meaning and Scope**\n\nThe section protects unsecured and secured creditors against malicious property alienation. If a debtor transfers land or buildings to a relative or friend for nominal value or no consideration just to keep it out of the reach of executing courts, Section 53 steps in to protect the rights of the genuine creditor.\n\n**Essential Elements of Fraudulent Transfer**\n\n- Transfer of Immovable Property: The rule under Section 53 specifically governs transfers of immovable property.\n- Intent to Defeat or Delay Creditors: There must be an actual subjective intention on the part of the transferor to block, delay, or defeat the legal claims of creditors.\n- Voidable Nature: The transaction is not void ab initio; rather, it remains valid until the aggrieved creditor files a representative suit to avoid it.\n- Bona Fide Transferee Protection: The rights of any subsequent transferee in good faith and for consideration are fully protected and cannot be disturbed.\n\n**Landmark Case Laws / Examples**\n\nIn *Abdul Hakim v. Anand Swarup*, the court held that a transfer made in favor of one creditor while leaving enough assets to satisfy other creditors is not necessarily fraudulent, provided the intention to defeat others is absent. Similarly, if a person sells their house for a fair market price to pay off existing debts, it is valid.\n\n**Conclusion**\n\nSection 53 acts as a powerful shield against fraudulent asset stripping. While a person is generally free to deal with their property, they cannot use legal loopholes to defraud genuine creditors.",
+      "answer_hinglish": "**Simple Summary**\n\nJab koi debtor apni property kisi aur ke naam chupke se kar deta hai taaki creditors (jinhone paise dene hain) apna loan ya debt recover na kar sakein, toh usko fraudulent transfer kehte hain.\n\n- Immovable property par lagu hota hai.\n- Transferor ka irada creditors ko dhoka dena ya delay karna hona chahiye.\n- Ye transfer void nahi, balki voidable hota hai (creditor ki marzi par cancel ho sakta hai).\n- Agar koi innocent buyer (good faith wala) hai, toh uski property safe rahegi.\n\n**Memory Hook**\n\nSection 53 = 'Hide property from creditors = Fraudulent and Voidable.'\n\n**Exam Tip**\n\nSection 53 ko explain karte waqt 'voidable at the option of creditors' aur 'good faith transferee' ka point zaroor likhein."
+    },
+    {
+      "id": "B2",
+      "section": "B",
+      "marks": 10,
+      "question_en": "State the essential features of licence. In what circumstance it is irrevocable?",
+      "question_hi": "अनुज्ञप्ति के आवश्यक लक्षणों का उल्लेख कीजिये। किन परिस्थितियों में यह प्रतिसंहरण नहीं किया जा सकता है?",
+      "years": [
+        2022,
+        2025
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Introduction**\n\nA licence is defined under Section 52 of the Indian Easements Act, 1882, as a right to do, or continue to do, in or upon the immovable property of the grantor, something which would, in the absence of such right, be unlawful. It does not create any estate or interest in the property.\n\n**Essential Features of a Licence**\n\n- No Property Interest: A licence is merely a personal right between the grantor and licensee; it creates no ownership or leasehold interest.\n- Permissive Use: It allows acts that would otherwise be trespass, based on the express or implied permission of the owner.\n- Non-Transferable: A licence cannot be assigned or transferred by the licensee to a third party.\n- Revocable Nature: Generally, a licence is revocable at the pleasure of the grantor, subject to certain statutory exceptions.\n\n**Circumstances When Licence is Irrevocable**\n\nUnder Section 60 of the Indian Easements Act, a licence becomes irrevocable in two primary situations:\n- Coupled with a Transfer of Property: When the licence is coupled with another transfer of property and the licensee has acted upon that interest.\n- Execution of Works: When the licensee, acting upon the licence, has executed work of a permanent character and incurred expenses in doing so.\n\n**Landmark Case Laws / Examples**\n\nIn *Associated Hotels of India v. R.N. Kapoor*, the Supreme Court distinguished between a lease and a licence, emphasizing that a lease creates an interest in land, whereas a licence grants a bare personal right of occupation. An example is a ticket to a cinema hall or permission to stay temporarily as a guest.\n\n**Conclusion**\n\nLicences are flexible legal instruments for temporary property use. Understanding their revocability ensures clarity in landlord-tenant or host-guest disputes.",
+      "answer_hinglish": "**Simple Summary**\n\nLicence ek aisi permission hai jisme kisi doosre ki property par kuch karne ka haq milta hai, bina koi ownership ya lease mile. Jaise cinema hall ki ticket ya hotel ka room.\n\n- Yeh sirf ek personal right hai, property mein koi ownership nahi milti.\n- Isko transfer nahi kiya ja sakta.\n- Yeh aam taur par grantor jab chahe cancel kar sakta hai.\n\n**Irrevocable kab hoti hai?**\n- Jab licence ke sath koi property transfer judi ho.\n- Jab licensee ne wahan koi permanent construction kar li ho aur kharcha kiya ho (Section 60).\n\n**Memory Hook**\n\nSection 52 = Licence definition; Section 60 = Irrevocable licence.\n\n**Exam Tip**\n\nLease aur Licence ka difference aur Section 60 ke exceptions likhna mat bhoolein."
+    },
+    {
+      "id": "B3",
+      "section": "B",
+      "marks": 10,
+      "question_en": "Define 'Transfer of property' and discuss the essentials of a valid transfer.",
+      "question_hi": "सम्पत्ति अन्तरण की परिभाषा दीजिए एवं एक वैध अन्तरण के आवश्यक तत्वों की विवेचना कीजिए।",
+      "years": [
+        2026
+      ],
+      "repeat_count": 1,
+      "badge": "important",
+      "answer_en": "**Introduction**\n\nThe expression 'Transfer of Property' is defined under Section 5 of the Transfer of Property Act, 1882, as an act by which a living person conveys property, in present or in future, to one or more other living persons, or to himself and one or more other living persons. The branch of law ensures smooth commercial and domestic transactions of immovable assets.\n\n**Meaning and Scope**\n\nThe statutory definition emphasizes that the transfer must be between 'living persons' (inter vivos), which includes companies, associations, or bodies of individuals. Transfers by operation of law, such as inheritance, execution sales, or insolvency, do not fall under this Act.\n\n**Essentials of a Valid Transfer**\n\n- Competency of Parties: The transferor must be competent to contract (major, of sound mind, and not disqualified by law) and entitled to the property.\n- Transferable Property: The property must be legally capable of being transferred under Section 6 of the Act.\n- Lawful Consideration and Object: The consideration and object of the transfer must be lawful and not forbidden by law.\n- Form of Transfer: Where the law prescribes a specific mode (e.g., registered document, attestation), it must be strictly followed.\n- Conveyance in Present or Future: The property must be conveyed to one or more living persons.\n\n**Landmark Case Laws / Examples**\n\nIn *Ramaswami v. Chinnasami*, the court reiterated that a transfer must be between living persons and cannot be initiated by a deity directly, though a trust or manager can act on its behalf. An outright sale or mortgage of a house complying with registration rules is a classic valid transfer.\n\n**Conclusion**\n\nA valid transfer of property requires compliance with both capacity and formal procedural requirements, ensuring legal certainty and protecting property rights in society.",
+      "answer_hinglish": "**Simple Summary**\n\nProperty transfer ka matlab hai ek zinda vyakti (living person) dwara kisi doosre zinda vyakti ko apni property dena. Isme companies aur bodies bhi shamil hain.\n\n- Transferor competent hona chahiye (major aur sound mind).\n- Property transfer karne yogya honi chahiye (Section 6).\n- Consideration aur object lawful hona chahiye.\n- Agar law kehta hai ki registration zaroori hai, toh register karwana hoga.\n\n**Memory Hook**\n\nSection 5 = Living to Living transfer; Section 6 = What can be transferred.\n\n**Exam Tip**\n\nValid transfer ke essentials likhte waqt competency, lawful consideration, aur written/registered form ke points zaroor highlight karein."
+    },
+    {
+      "id": "B4",
+      "section": "B",
+      "marks": 10,
+      "question_en": "Define sale. Distinguish between sale and a contract of sale with illustrations.",
+      "question_hi": "विक्रय को परिभाषित कीजिये तथा विक्रय तथा विक्रय की संविदा का अन्तर उचित उदाहरण सहित स्पष्ट कीजिये।",
+      "years": [
+        2024,
+        2025
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Introduction**\n\nUnder Section 54 of the Transfer of Property Act, 1882, 'Sale' is defined as a transfer of ownership in exchange for a price paid or promised or part-paid and part-promised. A sale of tangible immovable property of the value of one hundred rupees and upwards, or of a reversion or other intangible thing, can be made only by a registered instrument. A contract for sale of immovable property is a contract that a sale of such property shall take place on terms settled between the parties.\n\n**Definition and Essentials of Sale**\n\nSale represents an absolute transfer of all rights, title, and interest in the property from the seller (transferor) to the buyer (transferee). The essential elements of a valid sale include: (1) Parties competent to contract, (2) Subject matter being immovable property, (3) Transfer of ownership, and (4) Consideration in the form of money (price).\n\n**Definition and Essentials of Contract of Sale**\n\nAs per Section 54, a contract for sale does not of itself create any interest in or charge on such property. It is merely an agreement that the sale will take place in the future upon fulfilling specified terms and conditions. Key elements include mutual agreement, future intention to transfer, and clear stipulations regarding title clearance and payment schedules.\n\n**Distinction Between Sale and Contract of Sale**\n\nA sale creates an immediate transfer of ownership and proprietary rights, whereas a contract of sale is merely an executory agreement to transfer ownership at a future date. In a sale, the risk passes to the buyer immediately upon registration and delivery, whereas in a contract of sale, the risk remains with the seller. Furthermore, a sale of immovable property valued above one hundred rupees requires compulsory registration under the Registration Act, whereas a contract for sale may or may not require registration depending on local amendments, though it does not convey title.\n\n**Illustrations**\n\nIllustration 1 (Sale): 'A' executes a registered sale deed transferring his house to 'B' for Rs. 5,00,000 paid in full. This is a complete sale, and 'B' becomes the absolute owner.\n\nIllustration 2 (Contract of Sale): 'A' and 'B' sign an agreement where 'A' agrees to sell his plot to 'B' after three months once legal clearances are obtained, upon payment of an advance. This is a contract of sale and does not transfer ownership yet.\n\n**Conclusion**\n\nThus, a sale is an executed contract resulting in immediate transfer of title, while a contract of sale is an executory contract promising a transfer of title in the future subject to conditions.",
+      "answer_hinglish": "**Simple Summary**\n- Sale (Vikray) matlab property ke malikana haq (ownership) ka turant transfer, jabki Contract of Sale matlab future me sale karne ka sirf ek agreement.\n- Section 54 TPA deal karta hai dono concepts se.\n- Sale me ownership aur risk dono buyer ko shift ho jate hain, jabki contract of sale me ownership seller ke paas hi rehti hai jab tak final registry na ho.\n\n**Key Points**\n- **Sale:** Complete transfer of ownership, requires registered document for property above Rs 100.\n- **Contract of Sale:** Sirf ek wada ki future me property bechi jayegi; isse koi ownership create nahi hoti.\n- **Risk Factor:** Sale me loss ka risk buyer ka hota hai, contract of sale me seller ka.\n\n**Memory Hook**\n- 'S' for Sale = 'S' for Shift of Ownership instantly.\n\n**Exam Tip**\n- Hamesha mention karein ki contract of sale does not create any interest in or charge on the property as per Section 54 para 2."
+    },
+    {
+      "id": "A1",
+      "section": "A",
+      "marks": 4,
+      "question_en": "Define exchange.",
+      "question_hi": "विनिमय की परिभाषा दीजिये।",
+      "years": [
+        2022,
+        2023
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Definition of Exchange**\n\nUnder Section 118 of the Transfer of Property Act, 1882, 'Exchange' is defined as a transaction when two persons mutually transfer the ownership of one thing for the ownership of another, neither thing or both things being money only.\n\n**Key Legal Elements**\n- **Mutual Transfer:** There must be a reciprocal transfer of ownership between two parties.\n- **Subject Matter:** Can involve immovable property, movable property, or one movable and one immovable property.\n- **Exclusion of Cash:** The consideration cannot be exclusively money; if money is involved, it ceases to be an exchange and becomes a sale.\n\n**Conclusion**\n\nAn exchange is governed by the same rules as a sale with respect to rights and liabilities of parties, and where properties are of different values, money can be paid as 'equality of exchange' (Owelty).",
+      "answer_hinglish": "**Simple Summary**\n- Exchange (Vinimay) matlab barter system jaisa transfer, jahan ek cheez ke badle dusri cheez di ya li jati hai.\n- Section 118 TPA kehta hai ki dono taraf ownership transfer honi chahiye aur consideration sirf paisa nahi hona chahiye.\n\n**Key Points**\n- Mutual transfer of ownership.\n- Money cannot be the sole consideration.\n- Governed by rules applicable to sales.\n\n**Memory Hook**\n- Exchange = 'This for That' without purely using cash.\n\n**Exam Tip**\n- Ek line zarur likhein ki agar ek property ke badle sirf cash diya jaye toh woh exchange nahi, sale ban jata hai."
+    },
+    {
+      "id": "A2",
+      "section": "A",
+      "marks": 4,
+      "question_en": "What is an 'Actionable Claim'?",
+      "question_hi": "'अनुयोग्य दावा' क्या है?",
+      "years": [
+        2023,
+        2025
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Definition of Actionable Claim**\n\nAs defined under Section 3 of the Transfer of Property Act, 1882, an 'Actionable Claim' means a claim to any debt (other than a debt secured by mortgage of immovable property or by hypothecation or pledge of movable property) or to any beneficial interest in movable property not in the possession, either actual or constructive, of the claimant.\n\n**Key Characteristics**\n- It is a claim recognized by civil courts as affording grounds for relief.\n- It deals with unsecured debts or beneficial interests in movable property.\n- It can be transferred only by an instrument in writing signed by the transferor as per Section 130 TPA.\n\n**Conclusion**\n\nThus, actionable claims represent intangible property rights like unsecured promissory notes or debts which can be legally enforced through courts.",
+      "answer_hinglish": "**Simple Summary**\n- Actionable claim matlab aisa debt ya claim jise court ke zariye enforce kiya ja sake (jaise unsecured loan).\n- Yeh Section 3 TPA me defined hai.\n\n**Key Points**\n- Unsecured debts ya movable property ka beneficial interest.\n- Possession me nahi hoti cheez, par court me claim ki ja sakti hai.\n- Transfer ke liye written instrument zaroori hai (Sec 130).\n\n**Memory Hook**\n- Actionable = Jo court me 'Action' (suit) la sake.\n\n**Exam Tip**\n- Yeh yaad rakhein ki secured debts (jaise mortgage wale) actionable claim ki category me nahi aate."
+    },
+    {
+      "id": "A3",
+      "section": "A",
+      "marks": 4,
+      "question_en": "Who can be called a 'Universal Donee'?",
+      "question_hi": "'सर्वस्त्र आदाता' किसे कहा जा सकता है?",
+      "years": [
+        2022,
+        2025
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Definition and Statutory Provision**\n\nUnder Section 128 of the Transfer of Property Act, 1882, a 'Universal Donee' is a person to whom the whole of the property of the donor is transferred by a single gift deed. Unlike ordinary donees who receive specific or partial property, a universal donee takes over the entire assets of the donor.\n\n**Key Characteristics and Liability**\n\n* **Total Transfer:** The gift encompasses all the movable and immovable properties owned by the donor at the time of the transfer.\n* **Liability for Debts:** According to Section 128, the universal donee is legally liable for all the existing debts and obligations of the donor, but strictly to the extent of the property comprised in the gift.\n* **Protection of Creditors:** This provision ensures that a debtor cannot escape liability by gifting away their entire estate to a third party, thereby safeguarding the legal rights of existing creditors.\n\n**Conclusion**\n\nA universal donee receives a windfall of the entire property but also inherits the burden of the donor's existing liabilities up to the value of the gifted assets.",
+      "answer_hinglish": "**Simple Summary**\n\nUniversal Donee wo person hota hai jise donor (giver) apni saari property ek hi gift mein de deta hai. Lekin isme ek catch hai - saari property ke sath-sath donor ke saare purane karze (debts) bhi is donee par transfer ho jaate hain.\n\n**Key Points**\n\n* **Complete Property:** Donor apni poori movable aur immovable property gift kar deta hai.\n* **Liability Limit:** Universal donee donor ke saare debts ke liye responsible hota hai, lekin sirf uss limit tak jitni value ki property use gift mein mili hai.\n* **Creditor Protection:** Ye rule isliye banaya gaya hai taaki koi debtor apni saari property kisi ko gift karke creditors ko dhoka na de sake.\n\n**Memory Hook**\n\n'All Property, All Liability' - Saari property lo toh donor ke purane karze bhi chukaane padenge!\n\n**Exam Tip**\n\nSection 128 of the Transfer of Property Act zaroor mention karein aur likhein ki liability gifted property ki value tak hi limited hoti hai, personal property par nahi."
+    },
+    {
+      "id": "A4",
+      "section": "A",
+      "marks": 4,
+      "question_en": "What is 'License'?",
+      "question_hi": "अनुज्ञप्ति क्या है?",
+      "years": [
+        2026
+      ],
+      "repeat_count": 1,
+      "badge": "important",
+      "answer_en": "**Definition and Statutory Provision**\n\nUnder Section 52 of the Indian Easements Act, 1882, a 'License' is defined as a right to do or continue to do, in or upon the immovable property of the grantor, something which would, in the absence of such right, be unlawful, and such right does not amount to an easement or an interest in the property.\n\n**Key Characteristics of a License**\n\n- **No Transfer of Ownership or Interest:** A license only grants a personal privilege or permission to use the property without transferring any estate, interest, or ownership rights to the licensee.\n- **Revocability:** As a general rule, a license is purely personal and is normally revocable at the will of the grantor, unless it is coupled with a transfer of property and such property is transferred.\n- **Non-Assignable:** The licensee cannot transfer, assign, or sublet their license to a third party; it terminates immediately upon the transfer of the property by the grantor or the death of either party.\n\n**Conclusion**\n\nIn essence, a license is merely a personal permission to occupy or use immovable property for a specific purpose, clearly distinguishable from a lease or an easement.",
+      "answer_hinglish": "**Simple Summary**\n\nLicense ka matlab hota hai kisi dusre ki property ko use karne ki personal permission. Yeh koi ownership ya lease nahi hai, bas ek right hai jo property ke owner ki marzi se milta hai.\n\n**Key Points**\n\n- **Section 52:** Indian Easements Act ke under define kiya gaya hai.\n- **No Property Interest:** Licensee ko property me koi legal right ya share nahi milta, bas use karne ki chhoot milti hai.\n- **Revocable:** Owner jab chahe is permission ko cancel kar sakta hai.\n- **Personal Right:** Yeh right transfer nahi kiya ja sakta, owner ke bechne ya license ki death par khatam ho jata hai.\n\n**Memory Hook**\n\nLicense matlab 'Guest Pass' - movie ticket ki tarah, theatre me entry milti hai par theatre ka malik nahi ban jaate.\n\n**Exam Tip**\n\nSection 52 mention karna aur lease aur license me difference likhna 4 marks ke liye best strategy hai."
+    },
+    {
+      "id": "A5",
+      "section": "A",
+      "marks": 4,
+      "question_en": "What do you understand by the term 'Dominant and servient heritage'?",
+      "question_hi": "अधिदायी सम्पत्ति एवं अनुसेवी सम्पत्ति से आप क्या समझते हैं।",
+      "years": [
+        2022
+      ],
+      "repeat_count": 1,
+      "badge": "important",
+      "answer_en": "**Definition and Statutory Provision**\n\nUnder Section 4 of the Indian Easements Act, 1882, an easement is a right that the owner of a certain land possesses for the beneficial enjoyment of that land, to do something or to prevent something from being done, upon land not his own. The land for the beneficial enjoyment of which the right exists is called the **dominant heritage**, and the land on which the liability is imposed is called the **servient heritage**.\n\n**Key Aspects**\n\n* **Dominant Heritage (Land & Owner):** The land that enjoys the benefit of the easement is the dominant heritage, and its owner is the dominant owner.\n* **Servient Heritage (Land & Owner):** The land upon which the burden rests is the servient heritage, and its owner is the servient owner.\n* **Separate Ownership:** Both heritages must generally belong to two different persons because a person cannot have an easement over their own property.\n\n**Conclusion**\n\nThus, dominant and servient heritages represent the two essential properties involved in any valid easementary right, establishing a legal relationship of benefit and burden between two distinct parcels of land.",
+      "answer_hinglish": "**Simple Summary**\nEasement matlab kisi doosri ki zameen par apna kuch haq use karna. Isme do zameen hoti hain - ek ko fayda milta hai aur doosri par bojh hota hai.\n\n**Key Points**\n* **Dominant Heritage:** Wo zameen jisko easement ka fayda milta hai (e.g., rasta use karne ka haq).\n* **Servient Heritage:** Wo zameen jispar rasta dene ka bojh ya restriction hoti hai.\n* **Owners:** Dominant owner wo hai jo fayda uthata hai, aur servient owner wo hai jiski zameen par restriction hoti hai.\n* **Different Owners:** Dono zameen alag-alag logo ki honi chahiye.\n\n**Memory Hook**\nDominant matlab 'Don' (jo fayda uthaye), Servient matlab 'Servant' (jo bojh ya service de).\n\n**Exam Tip**\nSection 4 of the Indian Easements Act, 1882 zaroor mention karein aur ek chhota sa diagram bana kar explain karein."
+    }
+  ],
+  "aliases": [
+    "802",
+    "BL-802",
+    "NS-3530"
+  ]
+}

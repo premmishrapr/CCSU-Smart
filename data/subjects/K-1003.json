@@ -1,0 +1,226 @@
+{
+  "course": "LLB",
+  "semester": 1,
+  "code": "K-1003",
+  "title": "Law of Torts Including Consumer Protection Law",
+  "paper_code": "11202 / 11202(CV-III)",
+  "max_marks": 100,
+  "years_covered": [
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+  ],
+  "status": "Auto-Processed via Gemini 2.5 Flash",
+  "questions": [
+    {
+      "id": "C1",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Discuss the ingredients of the tort of defamation and the defences available to a tortfeasor.",
+      "question_hi": "मानहानि के अपकृत्य के आवश्यक तत्वों की विवेचना कीजिए। मानहानि के मामले में क्या बचाव उपलब्ध हैं?",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "repeat_count": 5,
+      "badge": "sure-shot",
+      "answer_en": "**Introduction** Defamation is the publication of a false statement which tends to lower the reputation of a person in the eyes of right-thinking members of society. It is a tort that protects an individual's right to reputation. **Essential Ingredients** 1. The statement must be defamatory. 2. The statement must refer to the plaintiff. 3. The statement must be published to a third party. **Types of Defamation** 1. Libel: Permanent form (writing, printing). 2. Slander: Transient form (spoken words, gestures). **Defences** 1. Justification (Truth): If the statement is true, it is a complete defence. 2. Fair Comment: Expression of opinion on a matter of public interest. 3. Privilege: Absolute privilege (Parliamentary proceedings) or Qualified privilege (statements made in discharge of duty). **Landmark Case Laws** In D.P. Choudhary v. Manjulata, the court held that publishing a false report about a girl's character is defamatory. In Sim v. Stretch, the court defined the test of defamation as whether the words tend to lower the plaintiff in the estimation of right-thinking members of society. **Conclusion** Defamation balances the right to reputation with the right to freedom of speech. While truth and fair comment are strong defences, malicious intent often negates them.",
+      "answer_hinglish": "Defamation ka matlab hai kisi ki reputation kharab karna. Iske liye 3 cheezein zaroori hain: statement defamatory ho, wo plaintiff se related ho, aur kisi third party ko batayi gayi ho. Defences mein 'Truth' (sachai), 'Fair Comment' (public interest mein opinion), aur 'Privilege' (official duty) aate hain. Memory Hook: 'Slander is spoken, Libel is written.' Exam Tip: Hamesha 'D.P. Choudhary' case ka zikr zaroor karein, ye CCSU exams mein bahut important hai."
+    },
+    {
+      "id": "C2",
+      "section": "C",
+      "marks": 20,
+      "question_en": "What is meant by 'Joint Tort-feasors'? Discuss the nature and extent of their liability with relevant case laws.",
+      "question_hi": "संयुक्त अपकृत्यकर्ता से क्या अभिप्राय है? संयुक्त अपकृत्यकर्ताओं के दायित्व की प्रकृति एवं विस्तार की विवेचना उपयुक्त निर्णित वादों के साथ कीजिए।",
+      "years": [
+        2023,
+        2024,
+        2025
+      ],
+      "repeat_count": 3,
+      "badge": "high-chance",
+      "answer_en": "**Introduction**\n\nIn the Law of Torts, when a wrongful act is committed by two or more persons acting together in furtherance of a common design or goal, they are known as 'Joint-Tort-feasors' or joint wrongdoers. Unlike several tort-feasors who cause independent and distinct damage, joint-tort-feasors share a common intention or coordinated action that results in a single, indivisible injury to the plaintiff. The legal significance of joint-tort-feasors lies in the nature of their liability, which is both joint and several, meaning the plaintiff can sue any or all of them for the entire amount of damages.\n\n**1. Definition and Essential Elements of Joint-Tort-feasors**\n* Common Design: There must be a concurrence of act and a common intent to achieve a specific wrongful objective.\n* Concerted Action: The parties must act in concert, where the act of one is treated in law as the act of all.\n* Agency or Master-Servant Relationship: Parties can also be deemed joint-tort-feasors if one acts as the agent or servant of another within the scope of employment.\n* Indivisible Damage: The result of their combined actions must produce a single harm that cannot be logically apportioned between them.\n\n**2. Nature and Extent of Liability**\n* Joint and Several Liability: Every joint-tort-feasor is liable for the whole damage. The injured party is not required to divide the claim among the wrongdoers.\n* Recovery in Full: The plaintiff can recover the entire compensation from any single defendant, regardless of their degree of actual participation.\n* Independent Proceedings: A judgment obtained against one joint-tort-feasor does not bar a subsequent action against another, though the plaintiff cannot recover more than the total damages awarded.\n* Contribution Among Tort-feasors: Historically, under the English common law rule of Merryweather v. Nixan, contribution was barred, but this was reformed by the Law Reform (Married Women and Tortfeasors) Act, 1935, and in India, equity and the Law Commission principles permit contribution based on degrees of fault.\n\n**3. Distinction Between Joint-Tort-feasors and Independent Tort-feasors**\n* Common Intent: Joint tort-feasors share a common design, whereas independent tort-feasors act separately without collusion.\n* Nature of Harm: Joint tort-feasors cause a single indivisible injury; independent tort-feasors cause distinct and separate injuries.\n* Extent of Sued Liability: Joint-tort-feasors are liable for the whole loss together and individually; independent tort-feasors are liable only to the extent of the specific damage caused by each.\n\n**4. Landmark Case Laws**\n* The Moorcock (1889): Illustrates how parties acting in a coordinated manner or sharing a common contractual/legal duty can give rise to joint liabilities.\n* Merryweather v. Nixan (1999 King Bench/Historic English case): Established the old rule that there could be no contribution between joint wrongdoers, which was later corrected by statute.\n* Brooke v. Bool (1928): Two persons searched for a gas leak with a naked light—one applied the match and the other landlord assisted; both were held to be joint-tort-feasors for the resulting fire explosion because they acted in concert.\n* Ram Pujan v. State of Bihar (1954): The Indian courts applied the principle that persons acting with a common objective causing injury are jointly and severally liable under tort law.\n\n**5. Exceptions and Nuances in Joint Liability**\n* Release of One Tort-feasor: Historically, releasing one joint-tort-feasor released all, but modern judicial trends and statutory enactments protect the plaintiff's right to pursue others unless full satisfaction has been received.\n* Independent Concurrent Tort-feasors: If two separate drivers negligently crash into a pedestrian at different times resulting in a combined injury, they are concurrent independent tort-feasors, not strictly joint tort-feasors, though the practical remedy might overlap.\n\n**Conclusion**\n\nIn summary, joint-tort-feasors occupy a crucial position in tort litigation due to the strict rule of joint and several liability. This doctrine ensures maximum protection and remedy for an innocent victim, allowing them to recover complete compensation from any one of the wrongdoers without getting entangled in internal apportionment disputes among the defendants.",
+      "answer_hinglish": "Simple Summary: Jab do ya do se zyada log milkar ya common intention ke sath koi galat kaam (tort) karte hain aur samne wale ko ek hi nuksan pahunchate hain, toh unhe Joint-Tort-feasors kehte hain. Inka sabse bada rule yeh hai ki inka liability 'joint and several' hota hai, yaani plaintiff kisi ek se ya sabse poora compensation vasool sakta hai.\n\nKey Points:\n- Common Design: Sabka maqsad ya plan ek hi hota hai.\n- Joint and Several Liability: Plaintiff kisi bhi ek guilty person ko pakad kar poore nuksan ki bharpayee maang sakta hai.\n- Brooke v. Bool Case: Gas leak check karte waqt aag lagane mein do log shamil the, dono ko joint-tort-feasor maana gaya.\n- Contribution: Agar ek ne poora paisa de diya, toh woh baaki tort-feasor se unka hissa maang sakta hai (modern rules ke mutabiq).\n\nMemory Hook: 'Joint = Jhooth aur Joins' -> Jab do log hath mila kar (join karke) tort karein, toh court unhe ek hi maankar kisi ek par bhi poora fine thonk sakta hai!\n\nExam Tip: Answer shuru karte waqt 'joint and several liability' term zaroor likhein kyunki examiner 20 marks ke question mein ishi keyword par sabse zyada focus karta hai."
+    },
+    {
+      "id": "C3",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Explain the procedure of formulation of a complaint before the Consumer Disputes Redressal Forum.",
+      "question_hi": "उपभोक्ता विवाद निवारण मंच के समक्ष शिकायत तैयार करने की विधि बताइए।",
+      "years": [
+        2021,
+        2022,
+        2024
+      ],
+      "repeat_count": 3,
+      "badge": "high-chance",
+      "answer_en": "**Introduction** The Consumer Protection Act, 2019 provides a three-tier quasi-judicial machinery for the redressal of consumer grievances. **Who can file a complaint?** A consumer, a voluntary consumer organization, the Central/State Government, or one or more consumers having the same interest. **Procedure for Filing** 1. Drafting: The complaint must contain the name, description, and address of the complainant and the opposite party. 2. Facts: A clear statement of facts relating to the defect in goods or deficiency in services. 3. Relief: The specific relief sought (e.g., refund, replacement, or compensation). 4. Filing: It can be filed in the District Commission, State Commission, or National Commission based on pecuniary jurisdiction. **Pecuniary Jurisdiction** 1. District Commission: Up to Rs. 50 Lakhs. 2. State Commission: Above Rs. 50 Lakhs up to Rs. 2 Crores. 3. National Commission: Above Rs. 2 Crores. **Landmark Case Laws** In Lucknow Development Authority v. M.K. Gupta, the Supreme Court held that the Consumer Protection Act is a beneficial legislation and should be interpreted liberally. **Conclusion** The procedure is designed to be simple and inexpensive, allowing consumers to seek justice without complex litigation formalities.",
+      "answer_hinglish": "Consumer complaint file karne ka process bahut simple hai. Aapko bas facts, defect/deficiency, aur jo compensation chahiye wo likhna hota hai. Pecuniary jurisdiction yaad rakhein: District (50L tak), State (50L-2Cr), aur National (2Cr se upar). Memory Hook: '3-Tier System' (District, State, National). Exam Tip: 'Lucknow Development Authority' case ka naam zaroor likhein, ye consumer rights ke liye landmark hai."
+    },
+    {
+      "id": "C4",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Discuss the principle of 'Injuria Sine Damnum' and 'Damnum Sine Injuria' with relevant case laws.",
+      "question_hi": "बिना हानि के क्षति (Injuria Sine Damnum) और बिना क्षति के हानि (Damnum Sine Injuria) के सिद्धांतों की निर्णित वादों के साथ व्याख्या कीजिए।",
+      "years": [
+        2022,
+        2023,
+        2024
+      ],
+      "repeat_count": 3,
+      "badge": "high-chance",
+      "answer_en": "**Introduction** The law of torts is based on the maxim 'Ubi jus ibi remedium' (where there is a right, there is a remedy). The concepts of Injuria Sine Damnum and Damnum Sine Injuria help determine liability. **Injuria Sine Damnum** This means 'Injury without Damage'. It refers to the violation of a legal right without any actual physical or monetary loss. The law presumes damage, and the plaintiff is entitled to compensation. **Damnum Sine Injuria** This means 'Damage without Injury'. It refers to actual loss or damage suffered by a person without the violation of any legal right. No action lies in this case. **Landmark Case Laws** 1. Ashby v. White (Injuria Sine Damnum): The defendant prevented the plaintiff from voting. Although the candidate the plaintiff wanted to vote for won, the court held the defendant liable because the plaintiff's legal right to vote was violated. 2. Gloucester Grammar School Case (Damnum Sine Injuria): The defendant opened a rival school, causing the plaintiff to lower fees. The court held no action lies as there was no violation of a legal right. **Conclusion** The distinction is vital: legal injury is the foundation of a tort, not just financial loss. If a legal right is violated, the court provides a remedy regardless of actual loss.",
+      "answer_hinglish": "Injuria Sine Damnum matlab legal right ka violation, chahe loss na ho (Ashby v. White). Damnum Sine Injuria matlab loss hua hai par koi legal right violate nahi hua, isliye koi compensation nahi milega (Gloucester School case). Memory Hook: 'Injuria' = Legal Injury (Liability), 'Damnum' = Damage (No Liability). Exam Tip: Dono cases ke naam aur unka difference clear likhein, ye question har saal aata hai."
+    },
+    {
+      "id": "C5",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Explain the concept of 'Nervous Shock' in the light of the principle of negligence with relevant case laws.",
+      "question_hi": "उपेक्षा के सिद्धांत को दृष्टिगत रखते हुए 'मानसिक आघात' की संकल्पना की विवेचना उपयुक्त निर्णित वादों के साथ कीजिए।",
+      "years": [
+        2023,
+        2024
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "Introduction: In the Law of Torts, negligence is the breach of a legal duty to take care which results in unintentional damage to the plaintiff. Traditionally, tort law only compensated physical injuries and property damage. However, with the evolution of judicial interpretation, the courts recognized that psychiatric injury or 'nervous shock'—severe emotional trauma resulting from a negligent act—is equally actionable, provided it satisfies certain legal criteria.\n\n**Evolution from Physical to Psychiatric Injury**\nInitially, courts were reluctant to recognize nervous shock due to the fear of fraudulent claims and the difficulty in medical evaluation of mental trauma. Landmark cases like Victorian Railways Commissioners v. Coultas denied recovery for mere fright. However, this narrow view was rejected in Dulieu v. White & Sons, where the court held that nervous shock resulting from a reasonable fear of immediate personal physical injury is actionable. Later, in Bourhill v. Young, the House of Lords established that the plaintiff must be within the area of foreseeable risk.\n\n**Primary vs. Secondary Victims**\nModern tort law distinguishes between primary and secondary victims of nervous shock. Primary victims are those directly involved in the accident and within the range of physical injury, as seen in Page v. Smith, where a person involved in a minor car crash suffered a recurrence of chronic fatigue syndrome. Secondary victims are those who witness injury or death inflicted on others without being physically endangered themselves. For secondary victims, strict control mechanisms apply to prevent floodgates of litigation.\n\n**Lord Bridge's Control Mechanisms in Alcock v. Case**\nFollowing the Hillsborough stadium disaster, the House of Lords in Alcock v. Chief Constable of South Yorkshire laid down strict tests for secondary victims claiming nervous shock: (1) A close tie of love and affection with the primary victim; (2) Proximity to the accident in time and space (witnessing the event firsthand or its immediate aftermath); and (3) The shock must come through sight or hearing of the event, rather than through third-party narration. In McLoughlin v. O'Brian, a mother who saw her injured family in the hospital shortly after the accident was allowed damages, extending the 'aftermath' principle.\n\nConclusion: The tort of negligence has successfully expanded to protect psychological well-being alongside physical safety. While 'nervous shock' is fully recognized under tort law, the judiciary has judiciously balanced compensation for genuine psychiatric illness with necessary control mechanisms like foreseeability, proximity, and relationship tests to prevent limitless liability.",
+      "answer_hinglish": "Simple Summary: Tort law me negligence ke andar 'Nervous Shock' ka matlab hai kisi ki careless harkat ki wajah se samne wale ko itna gehra dimaagi ya emotional jhatka lagna ki use clinical psychiatric illness ho jaye. Shuru mein courts ise nahi mante the, par ab strict rules ke sath mental trauma ke liye bhi damages milte hain.\n\nKey Points:\n- **Primary Victims:** Jo log accident ke direct contact mein hote hain aur physical danger ke zone mein aate hain, jaise Page v. Smith case mein hua.\n- **Secondary Victims:** Jo log khud khatre mein nahi hote balki kisi aur ke sath accident hote hue dekhte hain ya sunte hain.\n- **Alcock Test (Control Mechanisms):** Hillsborough disaster ke baad Alcock case mein 3 cheezein zaroori ki gayi: victim ke sath gehra rishta (love and affection), waqt aur jagah ki nazdeeki (proximity), aur shock khud ki aankh/kaan se witness kiya gaya ho.\n\nMemory Hook: Yaad rakho ki nervous shock ke liye 'Alcock' ne 3 rules diye—Relationship, Proximity, aur Sight/Hearing.\n\nExam Tip: Answer likhte waqt Alcock v. Chief Constable of South Yorkshire ka case zaroor mention karein kyunki yeh secondary victims ke liye landmark judgment hai."
+    },
+    {
+      "id": "B1",
+      "section": "B",
+      "marks": 10,
+      "question_en": "Explain the distinction between 'Inevitable Accident' and 'Act of God'.",
+      "question_hi": "अपरिहार्य दुर्घटना तथा दैवीय घटना में अंतर स्पष्ट कीजिए।",
+      "years": [
+        2021,
+        2024,
+        2025
+      ],
+      "repeat_count": 3,
+      "badge": "high-chance",
+      "answer_en": "**Introduction**\n\nIn the Law of Torts, both 'inevitable accident' and 'act of God' serve as valid defenses against claims of negligence or strict liability. However, they possess distinct legal thresholds, scientific definitions, and operational requirements that differentiate them fundamentally.\n\n**1. Definition and Scope**\n\n- **Inevitable Accident:** An inevitable accident is an occurrence that could not possibly have been prevented by the exercise of ordinary care, caution, and skill. It is an unexpected event that ordinary human foresight could neither anticipate nor avert.\n- **Act of God (Vis Major):** An Act of God is a specific category of inevitable accident where the event is exclusively caused by natural forces without any human intervention whatsoever (e.g., lightning, severe storms, earthquakes).\n\n**2. Key Distinctions**\n\n- **Origin of Forces:** An inevitable accident can involve human agency, mechanical failures, or unexpected third-party actions combined with sudden circumstances. An Act of God strictly involves direct and exclusive natural operations.\n- **Foreseeability and Gradation:** All Acts of God are inevitable accidents, but not all inevitable accidents are Acts of God. The former requires extraordinary natural phenomena that defy human control.\n\n**Landmark Case Laws and Examples**\n\n- *Stanley v. Powell (1891):* A classic case of inevitable accident where the defendant fired at a pheasant, and the bullet ricocheted off an oak tree and injured the plaintiff. Held to be an inevitable accident with no negligence.\n- *Nichols v. Marsland (1876):* An Act of God was successfully pleaded when unprecedented heavy rainfall caused artificial ornamental lakes on the defendant's land to overflow and wash away bridges, as no human foresight could guard against such extreme weather.\n\n**Conclusion**\n\nWhile both defenses protect a defendant from liability when mishaps occur without fault, 'inevitable accident' is broader and includes accidental mishaps, whereas 'Act of God' is strictly confined to extraordinary, unpreventable natural forces.",
+      "answer_hinglish": "**Simple Summary**\n- **Inevitable Accident (Apariharya Durghatna):** Aisi achanak ghatna jise normal dhyan rakhne par bhi insaan nahi rok sakta tha.\n- **Act of God (Daiviya Ghatna):** Aisi prakrutik (natural) ghatna jisme bilkul human interference nahi hoti aur jo unexpected hoti hai jaise bhookamp ya behad bhari baarish.\n\n- **Difference:** Saare Act of God inevitable accidents hote hain, par saare inevitable accidents Act of God nahi hote.\n\n**Memory Hook**\n'Man-made or Machine mishap = Inevitable Accident' vs 'Pure Nature = Act of God'.\n\n**Exam Tip**\nStanley v. Powell (bullet ricochet) inevitable accident ke liye aur Nichols v. Marsland (heavy rain) Act of God ke liye examples mein zaroor likhein."
+    },
+    {
+      "id": "B2",
+      "section": "B",
+      "marks": 10,
+      "question_en": "Explain the distinction between 'Contract of Service' and 'Contract for Service' with examples.",
+      "question_hi": "सेवा संविदा तथा सेवा के लिए संविदा के मध्य अंतर उदाहरण सहित स्पष्ट कीजिए।",
+      "years": [
+        2023,
+        2025
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Introduction**\n\nThe distinction between 'Contract of Service' and 'Contract for Service' is fundamental in determining vicarious liability in the Law of Torts.\n\n**Contract of Service**\n* It creates a relationship of Master and Servant.\n* The master has the right to control not only what work is to be done but also the manner in which it is to be done.\n* The servant is an integral part of the business.\n* Example: A driver employed by a company to drive its official vehicle.\n\n**Contract for Service**\n* It creates a relationship between an employer and an independent contractor.\n* The employer can only dictate the result of the work, not the method or manner of execution.\n* The contractor is not an integral part of the business.\n* Example: A company hiring an electrician to repair office wiring.\n\n**Legal Significance**\n* Under the doctrine of Vicarious Liability, a master is liable for the torts of a servant committed in the course of employment, but generally not for the torts of an independent contractor.\n\n**Conclusion**\n* The 'Control Test' remains the primary yardstick to distinguish between these two, as established in the landmark case of Mersey Docks and Harbour Board v. Coggins & Griffith (Liverpool) Ltd.",
+      "answer_hinglish": "Simple Summary: Ye difference employer-employee aur independent contractor ke beech ka hai. \n* Contract of Service: Master control karta hai ki kaam kaise hoga (Master-Servant relationship). \n* Contract for Service: Sirf result se matlab hota hai, kaam karne ka tarika contractor ka hota hai. \n* Memory Hook: 'Service' mein control master ka, 'For Service' mein control contractor ka. \n* Exam Tip: Hamesha 'Control Test' ka zikr karein, ye marks dilane mein madad karta hai."
+    },
+    {
+      "id": "B3",
+      "section": "B",
+      "marks": 10,
+      "question_en": "Discuss the essentials of liability for foreign tort.",
+      "question_hi": "विदेशी अपकृत्य के अंतर्गत दायित्व के आवश्यक शर्तों का उल्लेख कीजिए।",
+      "years": [
+        2021,
+        2022
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Introduction**\n\nAn action for a foreign tort is maintainable in Indian courts provided it satisfies specific conditions under the rule laid down in Phillips v. Eyre.\n\n**Essentials of Liability**\n* **Actionability:** The act must be of such a character that it would have been actionable if committed in India.\n* **Non-Justifiability:** The act must not have been justifiable by the law of the place where it was committed (lex loci).\n\n**Legal Principles**\n* The court applies the 'Double Actionability Rule'. If the act is legal in the foreign country, no suit can be filed in India even if it is a tort under Indian law.\n* The purpose is to ensure that the defendant is not held liable for an act that was perfectly lawful where it occurred.\n\n**Conclusion**\n* While the rule is based on English common law, Indian courts follow these principles to maintain international legal comity and prevent forum shopping.",
+      "answer_hinglish": "Simple Summary: Agar koi tort India ke bahar hua hai, toh kya India mein case ho sakta hai? Haan, agar do conditions puri hon. \n* Condition 1: Wo act India mein bhi tort hona chahiye. \n* Condition 2: Jis desh mein hua, wahan wo act 'justifiable' (legal) nahi hona chahiye. \n* Memory Hook: 'Double Actionability' - dono jagah galat hona chahiye. \n* Exam Tip: Phillips v. Eyre case ka naam zaroor likhein, ye is topic ka base hai."
+    },
+    {
+      "id": "A1",
+      "section": "A",
+      "marks": 4,
+      "question_en": "What is meant by 'Joint Tort-feasors'?",
+      "question_hi": "संयुक्त अपकृत्यकर्ता से क्या अभिप्राय है?",
+      "years": [
+        2023,
+        2025
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Definition of Joint Tort-feasors**\n\nJoint tort-feasors are two or more persons who act in furtherance of a common design or concert to commit a tort, resulting in damage to the plaintiff.\n\n* They are jointly and severally liable for the entire damage caused.\n* The plaintiff can sue any one of them for the full amount of damages.\n* Common examples include partners in a business or participants in a conspiracy.\n\nIn conclusion, the liability of joint tort-feasors is collective, ensuring the victim is fully compensated by any of the wrongdoers.",
+      "answer_hinglish": "Simple Summary: Jab do ya do se zyada log milkar koi tort (galat kaam) karte hain, toh unhe 'Joint Tort-feasors' kehte hain. \n* Main point: Sabhi log barabar zimmedar hain. \n* Victim kisi ek se bhi pura compensation maang sakta hai. \n* Memory Hook: 'Ek ke liye sab, sab ke liye ek'. \n* Exam Tip: 'Joint and Several Liability' term ka use zaroor karein."
+    },
+    {
+      "id": "A2",
+      "section": "A",
+      "marks": 4,
+      "question_en": "Define 'Inevitable Accident'.",
+      "question_hi": "अवश्यम्भावी दुर्घटना की परिभाषा दीजिए।",
+      "years": [
+        2021,
+        2025
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Definition of Inevitable Accident** An inevitable accident is an event that could not have been prevented by the exercise of ordinary care, caution, and skill. It is a valid defense in the law of torts where the defendant proves the harm was unavoidable despite all reasonable precautions. **Key Elements** • The event must be unforeseen. • The defendant must have taken all reasonable care. • The damage must be beyond the control of the defendant. **Legal Significance** It serves as a complete defense against liability in negligence cases. In the landmark case of Stanley v. Powell (1891), the court held that if an act is lawful and done without negligence, the defendant is not liable for accidental injury. In conclusion, it is an accident that occurs despite the best possible efforts to avoid it.",
+      "answer_hinglish": "Simple Summary: Inevitable accident wo hai jise aap kitni bhi koshish kar lo, rok nahi sakte. Ye tab hota hai jab aapne poori savdhani rakhi ho phir bhi accident ho jaye. Key Points: 1. Accident unforeseen hona chahiye. 2. Defendant ne reasonable care li ho. 3. Control ke bahar ki situation. Memory Hook: 'Inevitable = Unavoidable'. Exam Tip: Stanley v. Powell ka case zaroor mention karein, ye iska sabse famous example hai."
+    },
+    {
+      "id": "A3",
+      "section": "A",
+      "marks": 4,
+      "question_en": "Distinguish between 'Contract of Service' and 'Contract for Service'.",
+      "question_hi": "सेवा संविदा तथा सेवा के लिए संविदा के मध्य अंतर स्पष्ट कीजिए।",
+      "years": [
+        2023,
+        2025
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Contract of Service vs. Contract for Service** The distinction lies in the degree of control exercised by the employer over the person performing the work. **Contract of Service** • The employer controls 'what' and 'how' the work is done. • It creates a Master-Servant relationship. • The employer is vicariously liable for the torts of the employee. **Contract for Service** • The employer only specifies the result; the person decides the method. • It creates an Independent Contractor relationship. • The employer is generally not liable for the contractor's torts. **Conclusion** The primary test is the 'Control Test', which determines whether the person is an employee or an independent professional.",
+      "answer_hinglish": "Simple Summary: Contract of Service mein aap employee hote ho (boss batata hai kaise kaam karna hai), jabki Contract for Service mein aap independent contractor hote ho (boss sirf result mangta hai, method aapka). Key Points: 1. Service: Master-Servant relation, vicarious liability lagti hai. 2. For Service: Independent contractor, liability nahi hoti. Memory Hook: 'Of' = Office employee, 'For' = Freelancer/Contractor. Exam Tip: 'Control Test' word zaroor likhein, examiner isi ko dhundte hain."
+    },
+    {
+      "id": "A4",
+      "section": "A",
+      "marks": 4,
+      "question_en": "What is meant by 'Deficiency in Service'?",
+      "question_hi": "सेवा में कमी से क्या तात्पर्य है?",
+      "years": [
+        2023,
+        2025
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Introduction**\nUnder Section 2(1)(11) of the Consumer Protection Act, 2019, 'Deficiency' means any fault, imperfection, shortcoming, or inadequacy in the quality, nature, and manner of performance.\n\n**Core Aspects**\n* **Quality/Standard:** Failure to maintain the promised quality or standard.\n* **Manner of Performance:** Delay or improper execution of service agreed upon.\n* **Scope:** Covers banking, insurance, transport, medical, and housing services.\n\n**Conclusion**\nDeficiency in service holds service providers accountable for substandard or delayed service delivery to consumers.",
+      "answer_hinglish": "**Simple Summary**\nConsumer Protection Act, 2019 ke tahat agar kisi service (jaise banking, insurance, medical) mein koi kami, kharabi ya delay ho, toh use 'Deficiency in Service' kehte hain.\n* **Quality:** Vaada kiya hua standard na dena.\n* **Delay:** Kaam waqt par na karna.\n**Memory Hook:** Defect in goods = Deficiency in service.\n**Exam Tip:** Section 2(1)(11) Consumer Protection Act, 2019 zaroor quote karein."
+    },
+    {
+      "id": "A5",
+      "section": "A",
+      "marks": 4,
+      "question_en": "Explain the doctrine of 'Res Ipsa Loquitur'.",
+      "question_hi": "घटना स्वयं बोलती है (Res Ipsa Loquitur) के सिद्धांत को समझाइए।",
+      "years": [
+        2023,
+        2024
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Introduction**\n'Res Ipsa Loquitur' is a Latin maxim meaning \"the thing speaks for itself\". It is a rule of evidence where negligence is presumed from the very nature of the accident.\n\n**Key Elements**\n* **Exclusive Control:** The instrumentality causing the injury must be under the sole control of the defendant.\n* **Unexplained Accident:** The accident would not normally occur unless there was negligence.\n* **Shift of Burden:** The burden of proof shifts to the defendant to prove they were not negligent.\n\n**Conclusion**\nThis principle helps plaintiffs who cannot directly prove negligence due to circumstances where the accident itself proves the fault.",
+      "answer_hinglish": "**Simple Summary**\n'Res Ipsa Loquitur' ka matlab hai \"haadsa khud gawaahi de raha hai\". Jab accident ki wajeh se negligence saaf dikhe toh alag se saboot ki zaroorat nahi padti.\n* **Control:** Cheez defendant ke kabze mein thi.\n* **Accident:** Bina negligence ke yeh ho hi nahi sakta tha.\n* **Burden:** Defendant ko prove karna padta hai ki woh gunehgaar nahi hai.\n**Memory Hook:** Speak = Res (Thing) + Ipsa (Itself) + Loquitur (Speaks).\n**Exam Tip:** Municipal Corporation of Delhi v. Subhagwanti case ka zikr karein."
+    }
+  ],
+  "aliases": [
+    "103",
+    "K-103",
+    "11202",
+    "11202(CV-III)"
+  ]
+}

@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /scripts/
+Disallow: /raw_pdfs/
+Disallow: /inbox_pdfs/
+Disallow: /processed_pdfs/
+
+Sitemap: https://ccsu-smart.web.app/sitemap.xml

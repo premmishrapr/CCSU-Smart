@@ -1,0 +1,84 @@
+{
+  "code": "BL-3001",
+  "display_code": "BL-3001",
+  "course": "BALLB",
+  "semester": 3,
+  "title": "General English-III (Communication Skills)",
+  "archived_year": 2018,
+  "archived_at": "2026-12-27",
+  "reason": "Rolled out of Top-5 latest years window",
+  "questions": [
+    {
+      "id": "C7",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Analyze the theme and significance of 'The Gift of the Magi' by O. Henry or 'The Eyes Are Not Here' by Ruskin Bond.",
+      "question_hi": "ओ. हेनरी की कहानी 'द गिफ्ट ऑफ़ द मागी' या रस्किन बॉन्ड की 'द आइज आर नॉट हियर' के विषय और महत्व का विश्लेषण करें।",
+      "years": [
+        2016,
+        2018,
+        2019,
+        2022
+      ]
+    },
+    {
+      "id": "C8",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Discuss the major barriers to effective communication and suggest practical remedial measures to overcome them.",
+      "question_hi": "प्रभावी संचार में आने वाली प्रमुख बाधाओं पर चर्चा करें और उन्हें दूर करने के लिए व्यावहारिक उपाय सुझाएं।",
+      "years": [
+        2014,
+        2016,
+        2018,
+        2022
+      ]
+    },
+    {
+      "id": "C10",
+      "section": "C",
+      "marks": 20,
+      "question_en": "What is an oral presentation? Discuss the essential techniques, structure, and points to keep in mind for an effective oral presentation.",
+      "question_hi": "मौखिक प्रस्तुति (Oral Presentation) क्या है? एक प्रभावी प्रस्तुति के लिए आवश्यक तकनीकों, संरचना और ध्यान रखने योग्य बिंदुओं पर चर्चा करें।",
+      "years": [
+        2014,
+        2018,
+        2022
+      ]
+    },
+    {
+      "id": "B6",
+      "section": "B",
+      "marks": 10,
+      "question_en": "What is the importance of learning word stress and stress within sentences in spoken English?",
+      "question_hi": "spoken English में word stress और sentence stress सीखने का क्या महत्व है?",
+      "years": [
+        2018,
+        2022
+      ]
+    },
+    {
+      "id": "B8",
+      "section": "B",
+      "marks": 10,
+      "question_en": "What is the difference between a Dictionary and an Encyclopaedia?",
+      "question_hi": "शब्दकोश (Dictionary) और विश्वकोश (Encyclopaedia) में क्या अंतर है?",
+      "years": [
+        2017,
+        2018,
+        2022
+      ]
+    },
+    {
+      "id": "B9",
+      "section": "B",
+      "marks": 10,
+      "question_en": "Differentiate between Note-making and Note-taking.",
+      "question_hi": "नोट-मेकिंग और नोट-टेकिंग के बीच अंतर स्पष्ट करें।",
+      "years": [
+        2018,
+        2022
+      ]
+    }
+  ]
+}

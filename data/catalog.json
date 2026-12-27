@@ -1,0 +1,1615 @@
+{
+  "university": "Chaudhary Charan Singh University (CCSU), Meerut",
+  "generated_at": "2026-12-27",
+  "courses": [
+    {
+      "id": "BALLB",
+      "name": "B.A. LL.B. (5-Year Integrated)",
+      "semesters": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "id": "BCOMLLB",
+      "name": "B.Com. LL.B. (5-Year Integrated)",
+      "semesters": [
+        5
+      ]
+    },
+    {
+      "id": "LLB",
+      "name": "LL.B. (3-Year)",
+      "semesters": [
+        1,
+        3,
+        5
+      ]
+    }
+  ],
+  "subjects": [
+    {
+      "course": "BALLB",
+      "semester": 1,
+      "code": "BL-1001",
+      "title": "General English-I",
+      "paper_code": "178201 / 178401 / NP-3344 / NS-3344",
+      "max_marks": 100,
+      "years_covered": [
+        2018,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "question_count": 13,
+      "data_file": "data/subjects/BL-1001.json",
+      "aliases": [
+        "101-BCL-1001",
+        "101",
+        "BCL-1001",
+        "BCL1001",
+        "BL-101",
+        "NS-3344",
+        "178201",
+        "178401",
+        "NP-3344"
+      ]
+    },
+    {
+      "course": "BALLB",
+      "semester": 1,
+      "code": "BL-1002",
+      "title": "Sociology-I",
+      "paper_code": "NS-3345",
+      "max_marks": 100,
+      "years_covered": [
+        2019,
+        2020,
+        2021,
+        2023,
+        2025
+      ],
+      "question_count": 14,
+      "data_file": "data/subjects/BL-1002.json",
+      "aliases": [
+        "NS-3345",
+        "102",
+        "BL-102"
+      ]
+    },
+    {
+      "course": "BALLB",
+      "semester": 1,
+      "code": "BL-1003",
+      "title": "Political Science-I (Political Theory-I)",
+      "paper_code": "178203 / NP-3346 / NS-3346",
+      "max_marks": 100,
+      "years_covered": [
+        2018,
+        2020,
+        2021,
+        2022,
+        2025
+      ],
+      "question_count": 15,
+      "data_file": "data/subjects/BL-1003.json",
+      "aliases": [
+        "103",
+        "BL-103",
+        "NS-3346",
+        "178203",
+        "NP-3346"
+      ]
+    },
+    {
+      "course": "BALLB",
+      "semester": 1,
+      "code": "BL-1004",
+      "title": "Economics-I",
+      "paper_code": "NS-3347",
+      "max_marks": 100,
+      "years_covered": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "question_count": 12,
+      "data_file": "data/subjects/BL-1004.json",
+      "aliases": [
+        "NS-3347",
+        "104",
+        "BL-104"
+      ]
+    },
+    {
+      "course": "BALLB",
+      "semester": 1,
+      "code": "BL-1005",
+      "title": "Indian History-I",
+      "paper_code": "NS-3348",
+      "max_marks": 100,
+      "years_covered": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2025
+      ],
+      "question_count": 14,
+      "data_file": "data/subjects/BL-1005.json",
+      "aliases": [
+        "NS-3348",
+        "105",
+        "BL-105"
+      ]
+    },
+    {
+      "course": "BALLB",
+      "semester": 2,
+      "code": "BL-2001",
+      "title": "GENERAL ENGLISH-II (English Language and Legal Writing)",
+      "paper_code": "NS-3349",
+      "max_marks": 100,
+      "years_covered": [
+        2021,
+        2022,
+        2024,
+        2025,
+        2026
+      ],
+      "question_count": 14,
+      "data_file": "data/subjects/BL-2001.json",
+      "aliases": [
+        "201",
+        "BL-201",
+        "NS-3349"
+      ]
+    },
+    {
+      "course": "BALLB",
+      "semester": 2,
+      "code": "BL-2002",
+      "title": "Sociology-II",
+      "paper_code": "NP-3350 / NP-3350(N) / NS-3350",
+      "max_marks": 100,
+      "years_covered": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "question_count": 14,
+      "data_file": "data/subjects/BL-2002.json",
+      "aliases": [
+        "NS-3350",
+        "202",
+        "BL-202",
+        "NP-3350",
+        "NP-3350(N)"
+      ]
+    },
+    {
+      "course": "BALLB",
+      "semester": 2,
+      "code": "BL-2003",
+      "title": "POLITICAL SCIENCE-II",
+      "paper_code": "NP-3351 / NP-3351(N) / NS-3351",
+      "max_marks": 100,
+      "years_covered": [
+        2019,
+        2021,
+        2022,
+        2024,
+        2025
+      ],
+      "question_count": 13,
+      "data_file": "data/subjects/BL-2003.json",
+      "aliases": [
+        "NP-3351",
+        "NP-3351(N)",
+        "BL-203",
+        "203",
+        "NS-3351",
+        "3351",
+        "O-3351"
+      ]
+    },
+    {
+      "course": "BALLB",
+      "semester": 2,
+      "code": "BL-2004",
+      "title": "ECONOMICS - II (Economic Problems and Politics in India)",
+      "paper_code": "NP-3352 / NP-3352(N) / NS-3352",
+      "max_marks": 100,
+      "years_covered": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "question_count": 14,
+      "data_file": "data/subjects/BL-2004.json",
+      "aliases": [
+        "NS-3352",
+        "204",
+        "BL-204",
+        "NP-3352",
+        "NP-3352(N)"
+      ]
+    },
+    {
+      "course": "BALLB",
+      "semester": 2,
+      "code": "BL-2005",
+      "title": "Law of Torts and Consumer Protection",
+      "paper_code": "NS-3353",
+      "max_marks": 100,
+      "years_covered": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "question_count": 14,
+      "data_file": "data/subjects/BL-2005.json",
+      "aliases": [
+        "205",
+        "BL-205",
+        "NS-3353"
+      ]
+    },
+    {
+      "course": "BALLB",
+      "semester": 3,
+      "code": "BL-3001",
+      "title": "General English-III (Communication Skills)",
+      "paper_code": "378201 / NP-3400 / NS-3400",
+      "max_marks": 100,
+      "years_covered": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "question_count": 28,
+      "data_file": "data/subjects/BL-3001.json",
+      "aliases": [
+        "301",
+        "BL-301",
+        "NP-3400",
+        "378201"
+      ]
+    },
+    {
+      "course": "BALLB",
+      "semester": 3,
+      "code": "BL-3003",
+      "title": "Political Science-III (Public Administration)",
+      "paper_code": "378204 / NP-3402 / NS-3402",
+      "max_marks": 100,
+      "years_covered": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "question_count": 28,
+      "data_file": "data/subjects/BL-3003.json",
+      "aliases": [
+        "303",
+        "BL-303",
+        "NP-3402",
+        "378204"
+      ]
+    },
+    {
+      "course": "BALLB",
+      "semester": 3,
+      "code": "BL-3004",
+      "title": "Contract-I (General Principles of Contract)",
+      "paper_code": "378205 / 378404 / NS-3403",
+      "max_marks": 100,
+      "years_covered": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "question_count": 13,
+      "data_file": "data/subjects/BL-3004.json",
+      "aliases": [
+        "304-BCL3004",
+        "304",
+        "BCL-3004",
+        "BCL3004",
+        "BL-304",
+        "NS-3403",
+        "378205",
+        "378404"
+      ]
+    },
+    {
+      "course": "BALLB",
+      "semester": 3,
+      "code": "BL-3005",
+      "title": "Indian Legal and Constitutional History",
+      "paper_code": "378206 / 378405 / NS-3404",
+      "max_marks": 100,
+      "years_covered": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "question_count": 13,
+      "data_file": "data/subjects/BL-3005.json",
+      "aliases": [
+        "305-BCL-3005",
+        "305",
+        "BCL-3005",
+        "BCL3005",
+        "BL-305",
+        "NS-3404",
+        "3404",
+        "378206",
+        "378405"
+      ]
+    },
+    {
+      "course": "BALLB",
+      "semester": 3,
+      "code": "BL-3006",
+      "title": "Law and Media",
+      "paper_code": "378203 / NP-3401(A) / NS-3401A",
+      "max_marks": 100,
+      "years_covered": [
+        2019,
+        2021,
+        2022,
+        2024,
+        2025
+      ],
+      "question_count": 13,
+      "data_file": "data/subjects/BL-3006.json",
+      "aliases": [
+        "NP-3401",
+        "NP-3401(A)",
+        "378203",
+        "ND-54",
+        "BL-306",
+        "306",
+        "NS-3401A",
+        "NP-3401A",
+        "NS-3401(A)"
+      ]
+    },
+    {
+      "course": "BALLB",
+      "semester": 4,
+      "code": "BL-4001",
+      "title": "General English-IV",
+      "paper_code": "NS-3435",
+      "max_marks": 100,
+      "years_covered": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "question_count": 13,
+      "data_file": "data/subjects/BL-4001.json",
+      "aliases": [
+        "401",
+        "BL-401",
+        "NS-3435"
+      ]
+    },
+    {
+      "course": "BALLB",
+      "semester": 4,
+      "code": "BL-4002A",
+      "title": "LAW AND MEDIA-II",
+      "paper_code": "NS-3437",
+      "max_marks": 100,
+      "years_covered": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "question_count": 15,
+      "data_file": "data/subjects/BL-4002A.json",
+      "aliases": [
+        "NS-3437",
+        "BL-4002-A",
+        "4002-A",
+        "4002A",
+        "402A",
+        "BL-402A"
+      ]
+    },
+    {
+      "course": "BALLB",
+      "semester": 4,
+      "code": "BL-4003",
+      "title": "Political Science-IV (Indian Government and Politics)",
+      "paper_code": "NS-3438",
+      "max_marks": 100,
+      "years_covered": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "question_count": 15,
+      "data_file": "data/subjects/BL-4003.json",
+      "aliases": [
+        "NS-3438",
+        "403",
+        "BL-403"
+      ]
+    },
+    {
+      "course": "BALLB",
+      "semester": 4,
+      "code": "BL-4004",
+      "title": "Indian History - II (Modern Indian History)",
+      "paper_code": "NS-3439",
+      "max_marks": 100,
+      "years_covered": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "question_count": 13,
+      "data_file": "data/subjects/BL-4004.json",
+      "aliases": [
+        "404",
+        "BL-404",
+        "NS-3439"
+      ]
+    },
+    {
+      "course": "BALLB",
+      "semester": 4,
+      "code": "BL-4005",
+      "title": "Law of Human Rights",
+      "paper_code": "NS-3439(A) / NS-3439A",
+      "max_marks": 100,
+      "years_covered": [
+        2019,
+        2022,
+        2023,
+        2024,
+        2026
+      ],
+      "question_count": 13,
+      "data_file": "data/subjects/BL-4005.json",
+      "aliases": [
+        "405",
+        "BL-405",
+        "NS-3439(A)",
+        "NS-3439A"
+      ]
+    },
+    {
+      "course": "BALLB",
+      "semester": 5,
+      "code": "BL-5002",
+      "title": "Family Law-I (Hindu Law)",
+      "paper_code": "NS-3442",
+      "max_marks": 100,
+      "years_covered": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "question_count": 14,
+      "data_file": "data/subjects/BL-5002.json",
+      "aliases": [
+        "502",
+        "BL-502",
+        "NS-3442"
+      ]
+    },
+    {
+      "course": "BALLB",
+      "semester": 5,
+      "code": "BL-5003",
+      "title": "Constitutional Law of India-I",
+      "paper_code": "NS-3443",
+      "max_marks": 100,
+      "years_covered": [
+        2020,
+        2021,
+        2022,
+        2024,
+        2025
+      ],
+      "question_count": 13,
+      "data_file": "data/subjects/BL-5003.json",
+      "aliases": [
+        "503",
+        "BL-503",
+        "NS-3443"
+      ]
+    },
+    {
+      "course": "BALLB",
+      "semester": 5,
+      "code": "BL-5004",
+      "title": "Contract-II (Specific Contract & Law of Partnership)",
+      "paper_code": "NS-3444",
+      "max_marks": 100,
+      "years_covered": [
+        2020,
+        2021,
+        2022,
+        2024,
+        2025
+      ],
+      "question_count": 15,
+      "data_file": "data/subjects/BL-5004.json",
+      "aliases": [
+        "504",
+        "BL-504"
+      ]
+    },
+    {
+      "course": "BALLB",
+      "semester": 5,
+      "code": "BL-5005",
+      "title": "Jurisprudence-I (Legal Theory)",
+      "paper_code": "NS-3445",
+      "max_marks": 100,
+      "years_covered": [
+        2020,
+        2021,
+        2022,
+        2024,
+        2025
+      ],
+      "question_count": 13,
+      "data_file": "data/subjects/BL-5005.json",
+      "aliases": [
+        "NS-3445",
+        "3445",
+        "BL-5005",
+        "BL-505",
+        "505",
+        "Legal Theory",
+        "Jurisprudence"
+      ]
+    },
+    {
+      "course": "BALLB",
+      "semester": 5,
+      "code": "BL-5006",
+      "title": "Law of Crimes: BNS / IPC (Bharatiya Nyaya Sanhita, 2023 / Indian Penal Code, 1860)",
+      "paper_code": "NS-3441 / NS-3815",
+      "max_marks": 100,
+      "years_covered": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "question_count": 13,
+      "data_file": "data/subjects/BL-5006.json",
+      "display_code": "BL-5006 / BL-5001",
+      "aliases": [
+        "BL-5006",
+        "BL-5001",
+        "BL5006",
+        "BL5001",
+        "BL-506",
+        "BL-501",
+        "506",
+        "501",
+        "BNS",
+        "IPC",
+        "Bharatiya Nyaya Sanhita",
+        "Indian Penal Code",
+        "Law of Crimes",
+        "NS-3441",
+        "NS-3815",
+        "BL-6001",
+        "2093",
+        "6114",
+        "2086N"
+      ]
+    },
+    {
+      "course": "BALLB",
+      "semester": 6,
+      "code": "BL-6001",
+      "title": "Law of Crimes: Bharatiya Nyaya Sanhita, 2023 (BNS / IPC)",
+      "paper_code": "2086N / 2093 / 6114 / NS-3441 / NS-3446 / NS-3815",
+      "max_marks": 100,
+      "years_covered": [
+        2021,
+        2022,
+        2024,
+        2025,
+        2026
+      ],
+      "question_count": 13,
+      "data_file": "data/subjects/BL-6001.json",
+      "aliases": [
+        "IPC",
+        "BNS",
+        "Indian Penal Code",
+        "Law of Crimes",
+        "Bharatiya Nyaya Sanhita",
+        "BL-6001",
+        "2093",
+        "6114",
+        "2086N",
+        "NS-3441",
+        "BL-5006",
+        "NS-3815",
+        "601",
+        "BL-601",
+        "NS-3446",
+        "2093/6114/2086N"
+      ]
+    },
+    {
+      "course": "BALLB",
+      "semester": 6,
+      "code": "BL-6002",
+      "title": "FAMILY LAW-II (Muslim Law)",
+      "paper_code": "2089N / 2096 / 6117 / NS-3447",
+      "max_marks": 100,
+      "years_covered": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "question_count": 14,
+      "data_file": "data/subjects/BL-6002.json",
+      "aliases": [
+        "602",
+        "BL-602",
+        "NS-3447",
+        "2096",
+        "6117",
+        "2089N"
+      ]
+    },
+    {
+      "course": "BALLB",
+      "semester": 6,
+      "code": "BL-6003",
+      "title": "Constitutional Law of India-II",
+      "paper_code": "NP-3448 / NS-3448",
+      "max_marks": 100,
+      "years_covered": [
+        2019,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "question_count": 13,
+      "data_file": "data/subjects/BL-6003.json",
+      "aliases": [
+        "NS-3448",
+        "NP-3448",
+        "3448",
+        "BL-6003",
+        "BL-603",
+        "603"
+      ]
+    },
+    {
+      "course": "BALLB",
+      "semester": 6,
+      "code": "BL-6004",
+      "title": "Public International Law",
+      "paper_code": "NS-3449 / PIL3446",
+      "max_marks": 100,
+      "years_covered": [
+        2017,
+        2019,
+        2022,
+        2023,
+        2024
+      ],
+      "question_count": 13,
+      "data_file": "data/subjects/BL-6004.json",
+      "aliases": [
+        "NS-3449",
+        "3449",
+        "BL-6004",
+        "BL-604",
+        "604",
+        "NP-3446",
+        "PIL3446"
+      ]
+    },
+    {
+      "course": "BALLB",
+      "semester": 6,
+      "code": "BL-6005",
+      "title": "Jurisprudence-II (Legal Concepts)",
+      "paper_code": "NS-3450",
+      "max_marks": 100,
+      "years_covered": [
+        2022,
+        2023,
+        2024
+      ],
+      "question_count": 13,
+      "data_file": "data/subjects/BL-6005.json",
+      "aliases": [
+        "NS-3450",
+        "3450",
+        "BL-6005",
+        "BL-605",
+        "605",
+        "Legal Concepts"
+      ]
+    },
+    {
+      "course": "BALLB",
+      "semester": 6,
+      "code": "BL-6006",
+      "title": "Environmental Law",
+      "paper_code": "ENV3447 / NS-3446",
+      "max_marks": 100,
+      "years_covered": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "question_count": 13,
+      "data_file": "data/subjects/BL-6006.json",
+      "aliases": [
+        "NS-3446",
+        "BL-6006",
+        "BL-606",
+        "606",
+        "NP-3447",
+        "ENV3447"
+      ]
+    },
+    {
+      "course": "BALLB",
+      "semester": 7,
+      "code": "BL-7001",
+      "title": "Labour and Industrial Law",
+      "paper_code": "NS-3520",
+      "max_marks": 100,
+      "years_covered": [
+        2020,
+        2021,
+        2022,
+        2024,
+        2025
+      ],
+      "question_count": 13,
+      "data_file": "data/subjects/BL-7001.json",
+      "aliases": [
+        "701",
+        "BL-701"
+      ]
+    },
+    {
+      "course": "BALLB",
+      "semester": 7,
+      "code": "BL-7002",
+      "title": "Company Law",
+      "paper_code": "NS-3521",
+      "max_marks": 100,
+      "years_covered": [
+        2020,
+        2021,
+        2022,
+        2024,
+        2025
+      ],
+      "question_count": 13,
+      "data_file": "data/subjects/BL-7002.json",
+      "aliases": [
+        "NS-3521",
+        "3521",
+        "BL-7002",
+        "BL-702",
+        "702",
+        "NP-3520"
+      ]
+    },
+    {
+      "course": "BALLB",
+      "semester": 7,
+      "code": "BL-7003",
+      "title": "Interpretation of Statutes",
+      "paper_code": "NS-3522",
+      "max_marks": 100,
+      "years_covered": [
+        2020,
+        2021,
+        2022,
+        2024,
+        2025
+      ],
+      "question_count": 13,
+      "data_file": "data/subjects/BL-7003.json",
+      "aliases": [
+        "NS-3522",
+        "3522",
+        "NP-3522",
+        "BL-7003",
+        "BL-703",
+        "703"
+      ]
+    },
+    {
+      "course": "BALLB",
+      "semester": 7,
+      "code": "BL-7004",
+      "title": "Insurance Law and Accident Claims",
+      "paper_code": "NP-3523 / NS-3523",
+      "max_marks": 100,
+      "years_covered": [
+        2018,
+        2019,
+        2020,
+        2024,
+        2025
+      ],
+      "question_count": 13,
+      "data_file": "data/subjects/BL-7004.json",
+      "aliases": [
+        "NS-3523",
+        "NP-3523",
+        "3523",
+        "BL-7004",
+        "BL-704",
+        "704"
+      ]
+    },
+    {
+      "course": "BALLB",
+      "semester": 7,
+      "code": "BL-7004A",
+      "title": "Criminology and Penology",
+      "paper_code": "NS-3524",
+      "max_marks": 100,
+      "years_covered": [
+        2021,
+        2022,
+        2024
+      ],
+      "question_count": 13,
+      "data_file": "data/subjects/BL-7004A.json",
+      "aliases": [
+        "704A",
+        "BL-704A",
+        "BL-7004-A",
+        "7004-A",
+        "7004A",
+        "NS-3524"
+      ]
+    },
+    {
+      "course": "BALLB",
+      "semester": 7,
+      "code": "BL-7005",
+      "title": "Professional Ethics, Accountability of Lawyers & Bar-Bench Relations",
+      "paper_code": "NS-3525",
+      "max_marks": 50,
+      "years_covered": [
+        2018,
+        2019,
+        2020,
+        2021,
+        2024
+      ],
+      "question_count": 13,
+      "data_file": "data/subjects/BL-7005.json",
+      "aliases": [
+        "705",
+        "BL-705"
+      ]
+    },
+    {
+      "course": "BALLB",
+      "semester": 8,
+      "code": "BL-8001",
+      "title": "Administrative Law",
+      "paper_code": "NS-3529",
+      "max_marks": 100,
+      "years_covered": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "question_count": 12,
+      "data_file": "data/subjects/BL-8001.json",
+      "aliases": [
+        "801",
+        "BL-801",
+        "NS-3529"
+      ]
+    },
+    {
+      "course": "BALLB",
+      "semester": 8,
+      "code": "BL-8002",
+      "title": "Law of Property and Easement",
+      "paper_code": "NS-3530",
+      "max_marks": 100,
+      "years_covered": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "question_count": 15,
+      "data_file": "data/subjects/BL-8002.json",
+      "aliases": [
+        "802",
+        "BL-802",
+        "NS-3530"
+      ]
+    },
+    {
+      "course": "BALLB",
+      "semester": 8,
+      "code": "BL-8003",
+      "title": "INTELLECTUAL PROPERTY LAW",
+      "paper_code": "NP-3531 / NS-3531",
+      "max_marks": 100,
+      "years_covered": [
+        2017,
+        2018,
+        2023,
+        2024,
+        2026
+      ],
+      "question_count": 13,
+      "data_file": "data/subjects/BL-8003.json",
+      "aliases": [
+        "803",
+        "BL-803",
+        "NS-3531",
+        "NP-3531"
+      ]
+    },
+    {
+      "course": "BALLB",
+      "semester": 8,
+      "code": "BL-8004",
+      "title": "Banking Law Including Negotiable Instrument Act",
+      "paper_code": "NS-3533",
+      "max_marks": 100,
+      "years_covered": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "question_count": 13,
+      "data_file": "data/subjects/BL-8004.json",
+      "aliases": [
+        "804",
+        "BL-804",
+        "NS-3533"
+      ]
+    },
+    {
+      "course": "BALLB",
+      "semester": 8,
+      "code": "BL-8005",
+      "title": "Arbitration, Conciliation and Alternate Dispute Resolution",
+      "paper_code": "NS-3534",
+      "max_marks": 50,
+      "years_covered": [
+        2018,
+        2022,
+        2024,
+        2025,
+        2026
+      ],
+      "question_count": 13,
+      "data_file": "data/subjects/BL-8005.json",
+      "aliases": [
+        "805",
+        "BL-805",
+        "NS-3534"
+      ]
+    },
+    {
+      "course": "BALLB",
+      "semester": 9,
+      "code": "BL-9002",
+      "title": "Civil Procedure Code and Limitation Act",
+      "paper_code": "NS-3564",
+      "max_marks": 100,
+      "years_covered": [
+        2020,
+        2021,
+        2023,
+        2024,
+        2025
+      ],
+      "question_count": 13,
+      "data_file": "data/subjects/BL-9002.json",
+      "aliases": [
+        "902",
+        "BL-902",
+        "NS-3564"
+      ]
+    },
+    {
+      "course": "BALLB",
+      "semester": 9,
+      "code": "BL-9004",
+      "title": "Consumer Protection Law and Competition Act",
+      "paper_code": "NS-3566",
+      "max_marks": 100,
+      "years_covered": [
+        2019,
+        2020,
+        2021,
+        2023,
+        2024
+      ],
+      "question_count": 13,
+      "data_file": "data/subjects/BL-9004.json",
+      "aliases": [
+        "904",
+        "BL-904",
+        "NS-3566"
+      ]
+    },
+    {
+      "course": "BALLB",
+      "semester": 9,
+      "code": "BL-9005",
+      "title": "Drafting of Pleading and Conveyancing",
+      "paper_code": "NS-3567",
+      "max_marks": 50,
+      "years_covered": [
+        2019,
+        2021,
+        2023,
+        2024,
+        2025
+      ],
+      "question_count": 13,
+      "data_file": "data/subjects/BL-9005.json",
+      "aliases": [
+        "905",
+        "BL-905",
+        "NS-3567"
+      ]
+    },
+    {
+      "course": "BALLB",
+      "semester": 9,
+      "code": "BL-9010",
+      "title": "Law of Crime-II: Bharatiya Nagarik Suraksha Sanhita, 2023 (BNSS / CrPC)",
+      "paper_code": "NS-3563 / NS-3816",
+      "max_marks": 100,
+      "years_covered": [
+        2020,
+        2021,
+        2023,
+        2024,
+        2025
+      ],
+      "question_count": 13,
+      "data_file": "data/subjects/BL-9010.json",
+      "aliases": [
+        "CrPC",
+        "BNSS",
+        "Code of Criminal Procedure",
+        "Criminal Procedure Code",
+        "Bharatiya Nagarik Suraksha Sanhita",
+        "BL-9001",
+        "BL-9010",
+        "NS-3563",
+        "NS-3816"
+      ]
+    },
+    {
+      "course": "BALLB",
+      "semester": 9,
+      "code": "BL-9011",
+      "title": "Bharatiya Sakshya Adhiniyam, 2023 (BSA / Law of Evidence)",
+      "paper_code": "NS-3565 / NS-3817",
+      "max_marks": 100,
+      "years_covered": [
+        2019,
+        2020,
+        2021,
+        2023,
+        2025
+      ],
+      "question_count": 13,
+      "data_file": "data/subjects/BL-9011.json",
+      "aliases": [
+        "IEA",
+        "BSA",
+        "Indian Evidence Act",
+        "Law of Evidence",
+        "Bharatiya Sakshya Adhiniyam",
+        "BL-9011",
+        "NS-3565",
+        "NS-3817"
+      ]
+    },
+    {
+      "course": "BCOMLLB",
+      "semester": 5,
+      "code": "BCL-5002",
+      "title": "Family Law-I (Hindu Law)",
+      "paper_code": "NS-3022",
+      "max_marks": 100,
+      "years_covered": [
+        2023,
+        2024
+      ],
+      "question_count": 14,
+      "data_file": "data/subjects/BCL-5002.json",
+      "aliases": [
+        "502",
+        "BCL-502",
+        "NS-3022"
+      ]
+    },
+    {
+      "course": "BCOMLLB",
+      "semester": 5,
+      "code": "BCL-5006",
+      "title": "Law of Crimes: Bharatiya Nyaya Sanhita, 2023 (BNS / IPC)",
+      "paper_code": "NS-3021 / NS-3818",
+      "max_marks": 100,
+      "years_covered": [
+        2021,
+        2023,
+        2024
+      ],
+      "question_count": 13,
+      "data_file": "data/subjects/BCL-5006.json",
+      "aliases": [
+        "506",
+        "BCL-506",
+        "IPC",
+        "BNS",
+        "Indian Penal Code",
+        "Law of Crimes",
+        "Bharatiya Nyaya Sanhita",
+        "BL-6001",
+        "2093",
+        "6114",
+        "2086N",
+        "BCL-5006",
+        "NS-3818",
+        "NS-3021",
+        "3021"
+      ]
+    },
+    {
+      "course": "LLB",
+      "semester": 1,
+      "code": "K-1001",
+      "title": "Jurisprudence",
+      "paper_code": "11200 / 21224",
+      "max_marks": 100,
+      "years_covered": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "question_count": 17,
+      "data_file": "data/subjects/K-1001.json",
+      "aliases": [
+        "101",
+        "K-101",
+        "11200",
+        "21224"
+      ]
+    },
+    {
+      "course": "LLB",
+      "semester": 1,
+      "code": "K-1002",
+      "title": "Constitutional Law of India-I (Nature of the Constitution and Fundamental Right)",
+      "paper_code": "11201",
+      "max_marks": 100,
+      "years_covered": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "question_count": 15,
+      "data_file": "data/subjects/K-1002.json",
+      "aliases": [
+        "102",
+        "K-102",
+        "11201"
+      ]
+    },
+    {
+      "course": "LLB",
+      "semester": 1,
+      "code": "K-1003",
+      "title": "Law of Torts Including Consumer Protection Law",
+      "paper_code": "11202 / 11202(CV-III)",
+      "max_marks": 100,
+      "years_covered": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "question_count": 13,
+      "data_file": "data/subjects/K-1003.json",
+      "aliases": [
+        "103",
+        "K-103",
+        "11202",
+        "11202(CV-III)"
+      ]
+    },
+    {
+      "course": "LLB",
+      "semester": 1,
+      "code": "K-1005",
+      "title": "CONTRACT-I General Principles of Contract",
+      "paper_code": "11204",
+      "max_marks": 100,
+      "years_covered": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "question_count": 16,
+      "data_file": "data/subjects/K-1005.json",
+      "aliases": [
+        "105",
+        "K-105",
+        "11204"
+      ]
+    },
+    {
+      "course": "LLB",
+      "semester": 1,
+      "code": "K-1006",
+      "title": "Law of Crimes: Bharatiya Nyaya Sanhita, 2023 (BNS / IPC)",
+      "paper_code": "11203 / 11313",
+      "max_marks": 100,
+      "years_covered": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "question_count": 20,
+      "data_file": "data/subjects/K-1006.json",
+      "aliases": [
+        "106",
+        "K-106",
+        "IPC",
+        "BNS",
+        "Indian Penal Code",
+        "Law of Crimes",
+        "Bharatiya Nyaya Sanhita",
+        "BL-6001",
+        "2093",
+        "6114",
+        "2086N",
+        "K-1006",
+        "11313",
+        "K-1004",
+        "K-104",
+        "104",
+        "11203"
+      ]
+    },
+    {
+      "course": "LLB",
+      "semester": 3,
+      "code": "K-3001",
+      "title": "Family Law-II (Muslim Law)",
+      "paper_code": "13175 / 13175(N) / 378001",
+      "max_marks": 100,
+      "years_covered": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "question_count": 15,
+      "data_file": "data/subjects/K-3001.json",
+      "aliases": [
+        "301",
+        "K-301",
+        "13175",
+        "13175(N)",
+        "378001"
+      ]
+    },
+    {
+      "course": "LLB",
+      "semester": 3,
+      "code": "K-3002",
+      "title": "Public International Law",
+      "paper_code": "13176 / 378002",
+      "max_marks": 100,
+      "years_covered": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "question_count": 14,
+      "data_file": "data/subjects/K-3002.json",
+      "aliases": [
+        "302",
+        "K-302",
+        "13176",
+        "378002"
+      ]
+    },
+    {
+      "course": "LLB",
+      "semester": 3,
+      "code": "K-3003",
+      "title": "Administrative Law",
+      "paper_code": "13177 / 21225 / 378003",
+      "max_marks": 100,
+      "years_covered": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "question_count": 13,
+      "data_file": "data/subjects/K-3003.json",
+      "aliases": [
+        "303",
+        "K-303",
+        "13177",
+        "21225",
+        "378003"
+      ]
+    },
+    {
+      "course": "LLB",
+      "semester": 3,
+      "code": "K-3004",
+      "title": "Law of Property and Easement",
+      "paper_code": "13178 / 21223 / 378004",
+      "max_marks": 100,
+      "years_covered": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "question_count": 20,
+      "data_file": "data/subjects/K-3004.json",
+      "aliases": [
+        "304",
+        "K-304",
+        "13178",
+        "21223",
+        "378004"
+      ]
+    },
+    {
+      "course": "LLB",
+      "semester": 3,
+      "code": "K-3005",
+      "title": "Professional Ethics",
+      "paper_code": "13179",
+      "max_marks": 50,
+      "years_covered": [
+        2020,
+        2021,
+        2022,
+        2024,
+        2025
+      ],
+      "question_count": 12,
+      "data_file": "data/subjects/K-3005.json",
+      "aliases": [
+        "305",
+        "K-305",
+        "13179"
+      ]
+    },
+    {
+      "course": "LLB",
+      "semester": 5,
+      "code": "K-5001",
+      "title": "Civil Procedure Code & Limitation Act",
+      "paper_code": "12251",
+      "max_marks": 100,
+      "years_covered": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "question_count": 14,
+      "data_file": "data/subjects/K-5001.json",
+      "aliases": [
+        "501",
+        "K-501",
+        "12251"
+      ]
+    },
+    {
+      "course": "LLB",
+      "semester": 5,
+      "code": "K-5004",
+      "title": "Land Laws (U.P. Revenue Code, 2006)",
+      "paper_code": "12254A",
+      "max_marks": 100,
+      "years_covered": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "question_count": 13,
+      "data_file": "data/subjects/K-5004.json",
+      "aliases": [
+        "12254(A)",
+        "12254-A",
+        "K-5004",
+        "K-504",
+        "504",
+        "UP Revenue Code",
+        "Land Laws",
+        "12254A"
+      ]
+    },
+    {
+      "course": "LLB",
+      "semester": 5,
+      "code": "K-5005",
+      "title": "Drafting of Pleading and Conveyancing",
+      "paper_code": "12255",
+      "max_marks": 50,
+      "years_covered": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "question_count": 14,
+      "data_file": "data/subjects/K-5005.json",
+      "aliases": [
+        "505",
+        "K-505",
+        "12255"
+      ]
+    },
+    {
+      "course": "LLB",
+      "semester": 5,
+      "code": "K-5006",
+      "title": "Law of Crime-II: Bharatiya Nagarik Suraksha Sanhita, 2023 (BNSS / CrPC)",
+      "paper_code": "11238 / 11314",
+      "max_marks": 100,
+      "years_covered": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "question_count": 20,
+      "data_file": "data/subjects/K-5006.json",
+      "aliases": [
+        "11314",
+        "K-5006",
+        "506",
+        "K-506",
+        "CrPC",
+        "BNSS",
+        "Code of Criminal Procedure",
+        "Criminal Procedure Code",
+        "Bharatiya Nagarik Suraksha Sanhita",
+        "BL-9001",
+        "BL-9010",
+        "NS-3563",
+        "NS-3816",
+        "11238",
+        "K-5002",
+        "502",
+        "K-502"
+      ]
+    },
+    {
+      "course": "LLB",
+      "semester": 5,
+      "code": "K-5007",
+      "title": "Bharatiya Sakshya Adhiniyam, 2023 (BSA / Law of Evidence)",
+      "paper_code": "11315 / 12253",
+      "max_marks": 100,
+      "years_covered": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "question_count": 13,
+      "data_file": "data/subjects/K-5007.json",
+      "aliases": [
+        "11315",
+        "K-5007",
+        "507",
+        "K-507",
+        "IEA",
+        "BSA",
+        "Indian Evidence Act",
+        "Law of Evidence",
+        "Bharatiya Sakshya Adhiniyam",
+        "BL-9011",
+        "NS-3565",
+        "NS-3817",
+        "12253",
+        "K-5003",
+        "503",
+        "K-503"
+      ]
+    }
+  ]
+}

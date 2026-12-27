@@ -1,0 +1,234 @@
+{
+  "course": "BALLB",
+  "semester": 6,
+  "code": "BL-6006",
+  "title": "Environmental Law",
+  "paper_code": "ENV3447 / NS-3446",
+  "max_marks": 100,
+  "years_covered": [
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "status": "Rolling Top-5 (2022–2026)",
+  "questions": [
+    {
+      "id": "C1",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Discuss the role of Public Interest Litigation in the protection of environment with the help of decided cases.",
+      "question_hi": "पर्यावरण संरक्षण में लोक हित वाद की भूमिका की विवेचना कीजिए। निर्णित वादों की सहायता से उत्तर लिखिए।",
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "repeat_count": 5,
+      "badge": "sure-shot",
+      "answer_en": "**Introduction** Public Interest Litigation (PIL) has emerged as a potent judicial tool in India to protect the environment, allowing citizens to approach courts for the enforcement of the fundamental right to a clean environment under Article 21. **Concept and Scope** PIL relaxes the traditional rule of 'locus standi', enabling any public-spirited individual or organization to file a petition on behalf of the environment. **Judicial Activism** The judiciary has interpreted Article 21 to include the right to live in a pollution-free environment. **Key Functions** Courts use PIL to issue directions to state agencies, monitor industrial compliance, and prevent ecological degradation. **Landmark Case Laws** In M.C. Mehta v. Union of India (Taj Trapezium Case), the Supreme Court ordered industries around the Taj Mahal to switch to natural gas to prevent acid rain. In Vellore Citizens' Welfare Forum v. Union of India, the court applied the 'Precautionary Principle' and 'Polluter Pays Principle' to protect the Palar River. **Conclusion** PIL has transformed environmental jurisprudence in India, making the judiciary the ultimate guardian of ecological balance.",
+      "answer_hinglish": "PIL ka matlab hai ki koi bhi insaan environment ke liye court ja sakta hai, chahe wo directly affected ho ya nahi. **Summary:** PIL ne environment protection ko fundamental right bana diya hai. **Points:** 1. Locus standi ki rule ko relax kiya gaya. 2. Article 21 ke andar clean environment ka right mila. 3. M.C. Mehta case mein Taj Mahal ko bachane ke liye industries ko shift kiya gaya. **Memory Hook:** 'PIL = Public ka Interest, Environment ka Protection'. **Exam Tip:** Case laws (M.C. Mehta) zaroor likhna, marks zyada milenge."
+    },
+    {
+      "id": "C2",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Explain the powers and functions of the State Pollution Control Board under the Water (Prevention and Control of Pollution) Act, 1974.",
+      "question_hi": "जल (प्रदूषण निवारण एवं नियंत्रण) अधिनियम 1974 के अंतर्गत राज्य प्रदूषण नियंत्रण बोर्ड के कार्यों एवं शक्तियों का उल्लेख कीजिए।",
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "repeat_count": 5,
+      "badge": "sure-shot",
+      "answer_en": "**Introduction** The State Pollution Control Board (SPCB) is established under Section 4 of the Water (Prevention and Control of Pollution) Act, 1974, to manage water quality and prevent pollution at the state level. **Composition** The SPCB consists of a Chairman, members representing the state government, local authorities, and industrial interests, and a full-time Member-Secretary. **Powers of SPCB** The board has the power to inspect industrial plants, take samples of effluents, and enter any premises for the purpose of performing its functions under Section 23. **Functions of SPCB** The primary functions include: (i) Planning comprehensive programs for the prevention and control of water pollution. (ii) Advising the State Government on matters concerning water pollution. (iii) Laying down standards for sewage and trade effluents. (iv) Collecting and disseminating information regarding water pollution. **Enforcement Powers** Under Section 33, the Board can approach courts to restrain any person from causing water pollution. **Conclusion** The SPCB acts as the primary regulatory body ensuring that industrial and domestic waste does not contaminate state water bodies.",
+      "answer_hinglish": "SPCB state level par paani ko saaf rakhne ka kaam karti hai. **Summary:** 1974 Act ke under SPCB ko paani ke pollution ko rokne ki power di gayi hai. **Points:** 1. Industrial plants ko inspect karna. 2. Effluents ke samples lena. 3. State govt ko advice dena. 4. Pollution standards set karna. **Memory Hook:** 'SPCB = State Paani Control Board'. **Exam Tip:** Section 4 (Constitution) aur Section 23 (Power to inspect) mention karna zaroori hai."
+    },
+    {
+      "id": "C3",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Discuss the composition and functions of the National Green Tribunal with the help of decided cases.",
+      "question_hi": "राष्ट्रीय हरित अधिकरण के गठन तथा कार्यों की विवेचना कीजिए। निर्णित वादों की सहायता से समझाइए।",
+      "years": [
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "repeat_count": 4,
+      "badge": "sure-shot",
+      "answer_en": "**Introduction** The National Green Tribunal (NGT) was established under the National Green Tribunal Act, 2010, to provide a specialized forum for the effective and expeditious disposal of cases relating to environmental protection. **Composition** The NGT consists of a Chairperson, Judicial Members, and Expert Members. The Chairperson is appointed by the Central Government in consultation with the Chief Justice of India. **Functions and Jurisdiction** The NGT handles civil cases relating to environmental issues, including the implementation of laws listed in Schedule I of the Act. It is not bound by the Code of Civil Procedure but is guided by the principles of natural justice. **Powers** The Tribunal has the power to grant relief, compensation, and restitution for environmental damage. **Landmark Case Laws** In the Sterlite Industries case, the NGT played a crucial role in addressing industrial pollution. In the Almitra H. Patel case, the NGT has been active in monitoring solid waste management across India. **Conclusion** The NGT has significantly reduced the burden on High Courts and provided a scientific, expert-led approach to environmental litigation.",
+      "answer_hinglish": "NGT ek special court hai jo sirf environment ke cases dekhti hai. **Summary:** 2010 Act ke under bani NGT environment ke cases ko fast track karti hai. **Points:** 1. Isme judges ke saath environmental experts bhi hote hain. 2. Ye civil cases handle karti hai. 3. Natural justice ke principles par kaam karti hai. 4. Compensation aur fine lagane ki power hai. **Memory Hook:** 'NGT = Green Tribunal for Green Justice'. **Exam Tip:** 'Expert Members' ka point zaroor likhna kyunki ye normal courts se alag hai."
+    },
+    {
+      "id": "C4",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Discuss the constitutional provisions relating to the protection of the environment in India.",
+      "question_hi": "भारतीय संविधान के अंतर्गत पर्यावरण संरक्षण संबंधी प्रावधानों की विवेचना कीजिए।",
+      "years": [
+        2022,
+        2024,
+        2025
+      ],
+      "repeat_count": 3,
+      "badge": "high-chance",
+      "answer_en": "**Introduction** The Indian Constitution is one of the few in the world that explicitly incorporates provisions for environmental protection, reflecting the state's duty to protect the natural heritage.\n\n**Constitutional Mandates**\n* Article 48A (Directive Principles): Directs the State to protect and improve the environment and safeguard forests and wildlife.\n* Article 51A(g) (Fundamental Duties): Imposes a duty on every citizen to protect and improve the natural environment, including forests, lakes, rivers, and wildlife.\n* Article 21 (Right to Life): The Supreme Court has interpreted the right to a healthy environment as an integral part of the Right to Life.\n* Article 253: Empowers Parliament to make laws for implementing international environmental agreements.\n* Article 246: Distributes legislative powers between the Union and States regarding environmental subjects in the Seventh Schedule.\n\n**Landmark Case Laws**\n* M.C. Mehta v. Union of India (Oleum Gas Leak Case): Established the principle of Absolute Liability.\n* Subhash Kumar v. State of Bihar: Affirmed that the right to life includes the right to pollution-free water and air.\n\n**Conclusion** The constitutional framework provides a robust foundation for environmental jurisprudence, balancing development with ecological sustainability.",
+      "answer_hinglish": "Summary: Constitution mein environment protect karna state aur citizen dono ki zimmedari hai. Points: 1. Art 48A: State ka duty. 2. Art 51A(g): Citizen ka duty. 3. Art 21: Right to life mein clean environment shamil hai. 4. Art 253: International laws implement karna. Memory Hook: '48A-State, 51A(g)-Citizen, 21-Life'. Exam Tip: M.C. Mehta case zaroor likhna, ye environmental law ka base hai."
+    },
+    {
+      "id": "C5",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Explain the powers of the Central Government relating to the prevention, control, and abatement of environmental pollution.",
+      "question_hi": "पर्यावरण प्रदूषण के निवारण, नियंत्रण और उपशमन के सम्बन्ध में केन्द्रीय सरकार की विभिन्न शक्तियों का वर्णन कीजिए।",
+      "years": [
+        2022,
+        2026
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Introduction** The Environment (Protection) Act, 1986, empowers the Central Government to take comprehensive measures to protect and improve the quality of the environment.\n\n**Powers of Central Government**\n* Power to Set Standards: Section 3 allows the government to lay down standards for emission or discharge of environmental pollutants.\n* Power to Restrict Industries: The government can restrict areas in which industries may operate or processes may be carried out.\n* Power of Entry and Inspection: Under Section 10, authorized officers can enter any industrial premises to inspect equipment, industrial plants, or records.\n* Power to Take Samples: Section 11 empowers authorities to take samples of air, water, soil, or other substances for analysis.\n* Power to Issue Directions: Section 5 allows the government to issue directions, including closure, prohibition, or regulation of any industry or operation.\n\n**Landmark Case Laws**\n* Vellore Citizens' Welfare Forum v. Union of India: Emphasized the 'Precautionary Principle' and 'Polluter Pays Principle' under the 1986 Act.\n\n**Conclusion** The Central Government acts as the primary regulator, ensuring that industrial growth does not compromise ecological integrity.",
+      "answer_hinglish": "Summary: 1986 Act ke under Central Govt ke paas environment bachane ki power hai. Points: 1. Standards set karna. 2. Industry par restrictions lagana. 3. Inspection aur sample lena. 4. Closure order dena (Section 5). Memory Hook: '3-Standard, 5-Direction, 10-Entry, 11-Sample'. Exam Tip: Section 5 (Power to issue directions) sabse important hai, ise highlight karein."
+    },
+    {
+      "id": "B1",
+      "section": "B",
+      "marks": 10,
+      "question_en": "What are the special purposes for which the protection of forests is necessary?",
+      "question_hi": "वे क्या प्रयोजन हैं जिनके लिए वनों का संरक्षण जरूरी है?",
+      "years": [
+        2024,
+        2025,
+        2026
+      ],
+      "repeat_count": 3,
+      "badge": "high-chance",
+      "answer_en": "**Introduction** Forest conservation is vital for maintaining ecological balance and supporting biodiversity.\n\n**Special Purposes for Forest Protection**\n* Climate Regulation: Forests act as carbon sinks, mitigating global warming and regulating rainfall patterns.\n* Soil Conservation: Tree roots prevent soil erosion and maintain soil fertility, essential for agriculture.\n* Biodiversity Habitat: Forests provide essential habitats for diverse flora and fauna, preventing species extinction.\n* Water Cycle Maintenance: Forests facilitate groundwater recharge and maintain the flow of rivers.\n\n**Conclusion** Protecting forests is not just an environmental necessity but a prerequisite for human survival and sustainable development.",
+      "answer_hinglish": "Summary: Forests humare liye oxygen, pani, aur climate control ka source hain. Points: 1. Climate change rokna. 2. Soil erosion bachana. 3. Wildlife ka ghar. 4. Water cycle maintain karna. Memory Hook: 'C-S-W-B' (Climate, Soil, Water, Biodiversity). Exam Tip: Forest Conservation Act, 1980 ka mention zaroor karein."
+    },
+    {
+      "id": "B2",
+      "section": "B",
+      "marks": 10,
+      "question_en": "Discuss the objects of the constitution of an area as a National Park.",
+      "question_hi": "किसी क्षेत्र को राष्ट्रीय उद्यान गठित करने के उद्देश्यों का उल्लेख कीजिए।",
+      "years": [
+        2022,
+        2026
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Introduction** A National Park is an area of ecological, faunal, floral, or zoological importance, constituted under the Wildlife (Protection) Act, 1972, to protect and develop wildlife and its environment. **Conservation of Biodiversity** The primary object is to provide absolute protection to the habitat, ensuring that the flora and fauna thrive without human interference. All forms of exploitation, such as grazing or hunting, are strictly prohibited. **Scientific and Educational Research** National Parks serve as natural laboratories for scientific research and ecological studies. They help in understanding the complex interactions within an ecosystem, which is essential for long-term environmental sustainability. **Protection of Endangered Species** These areas are specifically designed to act as sanctuaries for endangered species, providing them with a safe breeding ground and protection from poaching or habitat destruction. **Conclusion** By designating an area as a National Park, the state ensures the preservation of natural heritage for future generations, maintaining the ecological balance of the region.",
+      "answer_hinglish": "Summary: National Park Wildlife Protection Act 1972 ke under banta hai taaki nature ko protect kiya ja sake. Points: 1. Biodiversity bachana: Plants aur animals ko safe environment dena. 2. Human interference zero: Yahan grazing ya hunting allowed nahi hoti. 3. Research: Scientists yahan study karte hain ki ecosystem kaise kaam karta hai. Memory Hook: 'National Park = Nature ka safe house'. Exam Tip: 'Absolute protection' aur 'No human activity' keywords zaroor likhein."
+    },
+    {
+      "id": "B3",
+      "section": "B",
+      "marks": 10,
+      "question_en": "Discuss the provisions of Section 133 of Cr.P.C. in relation to environmental protection.",
+      "question_hi": "पर्यावरण संरक्षण के संदर्भ में दण्ड प्रक्रिया संहिता (Cr.P.C.) की धारा 133 के उपबन्धों की व्याख्या कीजिए।",
+      "years": [
+        2022,
+        2024
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Introduction** Section 152 of the Bharatiya Nagarik Suraksha Sanhita, 2023 (formerly Section 133 of the Code of Criminal Procedure, 1973) serves as a potent tool for the abatement of public nuisances, including those causing environmental degradation. **Scope of the Provision** The provision empowers the District Magistrate or Sub-Divisional Magistrate to pass conditional orders for the removal of public nuisances. It covers obstructions, dangerous buildings, and trades or occupations injurious to the health or physical comfort of the community. **Environmental Application** Courts have interpreted this section to include air and water pollution as forms of public nuisance. It allows for immediate executive intervention to prevent harm to the environment before it becomes irreversible. **Landmark Case Laws** In *Ratlam Municipal Council v. Vardichand*, the Supreme Court held that the Magistrate must exercise powers under this section to ensure a clean environment, emphasizing that financial constraints of a municipality cannot justify public health hazards. **Conclusion** Section 152 BNSS (formerly Section 133 CrPC) remains a vital summary procedure for environmental protection, bridging the gap between executive action and judicial oversight.",
+      "answer_hinglish": "Summary: Section 152 BNSS (formerly Section 133 CrPC) Magistrate ko power deta hai public nuisance hatane ki. Environment ke case mein, agar koi factory ya activity pollution faila rahi hai, toh Magistrate order de sakta hai use band karne ka. Points: 1. Yeh ek summary power hai, yani turant action. 2. Pollution ko 'public nuisance' mana gaya hai. 3. Ratlam Municipal Council case mein SC ne kaha ki pollution rokna duty hai. Memory Hook: '152 BNSS = Public Nuisance ka khatma'. Exam Tip: Hamesha mention karein ki yeh ek 'executive' power hai, judicial nahi."
+    },
+    {
+      "id": "A1",
+      "section": "A",
+      "marks": 4,
+      "question_en": "What do you mean by Acid Rain?",
+      "question_hi": "अम्लीय वर्षा से आप क्या समझते हैं?",
+      "years": [
+        2023,
+        2025,
+        2026
+      ],
+      "repeat_count": 3,
+      "badge": "high-chance",
+      "answer_en": "**Definition** Acid rain refers to precipitation (rain, snow, or fog) that contains elevated levels of sulfuric and nitric acids, caused by the emission of sulfur dioxide and nitrogen oxides into the atmosphere. **Key Characteristics** - It is primarily caused by industrial emissions and vehicular exhaust. - It causes severe damage to aquatic life, forests, and historical monuments like the Taj Mahal. - It alters soil chemistry, leaching essential nutrients. Acid rain is a transboundary environmental issue requiring strict emission control regulations.",
+      "answer_hinglish": "Summary: Jab baarish mein pollution (sulfur aur nitrogen oxides) mil jata hai, toh woh acid ban jati hai. Points: 1. Industrial smoke aur gaadiyon ka dhuan iska main reason hai. 2. Yeh Taj Mahal jaisi buildings aur trees ko damage karti hai. 3. Pani mein milkar machliyon ko maarti hai. Memory Hook: 'Polluted air + Rain = Acid Rain'. Exam Tip: Taj Mahal ka example zaroor dein, yeh CCSU exams mein bahut popular hai."
+    },
+    {
+      "id": "A2",
+      "section": "A",
+      "marks": 4,
+      "question_en": "Define Environment.",
+      "question_hi": "पर्यावरण को परिभाषित कीजिए।",
+      "years": [
+        2022,
+        2023,
+        2025
+      ],
+      "repeat_count": 3,
+      "badge": "high-chance",
+      "answer_en": "**Definition of Environment** The term 'Environment' is derived from the French word 'Environner', meaning to surround. Under Section 2(a) of the Environment (Protection) Act, 1986, environment includes water, air, and land and the inter-relationship which exists among and between water, air, and land, and human beings, other living creatures, plants, micro-organism and property. **Key Components** * Physical components: Air, water, and soil. * Biological components: Flora, fauna, and human beings. * Interaction: The complex web of relationships between living and non-living elements. In conclusion, environment is the sum total of all external conditions and influences that affect the life and development of an organism.",
+      "answer_hinglish": "Simple Summary: Environment ka matlab hai hamare aas-paas ki sabhi cheezein jo humein effect karti hain. Points: 1. Isme air, water, land aur sabhi living organisms aate hain. 2. Ye sab ek-dusre se connected hain. Memory Hook: 'Environner' (French word) = Surroundings. Exam Tip: Section 2(a) of Environment Protection Act, 1986 zaroor likhein, ye definition ka base hai."
+    },
+    {
+      "id": "A3",
+      "section": "A",
+      "marks": 4,
+      "question_en": "What is Public Trust Doctrine?",
+      "question_hi": "जन न्यास सिद्धांत क्या है?",
+      "years": [
+        2023,
+        2024,
+        2025
+      ],
+      "repeat_count": 3,
+      "badge": "high-chance",
+      "answer_en": "**Public Trust Doctrine** The Public Trust Doctrine is a legal principle asserting that certain resources like air, sea, waters, and forests are preserved for public use and the government acts as a 'trustee' of these resources. **Core Principles** * The state cannot transfer ownership of these resources to private entities. * The state must ensure these resources are available for the general public. * It imposes a duty on the state to protect natural resources for future generations. **Landmark Case** In M.C. Mehta v. Kamal Nath (1997), the Supreme Court held that the state is the trustee of all natural resources and cannot permit commercial exploitation that harms the environment. In conclusion, this doctrine acts as a check on the state's power to alienate natural resources.",
+      "answer_hinglish": "Simple Summary: Public Trust Doctrine ka matlab hai ki nature ki kuch cheezein (jaise nadi, hawa, jungle) sarkar ki private property nahi, balki public ki amanat hain. Points: 1. Sarkar sirf 'Trustee' (rakhwala) hai, malik nahi. 2. Sarkar in resources ko private companies ko bech nahi sakti. Memory Hook: 'Trust' = Amanat. Exam Tip: M.C. Mehta v. Kamal Nath case ka naam zaroor mention karein, ye is doctrine ka sabse important case hai."
+    },
+    {
+      "id": "A4",
+      "section": "A",
+      "marks": 4,
+      "question_en": "What are the precautions to be taken before handling hazardous substances?",
+      "question_hi": "परिसंकटमय पदार्थ को संभालते समय क्या-क्या सावधानियां बरतनी चाहिए?",
+      "years": [
+        2022,
+        2026
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Precautions for Hazardous Substances** Handling hazardous substances requires strict adherence to safety protocols to prevent environmental degradation and health hazards. **Essential Precautions** * Proper Labeling: All containers must be clearly labeled with the nature of the hazard. * Storage Safety: Substances must be stored in leak-proof, fire-resistant, and secure environments. * Training: Personnel must be trained in emergency response and the use of Personal Protective Equipment (PPE). * Waste Disposal: Disposal must follow the Hazardous Waste (Management and Handling) Rules. In conclusion, strict compliance with safety standards is mandatory to mitigate risks associated with toxic materials.",
+      "answer_hinglish": "Simple Summary: Hazardous (khatarnak) chemicals ya substances ko handle karte waqt safety rules follow karna zaroori hai taaki accident na ho. Points: 1. Containers par sahi label hona chahiye. 2. Staff ko training milni chahiye. 3. Waste ko sahi tareeke se dispose karna chahiye. Memory Hook: 'Safety First' approach. Exam Tip: Hazardous Waste Management Rules ka zikr karein, ye answer ko legal weight deta hai."
+    },
+    {
+      "id": "A5",
+      "section": "A",
+      "marks": 4,
+      "question_en": "What is Radioactive Pollution?",
+      "question_hi": "रेडियोएक्टिव प्रदूषण क्या है?",
+      "years": [
+        2022,
+        2024
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Definition** Radioactive pollution is the physical pollution of living organisms and their environment as a result of the release of radioactive substances into the environment during nuclear explosions, nuclear weapons production, and testing, or accidents at nuclear power plants.\n\n**Key Characteristics**\n* It involves the emission of ionizing radiation like alpha, beta, and gamma rays.\n* It is invisible, odorless, and tasteless, making it difficult to detect without specialized equipment.\n* It causes long-term genetic mutations and severe health hazards like cancer.\n\n**Legal Framework**\n* The Atomic Energy Act, 1962, regulates the control and use of radioactive substances in India.\n* The Environment (Protection) Act, 1986, provides the overarching framework for managing hazardous substances, including radioactive waste.\n\n**Conclusion** Radioactive pollution is a critical environmental threat that requires strict regulatory oversight and international cooperation to prevent catastrophic ecological damage.",
+      "answer_hinglish": "Summary: Radioactive pollution tab hota hai jab environment mein harmful radiation release hoti hai, jaise nuclear plants ya weapons testing se. Yeh radiation dikhti nahi hai par body ke cells ko destroy kar deti hai. Points: 1. Yeh ionizing radiation (alpha, beta, gamma) emit karta hai. 2. Isse cancer aur genetic defects hote hain. 3. Atomic Energy Act, 1962 isse control karta hai. Memory Hook: 'Invisible Killer' - kyunki yeh bina dikhe DNA damage kar deta hai. Exam Tip: Answer mein Atomic Energy Act, 1962 ka zaroor mention karein, marks ache milenge."
+    }
+  ],
+  "aliases": [
+    "NS-3446",
+    "BL-6006",
+    "BL-606",
+    "606",
+    "NP-3447",
+    "ENV3447"
+  ]
+}

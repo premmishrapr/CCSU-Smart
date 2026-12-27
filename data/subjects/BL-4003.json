@@ -1,0 +1,250 @@
+{
+  "course": "BALLB",
+  "semester": 4,
+  "code": "BL-4003",
+  "title": "Political Science-IV (Indian Government and Politics)",
+  "paper_code": "NS-3438",
+  "max_marks": 100,
+  "years_covered": [
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "status": "Auto-Processed via Gemini 2.5 Flash",
+  "questions": [
+    {
+      "id": "C1",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Describe the salient features of the Constitution of India.",
+      "question_hi": "भारतीय संविधान के प्रमुख विशेषताओं का वर्णन कीजिए।",
+      "years": [
+        2023,
+        2026
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Introduction**\n\nThe Constitution of India is the supreme law of the land, drafted by the Constituent Assembly and adopted on 26th January 1950. It is a unique blend of rigidity and flexibility, drawing inspiration from various world constitutions while addressing India's socio-economic and political diversity.\n\n**1. Lengthiest Written Constitution**\n\nUnlike the unwritten British Constitution or the concise American Constitution, India's constitution is voluminous due to geographical vastness, historical legacy (Government of India Act 1935), single constitution for both Centre and States, and elaborate provisions for fundamental rights and directive principles.\n\n**2. Blend of Rigidity and Flexibility**\n\nIt balances stability with adaptability. Certain provisions require a simple majority, while others require a special majority of Parliament plus ratification by half of the state legislatures (Article 368).\n\n**3. Federal System with Unitary Bias**\n\nIt establishes a dual polity (Centre and States) with supreme authority of the Constitution, distribution of powers, and independent judiciary, yet exhibits strong centralizing features during emergencies.\n\n**4. Fundamental Rights and Directive Principles**\n\nPart III guarantees enforceable Fundamental Rights (Articles 12-35) ensuring political democracy, while Part IV contains non-enforceable Directive Principles of State Policy (Articles 36-51) aiming for socio-economic democracy.\n\n**5. Independent Judiciary and Parliamentary Sovereignty**\n\nIt creates an integrated, independent judicial system with powers of judicial review, while adopting the British model of a parliamentary form of government where executive is accountable to the legislature.\n\n**Landmark Case Laws/Examples**\n\nIn *Kesavananda Bharati v. State of Kerala (1973)*, the Supreme Court held that the basic structure of the Constitution is unalterable, establishing judicial review over constitutional amendments.\n\n**Conclusion**\n\nThe salient features collectively ensure that the Indian Constitution remains a living, dynamic instrument capable of safeguarding democratic ideals, federal balance, and citizen liberties.",
+      "answer_hinglish": "**2-Minute Breakdown**\n\n**Simple Summary**\nIndian Constitution world ka sabse lamba, written constitution hai jo rigidity aur flexibility ka mix hai, federal structure ke sath unitary bias rakhta hai.\n\n*   **Lengthiest Document**: Historical background aur vast diversity ki wajah se detailed hai.\n*   **Rigid + Flexible**: Article 368 ke tahat kuch provisions easily amend hote hain, kuch ke liye special majority chahiye.\n*   **Fundamental Rights & DPSP**: Citizen ke rights aur state ke welfare goals ko define karta hai.\n*   **Independent Judiciary**: Supreme Court constitution aur rights ki raksha karta hai.\n\n**Memory Hook**\n\"LL-FR-FI-JS\" -> Lengthiest, Rigid/Flexible, Federal with Unitary, Fundamental Rights, Integrated Judiciary.\n\n**Exam Tip**\nIntroduction me date of adoption aur *Kesavananda Bharati* case zaroor mention karein."
+    },
+    {
+      "id": "C2",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Discuss the main characteristics of the Government of India Act 1935.",
+      "question_hi": "1935 के भारत शासन अधिनियम की मुख्य विशेषताएँ बतलाइए।",
+      "years": [
+        2022,
+        2025
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Introduction**\n\nThe Government of India Act 1935 was a landmark legislation passed by the British Parliament. It served as a blueprint for the present-day Constitution of India, providing the institutional framework, administrative details, and federal structure that independent India largely adopted.\n\n**1. Establishment of All-India Federation**\n\nIt proposed an All-India Federation comprising British Indian provinces and Princely States. However, since joining was optional for princely states, the federation never came into existence.\n\n**2. Provincial Autonomy**\n\nIt abolished dyarchy at the provincial level and introduced provincial autonomy. Provinces were granted independent legislative and executive powers within their defined spheres, ending rigorous central control.\n\n**3. Dyarchy at the Centre**\n\nAlthough provincial dyarchy was removed, it was introduced at the federal level. Federal subjects were divided into 'reserved' (administered by the Governor-General) and 'transferred' (administered by ministers responsible to the legislature).\n\n**4. Bicameralism at the Centre**\n\nIt introduced bicameralism in the central legislature, consisting of the Federal Assembly and the Council of States, setting the precedent for Lok Sabha and Rajya Sabha.\n\n**5. Division of Powers**\n\nPowers were divided into three lists: Federal List, Provincial List, and Concurrent List. Residuary powers were vested in the Governor-General.\n\n**6. Establishment of Federal Court**\n\nThe Act provided for the establishment of a Federal Court, which was set up in 1937 as an appellate authority over high courts and interpreter of the Act.\n\n**Landmark Case Laws/Examples**\n\nThe structural and administrative framework of modern Indian federalism heavily borrows from this Act, making it historically significant in constitutional law.\n\n**Conclusion**\n\nDespite its limitations and imperialistic safeguards, the Government of India Act 1935 laid the solid constitutional foundation upon which modern Indian democracy was built.",
+      "answer_hinglish": "**2-Minute Breakdown**\n\n**Simple Summary**\n1935 Act British India ka sabse bada law tha jismein modern Indian Constitution ke bohot saare features (jaise Federal system, Provincial Autonomy) adopt kiye gaye.\n\n*   **Federal Proposal**: Provinces aur princely states ko mila kar federation banana tha.\n*   **Provincial Autonomy**: Provinces ko apne area me free decision-making di gayi.\n*   **Centre Dyarchy**: Center me subjects ko reserved aur transferred me divide kiya.\n*   **Bicameralism**: Do sadan (Federal Assembly aur Council of States).\n\n**Memory Hook**\n\"AP-FD-BC\" -> All-India Federation, Provincial Autonomy, Federal Dyarchy, Bicameralism, Court.\n\n**Exam Tip**\nHighlight karein ki modern constitution ka lagbhag 70% dhancha isi act se liya gaya hai."
+    },
+    {
+      "id": "C3",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Discuss the powers and functions of the President of India.",
+      "question_hi": "भारत के राष्ट्रपति की शक्तियों एवं कार्यों का वर्णन कीजिए।",
+      "years": [
+        2024,
+        2026
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Introduction**\n\nThe President of India is the executive head of the Union under Article 52. All executive actions of the Government of India are formally taken in his name. Though vested with vast constitutional powers, he functions as a constitutional nominal head, acting on the aid and advice of the Council of Ministers.\n\n**1. Executive Powers**\n\nAll executive actions are taken in his name. He appoints the Prime Minister, Union Ministers, Governors of States, the Attorney General, and members of constitutional bodies like the UPSC and Election Commission.\n\n**2. Legislative Powers**\n\nHe summons and prorogues Parliament and can dissolve the Lok Sabha. He nominates 12 members to the Rajya Sabha and 2 to the Lok Sabha (historically). No bill becomes an act without his assent, and he possesses ordinance-making power under Article 123.\n\n**3. Financial Powers**\n\nMoney bills can be introduced in Parliament only with his prior recommendation. He constitutes the Finance Commission every five years and controls the Contingency Fund of India.\n\n**4. Judicial Powers**\n\nHe appoints the Chief Justice and judges of the Supreme Court and High Courts. Under Article 72, he has wide pardoning powers, including reprieve, remission, commutation, and pardon for death sentences.\n\n**5. Emergency Powers**\n\nHe is empowered to declare three types of emergencies: National Emergency (Article 352), President's Rule in States (Article 356), and Financial Emergency (Article 360).\n\n**6. Diplomatic and Military Powers**\n\nHe represents India in international forums, negotiates treaties (subject to ratification), and is the Supreme Commander of the Armed Forces.\n\n**Landmark Case Laws/Examples**\n\nIn *Samsher Singh v. State of Punjab (1974)*, the Supreme Court ruled that the President and Governors must exercise their formal powers on the aid and advice of the Cabinet, except in rare discretionary situations.\n\n**Conclusion**\n\nThe President acts as the defender of the Constitution, unifying symbol of the nation, and the formal guardian of democratic governance in India.",
+      "answer_hinglish": "**2-Minute Breakdown**\n\n**Simple Summary**\nPresident India ke nominal head hain, lekin unke paas executive, legislative, financial, judicial, aur emergency powers ka vast umbrella hota hai.\n\n*   **Executive**: PM aur ministers ki appointment.\n*   **Legislative**: Parliament ko summon karna, bills ko assent dena, Article 123 ke tahat Ordinance.\n*   **Judicial**: Article 72 ke tahat pardoning power (maafi dena).\n*   **Emergency**: National, State, aur Financial emergency lagana.\n\n**Memory Hook**\n\"ELF-JED\" -> Executive, Legislative, Financial, Judicial, Emergency, Diplomatic/Military.\n\n**Exam Tip**\nArticle 74 yaad rakhein jo kehta hai ki President Council of Ministers ki advice par kaam karte hain."
+    },
+    {
+      "id": "C4",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Critically examine the Centre-State relations in India.",
+      "question_hi": "भारत में केन्द्र-राज्य सम्बन्धों का आलोचनात्मक रूप से परीक्षण व्याख्या कीजिए।",
+      "years": [
+        2023,
+        2025,
+        2026
+      ],
+      "repeat_count": 3,
+      "badge": "high-chance",
+      "answer_en": "**Introduction**\n\nIndian federalism establishes a unique dynamic between the Union government and the states. Detailed in Part XI of the Constitution (Articles 245–263), Centre-State relations are categorized into Legislative, Administrative, and Financial relations, often leaning towards centralization to preserve national integrity.\n\n**1. Legislative Relations (Articles 245-255)**\n\nLegislative subjects are divided into Union List, State List, and Concurrent List via the Seventh Schedule. Parliament holds overriding power on the Concurrent List, and Parliament can legislate on State List subjects under exceptional circumstances (e.g., Article 249 national interest).\n\n**2. Administrative Relations (Articles 256-263)**\n\nThe Centre exercises administrative control over states by directing executive power execution, utilizing All-India Services (IAS, IPS), and through the office of the Governor appointed by the President.\n\n**3. Financial Relations (Articles 268-293)**\n\nStates depend heavily on central tax revenues and grants-in-aid. While taxes are distributed through recommendations of the Finance Commission, fiscal centralization has often led to financial friction.\n\n**4. Areas of Conflict and Friction**\n\nKey areas of political tension include the partisan role of Governors, arbitrary imposition of President's Rule (Article 356), misuse of central investigative agencies, and allocation of central funds.\n\n**5. Commissions for Reform**\n\nTo address structural imbalances, prominent commissions like the Sarkaria Commission (1983) and Punchhi Commission (2007) recommended strengthening cooperative federalism and restricting unilateral central interference.\n\n**Landmark Case Laws/Examples**\n\nIn *S.R. Bommai v. Union of India (1994)*, the Supreme Court curbed the arbitrary use of Article 356, ruling that secularism is a basic feature and floor test is the proper method to check majority support.\n\n**Conclusion**\n\nWhile centralization is necessary for national unity, sustainable federalism requires fostering 'cooperative federalism' where Centre and States act as partners rather than adversaries.",
+      "answer_hinglish": "**2-Minute Breakdown**\n\n**Simple Summary**\nCentre-State relations me Legislative, Administrative aur Financial powers ki division hoti hai. Centre thoda powerful hai, jisse kai baar states ke sath conflict hota hai.\n\n*   **Legislative**: 3 Lists (Union, State, Concurrent) with Centre overriding power.\n*   **Administrative**: Governors aur All India Services (IAS/IPS) ke through central control.\n*   **Financial**: States ki central funding par dependence.\n*   **Conflicts**: Article 356 ka misuse aur Governor ka role.\n\n**Memory Hook**\n\"LAF-CC\" -> Legislative, Administrative, Financial, Conflicts, Commissions (Sarkaria/Punchhi).\n\n**Exam Tip**\n*S.R. Bommai case* zaroor cite karein jab Article 356 (President's Rule) ki baat ho."
+    },
+    {
+      "id": "C5",
+      "section": "C",
+      "marks": 20,
+      "question_en": "What are Directive Principles of State Policy? What have been the challenges to their implementation?",
+      "question_hi": "राज्य के नीति निर्देशक सिद्धान्त किसे कहते हैं? उनके कार्यान्वयन से संबंधित का चुनौतियाँ रही हैं?",
+      "years": [
+        2022,
+        2024,
+        2026
+      ],
+      "repeat_count": 3,
+      "badge": "high-chance",
+      "answer_en": "**Introduction**\n\nEnshrined in Part IV of the Constitution (Articles 36–51), the Directive Principles of State Policy (DPSP) are guidelines borrowed from the Irish Constitution. They direct the state to establish a social and economic democracy, aiming to create a welfare state.\n\n**1. Nature and Characteristics of DPSP**\n\nDPSPs are non-justiciable (cannot be enforced in courts under Article 37), yet they are fundamental in the governance of the country. They cover socialistic, Gandhian, and liberal-intellectual principles.\n\n**2. Key Objectives and Directives**\n\nThey direct the state towards securing a socialist order, equitable distribution of wealth, equal pay for equal work, right to work, education, public assistance, and promotion of international peace and panchayati raj.\n\n**3. Challenges to Implementation**\n\n*   **Financial Constraints**: India's economic limitations during early decades prevented immediate realization of full welfare measures like universal social security.\n*   **Non-Justiciable Nature**: Since citizens cannot approach courts to enforce them, governments often relegate them to lower policy priorities.\n*   **Social and Political Impediments**: Deep-rooted caste systems, regressive traditions, and political unwillingness delayed uniform civil code and radical land reforms.\n*   **Federal Limitations**: Implementation often depends on state governments' administrative and fiscal capacities.\n\n**4. Legislative and Judicial Steps Taken**\n\nDespite challenges, landmark measures like the Panchayati Raj Act (73rd Amendment), MGNREGA, and Right to Education (Article 21A, originating from DPSP) successfully implemented several directives.\n\n**Landmark Case Laws/Examples**\n\nIn *Minerva Mills v. Union of India (1980)*, the Supreme Court held that the Indian Constitution is founded on the bedrock of the balance between Fundamental Rights and DPSP, both complementing each other.\n\n**Conclusion**\n\nAlthough non-enforceable, DPSPs serve as a moral compass and programmatic manifesto for successive governments to achieve socio-economic justice.",
+      "answer_hinglish": "**2-Minute Breakdown**\n\n**Simple Summary**\nDPSP Part IV (Articles 36-51) me diye gaye guidelines hain jo state ko welfare state banane ke liye direct karte hain. Ye non-justiciable hain (courts me enforce nahi ho sakte).\n\n*   **Non-Justiciable**: Court me case nahi kar sakte agar DPSP implement na ho.\n*   **Welfare Focus**: Equal pay, free education, panchayats, economic justice.\n*   **Challenges**: Paisa ki kami, political willpower ki kami, aur social barriers.\n*   **Success**: MGNREGA aur 73rd Amendment DPSP ke implementation ke examples hain.\n\n**Memory Hook**\n\"WFN-CSI\" -> Welfare nature, Financial constraints, Non-justiciable, Challenges, Implementation steps.\n\n**Exam Tip**\n*Minerva Mills case* cite karein jo Fundamental Rights aur DPSP ke balance ko explain karta hai."
+    },
+    {
+      "id": "C6",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Write an essay on the composition and powers of the Supreme Court of India.",
+      "question_hi": "भारत में सर्वोच्च न्यायालय की संरचना और शक्तियों पर एक लेख लिखें।",
+      "years": [
+        2024,
+        2025,
+        2026
+      ],
+      "repeat_count": 3,
+      "badge": "high-chance",
+      "answer_en": "**Introduction**\n\nThe Supreme Court of India is the apex judicial body and the final interpreter of the Constitution. Established under Article 124, it forms the cornerstone of India's integrated judicial system, safeguarding fundamental rights and maintaining federal equilibrium.\n\n**1. Composition and Appointment**\n\nThe Supreme Court consists of the Chief Justice of India (CJI) and other judges (currently sanctioned strength is 34). Judges are appointed by the President through the Collegium System. Qualifications include being a high court judge for 5 years, an advocate for 10 years, or a distinguished jurist.\n\n**2. Original Jurisdiction (Article 131)**\n\nIt handles disputes arising between the Centre and one or more States, or between two or more States, acting as a federal court.\n\n**3. Writ and Appellate Jurisdiction (Articles 32, 132-136)**\n\nIt issues writs (habeas corpus, mandamus, certiorari, prohibition, quo-warranto) for enforcing Fundamental Rights under Article 32. It hears appeals from High Courts in constitutional, civil, and criminal matters, along with special leave petitions.\n\n**4. Advisory Jurisdiction (Article 143)**\n\nThe President can seek the Supreme Court's legal opinion on any question of law or public importance.\n\n**5. Court of Record and Judicial Review**\n\nIts judgments are recorded for perpetual memory and legal precedent. It possesses the power of Judicial Review (Article 13) to invalidate legislative enactments violating the Constitution.\n\n**Landmark Case Laws/Examples**\n\nIn *Kesavananda Bharati v. State of Kerala (1973)*, the Supreme Court exercised judicial review to establish the Basic Structure doctrine, protecting the core tenets of the Constitution.\n\n**Conclusion**\n\nThe Supreme Court stands as a fearless guardian of civil liberties, democracy, and constitutional supremacy in India.",
+      "answer_hinglish": "**2-Minute Breakdown**\n\n**Simple Summary**\nSupreme Court India ka sabse bada court hai jo Article 124 ke tahat banta hai. Iske paas original, appellate, advisory aur writ powers hoti hain.\n\n*   **Composition**: CJI + 34 judges, appointed via Collegium system.\n*   **Original Jurisdiction**: Centre-State disputes.\n*   **Writ Jurisdiction**: Article 32 ke tahat Fundamental Rights protect karna.\n*   **Advisory**: President ko legal matters me advice dena (Article 143).\n\n**Memory Hook**\n\"COW-A-JR\" -> Composition, Original, Writ, Advisory, Judicial Review.\n\n**Exam Tip**\nArticle 32 aur Article 143 mention karna mat bhuliyega exam me."
+    },
+    {
+      "id": "B1",
+      "section": "B",
+      "marks": 10,
+      "question_en": "What is Right to Constitutional Remedies?",
+      "question_hi": "'संवैधानिक उपचारों का अधिकार' क्या है?",
+      "years": [
+        2023,
+        2026
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Introduction**\n\nArticle 32 of the Constitution provides the Right to Constitutional Remedies, described by Dr. B.R. Ambedkar as the \"heart and soul of the Constitution.\" It gives citizens the right to move the Supreme Court directly for the enforcement of Fundamental Rights.\n\n**Key Aspects**\n\n*   **Writs Issued**: The Supreme Court (Article 32) and High Courts (Article 226) can issue five writs: Habeas Corpus, Mandamus, Prohibition, Certiorari, and Quo-Warranto.\n*   **Guarantee**: It makes fundamental rights enforceable and meaningful by providing a direct judicial remedy against state infringement.\n\n**Conclusion**\n\nWithout Article 32, fundamental rights would remain mere pious declarations without teeth.",
+      "answer_hinglish": "**2-Minute Breakdown**\n\n**Simple Summary**\nArticle 32 ko Dr. Ambedkar ne \"Heart and Soul\" kaha hai. Iske zariye citizens apne Fundamental Rights violate hone par seedhe Supreme Court ja sakte hain.\n\n*   **5 Writs**: Court 5 tarah ke orders (writs) jaari karta hai rights bachane ke liye.\n*   **Guarantee**: Ye ensure karta hai ki rights sirf paper par na rahein.\n\n**Memory Hook**\n\"Article 32 = Heart & Soul + 5 Writs\".\n\n**Exam Tip**\nDr. Ambedkar ka quote zaroor likhein answer me."
+    },
+    {
+      "id": "B2",
+      "section": "B",
+      "marks": 10,
+      "question_en": "Write a short note on Fundamental Duties.",
+      "question_hi": "मौलिक कर्तव्यों पर एक संक्षिप्त टिप्पणी लिखिए।",
+      "years": [
+        2023,
+        2025
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Introduction**\n\nAdded to Part IV-A (Article 51A) of the Constitution by the 42nd Amendment Act 1976 upon the recommendation of the Swaran Singh Committee, Fundamental Duties serve as a moral reminder to citizens of their responsibilities toward the nation.\n\n**Key Aspects**\n\n*   **Nature**: Originally 10, now 11 duties (including education for children aged 6-14 added by the 86th Amendment 2002).\n*   **Non-Justiciable**: Like DPSP, they are non-enforceable by courts, but Parliament can provide legal penalties for their violation (e.g., Prevention of Insults to National Honour Act).\n\n**Conclusion**\n\nRights and duties are two sides of the same coin; Fundamental Duties cultivate civic consciousness and patriotism.",
+      "answer_hinglish": "**2-Minute Breakdown**\n\n**Simple Summary**\nFundamental Duties Part IV-A (Article 51A) me 42nd Amendment 1976 ke through add ki gayi thi (Swaran Singh Committee ki recommendation par).\n\n*   **Total Duties**: Ab 11 duties hain (pehle 10 thi).\n*   **Non-Justiciable**: Courts me directly enforce nahi hoti.\n\n**Memory Hook**\n\"Article 51A = Swaran Singh + 42nd Amendment + 11 Duties\".\n\n**Exam Tip**\nMention karein ki ye duties citizens ko unke desh ke prati kartavya yaad dilati hain."
+    },
+    {
+      "id": "B3",
+      "section": "B",
+      "marks": 10,
+      "question_en": "What is Public Interest Litigation?",
+      "question_hi": "जनहित याचिका क्या है?",
+      "years": [
+        2024,
+        2026
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Introduction**\n\nPublic Interest Litigation (PIL) is a relaxation of the traditional rule of 'locus standi', allowing any public-spirited individual or organization to approach the court on behalf of marginalized or aggrieved persons whose rights are violated.\n\n**Key Aspects**\n\n*   **Judicial Innovation**: Pioneered by Justices P.N. Bhagwati and V.R. Krishna Iyer in the early 1980s.\n*   **Scope**: Used for environmental protection, bonded labor, prison reforms, human rights, and consumer protection.\n\n**Conclusion**\n\nPIL has democratized access to justice, transforming the Supreme Court into a protector of the poor and voiceless.",
+      "answer_hinglish": "**2-Minute Breakdown**\n\n**Simple Summary**\nPIL ka matlab hai ki agar kisi gareeb ya majboor insaan ke rights violate ho rahe hain aur wo court nahi ja sakta, toh koi bhi doosra insaan uske behalf par petition file kar sakta hai.\n\n*   **Locus Standi Relaxed**: Affected party hona zaroori nahi hai.\n*   **Pioneers**: Justices P.N. Bhagwati aur V.R. Krishna Iyer.\n\n**Memory Hook**\nPIL = Public Welfare + Any person can file + Justice for poor.\n\n**Exam Tip**\nJustice P.N. Bhagwati ka naam zaroor mention karein."
+    },
+    {
+      "id": "B4",
+      "section": "B",
+      "marks": 10,
+      "question_en": "What is the relationship between Fundamental Rights and Directive Principles?",
+      "question_hi": "मौलिक अधिकारों और नीति निर्देशक सिद्धांतों के बीच का संबंध है?",
+      "years": [
+        2022,
+        2025,
+        2026
+      ],
+      "repeat_count": 3,
+      "badge": "high-chance",
+      "answer_en": "**Introduction**\n\nFundamental Rights (Part III) and Directive Principles of State Policy (Part IV) form the \"conscience of the Constitution.\" While fundamental rights ensure political democracy, directive principles aim for socio-economic democracy.\n\n**Key Aspects**\n\n*   **Conflict vs. Harmony**: Initially, courts held that Fundamental Rights override DPSP. However, later jurisprudence established that both complement each other.\n*   **Landmark Balance**: In *Minerva Mills v. Union of India (1980)*, the Supreme Court ruled that Fundamental Rights and DPSP are like two wheels of a chariot, neither being superior.\n\n**Conclusion**\n\nBoth are essential for achieving the holistic vision of the Indian Constitution, combining individual liberty with social justice.",
+      "answer_hinglish": "**2-Minute Breakdown**\n\n**Simple Summary**\nFundamental Rights aur DPSP ek doosre ke पूरक (complementary) hain. FR political democracy dete hain aur DPSP social-economic democracy.\n\n*   **Chariot Wheels**: Dono rath ke do pahiye hain.\n*   **Minerva Mills Case**: Supreme Court ne kaha dono me balance zaroori hai.\n\n**Memory Hook**\nFR + DPSP = Political + Social Justice = Balanced Constitution.\n\n**Exam Tip**\nChariot wheels metaphor aur *Minerva Mills case* zaroor likhein."
+    },
+    {
+      "id": "A1",
+      "section": "A",
+      "marks": 4,
+      "question_en": "What is Judicial Review?",
+      "question_hi": "न्यायिक पुनर्विलोकन का अर्थ बताइए।",
+      "years": [
+        2022,
+        2024
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Introduction and Definition**\n\nJudicial Review is the power of the judiciary (Supreme Court and High Courts) to examine the constitutional validity of legislative enactments and executive orders. If found violative of the Constitution (e.g., Fundamental Rights), they can be declared null and void under Article 13.\n\n**Conclusion**\n\nIt ensures constitutional supremacy and prevents the legislature from enacting arbitrary laws.",
+      "answer_hinglish": "**2-Minute Breakdown**\n\n**Simple Summary**\nJudicial Review wo power hai jisse court kisi bhi law ya order ko check karta hai ki wo constitution ke against toh nahi hai. Agar hai toh use cancel kiya ja sakta hai (Article 13).\n\n**Memory Hook**\nJudicial Review = Checking laws for constitutionality."
+    },
+    {
+      "id": "A2",
+      "section": "A",
+      "marks": 4,
+      "question_en": "Functions of the Speaker of Lok Sabha.",
+      "question_hi": "लोक सभा अध्यक्ष के कार्य।",
+      "years": [
+        2022,
+        2023,
+        2025
+      ],
+      "repeat_count": 3,
+      "badge": "high-chance",
+      "answer_en": "**Introduction and Functions**\n\nThe Speaker of the Lok Sabha is the presiding officer of the lower house of Parliament.\n\n*   **Maintaining Order**: Presides over house meetings and maintains quorum and discipline.\n*   **Money Bill Certification**: Decides whether a bill is a Money Bill under Article 110.\n*   **Casting Vote**: Exercises a casting vote in the case of a tie.\n\n**Conclusion**\n\nThe Speaker acts as the impartial guardian of the dignity and rights of the House.",
+      "answer_hinglish": "**2-Minute Breakdown**\n\n**Simple Summary**\nSpeaker Lok Sabha ki meeting conduct karta hai, order maintain karta hai, aur decide karta hai ki koi bill Money Bill hai ya nahi (Article 110).\n\n**Memory Hook**\nSpeaker = Preside + Money Bill decider + Casting vote."
+    },
+    {
+      "id": "A3",
+      "section": "A",
+      "marks": 4,
+      "question_en": "What do you mean by 'Republic'?",
+      "question_hi": "'गणराज्य' से आप क्या समझते हैं?",
+      "years": [
+        2022
+      ],
+      "repeat_count": 1,
+      "badge": "important",
+      "answer_en": "**Introduction and Definition**\n\nA 'Republic' means that the head of the state is democratically elected by the people for a fixed term, rather than occupying a position by hereditary succession (unlike a monarchy).\n\n**Conclusion**\n\nIndia is a republic because its President is indirectly elected by citizens through their representatives.",
+      "answer_hinglish": "**2-Minute Breakdown**\n\n**Simple Summary**\nRepublic ka matlab hai ki desh ka mukhya (head of state) elected hota hai, raja ya rani ki tarah hereditary (khandani) nahi.\n\n**Memory Hook**\nRepublic = Elected Head (No Monarchy)."
+    },
+    {
+      "id": "A4",
+      "section": "A",
+      "marks": 4,
+      "question_en": "Methods of acquiring citizenship.",
+      "question_hi": "नागरिकता प्राप्त करने की विधियाँ।",
+      "years": [
+        2024
+      ],
+      "repeat_count": 1,
+      "badge": "important",
+      "answer_en": "**Introduction and Methods**\n\nUnder the Citizenship Act 1955, Indian citizenship can be acquired through five methods:\n\n*   **Birth**: Born in India.\n*   **Descent**: Born to Indian parents abroad.\n*   **Registration**: Applying after fulfilling residency criteria.\n*   **Naturalization**: By residing in India for a specific period and meeting requirements.\n*   **Incorporation of Territory**: Acquisition of foreign territory by India.\n\n**Conclusion**\n\nThese provisions regulate citizenship in Part II of the Constitution.",
+      "answer_hinglish": "**2-Minute Breakdown**\n\n**Simple Summary**\nCitizenship Act 1955 ke tahat 5 tarah se citizenship milti hai: Birth, Descent, Registration, Naturalization, aur Territory incorporation.\n\n**Memory Hook**\n\"BD-RNT\" -> Birth, Descent, Registration, Naturalization, Territory."
+    },
+    {
+      "id": "A5",
+      "section": "A",
+      "marks": 4,
+      "question_en": "When president of India call for ordinance?",
+      "question_hi": "राष्ट्रपति अध्यादेश कब जारी करते हैं?",
+      "years": [
+        2025
+      ],
+      "repeat_count": 1,
+      "badge": "important",
+      "answer_en": "**Introduction and Context**\n\nUnder Article 123 of the Constitution, the President can promulgate an ordinance when both Houses of Parliament are not in session and immediate legislative action is required.\n\n**Conclusion**\n\nAn ordinance has the same force as an act of Parliament but must be approved within six weeks of Parliament reassembling.",
+      "answer_hinglish": "**2-Minute Breakdown**\n\n**Simple Summary**\nJab Parliament session me na ho aur urgent law ki zaroorat ho, toh President Article 123 ke tahat Ordinance (adhyadesh) jaari karte hain.\n\n**Memory Hook**\nArticle 123 = President Ordinance power when Parliament is in recess."
+    }
+  ],
+  "aliases": [
+    "NS-3438",
+    "403",
+    "BL-403"
+  ]
+}

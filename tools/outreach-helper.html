@@ -1,0 +1,723 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>CCSU Smart — Manual Outreach Helper (Local Only)</title>
+  <style>
+    :root {
+      --indigo-950: #151d3b;
+      --indigo-900: #1e2952;
+      --indigo-800: #312e81;
+      --indigo-100: #e0e7ff;
+      --indigo-50: #eef2ff;
+      --bg-page: #f4f6fb;
+      --bg-surface: #ffffff;
+      --bg-alt: #f8fafc;
+      --text: #0f172a;
+      --muted: #475569;
+      --soft: #64748b;
+      --border: #e2e8f0;
+      --border-strong: #cbd5e1;
+      --ok-bg: #ecfdf5;
+      --ok-border: #6ee7b7;
+      --ok-text: #065f46;
+      --wa-bg: #f0fdf4;
+      --wa-border: #86efac;
+      --wa-text: #166534;
+      --tg-bg: #eff6ff;
+      --tg-border: #93c5fd;
+      --tg-text: #1d4ed8;
+      --warn-bg: #fffbeb;
+      --warn-border: #fde68a;
+      --warn-text: #92400e;
+      --radius: 10px;
+      --radius-sm: 7px;
+      --font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body {
+      margin: 0; padding: 0;
+      background: var(--bg-page);
+      color: var(--text);
+      font-family: var(--font);
+      font-size: 14.5px;
+      line-height: 1.5;
+    }
+    .container { max-width: 1220px; margin: 0 auto; padding: 0 18px; }
+    header {
+      background: var(--indigo-900);
+      color: #fff;
+      padding: 18px 0;
+      border-bottom: 3px solid var(--indigo-800);
+    }
+    .header-inner {
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px;
+    }
+    .brand { font-size: 1.2rem; font-weight: 700; letter-spacing: -0.01em; }
+    .brand-sub { font-size: 0.82rem; color: #cbd5e1; margin-top: 2px; }
+    .badge-local {
+      display: inline-block; font-size: 0.75rem; font-weight: 600;
+      background: rgba(255,255,255,0.14); border: 1px solid rgba(255,255,255,0.28);
+      padding: 4px 10px; border-radius: 999px; color: #fff;
+    }
+    .safety-banner {
+      background: var(--warn-bg); border-bottom: 1px solid var(--warn-border);
+      color: var(--warn-text); font-size: 0.83rem; padding: 9px 0;
+    }
+    main { padding: 20px 0 40px; display: flex; flex-direction: column; gap: 22px; }
+    section.card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px 20px;
+    }
+    .sec-head {
+      display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px;
+      margin-bottom: 14px;
+    }
+    h2 { margin: 0; font-size: 1.08rem; color: var(--indigo-900); }
+    .hint { font-size: 0.82rem; color: var(--soft); margin: 0; }
+    .launcher-groups {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px;
+    }
+    .launcher-box {
+      border: 1px solid var(--border); border-radius: var(--radius-sm);
+      background: var(--bg-alt); padding: 12px;
+      display: flex; flex-direction: column; gap: 8px;
+    }
+    .launcher-box h3 {
+      margin: 0; font-size: 0.86rem; color: var(--indigo-900);
+      text-transform: uppercase; letter-spacing: 0.03em;
+    }
+    .launcher-item {
+      display: flex; align-items: center; gap: 6px;
+      background: #fff; border: 1px solid var(--border); border-radius: 6px; padding: 6px 8px;
+    }
+    .launcher-link {
+      flex: 1; text-decoration: none; color: var(--indigo-800); font-size: 0.81rem;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      word-break: break-word;
+    }
+    .launcher-link:hover { text-decoration: underline; }
+    .hub-pills {
+      display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; padding-top: 12px;
+      border-top: 1px dashed var(--border-strong);
+    }
+    .hub-pill {
+      display: inline-flex; align-items: center; gap: 5px;
+      padding: 4px 10px; border-radius: 999px; font-size: 0.78rem;
+      border: 1px solid var(--border-strong); background: #fff; color: var(--indigo-900);
+      text-decoration: none; cursor: pointer;
+    }
+    .hub-pill:hover { background: var(--indigo-50); border-color: var(--indigo-800); }
+    .controls {
+      display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-bottom: 14px;
+    }
+    .input, .select, textarea {
+      font: inherit; color: var(--text); background: #fff;
+      border: 1px solid var(--border-strong); border-radius: 6px; padding: 7px 10px;
+    }
+    .input:focus, .select:focus, textarea:focus {
+      outline: 2px solid var(--indigo-100); border-color: var(--indigo-800);
+    }
+    .search-input { flex: 1; min-width: 220px; }
+    .pill-bar { display: flex; flex-wrap: wrap; gap: 6px; }
+    .filter-pill {
+      border: 1px solid var(--border-strong); background: #fff; color: var(--muted);
+      padding: 5px 11px; border-radius: 999px; font-size: 0.8rem; font-weight: 600;
+      cursor: pointer;
+    }
+    .filter-pill.active {
+      background: var(--indigo-900); border-color: var(--indigo-900); color: #fff;
+    }
+    .cards-grid {
+      display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 12px;
+    }
+    .share-card {
+      border: 1px solid var(--border); border-radius: var(--radius-sm);
+      background: #fff; padding: 13px; display: flex; flex-direction: column; gap: 8px;
+    }
+    .share-card.priority {
+      border-color: #a5b4fc; background: #fafbff;
+    }
+    .card-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 8px; }
+    .code-badge {
+      display: inline-block; font-size: 0.76rem; font-weight: 700;
+      background: var(--indigo-50); color: var(--indigo-800);
+      border: 1px solid var(--indigo-100); padding: 2px 7px; border-radius: 5px;
+    }
+    .priority-tag {
+      font-size: 0.7rem; font-weight: 700; color: #9a3412;
+      background: #ffedd5; border: 1px solid #fdba74; padding: 2px 6px; border-radius: 999px;
+      white-space: nowrap;
+    }
+    .card-title { font-weight: 600; font-size: 0.92rem; color: var(--text); margin: 0; }
+    .card-meta { font-size: 0.77rem; color: var(--soft); }
+    .card-url {
+      font-size: 0.75rem; color: var(--indigo-800); text-decoration: none;
+      word-break: break-all; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    }
+    .card-url:hover { text-decoration: underline; }
+    .msg-box {
+      width: 100%; min-height: 92px; resize: vertical;
+      font-size: 0.8rem; line-height: 1.45; background: var(--bg-alt);
+    }
+    .btn-row { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 4px;
+      font: inherit; font-size: 0.79rem; font-weight: 600;
+      padding: 6px 10px; border-radius: 6px; border: 1px solid var(--border-strong);
+      background: #fff; color: var(--text); cursor: pointer; text-decoration: none;
+      white-space: nowrap;
+    }
+    .btn:hover { background: var(--bg-alt); }
+    .btn-primary { background: var(--indigo-900); border-color: var(--indigo-900); color: #fff; }
+    .btn-primary:hover { background: var(--indigo-950); }
+    .btn-wa { background: var(--wa-bg); border-color: var(--wa-border); color: var(--wa-text); }
+    .btn-wa:hover { background: #dcfce7; }
+    .btn-tg { background: var(--tg-bg); border-color: var(--tg-border); color: var(--tg-text); }
+    .btn-tg:hover { background: #dbeafe; }
+    .btn-ok { background: var(--ok-bg); border-color: var(--ok-border); color: var(--ok-text); }
+    .btn-xs { font-size: 0.73rem; padding: 3px 7px; }
+    .btn-danger { color: #991b1b; border-color: #fecaca; background: #fef2f2; }
+    .btn-danger:hover { background: #fee2e2; }
+    .tracker-form {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 10px;
+      margin-bottom: 12px; align-items: end;
+    }
+    .field { display: flex; flex-direction: column; gap: 4px; }
+    .field label { font-size: 0.76rem; font-weight: 600; color: var(--muted); }
+    .table-wrap { width: 100%; overflow-x: auto; border: 1px solid var(--border); border-radius: 7px; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.83rem; min-width: 680px; }
+    th, td { padding: 9px 10px; border-bottom: 1px solid var(--border); text-align: left; vertical-align: top; }
+    th { background: var(--bg-alt); color: var(--indigo-900); font-weight: 600; font-size: 0.78rem; }
+    tr:last-child td { border-bottom: none; }
+    .tag {
+      display: inline-block; font-size: 0.72rem; font-weight: 600;
+      padding: 2px 7px; border-radius: 999px; border: 1px solid var(--border-strong);
+      background: var(--bg-alt); color: var(--muted);
+    }
+    .tag.open { background: var(--ok-bg); border-color: var(--ok-border); color: var(--ok-text); }
+    .tag.admin { background: var(--warn-bg); border-color: var(--warn-border); color: var(--warn-text); }
+    .empty { text-align: center; color: var(--soft); padding: 24px; font-size: 0.86rem; }
+    footer { text-align: center; font-size: 0.78rem; color: var(--soft); padding: 8px 0 26px; }
+    @media (max-width: 520px) {
+      .cards-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container header-inner">
+      <div>
+        <div class="brand">CCSU Smart — Manual Outreach Helper</div>
+        <div class="brand-sub">Verified dataset from data/catalog.json · 64 subjects · https://ccsu-smart.web.app</div>
+      </div>
+      <span class="badge-local">Local Only · No Backend · No Auto-Posting</span>
+    </div>
+  </header>
+
+  <div class="safety-banner">
+    <div class="container">
+      <strong>Manual &amp; Safe:</strong> No scraping, no bots, no auto-messaging. Every button opens a safe Google search tab or official WhatsApp/Telegram share sheet where <em>you</em> choose the group and tap Send.
+    </div>
+  </div>
+
+  <main class="container">
+    <!-- 1. Search Launchers -->
+    <section class="card" aria-labelledby="secLaunchers">
+      <div class="sec-head">
+        <h2 id="secLaunchers">1. Safe Public Search Launchers</h2>
+        <p class="hint">Click any query to open Google Search in a new tab manually, or copy the query string.</p>
+      </div>
+      <div class="launcher-groups" id="launcherGroups"></div>
+      <div class="hub-pills" id="hubPills" aria-label="Verified semester hub links"></div>
+    </section>
+
+    <!-- 2. Subject-wise 1-Click Share Cards -->
+    <section class="card" aria-labelledby="secShare">
+      <div class="sec-head">
+        <h2 id="secShare">2. Subject-wise 1-Click Share Cards</h2>
+        <p class="hint" id="matchCount">Showing 64 of 64 verified subjects</p>
+      </div>
+
+      <div class="controls">
+        <input type="search" id="subjectSearch" class="input search-input" placeholder="Search code (BL-5006, K-5006), paper code (NS-3441), subject (BNS, Hindu Law), or sem…" />
+        <select id="semFilter" class="select" aria-label="Filter by semester">
+          <option value="all">All Semesters</option>
+        </select>
+        <div class="pill-bar" id="coursePills" role="group" aria-label="Filter by course"></div>
+      </div>
+
+      <div class="cards-grid" id="shareCardsGrid"></div>
+    </section>
+
+    <!-- 3. Local Verified Group Tracker -->
+    <section class="card" aria-labelledby="secTracker">
+      <div class="sec-head">
+        <h2 id="secTracker">3. Verified Groups Tracker (localStorage)</h2>
+        <div class="btn-row">
+          <button type="button" class="btn" id="btnExportCsv">Export CSV</button>
+          <button type="button" class="btn btn-danger" id="btnClearTracker">Clear All</button>
+        </div>
+      </div>
+
+      <form id="trackerForm" class="tracker-form">
+        <div class="field">
+          <label for="grpName">Group / Thread Name</label>
+          <input id="grpName" class="input" type="text" placeholder="e.g., CCSU BALLB Sem 5 Discussion" required />
+        </div>
+        <div class="field">
+          <label for="grpPlatform">Platform</label>
+          <select id="grpPlatform" class="select">
+            <option value="Telegram">Telegram</option>
+            <option value="WhatsApp">WhatsApp</option>
+            <option value="Reddit">Reddit</option>
+            <option value="Quora">Quora</option>
+            <option value="Other">Other</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="grpAccess">Open / Admin-only</label>
+          <select id="grpAccess" class="select">
+            <option value="Open">Open</option>
+            <option value="Admin-only">Admin-only</option>
+            <option value="Approval Required">Approval Required</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="grpLastPosted">Last Posted</label>
+          <input id="grpLastPosted" class="input" type="date" />
+        </div>
+        <div class="field">
+          <label for="grpNotes">Notes (rules / invite URL / tip)</label>
+          <input id="grpNotes" class="input" type="text" placeholder="Only share on exam queries" />
+        </div>
+        <div class="btn-row">
+          <button type="submit" class="btn btn-primary" id="btnSaveGroup">Save Group</button>
+          <button type="button" class="btn hidden" id="btnCancelEdit" style="display:none;">Cancel</button>
+        </div>
+      </form>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Name</th>
+              <th>Platform</th>
+              <th>Open / Admin-only</th>
+              <th>Last Posted</th>
+              <th>Notes</th>
+              <th style="width:170px;">Actions</th>
+            </tr>
+          </thead>
+          <tbody id="trackerBody"></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer class="container">
+    CCSU Smart Local Helper · Data sourced strictly from <code>data/catalog.json</code> (64 verified subjects, 0 external scripts). Stored locally in browser <code>localStorage</code>.
+  </footer>
+
+  <script>
+    (function () {
+      "use strict";
+
+      const STORAGE_KEY = "ccsu_smart_outreach_groups_v1";
+      const SUBJECTS = [{"code": "BL-5006", "displayCode": "BL-5006 / BL-5001", "course": "BALLB", "semester": 5, "title": "Law of Crimes: BNS / IPC (Bharatiya Nyaya Sanhita, 2023 / Indian Penal Code, 1860)", "paperCode": "NS-3441 / NS-3815", "questionCount": 13, "yearsCovered": "2021–2025", "url": "https://ccsu-smart.web.app/subject/BL-5006/", "priority": true, "priorityRank": 0, "isNewCode": true, "lawNote": "dual BNS/IPC sections", "aliases": ["BL-5006", "BL-5001", "BL5006", "BL5001", "BL-506", "BL-501", "506", "501", "BNS", "IPC", "Bharatiya Nyaya Sanhita", "Indian Penal Code", "Law of Crimes", "NS-3441", "NS-3815", "BL-6001", "2093", "6114", "2086N"]}, {"code": "BL-6001", "displayCode": "BL-6001", "course": "BALLB", "semester": 6, "title": "Law of Crimes: Bharatiya Nyaya Sanhita, 2023 (BNS / IPC)", "paperCode": "2086N / 2093 / 6114 / NS-3441 / NS-3446 / NS-3815", "questionCount": 13, "yearsCovered": "2021–2026", "url": "https://ccsu-smart.web.app/subject/BL-6001/", "priority": true, "priorityRank": 1, "isNewCode": true, "lawNote": "dual BNS/IPC sections", "aliases": ["IPC", "BNS", "Indian Penal Code", "Law of Crimes", "Bharatiya Nyaya Sanhita", "BL-6001", "2093", "6114", "2086N", "NS-3441", "BL-5006", "NS-3815", "601", "BL-601", "NS-3446", "2093/6114/2086N"]}, {"code": "BL-9010", "displayCode": "BL-9010", "course": "BALLB", "semester": 9, "title": "Law of Crime-II: Bharatiya Nagarik Suraksha Sanhita, 2023 (BNSS / CrPC)", "paperCode": "NS-3563 / NS-3816", "questionCount": 13, "yearsCovered": "2020–2025", "url": "https://ccsu-smart.web.app/subject/BL-9010/", "priority": true, "priorityRank": 2, "isNewCode": true, "lawNote": "dual BNS/IPC sections", "aliases": ["CrPC", "BNSS", "Code of Criminal Procedure", "Criminal Procedure Code", "Bharatiya Nagarik Suraksha Sanhita", "BL-9001", "BL-9010", "NS-3563", "NS-3816"]}, {"code": "BL-9011", "displayCode": "BL-9011", "course": "BALLB", "semester": 9, "title": "Bharatiya Sakshya Adhiniyam, 2023 (BSA / Law of Evidence)", "paperCode": "NS-3565 / NS-3817", "questionCount": 13, "yearsCovered": "2019–2025", "url": "https://ccsu-smart.web.app/subject/BL-9011/", "priority": true, "priorityRank": 3, "isNewCode": true, "lawNote": "dual BSA/IEA sections", "aliases": ["IEA", "BSA", "Indian Evidence Act", "Law of Evidence", "Bharatiya Sakshya Adhiniyam", "BL-9011", "NS-3565", "NS-3817"]}, {"code": "K-5006", "displayCode": "K-5006", "course": "LLB", "semester": 5, "title": "Law of Crime-II: Bharatiya Nagarik Suraksha Sanhita, 2023 (BNSS / CrPC)", "paperCode": "11238 / 11314", "questionCount": 20, "yearsCovered": "2022–2026", "url": "https://ccsu-smart.web.app/subject/K-5006/", "priority": true, "priorityRank": 4, "isNewCode": true, "lawNote": "dual BNS/IPC sections", "aliases": ["11314", "K-5006", "506", "K-506", "CrPC", "BNSS", "Code of Criminal Procedure", "Criminal Procedure Code", "Bharatiya Nagarik Suraksha Sanhita", "BL-9001", "BL-9010", "NS-3563", "NS-3816", "11238", "K-5002", "502", "K-502"]}, {"code": "K-5007", "displayCode": "K-5007", "course": "LLB", "semester": 5, "title": "Bharatiya Sakshya Adhiniyam, 2023 (BSA / Law of Evidence)", "paperCode": "11315 / 12253", "questionCount": 13, "yearsCovered": "2022–2026", "url": "https://ccsu-smart.web.app/subject/K-5007/", "priority": true, "priorityRank": 5, "isNewCode": true, "lawNote": "dual BSA/IEA sections", "aliases": ["11315", "K-5007", "507", "K-507", "IEA", "BSA", "Indian Evidence Act", "Law of Evidence", "Bharatiya Sakshya Adhiniyam", "BL-9011", "NS-3565", "NS-3817", "12253", "K-5003", "503", "K-503"]}, {"code": "K-1006", "displayCode": "K-1006", "course": "LLB", "semester": 1, "title": "Law of Crimes: Bharatiya Nyaya Sanhita, 2023 (BNS / IPC)", "paperCode": "11203 / 11313", "questionCount": 20, "yearsCovered": "2021–2025", "url": "https://ccsu-smart.web.app/subject/K-1006/", "priority": true, "priorityRank": 6, "isNewCode": true, "lawNote": "dual BNS/IPC sections", "aliases": ["106", "K-106", "IPC", "BNS", "Indian Penal Code", "Law of Crimes", "Bharatiya Nyaya Sanhita", "BL-6001", "2093", "6114", "2086N", "K-1006", "11313", "K-1004", "K-104", "104", "11203"]}, {"code": "BCL-5006", "displayCode": "BCL-5006", "course": "BCOMLLB", "semester": 5, "title": "Law of Crimes: Bharatiya Nyaya Sanhita, 2023 (BNS / IPC)", "paperCode": "NS-3021 / NS-3818", "questionCount": 13, "yearsCovered": "2021–2024", "url": "https://ccsu-smart.web.app/subject/BCL-5006/", "priority": true, "priorityRank": 7, "isNewCode": true, "lawNote": "dual BNS/IPC sections", "aliases": ["506", "BCL-506", "IPC", "BNS", "Indian Penal Code", "Law of Crimes", "Bharatiya Nyaya Sanhita", "BL-6001", "2093", "6114", "2086N", "BCL-5006", "NS-3818", "NS-3021", "3021"]}, {"code": "BL-1001", "displayCode": "BL-1001", "course": "BALLB", "semester": 1, "title": "General English-I", "paperCode": "178201 / 178401 / NP-3344 / NS-3344", "questionCount": 13, "yearsCovered": "2016–2025", "url": "https://ccsu-smart.web.app/subject/BL-1001/", "priority": false, "priorityRank": 999, "isNewCode": false, "lawNote": "", "aliases": ["101-BCL-1001", "101", "BCL-1001", "BCL1001", "BL-101", "NS-3344", "178201", "178401", "NP-3344"]}, {"code": "BL-1002", "displayCode": "BL-1002", "course": "BALLB", "semester": 1, "title": "Sociology-I", "paperCode": "NS-3345", "questionCount": 14, "yearsCovered": "2019–2025", "url": "https://ccsu-smart.web.app/subject/BL-1002/", "priority": false, "priorityRank": 999, "isNewCode": false, "lawNote": "", "aliases": ["NS-3345", "102", "BL-102"]}, {"code": "BL-1003", "displayCode": "BL-1003", "course": "BALLB", "semester": 1, "title": "Political Science-I (Political Theory-I)", "paperCode": "178203 / NP-3346 / NS-3346", "questionCount": 15, "yearsCovered": "2016–2025", "url": "https://ccsu-smart.web.app/subject/BL-1003/", "priority": false, "priorityRank": 999, "isNewCode": false, "lawNote": "", "aliases": ["103", "BL-103", "NS-3346", "178203", "NP-3346"]}, {"code": "BL-1004", "displayCode": "BL-1004", "course": "BALLB", "semester": 1, "title": "Economics-I", "paperCode": "NS-3347", "questionCount": 12, "yearsCovered": "2021–2025", "url": "https://ccsu-smart.web.app/subject/BL-1004/", "priority": false, "priorityRank": 999, "isNewCode": false, "lawNote": "", "aliases": ["NS-3347", "104", "BL-104"]}, {"code": "BL-1005", "displayCode": "BL-1005", "course": "BALLB", "semester": 1, "title": "Indian History-I", "paperCode": "NS-3348", "questionCount": 14, "yearsCovered": "2019–2025", "url": "https://ccsu-smart.web.app/subject/BL-1005/", "priority": false, "priorityRank": 999, "isNewCode": false, "lawNote": "", "aliases": ["NS-3348", "105", "BL-105"]}, {"code": "BL-2001", "displayCode": "BL-2001", "course": "BALLB", "semester": 2, "title": "GENERAL ENGLISH-II (English Language and Legal Writing)", "paperCode": "NS-3349", "questionCount": 14, "yearsCovered": "2021–2026", "url": "https://ccsu-smart.web.app/subject/BL-2001/", "priority": false, "priorityRank": 999, "isNewCode": false, "lawNote": "", "aliases": ["201", "BL-201", "NS-3349"]}, {"code": "BL-2002", "displayCode": "BL-2002", "course": "BALLB", "semester": 2, "title": "Sociology-II", "paperCode": "NP-3350 / NP-3350(N) / NS-3350", "questionCount": 26, "yearsCovered": "2017–2026", "url": "https://ccsu-smart.web.app/subject/BL-2002/", "priority": false, "priorityRank": 999, "isNewCode": false, "lawNote": "", "aliases": ["NS-3350", "202", "BL-202", "NP-3350", "NP-3350(N)"]}, {"code": "BL-2003", "displayCode": "BL-2003", "course": "BALLB", "semester": 2, "title": "POLITICAL SCIENCE-II", "paperCode": "NP-3351 / NP-3351(N) / NS-3351", "questionCount": 13, "yearsCovered": "2019–2025", "url": "https://ccsu-smart.web.app/subject/BL-2003/", "priority": false, "priorityRank": 999, "isNewCode": false, "lawNote": "", "aliases": ["NP-3351", "NP-3351(N)", "BL-203", "203", "NS-3351", "3351", "O-3351"]}, {"code": "BL-2004", "displayCode": "BL-2004", "course": "BALLB", "semester": 2, "title": "ECONOMICS - II (Economic Problems and Politics in India)", "paperCode": "NP-3352 / NP-3352(N) / NS-3352", "questionCount": 28, "yearsCovered": "2017–2026", "url": "https://ccsu-smart.web.app/subject/BL-2004/", "priority": false, "priorityRank": 999, "isNewCode": false, "lawNote": "", "aliases": ["NS-3352", "204", "BL-204", "NP-3352", "NP-3352(N)"]}, {"code": "BL-2005", "displayCode": "BL-2005", "course": "BALLB", "semester": 2, "title": "Law of Torts and Consumer Protection", "paperCode": "NS-3353", "questionCount": 14, "yearsCovered": "2022–2026", "url": "https://ccsu-smart.web.app/subject/BL-2005/", "priority": false, "priorityRank": 999, "isNewCode": false, "lawNote": "", "aliases": ["205", "BL-205", "NS-3353"]}, {"code": "BL-3001", "displayCode": "BL-3001", "course": "BALLB", "semester": 3, "title": "General English-III (Communication Skills)", "paperCode": "378201 / NP-3400 / NS-3400", "questionCount": 29, "yearsCovered": "2014–2025", "url": "https://ccsu-smart.web.app/subject/BL-3001/", "priority": false, "priorityRank": 999, "isNewCode": false, "lawNote": "", "aliases": ["301", "BL-301", "NP-3400", "378201"]}, {"code": "BL-3003", "displayCode": "BL-3003", "course": "BALLB", "semester": 3, "title": "Political Science-III (Public Administration)", "paperCode": "378204 / NP-3402 / NS-3402", "questionCount": 28, "yearsCovered": "2015–2025", "url": "https://ccsu-smart.web.app/subject/BL-3003/", "priority": false, "priorityRank": 999, "isNewCode": false, "lawNote": "", "aliases": ["303", "BL-303", "NP-3402", "378204"]}, {"code": "BL-3004", "displayCode": "BL-3004", "course": "BALLB", "semester": 3, "title": "Contract-I (General Principles of Contract)", "paperCode": "378205 / 378404 / NS-3403", "questionCount": 13, "yearsCovered": "2021–2025", "url": "https://ccsu-smart.web.app/subject/BL-3004/", "priority": false, "priorityRank": 999, "isNewCode": false, "lawNote": "", "aliases": ["304-BCL3004", "304", "BCL-3004", "BCL3004", "BL-304", "NS-3403", "378205", "378404"]}, {"code": "BL-3005", "displayCode": "BL-3005", "course": "BALLB", "semester": 3, "title": "Indian Legal and Constitutional History", "paperCode": "378206 / 378405 / NS-3404", "questionCount": 13, "yearsCovered": "2021–2025", "url": "https://ccsu-smart.web.app/subject/BL-3005/", "priority": false, "priorityRank": 999, "isNewCode": false, "lawNote": "", "aliases": ["305-BCL-3005", "305", "BCL-3005", "BCL3005", "BL-305", "NS-3404", "3404", "378206", "378405"]}, {"code": "BL-3006", "displayCode": "BL-3006", "course": "BALLB", "semester": 3, "title": "Law and Media", "paperCode": "378203 / NP-3401(A) / NS-3401A", "questionCount": 13, "yearsCovered": "2019–2025", "url": "https://ccsu-smart.web.app/subject/BL-3006/", "priority": false, "priorityRank": 999, "isNewCode": false, "lawNote": "", "aliases": ["NP-3401", "NP-3401(A)", "378203", "ND-54", "BL-306", "306", "NS-3401A", "NP-3401A", "NS-3401(A)"]}, {"code": "BL-4001", "displayCode": "BL-4001", "course": "BALLB", "semester": 4, "title": "General English-IV", "paperCode": "NS-3435", "questionCount": 13, "yearsCovered": "2022–2026", "url": "https://ccsu-smart.web.app/subject/BL-4001/", "priority": false, "priorityRank": 999, "isNewCode": false, "lawNote": "", "aliases": ["401", "BL-401", "NS-3435"]}, {"code": "BL-4002A", "displayCode": "BL-4002A", "course": "BALLB", "semester": 4, "title": "LAW AND MEDIA-II", "paperCode": "NS-3437", "questionCount": 15, "yearsCovered": "2022–2026", "url": "https://ccsu-smart.web.app/subject/BL-4002A/", "priority": false, "priorityRank": 999, "isNewCode": false, "lawNote": "", "aliases": ["NS-3437", "BL-4002-A", "4002-A", "4002A", "402A", "BL-402A"]}, {"code": "BL-4003", "displayCode": "BL-4003", "course": "BALLB", "semester": 4, "title": "Political Science-IV (Indian Government and Politics)", "paperCode": "NS-3438", "questionCount": 15, "yearsCovered": "2022–2026", "url": "https://ccsu-smart.web.app/subject/BL-4003/", "priority": false, "priorityRank": 999, "isNewCode": false, "lawNote": "", "aliases": ["NS-3438", "403", "BL-403"]}, {"code": "BL-4004", "displayCode": "BL-4004", "course": "BALLB", "semester": 4, "title": "Indian History - II (Modern Indian History)", "paperCode": "NS-3439", "questionCount": 13, "yearsCovered": "2022–2026", "url": "https://ccsu-smart.web.app/subject/BL-4004/", "priority": false, "priorityRank": 999, "isNewCode": false, "lawNote": "", "aliases": ["404", "BL-404", "NS-3439"]}, {"code": "BL-4005", "displayCode": "BL-4005", "course": "BALLB", "semester": 4, "title": "Law of Human Rights", "paperCode": "NS-3439(A) / NS-3439A", "questionCount": 13, "yearsCovered": "2019–2026", "url": "https://ccsu-smart.web.app/subject/BL-4005/", "priority": false, "priorityRank": 999, "isNewCode": false, "lawNote": "", "aliases": ["405", "BL-405", "NS-3439(A)", "NS-3439A"]}, {"code": "BL-5002", "displayCode": "BL-5002", "course": "BALLB", "semester": 5, "title": "Family Law-I (Hindu Law)", "paperCode": "NS-3442", "questionCount": 14, "yearsCovered": "2021–2026", "url": "https://ccsu-smart.web.app/subject/BL-5002/", "priority": false, "priorityRank": 999, "isNewCode": false, "lawNote": "", "aliases": ["502", "BL-502", "NS-3442"]}, {"code": "BL-5003", "displayCode": "BL-5003", "course": "BALLB", "semester": 5, "title": "Constitutional Law of India-I", "paperCode": "NS-3443", "questionCount": 13, "yearsCovered": "2020–2025", "url": "https://ccsu-smart.web.app/subject/BL-5003/", "priority": false, "priorityRank": 999, "isNewCode": false, "lawNote": "", "aliases": ["503", "BL-503", "NS-3443"]}, {"code": "BL-5004", "displayCode": "BL-5004", "course": "BALLB", "semester": 5, "title": "Contract-II (Specific Contract & Law of Partnership)", "paperCode": "NS-3444", "questionCount": 15, "yearsCovered": "2020–2025", "url": "https://ccsu-smart.web.app/subject/BL-5004/", "priority": false, "priorityRank": 999, "isNewCode": false, "lawNote": "", "aliases": ["504", "BL-504"]}, {"code": "BL-5005", "displayCode": "BL-5005", "course": "BALLB", "semester": 5, "title": "Jurisprudence-I (Legal Theory)", "paperCode": "NS-3445", "questionCount": 13, "yearsCovered": "2020–2025", "url": "https://ccsu-smart.web.app/subject/BL-5005/", "priority": false, "priorityRank": 999, "isNewCode": false, "lawNote": "", "aliases": ["NS-3445", "3445", "BL-5005", "BL-505", "505", "Legal Theory", "Jurisprudence"]}, {"code": "BL-6002", "displayCode": "BL-6002", "course": "BALLB", "semester": 6, "title": "FAMILY LAW-II (Muslim Law)", "paperCode": "2089N / 2096 / 6117 / NS-3447", "questionCount": 14, "yearsCovered": "2022–2026", "url": "https://ccsu-smart.web.app/subject/BL-6002/", "priority": false, "priorityRank": 999, "isNewCode": false, "lawNote": "", "aliases": ["602", "BL-602", "NS-3447", "2096", "6117", "2089N"]}, {"code": "BL-6003", "displayCode": "BL-6003", "course": "BALLB", "semester": 6, "title": "Constitutional Law of India-II", "paperCode": "NP-3448 / NS-3448", "questionCount": 13, "yearsCovered": "2019–2025", "url": "https://ccsu-smart.web.app/subject/BL-6003/", "priority": false, "priorityRank": 999, "isNewCode": false, "lawNote": "", "aliases": ["NS-3448", "NP-3448", "3448", "BL-6003", "BL-603", "603"]}, {"code": "BL-6004", "displayCode": "BL-6004", "course": "BALLB", "semester": 6, "title": "Public International Law", "paperCode": "NS-3449 / PIL3446", "questionCount": 13, "yearsCovered": "2017–2024", "url": "https://ccsu-smart.web.app/subject/BL-6004/", "priority": false, "priorityRank": 999, "isNewCode": false, "lawNote": "", "aliases": ["NS-3449", "3449", "BL-6004", "BL-604", "604", "NP-3446", "PIL3446"]}, {"code": "BL-6005", "displayCode": "BL-6005", "course": "BALLB", "semester": 6, "title": "Jurisprudence-II (Legal Concepts)", "paperCode": "NS-3450", "questionCount": 13, "yearsCovered": "2022–2024", "url": "https://ccsu-smart.web.app/subject/BL-6005/", "priority": false, "priorityRank": 999, "isNewCode": false, "lawNote": "", "aliases": ["NS-3450", "3450", "BL-6005", "BL-605", "605", "Legal Concepts"]}, {"code": "BL-6006", "displayCode": "BL-6006", "course": "BALLB", "semester": 6, "title": "Environmental Law", "paperCode": "ENV3447 / NS-3446", "questionCount": 13, "yearsCovered": "2019–2026", "url": "https://ccsu-smart.web.app/subject/BL-6006/", "priority": false, "priorityRank": 999, "isNewCode": false, "lawNote": "", "aliases": ["NS-3446", "BL-6006", "BL-606", "606", "NP-3447", "ENV3447"]}, {"code": "BL-7001", "displayCode": "BL-7001", "course": "BALLB", "semester": 7, "title": "Labour and Industrial Law", "paperCode": "NS-3520", "questionCount": 13, "yearsCovered": "2020–2025", "url": "https://ccsu-smart.web.app/subject/BL-7001/", "priority": false, "priorityRank": 999, "isNewCode": false, "lawNote": "", "aliases": ["701", "BL-701"]}, {"code": "BL-7002", "displayCode": "BL-7002", "course": "BALLB", "semester": 7, "title": "Company Law", "paperCode": "NS-3521", "questionCount": 13, "yearsCovered": "2020–2025", "url": "https://ccsu-smart.web.app/subject/BL-7002/", "priority": false, "priorityRank": 999, "isNewCode": false, "lawNote": "", "aliases": ["NS-3521", "3521", "BL-7002", "BL-702", "702", "NP-3520"]}, {"code": "BL-7003", "displayCode": "BL-7003", "course": "BALLB", "semester": 7, "title": "Interpretation of Statutes", "paperCode": "NS-3522", "questionCount": 13, "yearsCovered": "2020–2025", "url": "https://ccsu-smart.web.app/subject/BL-7003/", "priority": false, "priorityRank": 999, "isNewCode": false, "lawNote": "", "aliases": ["NS-3522", "3522", "NP-3522", "BL-7003", "BL-703", "703"]}, {"code": "BL-7004", "displayCode": "BL-7004", "course": "BALLB", "semester": 7, "title": "Insurance Law and Accident Claims", "paperCode": "NP-3523 / NS-3523", "questionCount": 13, "yearsCovered": "2018–2025", "url": "https://ccsu-smart.web.app/subject/BL-7004/", "priority": false, "priorityRank": 999, "isNewCode": false, "lawNote": "", "aliases": ["NS-3523", "NP-3523", "3523", "BL-7004", "BL-704", "704"]}, {"code": "BL-7004A", "displayCode": "BL-7004A", "course": "BALLB", "semester": 7, "title": "Criminology and Penology", "paperCode": "NS-3524", "questionCount": 13, "yearsCovered": "2021–2024", "url": "https://ccsu-smart.web.app/subject/BL-7004A/", "priority": false, "priorityRank": 999, "isNewCode": false, "lawNote": "", "aliases": ["704A", "BL-704A", "BL-7004-A", "7004-A", "7004A", "NS-3524"]}, {"code": "BL-7005", "displayCode": "BL-7005", "course": "BALLB", "semester": 7, "title": "Professional Ethics, Accountability of Lawyers & Bar-Bench Relations", "paperCode": "NS-3525", "questionCount": 13, "yearsCovered": "2018–2024", "url": "https://ccsu-smart.web.app/subject/BL-7005/", "priority": false, "priorityRank": 999, "isNewCode": false, "lawNote": "", "aliases": ["705", "BL-705"]}, {"code": "BL-8001", "displayCode": "BL-8001", "course": "BALLB", "semester": 8, "title": "Administrative Law", "paperCode": "NS-3529", "questionCount": 12, "yearsCovered": "2022–2026", "url": "https://ccsu-smart.web.app/subject/BL-8001/", "priority": false, "priorityRank": 999, "isNewCode": false, "lawNote": "", "aliases": ["801", "BL-801", "NS-3529"]}, {"code": "BL-8002", "displayCode": "BL-8002", "course": "BALLB", "semester": 8, "title": "Law of Property and Easement", "paperCode": "NS-3530", "questionCount": 15, "yearsCovered": "2022–2026", "url": "https://ccsu-smart.web.app/subject/BL-8002/", "priority": false, "priorityRank": 999, "isNewCode": false, "lawNote": "", "aliases": ["802", "BL-802", "NS-3530"]}, {"code": "BL-8003", "displayCode": "BL-8003", "course": "BALLB", "semester": 8, "title": "INTELLECTUAL PROPERTY LAW", "paperCode": "NP-3531 / NS-3531", "questionCount": 13, "yearsCovered": "2017–2026", "url": "https://ccsu-smart.web.app/subject/BL-8003/", "priority": false, "priorityRank": 999, "isNewCode": false, "lawNote": "", "aliases": ["803", "BL-803", "NS-3531", "NP-3531"]}, {"code": "BL-8004", "displayCode": "BL-8004", "course": "BALLB", "semester": 8, "title": "Banking Law Including Negotiable Instrument Act", "paperCode": "NS-3533", "questionCount": 12, "yearsCovered": "2022–2026", "url": "https://ccsu-smart.web.app/subject/BL-8004/", "priority": false, "priorityRank": 999, "isNewCode": false, "lawNote": "", "aliases": ["804", "BL-804", "NS-3533"]}, {"code": "BL-8005", "displayCode": "BL-8005", "course": "BALLB", "semester": 8, "title": "Arbitration, Conciliation and Alternate Dispute Resolution", "paperCode": "NS-3534", "questionCount": 13, "yearsCovered": "2018–2026", "url": "https://ccsu-smart.web.app/subject/BL-8005/", "priority": false, "priorityRank": 999, "isNewCode": false, "lawNote": "", "aliases": ["805", "BL-805", "NS-3534"]}, {"code": "BL-9002", "displayCode": "BL-9002", "course": "BALLB", "semester": 9, "title": "Civil Procedure Code and Limitation Act", "paperCode": "NS-3564", "questionCount": 13, "yearsCovered": "2020–2025", "url": "https://ccsu-smart.web.app/subject/BL-9002/", "priority": false, "priorityRank": 999, "isNewCode": false, "lawNote": "", "aliases": ["902", "BL-902", "NS-3564"]}, {"code": "BL-9004", "displayCode": "BL-9004", "course": "BALLB", "semester": 9, "title": "Consumer Protection Law and Competition Act", "paperCode": "NS-3566", "questionCount": 13, "yearsCovered": "2019–2024", "url": "https://ccsu-smart.web.app/subject/BL-9004/", "priority": false, "priorityRank": 999, "isNewCode": false, "lawNote": "", "aliases": ["904", "BL-904", "NS-3566"]}, {"code": "BL-9005", "displayCode": "BL-9005", "course": "BALLB", "semester": 9, "title": "Drafting of Pleading and Conveyancing", "paperCode": "NS-3567", "questionCount": 13, "yearsCovered": "2019–2025", "url": "https://ccsu-smart.web.app/subject/BL-9005/", "priority": false, "priorityRank": 999, "isNewCode": false, "lawNote": "", "aliases": ["905", "BL-905", "NS-3567"]}, {"code": "BCL-5002", "displayCode": "BCL-5002", "course": "BCOMLLB", "semester": 5, "title": "Family Law-I (Hindu Law)", "paperCode": "NS-3022", "questionCount": 14, "yearsCovered": "2023–2024", "url": "https://ccsu-smart.web.app/subject/BCL-5002/", "priority": false, "priorityRank": 999, "isNewCode": false, "lawNote": "", "aliases": ["502", "BCL-502", "NS-3022"]}, {"code": "K-1001", "displayCode": "K-1001", "course": "LLB", "semester": 1, "title": "Jurisprudence", "paperCode": "11200 / 21224", "questionCount": 17, "yearsCovered": "2021–2025", "url": "https://ccsu-smart.web.app/subject/K-1001/", "priority": false, "priorityRank": 999, "isNewCode": false, "lawNote": "", "aliases": ["101", "K-101", "11200", "21224"]}, {"code": "K-1002", "displayCode": "K-1002", "course": "LLB", "semester": 1, "title": "Constitutional Law of India-I (Nature of the Constitution and Fundamental Right)", "paperCode": "11201", "questionCount": 15, "yearsCovered": "2021–2025", "url": "https://ccsu-smart.web.app/subject/K-1002/", "priority": false, "priorityRank": 999, "isNewCode": false, "lawNote": "", "aliases": ["102", "K-102", "11201"]}, {"code": "K-1003", "displayCode": "K-1003", "course": "LLB", "semester": 1, "title": "Law of Torts Including Consumer Protection Law", "paperCode": "11202 / 11202(CV-III)", "questionCount": 14, "yearsCovered": "2021–2025", "url": "https://ccsu-smart.web.app/subject/K-1003/", "priority": false, "priorityRank": 999, "isNewCode": false, "lawNote": "", "aliases": ["103", "K-103", "11202", "11202(CV-III)"]}, {"code": "K-1005", "displayCode": "K-1005", "course": "LLB", "semester": 1, "title": "CONTRACT-I General Principles of Contract", "paperCode": "11204", "questionCount": 16, "yearsCovered": "2021–2025", "url": "https://ccsu-smart.web.app/subject/K-1005/", "priority": false, "priorityRank": 999, "isNewCode": false, "lawNote": "", "aliases": ["105", "K-105", "11204"]}, {"code": "K-3001", "displayCode": "K-3001", "course": "LLB", "semester": 3, "title": "Family Law-II (Muslim Law)", "paperCode": "13175 / 13175(N) / 378001", "questionCount": 15, "yearsCovered": "2022–2026", "url": "https://ccsu-smart.web.app/subject/K-3001/", "priority": false, "priorityRank": 999, "isNewCode": false, "lawNote": "", "aliases": ["301", "K-301", "13175", "13175(N)", "378001"]}, {"code": "K-3002", "displayCode": "K-3002", "course": "LLB", "semester": 3, "title": "Public International Law", "paperCode": "13176 / 378002", "questionCount": 14, "yearsCovered": "2022–2026", "url": "https://ccsu-smart.web.app/subject/K-3002/", "priority": false, "priorityRank": 999, "isNewCode": false, "lawNote": "", "aliases": ["302", "K-302", "13176", "378002"]}, {"code": "K-3003", "displayCode": "K-3003", "course": "LLB", "semester": 3, "title": "Administrative Law", "paperCode": "13177 / 21225 / 378003", "questionCount": 13, "yearsCovered": "2022–2026", "url": "https://ccsu-smart.web.app/subject/K-3003/", "priority": false, "priorityRank": 999, "isNewCode": false, "lawNote": "", "aliases": ["303", "K-303", "13177", "21225", "378003"]}, {"code": "K-3004", "displayCode": "K-3004", "course": "LLB", "semester": 3, "title": "Law of Property and Easement", "paperCode": "13178 / 21223 / 378004", "questionCount": 20, "yearsCovered": "2021–2025", "url": "https://ccsu-smart.web.app/subject/K-3004/", "priority": false, "priorityRank": 999, "isNewCode": false, "lawNote": "", "aliases": ["304", "K-304", "13178", "21223", "378004"]}, {"code": "K-3005", "displayCode": "K-3005", "course": "LLB", "semester": 3, "title": "Professional Ethics", "paperCode": "13179", "questionCount": 12, "yearsCovered": "2020–2025", "url": "https://ccsu-smart.web.app/subject/K-3005/", "priority": false, "priorityRank": 999, "isNewCode": false, "lawNote": "", "aliases": ["305", "K-305", "13179"]}, {"code": "K-5001", "displayCode": "K-5001", "course": "LLB", "semester": 5, "title": "Civil Procedure Code & Limitation Act", "paperCode": "12251", "questionCount": 14, "yearsCovered": "2021–2025", "url": "https://ccsu-smart.web.app/subject/K-5001/", "priority": false, "priorityRank": 999, "isNewCode": false, "lawNote": "", "aliases": ["501", "K-501", "12251"]}, {"code": "K-5004", "displayCode": "K-5004", "course": "LLB", "semester": 5, "title": "Land Laws (U.P. Revenue Code, 2006)", "paperCode": "12254A", "questionCount": 13, "yearsCovered": "2021–2025", "url": "https://ccsu-smart.web.app/subject/K-5004/", "priority": false, "priorityRank": 999, "isNewCode": false, "lawNote": "", "aliases": ["12254(A)", "12254-A", "K-5004", "K-504", "504", "UP Revenue Code", "Land Laws", "12254A"]}, {"code": "K-5005", "displayCode": "K-5005", "course": "LLB", "semester": 5, "title": "Drafting of Pleading and Conveyancing", "paperCode": "12255", "questionCount": 14, "yearsCovered": "2021–2025", "url": "https://ccsu-smart.web.app/subject/K-5005/", "priority": false, "priorityRank": 999, "isNewCode": false, "lawNote": "", "aliases": ["505", "K-505", "12255"]}];
+      const HUBS = [{"label": "Home (All 64 Subjects)", "url": "https://ccsu-smart.web.app/"}, {"label": "BALLB Sem 1", "url": "https://ccsu-smart.web.app/ballb/sem-1/"}, {"label": "BALLB Sem 2", "url": "https://ccsu-smart.web.app/ballb/sem-2/"}, {"label": "BALLB Sem 3", "url": "https://ccsu-smart.web.app/ballb/sem-3/"}, {"label": "BALLB Sem 4", "url": "https://ccsu-smart.web.app/ballb/sem-4/"}, {"label": "BALLB Sem 5", "url": "https://ccsu-smart.web.app/ballb/sem-5/"}, {"label": "BALLB Sem 6", "url": "https://ccsu-smart.web.app/ballb/sem-6/"}, {"label": "BALLB Sem 7", "url": "https://ccsu-smart.web.app/ballb/sem-7/"}, {"label": "BALLB Sem 8", "url": "https://ccsu-smart.web.app/ballb/sem-8/"}, {"label": "BALLB Sem 9", "url": "https://ccsu-smart.web.app/ballb/sem-9/"}, {"label": "BCOMLLB Sem 5", "url": "https://ccsu-smart.web.app/bcomllb/sem-5/"}, {"label": "LLB Sem 1", "url": "https://ccsu-smart.web.app/llb/sem-1/"}, {"label": "LLB Sem 3", "url": "https://ccsu-smart.web.app/llb/sem-3/"}, {"label": "LLB Sem 5", "url": "https://ccsu-smart.web.app/llb/sem-5/"}];
+
+      const LAUNCHERS = [
+        {
+          group: "Telegram Public Links",
+          queries: [
+            'site:t.me "CCSU" "LLB"',
+            'site:t.me "CCSU" "question paper"',
+            'site:t.me "CCSU" "BA LLB"'
+          ]
+        },
+        {
+          group: "WhatsApp Public Links",
+          queries: [
+            'site:chat.whatsapp.com "CCSU" "LLB"',
+            'site:chat.whatsapp.com "CCSU" "notes"'
+          ]
+        },
+        {
+          group: "Law & Student Q&A Threads",
+          queries: [
+            'site:reddit.com "CCSU" "LLB"',
+            'site:quora.com "CCSU" "BA LLB" "previous year"'
+          ]
+        }
+      ];
+
+      const COURSE_LABELS = [
+        { id: "ALL", label: "All (" + SUBJECTS.length + ")" },
+        { id: "PRIORITY", label: "High-Demand (" + SUBJECTS.filter(s => s.priority).length + ")" },
+        { id: "BALLB", label: "BALLB" },
+        { id: "BCOMLLB", label: "BCOMLLB" },
+        { id: "LLB", label: "LLB" }
+      ];
+
+      const state = {
+        course: "ALL",
+        semester: "all",
+        query: "",
+        groups: [],
+        editingIndex: -1
+      };
+
+      const $ = (id) => document.getElementById(id);
+
+      function esc(str) {
+        return String(str == null ? "" : str)
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;")
+          .replace(/"/g, "&quot;")
+          .replace(/'/g, "&#39;");
+      }
+
+      function copyText(text, btn, origLabel) {
+        const done = () => {
+          if (!btn) return;
+          const prev = origLabel || btn.textContent;
+          btn.textContent = "Copied ✓";
+          btn.classList.add("btn-ok");
+          setTimeout(() => {
+            btn.textContent = prev;
+            btn.classList.remove("btn-ok");
+          }, 1400);
+        };
+        if (navigator.clipboard && window.isSecureContext) {
+          navigator.clipboard.writeText(text).then(done).catch(() => fallbackCopy(text, done));
+        } else {
+          fallbackCopy(text, done);
+        }
+      }
+
+      function fallbackCopy(text, onDone) {
+        const ta = document.createElement("textarea");
+        ta.value = text;
+        ta.style.position = "fixed";
+        ta.style.left = "-9999px";
+        document.body.appendChild(ta);
+        ta.focus();
+        ta.select();
+        try { document.execCommand("copy"); } catch (_) {}
+        ta.remove();
+        onDone();
+      }
+
+      function buildMessage(s) {
+        const paperPart = s.paperCode ? " (" + s.paperCode + ")" : "";
+        const yrsPart = s.yearsCovered ? s.yearsCovered + " ke " : "";
+        const countPart = s.questionCount ? s.questionCount + " repeating Qs" : "repeating Qs";
+        const dualPart = s.lawNote ? " (" + s.lawNote + " ke saath)" : "";
+        return (
+          "Agar kisi ko CCSU " + s.course + " Sem " + s.semester + " — " + s.displayCode + " " + s.title + paperPart +
+          " ke liye tayari karni hai, to yahan " + yrsPart + countPart +
+          " aur Exam-Ready English + Hinglish answers free me mil jayenge" + dualPart + ":\n" +
+          s.url
+        );
+      }
+
+      function buildShareUrls(s, msg) {
+        const waUrl = "https://wa.me/?text=" + encodeURIComponent(msg);
+        const textNoUrl = msg.replace(s.url, "").trim();
+        const tgUrl = "https://t.me/share/url?url=" + encodeURIComponent(s.url) + "&text=" + encodeURIComponent(textNoUrl);
+        return { waUrl, tgUrl };
+      }
+
+      function renderLaunchers() {
+        const root = $("launcherGroups");
+        root.innerHTML = LAUNCHERS.map((grp) => `
+          <div class="launcher-box">
+            <h3>${esc(grp.group)}</h3>
+            ${grp.queries.map((q) => `
+              <div class="launcher-item">
+                <a class="launcher-link" href="https://www.google.com/search?q=${encodeURIComponent(q)}" target="_blank" rel="noopener noreferrer">${esc(q)}</a>
+                <button type="button" class="btn btn-xs copy-q-btn" data-q="${esc(q)}">Copy</button>
+              </div>
+            `).join("")}
+          </div>
+        `).join("");
+        root.querySelectorAll(".copy-q-btn").forEach((btn) => {
+          btn.addEventListener("click", () => copyText(btn.dataset.q, btn, "Copy"));
+        });
+
+        const hubsEl = $("hubPills");
+        hubsEl.innerHTML = '<span class="hint" style="align-self:center;margin-right:4px;">Verified Hub Pages:</span>' +
+          HUBS.map((h) => `<a class="hub-pill" href="${esc(h.url)}" target="_blank" rel="noopener noreferrer">${esc(h.label)}</a>`).join("");
+      }
+
+      function renderCoursePills() {
+        const el = $("coursePills");
+        el.innerHTML = COURSE_LABELS.map((c) =>
+          `<button type="button" class="filter-pill${state.course === c.id ? " active" : ""}" data-course="${esc(c.id)}">${esc(c.label)}</button>`
+        ).join("");
+        el.querySelectorAll(".filter-pill").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            state.course = btn.dataset.course;
+            updateSemesterOptions();
+            renderCoursePills();
+            renderCards();
+          });
+        });
+      }
+
+      function updateSemesterOptions() {
+        const pool = SUBJECTS.filter((s) => {
+          if (state.course === "PRIORITY") return s.priority;
+          if (state.course === "ALL") return true;
+          return s.course === state.course;
+        });
+        const sems = Array.from(new Set(pool.map((s) => s.semester))).sort((a, b) => a - b);
+        const sel = $("semFilter");
+        const prev = state.semester;
+        sel.innerHTML = '<option value="all">All Semesters</option>' +
+          sems.map((sem) => `<option value="${sem}">Semester ${sem}</option>`).join("");
+        if (prev !== "all" && sems.includes(Number(prev))) {
+          sel.value = prev;
+        } else {
+          state.semester = "all";
+          sel.value = "all";
+        }
+      }
+
+      function renderCards() {
+        const q = state.query.trim().toLowerCase();
+        const filtered = SUBJECTS.filter((s) => {
+          if (state.course === "PRIORITY" && !s.priority) return false;
+          if (state.course !== "ALL" && state.course !== "PRIORITY" && s.course !== state.course) return false;
+          if (state.semester !== "all" && s.semester !== Number(state.semester)) return false;
+          if (!q) return true;
+          const hay = [
+            s.code, s.displayCode, s.course, "sem " + s.semester, "semester " + s.semester,
+            s.title, s.paperCode, s.aliases.join(" ")
+          ].join(" ").toLowerCase();
+          return hay.includes(q);
+        });
+
+        $("matchCount").textContent = "Showing " + filtered.length + " of " + SUBJECTS.length + " verified subjects";
+        const grid = $("shareCardsGrid");
+        if (!filtered.length) {
+          grid.innerHTML = '<div class="empty" style="grid-column:1/-1;">No matching subjects in data/catalog.json. Clear filters or try codes like BL-5006, K-5006, or NS-3441.</div>';
+          return;
+        }
+
+        grid.innerHTML = filtered.map((s) => {
+          const msg = buildMessage(s);
+          const links = buildShareUrls(s, msg);
+          const metaParts = [s.course + " · Sem " + s.semester];
+          if (s.paperCode) metaParts.push("Paper: " + s.paperCode);
+          if (s.questionCount) metaParts.push(s.questionCount + " Qs");
+          if (s.yearsCovered) metaParts.push(s.yearsCovered);
+          return `
+            <article class="share-card${s.priority ? " priority" : ""}" data-code="${esc(s.code)}">
+              <div class="card-top">
+                <span class="code-badge">${esc(s.displayCode)}</span>
+                ${s.priority ? '<span class="priority-tag">High Demand</span>' : ''}
+              </div>
+              <h3 class="card-title">${esc(s.title)}</h3>
+              <div class="card-meta">${esc(metaParts.join(" · "))}</div>
+              <a class="card-url" href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.url)}</a>
+              <textarea class="msg-box" aria-label="Hinglish share message for ${esc(s.code)}">${esc(msg)}</textarea>
+              <div class="btn-row">
+                <button type="button" class="btn btn-primary btn-copy-msg">Copy Message</button>
+                <a class="btn btn-wa btn-share-wa" href="${esc(links.waUrl)}" target="_blank" rel="noopener noreferrer">Share on WhatsApp</a>
+                <a class="btn btn-tg btn-share-tg" href="${esc(links.tgUrl)}" target="_blank" rel="noopener noreferrer">Share on Telegram</a>
+              </div>
+            </article>
+          `;
+        }).join("");
+
+        grid.querySelectorAll(".share-card").forEach((card) => {
+          const code = card.dataset.code;
+          const subj = SUBJECTS.find((x) => x.code === code);
+          const ta = card.querySelector(".msg-box");
+          const copyBtn = card.querySelector(".btn-copy-msg");
+          const waLink = card.querySelector(".btn-share-wa");
+          const tgLink = card.querySelector(".btn-share-tg");
+
+          ta.addEventListener("input", () => {
+            const updated = buildShareUrls(subj, ta.value);
+            waLink.href = updated.waUrl;
+            tgLink.href = updated.tgUrl;
+          });
+          copyBtn.addEventListener("click", () => copyText(ta.value, copyBtn, "Copy Message"));
+        });
+      }
+
+      function loadGroups() {
+        try {
+          const raw = localStorage.getItem(STORAGE_KEY);
+          const parsed = raw ? JSON.parse(raw) : [];
+          state.groups = Array.isArray(parsed) ? parsed : [];
+        } catch (_) {
+          state.groups = [];
+        }
+      }
+
+      function saveGroups() {
+        try {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(state.groups));
+        } catch (_) {}
+      }
+
+      function resetForm() {
+        $("trackerForm").reset();
+        state.editingIndex = -1;
+        $("btnSaveGroup").textContent = "Save Group";
+        $("btnCancelEdit").style.display = "none";
+      }
+
+      function renderTracker() {
+        const body = $("trackerBody");
+        if (!state.groups.length) {
+          body.innerHTML = '<tr><td colspan="6" class="empty">No groups saved yet. Add groups you manually verify above — stored strictly in browser localStorage.</td></tr>';
+          return;
+        }
+        body.innerHTML = state.groups.map((g, i) => {
+          const tagCls = g.access === "Open" ? "open" : "admin";
+          return `
+            <tr>
+              <td><strong>${esc(g.name)}</strong></td>
+              <td>${esc(g.platform)}</td>
+              <td><span class="tag ${tagCls}">${esc(g.access)}</span></td>
+              <td>${esc(g.lastPosted || "—")}</td>
+              <td>${esc(g.notes || "—")}</td>
+              <td>
+                <div class="btn-row">
+                  <button type="button" class="btn btn-xs act-today" data-i="${i}" title="Set Last Posted to today">Today</button>
+                  <button type="button" class="btn btn-xs act-edit" data-i="${i}">Edit</button>
+                  <button type="button" class="btn btn-xs btn-danger act-del" data-i="${i}">Delete</button>
+                </div>
+              </td>
+            </tr>
+          `;
+        }).join("");
+
+        body.querySelectorAll(".act-today").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            const idx = Number(btn.dataset.i);
+            const d = new Date();
+            const yyyy = d.getFullYear();
+            const mm = String(d.getMonth() + 1).padStart(2, "0");
+            const dd = String(d.getDate()).padStart(2, "0");
+            state.groups[idx].lastPosted = yyyy + "-" + mm + "-" + dd;
+            saveGroups();
+            renderTracker();
+          });
+        });
+        body.querySelectorAll(".act-edit").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            const idx = Number(btn.dataset.i);
+            const g = state.groups[idx];
+            $("grpName").value = g.name || "";
+            $("grpPlatform").value = g.platform || "Telegram";
+            $("grpAccess").value = g.access || "Open";
+            $("grpLastPosted").value = g.lastPosted || "";
+            $("grpNotes").value = g.notes || "";
+            state.editingIndex = idx;
+            $("btnSaveGroup").textContent = "Update Group";
+            $("btnCancelEdit").style.display = "inline-flex";
+            $("grpName").focus();
+          });
+        });
+        body.querySelectorAll(".act-del").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            const idx = Number(btn.dataset.i);
+            state.groups.splice(idx, 1);
+            if (state.editingIndex === idx) resetForm();
+            saveGroups();
+            renderTracker();
+          });
+        });
+      }
+
+      function csvCell(val) {
+        let s = String(val == null ? "" : val);
+        if (/^[=+\-@\t\r]/.test(s)) s = "'" + s;
+        return '"' + s.replace(/"/g, '""') + '"';
+      }
+
+      function exportCsv() {
+        if (!state.groups.length) {
+          alert("Add at least one group before exporting CSV.");
+          return;
+        }
+        const headers = ["Name", "Platform", "Open / Admin-only", "Last posted", "Notes"];
+        const lines = [headers.map(csvCell).join(",")];
+        state.groups.forEach((g) => {
+          lines.push([g.name, g.platform, g.access, g.lastPosted, g.notes].map(csvCell).join(","));
+        });
+        const blob = new Blob(["\uFEFF" + lines.join("\r\n")], { type: "text/csv;charset=utf-8;" });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement("a");
+        a.href = url;
+        a.download = "ccsu-smart-verified-groups.csv";
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        setTimeout(() => URL.revokeObjectURL(url), 3000);
+      }
+
+      function init() {
+        renderLaunchers();
+        renderCoursePills();
+        updateSemesterOptions();
+        renderCards();
+        loadGroups();
+        renderTracker();
+
+        $("subjectSearch").addEventListener("input", (e) => {
+          state.query = e.target.value;
+          renderCards();
+        });
+        $("semFilter").addEventListener("change", (e) => {
+          state.semester = e.target.value;
+          renderCards();
+        });
+        $("trackerForm").addEventListener("submit", (e) => {
+          e.preventDefault();
+          const entry = {
+            name: $("grpName").value.trim(),
+            platform: $("grpPlatform").value,
+            access: $("grpAccess").value,
+            lastPosted: $("grpLastPosted").value,
+            notes: $("grpNotes").value.trim()
+          };
+          if (!entry.name) return;
+          if (state.editingIndex >= 0 && state.editingIndex < state.groups.length) {
+            state.groups[state.editingIndex] = entry;
+          } else {
+            state.groups.unshift(entry);
+          }
+          saveGroups();
+          renderTracker();
+          resetForm();
+        });
+        $("btnCancelEdit").addEventListener("click", resetForm);
+        $("btnExportCsv").addEventListener("click", exportCsv);
+        $("btnClearTracker").addEventListener("click", () => {
+          if (!state.groups.length) return;
+          if (confirm("Clear all saved groups from localStorage?")) {
+            state.groups = [];
+            saveGroups();
+            renderTracker();
+            resetForm();
+          }
+        });
+      }
+
+      document.addEventListener("DOMContentLoaded", init);
+    })();
+  </script>
+</body>
+</html>

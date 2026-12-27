@@ -1,0 +1,101 @@
+{
+  "code": "BL-5002",
+  "display_code": "BL-5002",
+  "course": "BALLB",
+  "semester": 5,
+  "title": "Family Law-I (Hindu Law)",
+  "archived_year": 2021,
+  "archived_at": "2026-12-27",
+  "reason": "Rolled out of Top-5 latest years window",
+  "questions": [
+    {
+      "id": "C1",
+      "section": "C",
+      "marks": 20,
+      "question_en": "What are the various sources of Hindu Law? Discuss the importance and essentials of custom as a source of Hindu Law.",
+      "question_hi": "हिन्दू विधि के विभिन्न स्रोतों को विस्तार से समझाइये। विधि के स्रोत के रूप में प्रथा की महत्ता एवं उन आवश्यक तत्वों का विवेचन कीजिए जो प्रथा को विधि जैसी शक्ति प्रदान करते हैं।",
+      "years": [
+        2021,
+        2022,
+        2024,
+        2025
+      ]
+    },
+    {
+      "id": "C2",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Who are the Class-I heirs under the Hindu Succession Act, 1956? How do they inherit the property of a Male Hindu dying intestate?",
+      "question_hi": "हिन्दू उत्तराधिकार अधिनियम, 1956 के अन्तर्गत प्रथम श्रेणी के उत्तराधिकारी कौन हैं? किस प्रकार से सम्पत्ति में उत्तराधिकार प्राप्त करते हैं? विवेचना कीजिये।",
+      "years": [
+        2021,
+        2022,
+        2023,
+        2024
+      ]
+    },
+    {
+      "id": "C3",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Under what circumstances can a Hindu wife live separately and yet claim maintenance and separate residence from her husband under HAMA, 1956?",
+      "question_hi": "एक हिन्दू पत्नी किन परिस्थितियों में अपने पति पर भरणपोषण एवं पृथक आवास के लिये दावा कर सकती है?",
+      "years": [
+        2021,
+        2022,
+        2024
+      ]
+    },
+    {
+      "id": "C5",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Discuss grounds of Divorce (Cruelty, Desertion, Mutual Consent) and Judicial Separation under Hindu Marriage Act, 1955.",
+      "question_hi": "हिन्दू विवाह अधिनियम, 1955 के अन्तर्गत क्रूरता, परित्याग, आपसी सहमति द्वारा विवाह-विच्छेद एवं न्यायिक पृथक्करण के विभिन्न आधारों की विवेचना कीजिए।",
+      "years": [
+        2021,
+        2023,
+        2024,
+        2025,
+        2026
+      ]
+    },
+    {
+      "id": "B2",
+      "section": "B",
+      "marks": 10,
+      "question_en": "Who are the natural guardians of a Hindu minor and what are their powers?",
+      "question_hi": "हिन्दू अवयस्क के प्राकृतिक अभिभावक कौन हैं? तथा उनके अधिकार क्या हैं? विस्तार में समझायें।",
+      "years": [
+        2021,
+        2025,
+        2026
+      ]
+    },
+    {
+      "id": "B3",
+      "section": "B",
+      "marks": 10,
+      "question_en": "Who can claim maintenance under HAMA, 1956 (minor children, aged parents, widowed daughter-in-law) and on what grounds?",
+      "question_hi": "हिन्दू दत्तक एवं भरण-पोषण अधिनियम, 1956 के अन्तर्गत कौन-कौन भरण-पोषण का दावा कर सकते हैं तथा किन आधारों पर?",
+      "years": [
+        2021,
+        2022,
+        2026
+      ]
+    },
+    {
+      "id": "A1",
+      "section": "A",
+      "marks": 4,
+      "question_en": "Define Void and Voidable marriages and legitimacy of children born out of such marriages.",
+      "question_hi": "शून्य और शून्यकरणीय विवाह तथा ऐसे विवाहों से उत्पन्न संतानों की वैधता।",
+      "years": [
+        2021,
+        2022,
+        2024,
+        2025
+      ]
+    }
+  ]
+}

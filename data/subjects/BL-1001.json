@@ -1,0 +1,230 @@
+{
+  "course": "BALLB",
+  "semester": 1,
+  "code": "BL-1001",
+  "title": "General English-I",
+  "paper_code": "178201 / 178401 / NP-3344 / NS-3344",
+  "max_marks": 100,
+  "years_covered": [
+    2018,
+    2022,
+    2023,
+    2024,
+    2025
+  ],
+  "status": "Rolling Top-5 (2018–2025)",
+  "questions": [
+    {
+      "id": "C1",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Draft a resume for the post of sales executive in a pvt. company. Invent necessary details.",
+      "question_hi": "एक निजी कंपनी में सेल्स एग्जीक्यूटिव के पद के लिए बायोडाटा (रिज्यूमे) तैयार कीजिए। आवश्यक विवरण अपनी ओर से जोड़ें।",
+      "years": [
+        2023,
+        2024,
+        2025
+      ],
+      "repeat_count": 3,
+      "badge": "high-chance",
+      "answer_en": "**Introduction**\n\nA resume is a formal document that provides an overview of an individual's professional qualifications, educational background, work experience, and key skills. For the post of a Sales Executive in a private company, the resume must highlight communication abilities, target achievement track record, negotiation skills, and commercial awareness.\n\n**Contact Information and Personal Profile**\n\n* Name: Rahul Sharma\n* Address: 45, Civil Lines, Meerut, Uttar Pradesh - 250001\n* Phone: +91-9876543210\n* Email: rahul.sharma@email.com\n* Profile Summary: A dynamic and result-oriented Sales Professional with over 3 years of experience in B2B and B2C markets, excelling in revenue generation, client relationship management, and exceeding sales quotas.\n\n**Educational Qualifications**\n\n* Bachelor of Arts and Bachelor of Laws (B.A. LL.B.) from CCSU Campus, Meerut (2020–2025) with 68%.\n* Senior Secondary (Class XII) from UP Board (2020) with 75%.\n* High School (Class X) from UP Board (2018) with 80%.\n\n**Work Experience**\n\n* Designation: Junior Sales Executive\n* Company: Apex Retail Solutions Pvt. Ltd., Noida\n* Duration: July 2023 – Present\n* Key Responsibilities:\n  - Generated new client leads and closed sales deals resulting in a 25% increase in quarterly revenue.\n  - Conducted product presentations and market analysis to identify potential growth sectors.\n  - Resolved customer queries promptly to ensure high retention rates.\n\n**Key Skills and Competencies**\n\n* Excellent negotiation and persuasion skills\n* Strong client relationship management (CRM)\n* Target-oriented and comfortable working under pressure\n* Proficient in MS Office, Excel, and CRM software\n\n**Conclusion**\n\nA well-structured resume acts as the first point of contact between a candidate and the employer, effectively summarizing professional competency and making a strong impression for the role of a Sales Executive.",
+      "answer_hinglish": "**Simple Summary**\nSales Executive ke post ke liye ek professional resume ka format diya gaya hai jisme personal details, education, aur work experience ko highlight kiya jata hai.\n* **Contact & Summary**: Apni contact details aur brief professional background likhein.\n* **Education & Skills**: Apni degree aur sales skills jaise negotiation aur CRM ka zikr karein.\n* **Work Experience**: Apne pichle kaam aur achievements ko points mein batayein.\n* **Memory Hook**: \"Contact - Education - Experience - Skills\" sequence yaad rakhein.\n* **Exam Tip**: Resume ko hamesha clean aur point-wise format mein draft karein taaki examiner ko padhne mein asani ho."
+    },
+    {
+      "id": "C2",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Translate the following Hindi paragraph into English: 'पुस्तके ज्ञान का भंडार होती हैं। पुस्तकें हमें अनेक विषयों से अनेक प्रकार की जानकारी प्रदान कराती हैं। यह ज्ञान तथा मनोरंजन प्रदान करने का उत्तम साधन है।'",
+      "question_hi": "निम्नलिखित हिंदी गद्यांश का अंग्रेजी में अनुवाद कीजिए: 'पुस्तके ज्ञान का भंडार होती हैं। पुस्तकें हमें अनेक विषयों से अनेक प्रकार की जानकारी प्रदान कराती हैं। यह ज्ञान तथा मनोरंजन प्रदान करने का उत्तम साधन है।'",
+      "years": [
+        2023,
+        2024,
+        2025
+      ],
+      "repeat_count": 3,
+      "badge": "high-chance",
+      "answer_en": "**Introduction**\n\nTranslation from Hindi to English requires adherence to proper syntactic structure, tense consistency, and vocabulary accuracy. Below is the formal English translation of the paragraph regarding books.\n\n**English Translation**\n\n- \"Books are a storehouse of knowledge.\"\n- \"Books provide us with various types of information on numerous subjects.\"\n- \"They are an excellent medium for providing both knowledge and entertainment.\"\n\n**Lexical & Grammatical Analysis**\n\n- **ज्ञान का भंडार:** Translated accurately as \"storehouse of knowledge\".\n- **अनेक विषयों से अनेक प्रकार की जानकारी:** Rendered as \"various types of information on numerous subjects\".\n- **उत्तम साधन:** Translated as \"excellent medium\" or \"best means\".\n\n**Contextual Significance**\n\n- Books serve as foundational tools for intellectual development, legal research, and societal awareness.\n- In legal studies, mastery over textbooks and commentaries is essential for academic excellence.\n\n**Conclusion**\n\nAccurate translation reflects strong grammatical command and vocabulary range, which are vital professional skills for a legal practitioner.",
+      "answer_hinglish": "**Simple Summary**\n- Yeh question Hindi paragraph ka English translation maang raha hai jo ki books ki importance par hai.\n\n**Key Points**\n- Books are a storehouse of knowledge.\n- Yeh humein alag-alag subjects par information deti hain.\n- Yeh knowledge aur entertainment dono ka best medium hain.\n\n**Memory Hook**\n- Books = Storehouse of knowledge + Information + Entertainment.\n\n**Exam Tip**\n- Simple present tense ka use karein aur sentences ko active voice mein rakhein."
+    },
+    {
+      "id": "C3",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Translate the following English passage into Hindi: 'The Sahara desert is the world's largest desert. There are places where it rains only about once a century. Let beneath the Sahara are vast aquifers of fresh water, enough liquid to fill a small sea. It is fossil water a treasure laid down in prehistoric times.'",
+      "question_hi": "निम्नलिखित अंग्रेजी गद्यांश का हिंदी में अनुवाद कीजिए: 'सहारा मरुस्थल दुनिया का सबसे बड़ा मरुस्थल है। ऐसे स्थान हैं जहाँ शताब्दी में केवल एक बार वर्षा होती है। सहारा के ठीक नीचे ताजे पानी के विशाल जल-भृत हैं, जो एक छोटे समुद्र को भरने के लिए पर्याप्त तरल है। यह जीवाश्म जल है, जो प्रागैतिहासिक काल में संचित एक खजाना है।'",
+      "years": [
+        2022,
+        2025
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Introduction**\n\nTranslation plays a pivotal role in legal and general academic communication, requiring accurate lexical rendering while preserving the tone and factual integrity of the source text. Below is the precise Hindi translation of the passage about the Sahara Desert.\n\n**Hindi Translation**\n\n- \"सहारा मरुस्थल दुनिया का सबसे बड़ा मरुस्थल है।\"\n- \"यहाँ ऐसे स्थान भी हैं जहाँ शताब्दी में केवल एक बार वर्षा होती है।\"\n- \"किंतु सहारा के ठीक नीचे ताजे पानी के विशाल जल-भृत (एक्विफायर) मौजूद हैं, जो एक छोटे समुद्र को भरने के लिए पर्याप्त तरल पदार्थ प्रदान करते हैं।\"\n- \"यह जीवाश्म जल (फॉसिल वाटर) है—जो प्रागैतिहासिक काल में संचित एक अनमोल खजाना है।\"\n\n**Lexical & Grammatical Analysis**\n\n- **Desert:** Translated as 'मरुस्थल' (Marusthal) or 'रेगिस्तान' (Registan).\n- **Aquifers:** Rendered as 'जल-भृत' (Jal-bhrit), representing underground water-bearing permeable rock or sediment layers.\n- **Fossil Water:** Translated literally as 'जीवाश्म जल' (Jeevaashm Jal), denoting ancient trapped water reserves.\n\n**Contextual Significance**\n\n- Translating descriptive geographic and environmental texts requires scientific vocabulary accuracy.\n- Legal translators often face similar technical terminology challenges when dealing with environmental law and natural resources litigation.\n\n**Conclusion**\n\nAccurate translation bridges language gaps, ensuring that scientific and factual reports are lucidly understood across diverse linguistic jurisdictions.",
+      "answer_hinglish": "**Simple Summary**\n- Yeh question Sahara desert wale passage ka Hindi translation maang raha hai.\n\n**Key Points**\n- Sahara world ka sabse bada desert hai.\n- Kuch jagahon par sadi (century) mein sirf ek baar baarish hoti hai.\n- Neeche fresh water ke bade reserves (aquifers) hain jo fossil water kehlate hain.\n\n**Memory Hook**\n- Sahara = sabse bada desert + underground fossil water.\n\n**Exam Tip**\n- Technical terms jaise 'aquifer' ko Hindi mein 'जल-भृत' likhein taaki examiner par accha impression pade."
+    },
+    {
+      "id": "C4",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Write a report in about 300 words on the annual sports day celebrations at your college.",
+      "question_hi": "अपने कॉलेज में वार्षिक खेलकूद दिवस समारोह पर लगभग 300 शब्दों में एक रिपोर्ट लिखिए।",
+      "years": [
+        2024,
+        2025
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Introduction**\n\nAn annual sports day report captures the energy, participation, and competitive spirit of an academic institution's student body. Below is a structured, comprehensive report on the Annual Sports Day celebrations.\n\n**Event Overview & Inauguration**\n\n- **Date and Venue:** Conducted on the 15th of February at the university sports grounds.\n- **Chief Guest:** The event was inaugurated by the Honourable Vice-Chancellor, who hoisted the sports flag and declared the meet open.\n- **Torch Relay:** A ceremonial torch relay was conducted by the university's star athletes.\n\n**Key Athletic Events & Competitions**\n\n- **Track Events:** High-intensity races including 100m, 200m, 400m relays, and hurdle races witnessed enthusiastic participation.\n- **Field Events:** Shot put, long jump, discus throw, and high jump competitions showcased raw athletic talent.\n- **Inter-Departmental Matches:** Tug-of-war and basketball finals created electrifying excitement among spectators.\n\n**Prize Distribution & Closing Ceremony**\n\n- **Medals and Trophies:** Winners were awarded medals and certificates by the Chief Guest.\n- **Team Championship:** The Law Department clinched the overall rolling sports trophy for securing the highest cumulative points.\n- **Vote of Thanks:** The Director of Physical Education delivered the vote of thanks, praising the committee's hard work.\n\n**Conclusion**\n\nAnnual sports day fosters discipline, teamwork, and physical fitness among students, reinforcing the adage that a healthy mind resides in a healthy body.",
+      "answer_hinglish": "**Simple Summary**\n- College ke Annual Sports Day par ek formal report likhni hai.\n\n**Key Points**\n- Inauguration by Vice-Chancellor with flag hoisting and torch relay.\n- Track and field events jaise 100m race, long jump, aur tug-of-war.\n- Prizes distribution aur Law Department ka trophy jeetna.\n\n**Memory Hook**\n- Report format = Heading -> Introduction -> Events -> Prize Distribution -> Conclusion.\n\n**Exam Tip**\n- Report hamesha past tense mein likhi jaati hai aur headings ka proper use karein."
+    },
+    {
+      "id": "C5",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Discuss the central idea and plot construction of John Galsworthy's play 'Justice'.",
+      "question_hi": "जॉन गॉल्सवर्दी के नाटक 'जस्टिस' के केंद्रीय विचार और कथानक संरचना की चर्चा कीजिए।",
+      "years": [
+        2018
+      ],
+      "repeat_count": 1,
+      "badge": "important",
+      "answer_en": "**Introduction**\n\n'Justice' is a powerful social-problem play written by the prominent English dramatist John Galsworthy, first produced in 1910. The play is a scathing critique of the rigid English judicial system, prison administration, and solitary confinement of the early 20th century. Galsworthy uses his dramatic art not merely for entertainment, but as a vehicle for social reform and legal introspection.\n\n**Central Theme of the Play**\n\n* **Flaws in the Legal System**: The central theme highlights how blind adherence to rigid statutory laws without considering human sympathy leads to grave injustice.\n* **Horrors of Solitary Confinement**: Galsworthy exposes the psychological destruction caused by prolonged isolation and harsh prison conditions on minor offenders.\n* **Class Inequality**: The play illustrates the disparity in justice delivery where the rich easily escape while the poor suffer severely for minor desperate acts.\n* **Redemption vs. Punishment**: It questions whether punitive measures truly reform criminals or push them further into despair and eventual ruin.\n\n**Plot Construction and Act-wise Analysis**\n\n* **Act I**: The play opens at the office of a firm of solicitors, James & Walter How. A young clerk, William Falder, forges a cheque to forge funds to rescue Ruth Honeywill, an abused married woman whom he loves, from her violent husband.\n* **Act II**: Falder is arrested and tried in court. Despite his defense counsel pleading mitigating circumstances of emotional distress and desperation, the letter of the law prevails.\n* **Act III**: The action shifts to the prison. It depicts the brutal routine and the devastating psychological impact of solitary confinement on Falder, breaking his spirit completely.\n* **Act IV**: After release, Falder struggles to rehabilitate due to a criminal record and police surveillance. Cornered by the police again for using a forged reference, he commits suicide by jumping from a gallery, leading to the tragic climax.\n\n**Characterization and Dramatic Technique**\n\n* **William Falder**: A weak, emotional, and sympathetic protagonist more sinned against than sinning.\n* **Ruth Honeywill**: The catalyst for the plot, representing victimized womanhood.\n* **Realism**: The play employs strict social realism, mirroring real-life courtroom and prison conditions of the era.\n* **Well-Made Play Structure**: The plot progresses logically from crime to trial, imprisonment, and tragic consequence.\n\n**Landmark Impact and Legislative Reforms**\n\n* The play created such a massive public and political outcry upon its staging in 1910 that then Home Secretary Winston Churchill introduced prison reforms in the British Parliament.\n* It remains a classic text in legal literature emphasizing that justice must be tempered with mercy.\n\n**Conclusion**\n\nJohn Galsworthy's 'Justice' is a masterpiece of legal drama that transcends its time. By dissecting plot construction and moral themes, Galsworthy successfully demonstrates that strict legal justice devoid of human compassion can often result in ultimate tragedy.",
+      "answer_hinglish": "**Simple Summary**\nJohn Galsworthy ka play 'Justice' (1910) British judicial system ki kamiya aur solitary confinement ke dardnak asar ko dikhata hai.\n* **Central Theme**: Kanoon ki sakhti aur human sympathy ki kami kaise ek chhote apradhi ko barbad kar deti hai.\n* **Plot Summary**: Falder naam ka clerk pyaar mein ek chheque forge karta hai, pakda jata hai, jail mein toot jata hai, aur ant mein suicide kar leta hai.\n* **Impact**: Is play ke baad British Parliament mein prison reforms aaye the.\n* **Memory Hook**: \"Falder's Crime -> Court Trial -> Prison Torment -> Tragic Suicide\".\n* **Exam Tip**: Play ke acts aur Winston Churchill ke prison reforms ka zikr zaroor karein."
+    },
+    {
+      "id": "B1",
+      "section": "B",
+      "marks": 10,
+      "question_en": "Punctuate the following passage: 'our solar system includes The sun and all the planets moons dwarf planets and asteroids That orbit around it...'",
+      "question_hi": "निम्नलिखित गद्यांश को विराम चिन्हों से सुसज्जित कीजिए: 'our solar system includes The sun and all the planets moons dwarf planets and asteroids That orbit around it...'",
+      "years": [
+        2024,
+        2025
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Punctuation Rules and Analysis**\n\nPunctuation is essential in legal and general writing to clarify meaning, separate clauses, and ensure that sentences are read correctly without ambiguity. Misplacement of a comma or capital letter can completely alter the legal interpretation of a statute or contract.\n\n**Corrected Passage**\n\n\"Our solar system includes the sun and all the planets, moons, dwarf planets, and asteroids that orbit around it.\"\n\n**Key Punctuation Corrections Applied**\n\n- **Capitalization:** The first word of the sentence (\"Our\") must start with a capital letter. Proper nouns like \"sun\" in general contexts can remain lowercase unless specified as a direct celestial title.\n- **Commas in a Series:** Commas are used to separate items in a list (planets, moons, dwarf planets, and asteroids). The use of the Oxford comma before \"and\" is applied for absolute clarity.\n- **Terminal Punctuation:** A full stop (.) is placed at the very end of the complete sentence to mark its logical conclusion.\n\n**Conclusion**\n\nProper punctuation prevents ambiguity in legal drafting and academic writing, ensuring precise communication of facts and rules.",
+      "answer_hinglish": "**Simple Summary:** Punctuation ka use sentence ko clear banane ke liye hota hai taaki koi confusion na ho.\n\n- **Capital Letter:** Sentence ki shuruat mein pehla letter capital hota hai.\n- **Commas:** List ke items ko alag karne ke liye commas lagaye jaate hain.\n- **Full Stop:** Sentence khatam hone par full stop lagta hai.\n\n**Memory Hook:** Punctuation matlab raste ke traffic signs; agar signs galat hue toh meaning bhatak jayega.\n\n**Exam Tip:** Capitalization aur commas ke rules dhyan se check karein kyunki examiner ispar strict rehte hain."
+    },
+    {
+      "id": "B2",
+      "section": "B",
+      "marks": 10,
+      "question_en": "Read the following passage and answer the questions: 'All great thinkers live and move on a high plane of thought. It is only there they can breathe freely...'",
+      "question_hi": "निम्नलिखित गद्यांश को ध्यानपूर्वक पढ़िए और उसके नीचे दिए गए प्रश्नों के उत्तर दीजिए: 'All great thinkers live and move on a high plane of thought. It is only there they can breathe freely...'",
+      "years": [
+        2024,
+        2025
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Context and Comprehension**\n\nReading comprehension tests the student's ability to extract underlying meanings, analyze authorial tone, and synthesize ideas effectively. Passages written by great thinkers often reflect philosophical depths that require careful analytical reading.\n\n**Core Themes of Intellectual Freedom**\n\n- **High Plane of Thought:** Great thinkers operate above ordinary, trivial matters, engaging with universal truths and profound concepts.\n- **Intellectual Liberation:** True freedom comes from unhindered mental exploration, where ideas are not bound by narrow prejudices.\n- **Detachment from Mundane Cares:** To breathe freely intellectually, one must rise above petty materialism and temporary worldly distractions.\n\n**Critical Analysis**\n\nComprehension demands looking beyond literal interpretations to understand the symbolic and philosophical weight of the text. It trains law students to read between the lines, a vital skill for statutory interpretation.\n\n**Conclusion**\n\nComprehension passages cultivate deep analytical thinking, enabling students to interpret complex legal texts and philosophical arguments with clarity.",
+      "answer_hinglish": "**Simple Summary:** Ye passage mahan vicharon aur intellectual freedom ke baare mein hai jo ordinary baaton se upar uthkar sochte hain.\n\n- **High Plane of Thought:** Mahan log bade aur universal vishayon par sochte hain.\n- **Intellectual Freedom:** Asli azaadi man ki vishal soch mein hai.\n- **Detachment:** Choti-moti baaton aur materialistic cheezon se upar uthna zaroori hai.\n\n**Memory Hook:** Thinkers = High Plane = Fresh Air of Freedom.\n\n**Exam Tip:** Passage ke questions ke answers hamesha text ke context ke hisaab se likhein, apne man se lambe opinions na dein."
+    },
+    {
+      "id": "B3",
+      "section": "B",
+      "marks": 10,
+      "question_en": "Write a letter to your friend inviting him for vacation at your place.",
+      "question_hi": "अपने मित्र को अपने यहाँ छुट्टियों में आमंत्रित करते हुए एक पत्र लिखिए।",
+      "years": [
+        2024,
+        2025
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Introduction**\n\nAn informal letter to a friend is a personal communication used to share experiences, invite loved ones, and maintain cordial relationships. When inviting a friend for a vacation, the tone should be warm, enthusiastic, and descriptive.\n\n**Body of the Letter**\n\n* **Sender's Address and Date**: 12, Civil Lines, Meerut, U.P. - 250001 | October 15, 2024.\n* **Salutation**: Dear Aman,\n* **Opening**: Hope this letter finds you in the best of health and spirits. It has been a long time since we last met.\n* **Invitation Details**: With the upcoming semester break, I am writing to invite you to spend a week at my place in Meerut. We plan to visit local historical sites, enjoy homemade food, and take a short trip to the nearby hills.\n* **Closing**: Looking forward to your positive reply. Convey my regards to your parents.\n* **Sign-off**: Yours affectionately, / Warmly, Rahul.",
+      "answer_hinglish": "**Simple Summary**\nApne dost ko vacation ke liye apne ghar invite karte hue ek informal letter ka format hai.\n* **Format**: Upar apni address aur date, phir \"Dear [Name]\" likhein.\n* **Content**: Lambe samay baad milne ki khushi aur vacation plans (ghoomne jana, khana peena) share karein.\n* **Closing**: \"Yours affectionately\" ke sath letter khatam karein.\n* **Memory Hook**: \"Address -> Date -> Salutation -> Invitation -> Warm Closing\".\n* **Exam Tip**: Informal letters mein polite aur friendly language ka use karein."
+    },
+    {
+      "id": "A1",
+      "section": "A",
+      "marks": 4,
+      "question_en": "Change active into passive voice.",
+      "question_hi": "एक्टिव वॉइस को पैसिव वॉइस में बदलिए।",
+      "years": [
+        2023,
+        2024,
+        2025
+      ],
+      "repeat_count": 3,
+      "badge": "high-chance",
+      "answer_en": "**Definition of Active and Passive Voice**\n\nVoice is the form of a verb that indicates whether the subject of a sentence performs the action (Active Voice) or receives the action (Passive Voice).\n\n**Rules for Conversion**\n- **Subject-Object Interchange**: The object of the active sentence becomes the subject of the passive sentence.\n- **Verb Form**: Always use the third form of the main verb (V3) preceded by an appropriate form of 'to be'.\n\n**Conclusion**\nPassive voice is frequently used in legal documents when the focus is on the action or the victim rather than the doer.",
+      "answer_hinglish": "**Simple Summary**: Jab subject kaam kare toh Active Voice, aur jab subject par kaam ho toh Passive Voice.\n- **Interchange**: Active ka object passive ka subject ban jata hai.\n- **Verb Form**: Hamesha V3 (third form of verb) ka use hota hai.\n**Memory Hook**: Object becomes Subject, and V3 is a must.\n**Exam Tip**: Tense ka dhyan rakhte hue 'is/am/are/was/were' ke sath V3 lagayein."
+    },
+    {
+      "id": "A2",
+      "section": "A",
+      "marks": 4,
+      "question_en": "Change the narration of the following sentences.",
+      "question_hi": "निम्नलिखित वाक्यों के नरेशन (Narration) बदलिए।",
+      "years": [
+        2023,
+        2024,
+        2025
+      ],
+      "repeat_count": 3,
+      "badge": "high-chance",
+      "answer_en": "**Definition of Narration (Direct and Indirect Speech)**\n\nNarration involves reporting the words of a speaker either by quoting the exact words (Direct Speech) or by reporting the substance without quoting the exact words (Indirect Speech).\n\n**Key Rules for Transformation**\n- **Tense Shift**: Present tenses shift into corresponding past tenses when the reporting verb is in the past tense.\n- **Pronoun Change**: Pronouns of the direct speech change according to the subject and object of the reporting verb.\n\n**Conclusion**\nCorrect transformation of narration is vital for precise reporting in legal depositions and witness accounts.",
+      "answer_hinglish": "**Simple Summary**: Kisi ki baat ko khud ke shabdo me kehna (Indirect) ya exact kehna (Direct) Narration kehlata hai.\n- **Tense Change**: Agar reporting verb past me hai, toh andar ka tense bhi past me badal jayega.\n- **Pronouns**: Subject aur object ke hisaab se pronouns (he, she, I, you) change hote hain.\n**Memory Hook**: Direct means exact quotes; Indirect means reported meaning.\n**Exam Tip**: Reporting verb ka tense zaroor check karein ki wo present/future me hai ya past me."
+    },
+    {
+      "id": "A3",
+      "section": "A",
+      "marks": 4,
+      "question_en": "Fill in the blanks with the correct adjective and adverb forms.",
+      "question_hi": "रिक्त स्थानों में सही एडजेक्टिव और एडवर्ब भरिए।",
+      "years": [
+        2023,
+        2024,
+        2025
+      ],
+      "repeat_count": 3,
+      "badge": "high-chance",
+      "answer_en": "**Definition of Adjectives and Adverbs**\n\nAdjectives are words that qualify or describe nouns and pronouns by providing more details about their quality, quantity, or state. Adverbs are words that modify verbs, adjectives, or other adverbs by indicating manner, time, place, or degree.\n\n* **Adjective Form:** Describes a person, place, or thing (e.g., 'She is a *quick* learner').\n* **Adverb Form:** Describes how an action is performed (e.g., 'She learns *quickly*').\n* **Usage Distinction:** Adjectives answer questions like 'What kind?', while adverbs answer 'How?', 'When?', or 'Where?'.\n\n**Conclusion:** Understanding the distinction between adjectives and adverbs is fundamental for precise legal drafting and clear communication.",
+      "answer_hinglish": "**Simple Summary:** Adjective kisi noun ya pronoun ki विशेषता (quality) batata hai, aur adverb kisi verb, adjective ya doosre adverb ki विशेषता batata hai.\n\n* **Adjective:** Noun ko describe karta hai (jaise: 'fast car').\n* **Adverb:** Verb ya action ko describe karta hai (jaise: 'runs fast').\n* **Key Rule:** Adjective noun ke saath lagta hai, adverb action ke manner ko dikhata hai.\n\n**Memory Hook:** Ad-Junk-Noun (Adjective = Noun modifier) aur Add-Verb (Adverb = Verb modifier).\n\n**Exam Tip:** Fill-in-the-blanks mein sentence ka structure dekhein; agar verb ki विशेषता batani ho toh adverb (-ly form) bharein."
+    },
+    {
+      "id": "A4",
+      "section": "A",
+      "marks": 4,
+      "question_en": "Fill in the blanks with the correct prepositions.",
+      "question_hi": "रिक्त स्थानों में सही प्रीपोज़ीशन (prepositions) भरिए।",
+      "years": [
+        2023,
+        2024,
+        2025
+      ],
+      "repeat_count": 3,
+      "badge": "high-chance",
+      "answer_en": "**Definition of Prepositions**\n\nA preposition is a word used to link nouns, pronouns, or phrases to other words within a sentence. They show spatial, temporal, or logical relationships between various elements.\n\n**Common Rules for Prepositions**\n- **In/On/At**: 'In' is used for enclosed spaces and months/years; 'On' is used for surfaces and days; 'At' is used for specific points and times.\n- **To/For**: 'To' indicates movement or direction towards a destination; 'For' indicates purpose or intended recipient.\n\n**Conclusion**\nMastering prepositions ensures accuracy in legal drafting and professional communication.",
+      "answer_hinglish": "**Simple Summary**: Prepositions batate hain ki ek word ka doosre word se kya relation hai (jaise place ya time ke terms me).\n- **In/On/At**: 'In' bade areas ya months ke liye, 'On' din ya surfaces ke liye, aur 'At' exact time ke liye use hota hai.\n- **To/For**: Direction ke liye 'To' aur purpose ke liye 'For' lagate hain.\n**Memory Hook**: Preposition = Position batane wala shabd.\n**Exam Tip**: Fill-in-the-blank questions me context ke hisaab se correct preposition choose karein."
+    },
+    {
+      "id": "A5",
+      "section": "A",
+      "marks": 4,
+      "question_en": "Fill in the correct articles in the blanks.",
+      "question_hi": "रिक्त स्थानों में सही आर्टिकल (articles) भरिए।",
+      "years": [
+        2023,
+        2024,
+        2025
+      ],
+      "repeat_count": 3,
+      "badge": "high-chance",
+      "answer_en": "**Definition of Articles**\n\nArticles are determiners that function to specify the grammatical definiteness of a noun. In English grammar, they are classified into indefinite articles ('a', 'an') and the definite article ('the').\n\n**Types and Usage Rules**\n\n- **Indefinite Articles ('a', 'an'):** Used before singular, countable nouns that are general or unspecific. 'An' precedes vowel sounds, while 'a' precedes consonant sounds.\n- **Definite Article ('the'):** Used before singular or plural nouns to refer to specific items known to the reader or listener, or unique entities.\n\n**Conclusion**\n\nMastering articles is crucial for grammatical precision in both written and spoken English, particularly in drafting formal legal documents.",
+      "answer_hinglish": "**Simple Summary:** Articles ('a', 'an', 'the') nouns ke aage lag kar unko definite ya indefinite banate hain.\n\n- **A / An:** General ya pehli baar boli jaane wali cheezon ke liye (vowel sound par 'an', consonant par 'a').\n- **The:** Specific ya khas cheezon ke liye.\n\n**Memory Hook:** 'A/An' is general introduction, 'The' is VIP status.\n\n**Exam Tip:** Fill-in-the-blank questions mein blank ke baad wale word ka sound (vowel ya consonant) check karke article bharein."
+    }
+  ],
+  "aliases": [
+    "101-BCL-1001",
+    "101",
+    "BCL-1001",
+    "BCL1001",
+    "BL-101",
+    "NS-3344",
+    "178201",
+    "178401",
+    "NP-3344"
+  ]
+}

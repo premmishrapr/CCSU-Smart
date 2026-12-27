@@ -1,0 +1,25 @@
+{
+  "code": "BL-3003",
+  "display_code": "BL-3003",
+  "course": "BALLB",
+  "semester": 3,
+  "title": "Political Science-III (Public Administration)",
+  "archived_year": 2017,
+  "archived_at": "2026-12-27",
+  "reason": "Rolled out of Top-5 latest years window",
+  "questions": [
+    {
+      "id": "C7",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Describe the similarities along with difference between Public Administration and Private Administration.",
+      "question_hi": "लोक प्रशासन और निजी प्रशासन के बीच समानताओं और अंतर का वर्णन कीजिए।",
+      "years": [
+        2015,
+        2017,
+        2018,
+        2022
+      ]
+    }
+  ]
+}

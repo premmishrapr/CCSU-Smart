@@ -1,0 +1,227 @@
+{
+  "course": "BALLB",
+  "semester": 8,
+  "code": "BL-8005",
+  "title": "Arbitration, Conciliation and Alternate Dispute Resolution",
+  "paper_code": "NS-3534",
+  "max_marks": 50,
+  "years_covered": [
+    2018,
+    2022,
+    2024,
+    2025,
+    2026
+  ],
+  "status": "Auto-Processed via Gemini 2.5 Flash",
+  "questions": [
+    {
+      "id": "C1",
+      "section": "C",
+      "marks": 10,
+      "question_en": "What is a foreign award? Explain the conditions for enforcement of foreign awards under the New York and Geneva Conventions.",
+      "question_hi": "विदेशी पंचाट क्या है? न्यूयॉर्क और जिनेवा कन्वेंशन के तहत विदेशी पंचाट के प्रवर्तन की शर्तों को स्पष्ट कीजिए।",
+      "years": [
+        2018,
+        2024,
+        2025,
+        2026
+      ],
+      "repeat_count": 4,
+      "badge": "sure-shot",
+      "answer_en": "**Introduction**\nIn international commercial disputes, enforcement of arbitral awards rendered outside the home country of a party is vital. Part II of the Arbitration and Conciliation Act, 1996 governs foreign awards under the New York and Geneva Conventions.\n\n**1. Definition of Foreign Award**\nUnder Section 44 and Section 53, a foreign award means an arbitral award on differences arising between persons out of legal relationships, whether contractual or not, considered as commercial under Indian law, made in pursuance of an agreement for arbitration to which the New York or Geneva Convention applies.\n\n**2. New York Convention Awards (Sections 44–52)**\nApplies to awards made in a territory notified by the Central Government as a reciprocating territory. Conditions for enforcement include production of original award and agreement, and proof that the award is binding.\n\n**3. Grounds for Refusing Enforcement (Section 48)**\nEnforcement can be refused if parties lacked capacity, invalidity of arbitration agreement, lack of proper notice, award deals with matters beyond submission, or if enforcement is contrary to the public policy of India.\n\n**4. Geneva Convention Awards (Sections 53–60)**\nApplies to older conventions. Requires that the award was made pursuant to a valid submission, was final in the country where it was made, and that enforcement is not contrary to public policy.\n\n**5. Public Policy Exception**\nThe 2015 Amendment restricted the definition of 'public policy of India' to make enforcement smoother, limiting it to fraud, corruption, or violation of fundamental policy of Indian law.\n\n**Landmark Case Laws/Examples**\nIn *Renusagar Power Co. v. General Electric Co. (1994)*, the Supreme Court interpreted 'public policy' narrowly in the context of foreign awards, holding it meant violation of India's fundamental policy or public interest.\n\n**Conclusion**\nInternational trade relies heavily on robust enforcement mechanisms for foreign awards, promoting cross-border commerce and investor confidence.\n\n**FAQ Section**\n- Q: What is a reciprocating territory? A: A country notified by the Indian Government whose foreign awards are recognized and enforced in India.",
+      "answer_hinglish": "**2-Minute Breakdown**\n**Simple Summary**\nForeign award wo faisla hai jo India ke baahar kisi doosre desh mein hota hai. Isko India mein lagu karane ke liye New York aur Geneva Conventions hain.\n\n**Key Points**\n- **New York Convention:** Section 44-52; reciprocating territories ke awards.\n- **Geneva Convention:** Section 53-60; older convention awards.\n- **Refusal Grounds:** Section 48; public policy ya invalid agreement par award radd ho sakta hai.\n\n**Memory Hook**\n'NY-Geneva-Public Policy' - Foreign award enforcement pillars.\n\n**Exam Tip**\nRenusagar case aur 2015 amendment ka impact zaroor mention karein."
+    },
+    {
+      "id": "C2",
+      "section": "C",
+      "marks": 10,
+      "question_en": "Discuss the organization and powers of Lok Adalat. Is the settlement made by Lok Adalat an effective alternative dispute resolution system?",
+      "question_hi": "लोक अदालत के गठन और शक्तियों की विवेचना कीजिए। क्या लोक अदालत द्वारा दिया गया सुलह-पंचाट एक प्रभावी वैकल्पिक विवाद निवारण व्यवस्था है?",
+      "years": [
+        2018,
+        2022,
+        2024,
+        2025
+      ],
+      "repeat_count": 4,
+      "badge": "sure-shot",
+      "answer_en": "**Introduction**\nLok Adalat is an indigenous, informal, and cost-effective ADR mechanism institutionalized under the Legal Services Authorities Act, 1987.\n\n**Organization and Jurisdiction**\nOrganized by Legal Services Authorities at various levels (National, State, District, Taluk). They have jurisdiction over compoundable civil and criminal cases, matrimonial disputes, and pre-litigation matters.\n\n**Powers of Lok Adalat**\nLok Adalats have the same powers as a Civil Court under the Code of Civil Procedure, 1908, relating to summoning witnesses, discovery, and receiving evidence. The award passed is deemed a civil court decree and is final and non-appealable.\n\n**Effectiveness**\nIt reduces court backlog, promotes amicable settlements, saves time and money, and preserves social harmony.\n\n**Conclusion**\nLok Adalat serves as a cornerstone of 'Access to Justice' for the masses in India.",
+      "answer_hinglish": "**2-Minute Breakdown**\n**Simple Summary**\nLok Adalat aam janta ke liye fast aur free justice ka system hai jo Legal Services Authorities Act, 1987 ke under chalta hai.\n\n**Key Points**\n- No court fees.\n- Award is final (no appeal).\n- Civil court jaisi powers hoti hain.\n\n**Memory Hook**\n'No Fee - Final Decree'.\n\n**Exam Tip**\nLegal Services Authorities Act, 1987 ka naam zaroor likhein."
+    },
+    {
+      "id": "C3",
+      "section": "C",
+      "marks": 10,
+      "question_en": "Discuss the provisions regarding appointment of arbitrators under the Arbitration and Conciliation Act, 1996.",
+      "question_hi": "माध्यस्थम एवं सुलह अधिनियम, 1996 के अंतर्गत मध्यस्थों की नियुक्ति के सम्बन्ध में प्रावधानों की विवेचना कीजिए।",
+      "years": [
+        2018,
+        2024,
+        2026
+      ],
+      "repeat_count": 3,
+      "badge": "high-chance",
+      "answer_en": "**Introduction** The appointment of arbitrators is governed by Section 11 of the Arbitration and Conciliation Act, 1996. It ensures party autonomy while providing a mechanism to prevent deadlocks in the constitution of the tribunal. **Party Autonomy** Parties are free to agree on a procedure for appointing the arbitrator(s). If the parties fail to agree, the default procedure under Section 11(3) applies. **Number of Arbitrators** Parties may determine the number of arbitrators, provided it is an odd number. If they fail to agree, a sole arbitrator is appointed. **Appointment Procedure** If parties fail to appoint an arbitrator within 30 days of a request, the appointment shall be made by the Supreme Court or High Court or any person or institution designated by them. **Independence and Impartiality** Under Section 12, an arbitrator must disclose in writing any circumstances likely to give rise to justifiable doubts as to their independence or impartiality. **Grounds for Challenge** An arbitrator can be challenged only if there are justifiable doubts regarding their independence or if they do not possess the qualifications agreed upon by the parties. **Landmark Case Law** In *Antrix Corporation Ltd. v. Devas Multimedia Pvt. Ltd.*, the court emphasized the importance of the appointment procedure and the role of the Chief Justice/Designate. **Conclusion** The appointment process is designed to be efficient and neutral, ensuring that the arbitral tribunal is constituted without undue delay.",
+      "answer_hinglish": "Summary: Section 11 of the Act deals with how arbitrators are appointed. Parties choose their own, but if they can't agree, the Court steps in. Key points: 1. Parties have the freedom to decide the procedure. 2. If parties fail, the High Court or Supreme Court appoints them. 3. Arbitrators must be neutral and disclose any conflict of interest. Memory Hook: '11 is the number of appointment' (1+1=2 parties choosing). Exam Tip: Always mention that the appointment process is meant to be a 'speedy' alternative to court litigation."
+    },
+    {
+      "id": "C4",
+      "section": "C",
+      "marks": 10,
+      "question_en": "Explain the composition of an arbitral tribunal, its jurisdiction, and the grounds on which an arbitral award can be challenged.",
+      "question_hi": "एक मध्यस्थ अधिकरण का गठन कैसे होता है? मध्यस्थ अधिकरण की शक्तियां, न्यायिक क्षेत्राधिकार और प्रक्रिया विधि की विवेचना कीजिए। किन आधारों पर एक मध्यस्थ के पंचाट को चुनौती दी जा सकती है?",
+      "years": [
+        2024,
+        2025,
+        2026
+      ],
+      "repeat_count": 3,
+      "badge": "high-chance",
+      "answer_en": "**Introduction** The arbitral tribunal is the adjudicatory body constituted under the 1996 Act. Its composition and jurisdiction are fundamental to the validity of the award. **Composition of Tribunal** The tribunal consists of one or more arbitrators. Section 10 allows parties to determine the number, provided it is not an even number. **Jurisdiction (Kompetenz-Kompetenz)** Under Section 16, the tribunal has the power to rule on its own jurisdiction, including objections regarding the existence or validity of the arbitration agreement. **Grounds for Challenging Award** An award can be challenged under Section 34 on grounds such as: (a) Incapacity of a party, (b) Invalidity of the arbitration agreement, (c) Lack of proper notice, (d) Award dealing with disputes not contemplated by the submission, (e) Composition of the tribunal not in accordance with the agreement. **Public Policy** An award can also be set aside if it is in conflict with the 'Public Policy of India' or is induced by fraud or corruption. **Landmark Case Law** In *SBP & Co. v. Patel Engineering Ltd.*, the Supreme Court clarified the scope of judicial intervention in the constitution of the tribunal. **Conclusion** The tribunal's authority is derived from the agreement of parties, and its decisions are final subject to limited judicial review under Section 34.",
+      "answer_hinglish": "Summary: This covers how the tribunal is formed and when you can challenge its decision. Key points: 1. Tribunal can be 1 or 3 members (must be odd). 2. 'Kompetenz-Kompetenz' means the tribunal decides if it has the power to hear the case. 3. Challenging an award is only possible on specific grounds like fraud, lack of notice, or going beyond the scope of the agreement. Memory Hook: '34 is the challenge' (Section 34). Exam Tip: Emphasize that courts do not sit as an appellate court over the merits of the award."
+    },
+    {
+      "id": "C5",
+      "section": "C",
+      "marks": 10,
+      "question_en": "Discuss the provisions for setting aside an arbitral award, including the concept of 'Patent Illegality' and the impact of the 2015 Amendment Act.",
+      "question_hi": "मध्यस्थ पंचाट को रद्द करने के प्रावधानों की विवेचना कीजिए, जिसमें 'पेटेंट अवैधता' की अवधारणा और 2015 के संशोधन अधिनियम के प्रभाव को शामिल करें।",
+      "years": [
+        2018,
+        2024,
+        2026
+      ],
+      "repeat_count": 3,
+      "badge": "high-chance",
+      "answer_en": "**Introduction** Setting aside an arbitral award is a mechanism to ensure that the arbitral process adheres to the rule of law. Section 34 provides the exclusive grounds for this. **Grounds for Setting Aside** An award may be set aside if the party proves: (i) Incapacity of a party, (ii) Invalidity of the agreement, (iii) Lack of proper notice, (iv) Award beyond the scope of submission, (v) Composition of tribunal not in accordance with the agreement. **Patent Illegality** The concept of 'Patent Illegality' means an illegality which goes to the root of the matter and is apparent on the face of the record. It was clarified by the 2015 Amendment. **2015 Amendment Impact** The 2015 Amendment restricted the scope of 'Public Policy' and clarified that 'Patent Illegality' is a ground for setting aside only in domestic arbitrations, not international commercial arbitrations. **Public Policy Limitation** The amendment clarified that an award is in conflict with public policy only if it is induced by fraud, corruption, or violates the fundamental policy of Indian law. **Landmark Case Law** In *Associate Builders v. Delhi Development Authority*, the Supreme Court elaborated on the scope of 'Public Policy' and 'Patent Illegality'. **Conclusion** The 2015 Amendment aimed to minimize judicial interference, making the arbitration process more robust and final.",
+      "answer_hinglish": "Summary: Section 34 allows courts to cancel an award if it's fundamentally flawed. Key points: 1. 'Patent Illegality' means a mistake so obvious that it makes the award invalid. 2. 2015 Amendment made it clear that Patent Illegality only applies to domestic cases. 3. Public policy is now a very narrow ground for challenge. Memory Hook: '34 is the exit door' for a bad award. Exam Tip: Mention that the 2015 amendment was brought to make India a 'pro-arbitration' jurisdiction."
+    },
+    {
+      "id": "B1",
+      "section": "B",
+      "marks": 5,
+      "question_en": "What are the conciliation proceedings? What is its scope and how does it commence?",
+      "question_hi": "सुलह कार्यवाहियों से आप क्या समझते हैं? इनका क्षेत्र क्या है और ये किस प्रकार प्रारंभ होती हैं?",
+      "years": [
+        2018,
+        2022,
+        2025
+      ],
+      "repeat_count": 3,
+      "badge": "high-chance",
+      "answer_en": "Conciliation is a voluntary, flexible, and non-binding process under Part III of the Arbitration and Conciliation Act, 1996, where a neutral third party (conciliator) assists parties in reaching an amicable settlement. **Scope of Conciliation:** It applies to disputes arising out of legal relationships, whether contractual or not, provided they are not excluded by law. It is designed to preserve the relationship between parties. **Commencement of Proceedings:** Under Section 62, proceedings commence when one party sends a written invitation to the other to conciliate, and the other party accepts it in writing. If the other party rejects or fails to reply within 30 days, the invitation is treated as rejected. **Role of Conciliator:** The conciliator acts as a facilitator, not an adjudicator, and is bound by principles of objectivity, fairness, and justice. **Case Law:** In *Haresh Dayaram Thakur v. State of Maharashtra (2000)*, the Supreme Court clarified that a settlement agreement reached through conciliation has the same status and effect as an arbitral award. Conclusion: Conciliation is an effective ADR mechanism that prioritizes party autonomy and cost-effective resolution over litigation.",
+      "answer_hinglish": "Conciliation ek aisa process hai jahan ek neutral insaan (conciliator) dono parties ko milkar dispute solve karne mein help karta hai. Yeh court ki lambi process se bachne ka best tarika hai. **Key Points:** 1. Yeh voluntary hai, matlab dono parties ki marzi honi chahiye. 2. Conciliator judge nahi hota, wo sirf mediator hota hai. 3. Agar settlement ho jaye, toh wo court decree jaisa hi valid hota hai. **Commencement:** Jab ek party dusri party ko written invitation bhejti hai aur wo accept kar le, tabhi process shuru hoti hai. **Memory Hook:** 'C' for Conciliation, 'C' for Compromise—yahan jeet-haar nahi, compromise hota hai. **Exam Tip:** Section 62 zaroor likhna, kyunki wahi batata hai ki process start kaise hoti hai. Answer mein 'Amicable Settlement' word ka use zaroor karein, examiner ko ye term bahut pasand hai."
+    },
+    {
+      "id": "B2",
+      "section": "B",
+      "marks": 5,
+      "question_en": "Describe the development, meaning, objective and advantages of the Alternative Dispute Resolution (ADR) system.",
+      "question_hi": "वैकल्पिक विवाद निवारण (ADR) प्रणाली के विकास, अर्थ, उद्देश्य और लाभों का वर्णन कीजिए।",
+      "years": [
+        2018,
+        2022,
+        2025
+      ],
+      "repeat_count": 3,
+      "badge": "high-chance",
+      "answer_en": "Introduction: Alternative Dispute Resolution (ADR) is a mechanism for resolving legal disputes outside the traditional courtroom process. It emerged as a response to the overburdened Indian judicial system, gaining formal recognition through the Arbitration and Conciliation Act, 1996. **Development and Meaning**: ADR evolved from the ancient Panchayat system to modern statutory frameworks. It refers to methods like Arbitration, Mediation, Conciliation, and Lok Adalats that provide a non-adversarial approach to justice. **Objectives**: The primary objective is to reduce judicial backlog, ensure cost-effective justice, and maintain confidentiality between parties. **Advantages**: ADR offers flexibility in procedure, party autonomy, and preservation of professional relationships. **Legal Recognition**: Section 89 of the Code of Civil Procedure, 1908, mandates courts to encourage ADR methods. In Salem Advocate Bar Association v. Union of India (2005), the Supreme Court emphasized the necessity of ADR to expedite litigation. Conclusion: ADR is an essential pillar of modern jurisprudence, transforming the Indian legal landscape by promoting amicable settlements over prolonged litigation.",
+      "answer_hinglish": "Simple Summary: ADR ka matlab hai court ke bahar jhagde suljhana. Jab court mein cases bahut badh gaye, tab ADR ko ek solution ki tarah laya gaya. Key Points: 1. Time aur paisa dono bachte hain. 2. Parties apni marzi se settlement kar sakti hain. 3. Yeh process private hoti hai, court ki tarah public nahi. 4. Rishte kharab nahi hote kyunki ladai nahi hoti. Memory Hook: 'ADR' = 'A'mne-'D'e-'R'aazi (Aamne-saamne baithkar raazi hona). Exam Tip: Answer mein Section 89 CPC zaroor likhna, kyunki wahi court ko ADR refer karne ki power deta hai. Salem Advocate Bar Association case ka naam yaad rakhna, yeh ADR ki importance batata hai."
+    },
+    {
+      "id": "B3",
+      "section": "B",
+      "marks": 5,
+      "question_en": "An arbitration agreement cannot be revoked due to the death of either of the party to dispute. Comment.",
+      "question_hi": "विवाद के किसी पक्षकार की मृत्यु होने के कारण मध्यस्थम करार को प्रतिसंहृत नहीं किया जा सकता। टिप्पणी कीजिए।",
+      "years": [
+        2018,
+        2025
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "Introduction: Under the Arbitration and Conciliation Act, 1996, an arbitration agreement is a binding legal contract that survives the death of the parties involved. It is designed to ensure that the dispute resolution process is not frustrated by the demise of a participant.\n\n**Survival of Arbitration Agreement:** Section 40 of the Arbitration and Conciliation Act, 1996 explicitly states that an arbitration agreement shall not be discharged by the death of any party thereto, either in respect of the deceased or any other party.\n\n**Legal Representative's Role:** Upon the death of a party, the arbitration agreement becomes enforceable by or against the legal representative of the deceased. The legal representative steps into the shoes of the deceased party to continue the proceedings.\n\n**Continuity of Proceedings:** The mandate of the arbitrator does not terminate automatically upon the death of a party. The legal representative is entitled to participate in the proceedings to protect the estate of the deceased.\n\n**Case Law:** In the case of Ravi Prakash Goel v. Chandra Prakash Goel (2007), the Supreme Court affirmed that the legal representatives of a deceased party are bound by the arbitration agreement and can continue the arbitration proceedings.\n\nConclusion: The law prioritizes the finality of dispute resolution. By preventing the revocation of an arbitration agreement upon death, the Act ensures that legal rights and liabilities are settled efficiently rather than being abandoned.",
+      "answer_hinglish": "Simple Summary: Arbitration agreement kabhi bhi kisi party ki death se khatam nahi hota. Ye agreement legal heirs par bhi bind karta hai.\n\nKey Points:\n- Section 40 of Arbitration Act: Saaf kehta hai ki death se agreement discharge nahi hoga.\n- Legal Representative: Deceased party ke legal heirs arbitration proceedings ko continue kar sakte hain ya unke khilaf proceedings chal sakti hain.\n- No Frustration: Dispute resolution process rukna nahi chahiye, isliye law isse survive karwata hai.\n\nMemory Hook: 'Death is not the end of the dispute'—yaad rakho ki arbitration agreement 'immortal' hota hai jab tak dispute solve na ho jaye.\n\nExam Tip: Section 40 ka zikr zaroor karna aur Ravi Prakash Goel case ka naam likhna, isse examiner ko lagega ki aapne depth mein padha hai."
+    },
+    {
+      "id": "A1",
+      "section": "A",
+      "marks": 2,
+      "question_en": "Define International Commercial Arbitration.",
+      "question_hi": "अंतर्राष्ट्रीय वाणिज्यिक मध्यस्थता को परिभाषित कीजिए।",
+      "years": [
+        2025,
+        2026
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "Under Section 2(1)(f) of the Act, International Commercial Arbitration relates to disputes arising out of legal relationships where at least one party is a national of, or resident in, a foreign country.",
+      "answer_hinglish": "**2-Minute Breakdown**\n**Simple Summary**\nAisi arbitration jisme kam se kam ek party foreign country ki ho, use International Commercial Arbitration kehte hain (Section 2(1)(f))."
+    },
+    {
+      "id": "A2",
+      "section": "A",
+      "marks": 2,
+      "question_en": "What is a domestic award?",
+      "question_hi": "घरेलू पंचाट क्या है?",
+      "years": [
+        2018,
+        2024
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Definition:** A domestic award is an arbitral award made in India, where the substantive law governing the dispute is Indian law. It is governed under Part I of the Arbitration and Conciliation Act, 1996.\n\n**Key Characteristics:**\n* The arbitration proceedings must take place within the territory of India.\n* The award is enforceable as a decree of the court under Section 36 of the Act.\n\n**Conclusion:** It is a final decision rendered by an arbitrator in a domestic dispute that binds the parties involved.",
+      "answer_hinglish": "Simple Summary: Domestic award wo hai jo India ke andar arbitral proceedings se milta hai. Points: 1. Arbitration India mein hona chahiye. 2. Iska enforcement court decree ki tarah hota hai. Memory Hook: 'Domestic = India mein hua'. Exam Tip: Section 36 ka zikr zaroor karein."
+    },
+    {
+      "id": "A3",
+      "section": "A",
+      "marks": 2,
+      "question_en": "What do you mean by 'Fast Track Arbitration'?",
+      "question_hi": "'तीव्र पथ विवाचन' (Fast Track Arbitration) से आप क्या समझते हैं?",
+      "years": [
+        2018,
+        2024
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Definition:** Fast Track Arbitration is a time-bound dispute resolution mechanism introduced by the 2015 Amendment to the Arbitration and Conciliation Act, 1996, under Section 29B.\n\n**Key Features:**\n* The award must be made within a period of 6 months.\n* It is based on written pleadings without the necessity of oral hearings unless requested by parties.\n\n**Conclusion:** It is designed to provide a speedy and cost-effective resolution for commercial disputes.",
+      "answer_hinglish": "Simple Summary: Fast track arbitration jaldi faisla lene ka tareeka hai. Points: 1. Section 29B ke under aata hai. 2. 6 mahine mein award dena compulsory hai. 3. Sirf documents ke basis par faisla hota hai. Memory Hook: 'Fast = 6 months'. Exam Tip: 2015 Amendment ka mention zaroor karein."
+    },
+    {
+      "id": "A4",
+      "section": "A",
+      "marks": 2,
+      "question_en": "What is Conciliation?",
+      "question_hi": "सुलह क्या है?",
+      "years": [
+        2022,
+        2024
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "Conciliation is a voluntary process where a neutral third party assists disputing parties in reaching a mutually satisfactory settlement.",
+      "answer_hinglish": "**2-Minute Breakdown**\n**Simple Summary**\nConciliation aisi process hai jisme conciliator parties ko compromise karne mein madad karta hai."
+    },
+    {
+      "id": "A5",
+      "section": "A",
+      "marks": 2,
+      "question_en": "What is an Arbitration Agreement?",
+      "question_hi": "मध्यस्थम करार क्या है?",
+      "years": [
+        2022,
+        2024
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Definition:** An arbitration agreement is an agreement by the parties to submit to arbitration all or certain disputes which have arisen or which may arise between them in respect of a defined legal relationship.\n\n**Legal Requirements:**\n* It must be in writing as per Section 7 of the Arbitration and Conciliation Act, 1996.\n* It can be in the form of an arbitration clause in a contract or a separate agreement.\n\n**Conclusion:** It serves as the foundation of the arbitral process, signifying the parties' consent to bypass traditional litigation.",
+      "answer_hinglish": "Simple Summary: Arbitration agreement ek written contract hai jisme parties decide karti hain ki dispute court ke bajaye arbitrator solve karega. Points: 1. Section 7 ke under written hona chahiye. 2. Ye clause ya separate document ho sakta hai. Memory Hook: 'Agreement = Consent'. Exam Tip: Section 7 likhna na bhoolein."
+    }
+  ],
+  "aliases": [
+    "805",
+    "BL-805",
+    "NS-3534"
+  ]
+}
