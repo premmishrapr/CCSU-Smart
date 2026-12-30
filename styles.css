@@ -4021,6 +4021,321 @@ body.zen-mode .navbar:hover {
   }
 }
 
+/* ==========================================================================
+   Part C (v33 Polish): Refined Spacing, Depth, Bento Math, Hindi Readability
+   & Multi-Viewport Craft
+   ========================================================================== */
+
+/* 1. Hero & Filter Panel Vertical Rhythm */
+.hero {
+  padding: 22px 0 34px;
+}
+.hero-eyebrow {
+  font-size: 0.72rem;
+  padding: 3px 10px;
+  margin-bottom: 8px;
+}
+.hero h1 {
+  font-size: clamp(1.36rem, 4.1vw, 2.22rem);
+  line-height: 1.16;
+  margin-bottom: 6px;
+}
+.hero p {
+  font-size: 0.9rem;
+  line-height: 1.5;
+  margin-bottom: 14px;
+}
+.hero-stats {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 6px;
+  margin-top: 12px;
+  font-size: 0.73rem;
+}
+.hero-stats span {
+  justify-content: center;
+  text-align: center;
+  padding: 5px 8px;
+  line-height: 1.25;
+}
+@media (min-width: 640px) {
+  .hero {
+    padding: 30px 0 40px;
+  }
+  .hero-eyebrow {
+    font-size: 0.76rem;
+    padding: 4px 12px;
+  }
+  .hero p {
+    font-size: 0.95rem;
+    margin-bottom: 16px;
+  }
+  .hero-stats {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    font-size: 0.79rem;
+  }
+  .hero-stats span {
+    padding: 4px 11px;
+  }
+}
+
+/* Tablet+: wrap semester pills so Sem 8 & active Sem 9 are never hidden */
+@media (min-width: 640px) {
+  .semester-scroll {
+    flex-wrap: wrap;
+    overflow-x: visible;
+    padding-bottom: 0;
+  }
+}
+
+/* 2. Bento Grid Math (Zero Orphan Slots Across Tablet 2-Col & Desktop 3-Col) */
+.subject-grid {
+  gap: 14px;
+  align-items: stretch;
+}
+@media (min-width: 640px) {
+  .subject-grid {
+    gap: 16px;
+  }
+}
+@media (min-width: 640px) and (max-width: 1159px) {
+  .subject-grid.is-bento-t2 .subject-card:first-child {
+    grid-column: span 2;
+    background:
+      radial-gradient(78% 95% at 96% 8%, var(--sem-accent-soft), transparent 60%),
+      var(--bg-surface);
+  }
+}
+@media (min-width: 1160px) {
+  .subject-grid {
+    gap: 18px;
+  }
+  .subject-grid.is-bento .subject-card:first-child {
+    grid-column: auto;
+    background: var(--bg-surface);
+  }
+  .subject-grid.is-bento-d3 .subject-card:first-child {
+    grid-column: span 2;
+    background:
+      radial-gradient(80% 100% at 96% 10%, var(--sem-accent-soft), transparent 60%),
+      var(--bg-surface);
+  }
+}
+
+/* 3. Refined Card Depth & Subtle Hover Spotlight Contrast */
+.subject-card {
+  padding: 18px;
+  gap: 12px;
+  border-color: rgba(15, 23, 42, 0.1);
+  box-shadow:
+    0 1px 2px rgba(15, 23, 42, 0.04),
+    0 6px 18px rgba(30, 41, 82, 0.055),
+    inset 0 1px 0 rgba(255, 255, 255, 0.85);
+}
+[data-theme="dark"] .subject-card {
+  border-color: rgba(148, 163, 184, 0.16);
+  box-shadow:
+    0 1px 0 rgba(255, 255, 255, 0.04) inset,
+    0 10px 28px rgba(0, 0, 0, 0.36);
+}
+.subject-card[data-sem-accent="1"] { --sem-accent: #10b981; --sem-accent-soft: rgba(16, 185, 129, 0.11); }
+.subject-card[data-sem-accent="3"] { --sem-accent: #0ea5e9; --sem-accent-soft: rgba(14, 165, 233, 0.11); }
+.subject-card[data-sem-accent="5"] { --sem-accent: #6366f1; --sem-accent-soft: rgba(99, 102, 241, 0.11); }
+.subject-card[data-sem-accent="7"] { --sem-accent: #a855f7; --sem-accent-soft: rgba(168, 85, 247, 0.11); }
+.subject-card[data-sem-accent="9"] { --sem-accent: #f59e0b; --sem-accent-soft: rgba(245, 158, 11, 0.12); }
+[data-theme="dark"] .subject-card[data-sem-accent="1"] { --sem-accent-soft: rgba(16, 185, 129, 0.17); }
+[data-theme="dark"] .subject-card[data-sem-accent="3"] { --sem-accent-soft: rgba(14, 165, 233, 0.17); }
+[data-theme="dark"] .subject-card[data-sem-accent="5"] { --sem-accent-soft: rgba(99, 102, 241, 0.18); }
+[data-theme="dark"] .subject-card[data-sem-accent="7"] { --sem-accent-soft: rgba(168, 85, 247, 0.17); }
+[data-theme="dark"] .subject-card[data-sem-accent="9"] { --sem-accent-soft: rgba(245, 158, 11, 0.17); }
+
+@media (min-width: 640px) {
+  .subject-card {
+    padding: 20px;
+    gap: 13px;
+  }
+}
+
+/* Keep Repeating Paper + Solved Answers single-line at 360px */
+@media (max-width: 420px) {
+  .card-actions .btn {
+    padding: 8px 6px;
+    font-size: 0.74rem;
+    gap: 4px;
+    white-space: nowrap;
+  }
+  .subject-meta-row {
+    gap: 6px 8px;
+    font-size: 0.76rem;
+  }
+}
+
+/* 4. Subject Page Header, Badges, Voice Selector & Segmented Toggle Polish */
+@media (min-width: 680px) and (max-width: 960px) {
+  .header-quick-actions {
+    gap: 5px;
+  }
+  .header-quick-actions .btn-sm,
+  .header-quick-actions .btn-hindi-toggle {
+    padding: 0 9px;
+    font-size: 0.76rem;
+    min-height: 34px;
+  }
+  .header-quick-actions .comfort-btn {
+    padding: 0 7px;
+    min-width: 28px;
+    font-size: 0.72rem;
+  }
+  .header-quick-actions .comfort-scale-label {
+    min-width: 30px;
+    font-size: 0.66rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .breadcrumb-bar {
+    padding: 10px 0;
+  }
+  .header-quick-actions {
+    gap: 6px;
+  }
+  .header-quick-actions .btn-sm,
+  .header-quick-actions .btn-hindi-toggle {
+    min-height: 34px;
+    padding: 0 10px;
+    font-size: 0.78rem;
+  }
+  .q-badges {
+    gap: 6px;
+  }
+  .sec-pill,
+  .heat-badge,
+  .years-badge,
+  .marks-badge {
+    font-size: 0.71rem;
+    padding: 3px 8px;
+  }
+  .study-section-header {
+    padding: 11px 14px;
+    gap: 4px 10px;
+  }
+  .question-card {
+    padding: 16px;
+    border-radius: 16px;
+  }
+  .lang-toggle-card .lang-btn {
+    width: 100%;
+    text-align: center;
+    justify-content: center;
+  }
+}
+
+/* Fix inline voice <select> right-edge clipping across all viewports */
+.audio-controls [data-voice-wrapper] {
+  display: inline-flex;
+  flex: 1 1 210px;
+  min-width: 0;
+  max-width: 100%;
+}
+.audio-controls .voice-select {
+  width: 100%;
+  max-width: none;
+  min-width: 0;
+  padding: 2px 8px;
+  text-overflow: ellipsis;
+}
+
+/* 5. Typography, Devanagari/Hindi Readability & Callout Contrast */
+.answer-body {
+  max-width: 74ch;
+  line-height: 1.72;
+}
+.answer-body em {
+  font-style: italic;
+  color: inherit;
+}
+[lang="hi"],
+.q-hi-subtitle,
+.hi-full-panel,
+.hinglish-panel {
+  line-height: 1.78;
+  letter-spacing: 0.005em;
+  word-spacing: 0.02em;
+}
+.q-hi-subtitle {
+  margin-top: 2px;
+  font-size: 0.93rem;
+}
+.hi-full-panel p,
+.hinglish-panel p,
+.answer-rich-text p {
+  margin: 0 0 13px;
+}
+.hi-full-panel strong,
+.hinglish-panel strong,
+.answer-rich-text strong,
+.notion-callout strong {
+  color: #0f172a;
+  font-weight: 700;
+}
+[data-theme="dark"] .hi-full-panel strong,
+[data-theme="dark"] .hinglish-panel strong,
+[data-theme="dark"] .answer-rich-text strong,
+[data-theme="dark"] .notion-callout strong {
+  color: #f8fafc;
+}
+
+.notion-callout {
+  padding: 13px 16px;
+  border-radius: 12px;
+  border-color: rgba(15, 23, 42, 0.09);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.5);
+}
+[data-theme="dark"] .notion-callout {
+  border-color: rgba(148, 163, 184, 0.16);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.04);
+}
+.notion-callout p:last-child {
+  margin-bottom: 0;
+}
+.notion-callout.is-statute {
+  border-left-color: #0284c7;
+  background: rgba(14, 165, 233, 0.08);
+}
+.notion-callout.is-case {
+  border-left-color: #7c3aed;
+  background: rgba(139, 92, 246, 0.075);
+}
+.notion-callout.is-tip {
+  border-left-color: #059669;
+  background: rgba(16, 185, 129, 0.08);
+}
+[data-theme="dark"] .notion-callout.is-statute {
+  border-left-color: #38bdf8;
+  background: rgba(14, 165, 233, 0.13);
+}
+[data-theme="dark"] .notion-callout.is-case {
+  border-left-color: #a78bfa;
+  background: rgba(139, 92, 246, 0.14);
+}
+[data-theme="dark"] .notion-callout.is-tip {
+  border-left-color: #34d399;
+  background: rgba(16, 185, 129, 0.13);
+}
+[data-theme="dark"] .hinglish-panel {
+  background: rgba(30, 27, 75, 0.42);
+  border-color: rgba(129, 140, 248, 0.3);
+}
+
+/* Crisp dark-mode card depth on question cards */
+[data-theme="dark"] .question-card {
+  background: rgba(15, 22, 39, 0.92);
+  border-color: rgba(148, 163, 184, 0.16);
+  box-shadow: 0 1px 0 rgba(255, 255, 255, 0.05) inset, 0 10px 30px rgba(0, 0, 0, 0.36);
+}
+
 /* Respect User Motion Preferences */
 @media (prefers-reduced-motion: reduce) {
   html {

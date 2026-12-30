@@ -1933,7 +1933,7 @@
               id="instantSearchInput"
               class="search-input"
               type="search"
-              placeholder="Search code, paper code, or subject (e.g., BL-9002, NS-3564, Constitutional, BNSS, Hindu Law)..."
+              placeholder="Search code or subject (e.g., BL-9002, BNSS, Hindu Law)..."
               value="${escapeHtml(state.searchQuery)}"
               autocomplete="off"
             />
@@ -2131,10 +2131,15 @@
       `;
     }
 
-    const isBento = !isSearch && filteredSubjects.length >= 5;
+    const count = filteredSubjects.length;
+    const gridClasses = ['subject-grid'];
+    if (!isSearch && count >= 3) {
+      if (count % 2 === 1) gridClasses.push('is-bento-t2');
+      if (count >= 5 && count % 3 === 2) gridClasses.push('is-bento-d3');
+    }
     const ringCircumference = 2 * Math.PI * 11;
     return `
-      <div class="subject-grid ${isBento ? 'is-bento' : ''}">
+      <div class="${gridClasses.join(' ')}" data-card-count="${count}">
         ${filteredSubjects
           .map((s) => {
             const prog = countSubjectProgress(s.code, s.question_count || 0);
@@ -2815,6 +2820,7 @@
         const plainHead = p.replace(/\*/g, '').slice(0, 72).toLowerCase();
         const safe = escapeHtml(p)
           .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
+          .replace(/(?<!\*)\*([^*\n]{1,140}?)\*(?!\*)/g, '<em>$1</em>')
           .replace(/\n/g, '<br />');
         if (/(statutory provision|sections?\s*\/\s*articles?|dual citation|constitutional framework|relevant sections?|key sections?)/i.test(plainHead)) {
           return `<div class="notion-callout is-statute"><p>${safe}</p></div>`;
