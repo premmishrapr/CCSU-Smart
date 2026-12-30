@@ -116,21 +116,40 @@
     aiStatus: null,
     aiResult: null,
     aiPreviewTab: 'answers',
-    // Speech synthesis manager (Natural Indian Voice)
+    // Speech synthesis manager (Live Word/Line Highlight + Pause-Safe Seeking)
     speech: {
       supported: typeof window !== 'undefined' && 'speechSynthesis' in window && 'SpeechSynthesisUtterance' in window,
       activeQId: null,
+      activeTitle: '',
+      activeLangMode: 'en',
+      loading: false,
       paused: false,
       rate: 1.0,
       pitch: 1.0,
-      chunks: [],
-      chunkIndex: 0,
+      fullText: '',
+      words: [],
+      lines: [],
+      charOffset: 0,
+      chunkEndChar: 0,
+      currentWordIdx: 0,
+      currentLineIdx: 0,
+      currentCharIdx: 0,
+      pausedWordIdx: 0,
+      pausedLineIdx: 0,
+      pausedCharIdx: 0,
+      boundarySeen: false,
+      timerOnly: false,
+      syncMode: 'idle',
+      fallbackTimer: null,
+      activeUtterance: null,
+      activeWordEl: null,
+      activeLineIdxRendered: -1,
       langCode: 'en-IN',
       mode: 'en',
       voices: [],
       voicesLoaded: false,
       selectedVoices: loadVoicePrefs(),
-      chunkTimer: null,
+      openPopover: null,
       token: 0
     }
   };
@@ -180,17 +199,43 @@
     return `${nums[0]}–${nums[nums.length - 1]}`;
   }
 
-  function showToast(message, durationMs = 3000) {
+  function showToast(message, optionsOrMs = 3000) {
     if (!toastRegion) return;
+    const opts =
+      typeof optionsOrMs === 'number'
+        ? { durationMs: optionsOrMs }
+        : (optionsOrMs || {});
+    const durationMs = typeof opts.durationMs === 'number' ? opts.durationMs : 3000;
     const toast = document.createElement('div');
     toast.className = 'toast';
-    toast.textContent = message;
-    toastRegion.appendChild(toast);
-    window.setTimeout(() => {
+    const msgSpan = document.createElement('span');
+    msgSpan.className = 'toast-msg';
+    msgSpan.textContent = message;
+    toast.appendChild(msgSpan);
+
+    let removed = false;
+    const dismiss = () => {
+      if (removed) return;
+      removed = true;
       toast.style.opacity = '0';
       toast.style.transition = 'opacity 0.2s ease';
       window.setTimeout(() => toast.remove(), 220);
-    }, durationMs);
+    };
+
+    if (opts.actionLabel && typeof opts.onAction === 'function') {
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'toast-action';
+      btn.textContent = opts.actionLabel;
+      btn.addEventListener('click', () => {
+        try { opts.onAction(); } catch (e) {}
+        dismiss();
+      });
+      toast.appendChild(btn);
+    }
+
+    toastRegion.appendChild(toast);
+    window.setTimeout(dismiss, durationMs);
   }
 
   function loadShowHindi() {
@@ -670,16 +715,27 @@
   }
 
   /* ------------------------------------------------------------------------
-     Web Speech API Audio Revision Engine (Natural Indian Voice + Chunking)
+     Web Speech API Audio Revision Engine (Live Highlight, Pause-Safe, Seek)
      ------------------------------------------------------------------------ */
-  function stopSpeech(rerenderButtons = true) {
-    if (!state.speech.supported) return;
-    state.speech.token += 1;
-    if (state.speech.chunkTimer) {
-      window.clearTimeout(state.speech.chunkTimer);
-      state.speech.chunkTimer = null;
+  function prefersReducedMotion() {
+    try {
+      return Boolean(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+    } catch (e) {
+      return false;
     }
+  }
+
+  function clearFallbackTimer() {
+    if (state.speech.fallbackTimer) {
+      window.clearTimeout(state.speech.fallbackTimer);
+      state.speech.fallbackTimer = null;
+    }
+  }
+
+  function cancelActiveUtterance() {
     if (state.speech.activeUtterance) {
+      state.speech.activeUtterance.onstart = null;
+      state.speech.activeUtterance.onboundary = null;
       state.speech.activeUtterance.onend = null;
       state.speech.activeUtterance.onerror = null;
       state.speech.activeUtterance = null;
@@ -687,12 +743,50 @@
     try {
       window.speechSynthesis.cancel();
     } catch (e) {}
+  }
+
+  function clearTtsHighlight() {
+    if (state.speech.activeWordEl) {
+      state.speech.activeWordEl.classList.remove('is-active');
+      state.speech.activeWordEl = null;
+    }
+    if (state.speech.activeLineIdxRendered >= 0 && state.speech.lines[state.speech.activeLineIdxRendered]) {
+      state.speech.lines[state.speech.activeLineIdxRendered].els.forEach((el) => {
+        el.classList.remove('is-line-active');
+      });
+    }
+    state.speech.activeLineIdxRendered = -1;
+  }
+
+  function stopSpeech(rerenderButtons = true) {
+    if (!state.speech.supported) return;
+    state.speech.token += 1;
+    clearFallbackTimer();
+    cancelActiveUtterance();
+    clearTtsHighlight();
+
     const prevId = state.speech.activeQId;
     state.speech.activeQId = null;
+    state.speech.activeTitle = '';
+    state.speech.loading = false;
     state.speech.paused = false;
-    state.speech.chunks = [];
-    state.speech.chunkIndex = 0;
+    state.speech.words = [];
+    state.speech.lines = [];
+    state.speech.fullText = '';
+    state.speech.charOffset = 0;
+    state.speech.chunkEndChar = 0;
+    state.speech.currentWordIdx = 0;
+    state.speech.currentLineIdx = 0;
+    state.speech.currentCharIdx = 0;
+    state.speech.pausedWordIdx = 0;
+    state.speech.pausedLineIdx = 0;
+    state.speech.pausedCharIdx = 0;
+    state.speech.boundarySeen = false;
+    state.speech.timerOnly = false;
+    state.speech.syncMode = 'idle';
+    closeAllPopovers();
     if (rerenderButtons && prevId) updateAudioCardUI(prevId);
+    updateMiniPlayerUI();
   }
 
   function scoreIndianVoice(voice, target) {
@@ -874,17 +968,10 @@
     saveVoicePref(bucket, chosenUri);
     refreshVoiceSelectors();
     showToast(chosenUri ? 'Indian voice preference saved.' : 'Using auto-selected best Indian voice.');
-    if (state.speech.activeQId && !state.speech.paused) {
-      const savedChunk = state.speech.chunkIndex;
-      const myToken = ++state.speech.token;
-      if (state.speech.chunkTimer) {
-        window.clearTimeout(state.speech.chunkTimer);
-        state.speech.chunkTimer = null;
-      }
-      try { window.speechSynthesis.cancel(); } catch (err) {}
-      state.speech.chunkIndex = savedChunk;
-      speakNextChunk(myToken);
+    if (state.speech.activeQId && state.speech.words.length && !state.speech.paused) {
+      speakFromWord(state.speech.currentWordIdx);
     }
+    updateMiniPlayerUI();
   }
 
   function initSpeechVoices() {
@@ -976,132 +1063,259 @@
     return t;
   }
 
-  function extractAnswerSpeechText(val) {
-    if (!hasContent(val)) return '';
-    if (typeof val === 'string') return normalizeSpeechText(val);
-    const parts = [];
-    if (val.introduction) parts.push('Introduction. ' + val.introduction);
-    if (val.summary) parts.push(val.summary);
-    (val.headings || []).forEach((h) => {
-      if (h.title) parts.push(h.title + '.');
-      (h.points || []).forEach((pt) => parts.push(pt));
-    });
-    if (Array.isArray(val.keyPoints) && val.keyPoints.length) {
-      parts.push('Key points: ' + val.keyPoints.join('. '));
-    }
-    if (Array.isArray(val.caseLaws) && val.caseLaws.length) {
-      parts.push('Landmark case laws.');
-      val.caseLaws.forEach((c) => parts.push(`${c.name}. ${c.holding}`));
-    }
-    if (val.memoryHook) parts.push('Memory hook: ' + val.memoryHook);
-    if (val.examTip) parts.push('Exam tip: ' + val.examTip);
-    if (val.conclusion) parts.push('Conclusion. ' + val.conclusion);
-    return normalizeSpeechText(parts.join(' '));
-  }
+  function prepareTtsDom(card) {
+    const body = card ? card.querySelector('[data-answer-body]') : null;
+    if (!body) return null;
+    if (body.querySelector('.answer-coming-soon')) return null;
 
-  function buildSpeechText(question, langMode) {
-    const parts = [];
-    parts.push(`Question ${question.id}. ${question.question_en || ''}`);
-    if (Array.isArray(question.years) && question.years.length) {
-      parts.push(`Repeated in years ${question.years.join(', ')}.`);
-    }
-    const ansVal =
-      langMode === 'hi-full'
-        ? (hasContent(question.explanation_hi_full) ? question.explanation_hi_full : question.answer_hinglish)
-        : langMode === 'hinglish'
-          ? question.answer_hinglish
-          : question.answer_en;
-    const ansText = extractAnswerSpeechText(ansVal);
-    if (ansText) {
-      parts.push(ansText);
-    } else {
-      parts.push('Solved answer coming soon. Use A I Maker to generate instantly.');
-    }
-    return normalizeSpeechText(parts.join(' '));
-  }
-
-  function getSpeechChunkLimit() {
-    const isMobile =
-      typeof navigator !== 'undefined' &&
-      /Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent || '');
-    return isMobile ? 400 : 750;
-  }
-
-  function splitSpeechChunks(text, maxLen) {
-    const limit = typeof maxLen === 'number' && maxLen > 0 ? maxLen : getSpeechChunkLimit();
-    const sentences = text.match(/[^.!?।]+[.!?।]*/g) || [text];
-    const chunks = [];
-    let current = '';
-    for (const s of sentences) {
-      const trimmed = s.trim();
-      if (!trimmed) continue;
-      if ((current + ' ' + trimmed).trim().length <= limit) {
-        current = (current + ' ' + trimmed).trim();
-      } else {
-        if (current) chunks.push(current);
-        if (trimmed.length <= limit) {
-          current = trimmed;
-        } else {
-          const words = trimmed.split(' ');
-          let buf = '';
-          for (const w of words) {
-            if ((buf + ' ' + w).trim().length <= limit) {
-              buf = (buf + ' ' + w).trim();
-            } else {
-              if (buf) chunks.push(buf);
-              buf = w;
-            }
-          }
-          current = buf;
-        }
-      }
-    }
-    if (current) chunks.push(current);
-    return chunks;
-  }
-
-  function pickPreferredVoice(langMode) {
-    const voices = syncSpeechVoices();
-    if (!voices.length) return null;
-    const isHi = langMode === 'hinglish';
-    const bucket = isHi ? 'hi' : 'en';
-
-    if (isHi) {
-      const hiVoices = voices.filter((v) => {
-        const lang = String(v.lang || '').toLowerCase().replace('_', '-');
-        const name = String(v.name || '');
-        return lang.startsWith('hi-in') || lang === 'hi' || /हिन्दी|hindi/i.test(name);
+    // Collect existing wrapped spans if already tokenized (idempotent)
+    let wordEls = Array.from(body.querySelectorAll('.tts-word'));
+    if (!wordEls.length) {
+      const blocks = Array.from(
+        body.querySelectorAll('p, li, h4, .case-law-item, .conclusion-box, .hinglish-summary')
+      ).filter((el) => {
+        if (el.closest('.answer-block-label')) return false;
+        // Skip wrapper blocks that contain nested block elements we already visit
+        return !el.querySelector('p, li, h4');
       });
-      if (!hiVoices.length) {
-        // Strictly never feed Hinglish text into an English en-US/en-GB voice silently
-        return null;
-      }
-      const savedUri = state.speech.selectedVoices.hi;
-      if (savedUri) {
-        const found = hiVoices.find((v) => v.voiceURI === savedUri || v.name === savedUri);
-        if (found) return found;
-      }
-      return rankIndianVoices(hiVoices, 'hi')[0];
+
+      let wCounter = 0;
+      let lCounter = 0;
+      blocks.forEach((block) => {
+        const walker = document.createTreeWalker(block, NodeFilter.SHOW_TEXT, null);
+        const textNodes = [];
+        let node;
+        while ((node = walker.nextNode())) {
+          if (!node.nodeValue || !node.nodeValue.trim()) continue;
+          if (node.parentElement && node.parentElement.closest('.answer-block-label, .tts-word')) continue;
+          textNodes.push(node);
+        }
+        if (!textNodes.length) return;
+
+        let lineHasWord = false;
+        textNodes.forEach((tn) => {
+          const raw = tn.nodeValue || '';
+          const parts = raw.split(/(\s+)/);
+          const frag = document.createDocumentFragment();
+          parts.forEach((part) => {
+            if (!part) return;
+            if (/^\s+$/.test(part)) {
+              frag.appendChild(document.createTextNode(part));
+              return;
+            }
+            const span = document.createElement('span');
+            span.className = 'tts-word';
+            span.setAttribute('data-word-idx', String(wCounter));
+            span.setAttribute('data-line-idx', String(lCounter));
+            span.textContent = part;
+            frag.appendChild(span);
+            wCounter += 1;
+            lineHasWord = true;
+            if (/[.!?।]$/.test(part) && !/^(sec|art|vs|v|hon|dr|mr|mrs|ms|no|fig|eg|ie|etc)\.?$/i.test(part)) {
+              lCounter += 1;
+              lineHasWord = false;
+            }
+          });
+          tn.parentNode.replaceChild(frag, tn);
+        });
+        // Check <br> inside block by splitting lines if present
+        if (lineHasWord) lCounter += 1;
+      });
+      wordEls = Array.from(body.querySelectorAll('.tts-word'));
     }
 
-    const savedUri = state.speech.selectedVoices.en;
-    if (savedUri) {
-      const found = voices.find((v) => v.voiceURI === savedUri || v.name === savedUri);
-      if (found) return found;
-    }
-    const ranked = rankIndianVoices(voices, bucket);
-    return ranked[0] || voices[0];
+    if (!wordEls.length) return null;
+
+    // Build exact 1:1 spoken map directly from DOM word spans
+    const words = [];
+    const linesMap = new Map();
+    const spokenParts = [];
+    let cursor = 0;
+
+    wordEls.forEach((el) => {
+      const idx = words.length;
+      const lineIdx = Number(el.getAttribute('data-line-idx')) || 0;
+      const rawText = el.textContent || '';
+      const norm = normalizeSpeechText(rawText);
+      const spokenText = norm || rawText.trim();
+      if (!spokenText) return;
+
+      el.setAttribute('data-word-idx', String(idx));
+      if (idx > 0) cursor += 1; // single space separator
+      const charStart = cursor;
+      cursor += spokenText.length;
+      const charEnd = cursor;
+      spokenParts.push(spokenText);
+
+      words.push({ idx, lineIdx, rawText, spokenText, charStart, charEnd, el });
+      if (!linesMap.has(lineIdx)) {
+        linesMap.set(lineIdx, { idx: linesMap.size, rawLine: lineIdx, firstWordIdx: idx, lastWordIdx: idx, els: [] });
+      }
+      const lineObj = linesMap.get(lineIdx);
+      lineObj.lastWordIdx = idx;
+      lineObj.els.push(el);
+    });
+
+    const lines = Array.from(linesMap.values());
+    // Normalize sequential line indices on word records & DOM
+    lines.forEach((lineObj, seqIdx) => {
+      lineObj.idx = seqIdx;
+      lineObj.els.forEach((el) => el.setAttribute('data-line-idx', String(seqIdx)));
+      for (let wi = lineObj.firstWordIdx; wi <= lineObj.lastWordIdx; wi++) {
+        if (words[wi]) words[wi].lineIdx = seqIdx;
+      }
+    });
+
+    return {
+      words,
+      lines,
+      fullText: spokenParts.join(' ')
+    };
   }
 
-  function speakNextChunk(myToken) {
-    if (myToken !== state.speech.token) return;
-    if (state.speech.chunkIndex >= state.speech.chunks.length) {
+  function findWordIndexByChar(words, globalCharIdx) {
+    if (!words || !words.length) return 0;
+    let lo = 0;
+    let hi = words.length - 1;
+    while (lo <= hi) {
+      const mid = (lo + hi) >> 1;
+      const w = words[mid];
+      if (globalCharIdx < w.charStart) hi = mid - 1;
+      else if (globalCharIdx > w.charEnd) lo = mid + 1;
+      else return mid;
+    }
+    return Math.max(0, Math.min(words.length - 1, lo));
+  }
+
+  function setActiveTtsWord(wordIdx, allowAutoScroll = true) {
+    const words = state.speech.words;
+    if (!words.length) return;
+    const clamped = Math.max(0, Math.min(words.length - 1, wordIdx));
+    const wordObj = words[clamped];
+    const lineChanged = wordObj.lineIdx !== state.speech.activeLineIdxRendered;
+
+    if (state.speech.activeWordEl && state.speech.activeWordEl !== wordObj.el) {
+      state.speech.activeWordEl.classList.remove('is-active');
+    }
+    if (lineChanged) {
+      if (state.speech.activeLineIdxRendered >= 0 && state.speech.lines[state.speech.activeLineIdxRendered]) {
+        state.speech.lines[state.speech.activeLineIdxRendered].els.forEach((el) => el.classList.remove('is-line-active'));
+      }
+      if (state.speech.lines[wordObj.lineIdx]) {
+        state.speech.lines[wordObj.lineIdx].els.forEach((el) => el.classList.add('is-line-active'));
+      }
+      state.speech.activeLineIdxRendered = wordObj.lineIdx;
+    }
+
+    wordObj.el.classList.add('is-active');
+    state.speech.activeWordEl = wordObj.el;
+    state.speech.currentWordIdx = clamped;
+    state.speech.currentLineIdx = wordObj.lineIdx;
+    state.speech.currentCharIdx = wordObj.charStart;
+
+    if (allowAutoScroll && (lineChanged || wordIdx === clamped)) {
+      const rect = wordObj.el.getBoundingClientRect();
+      const topSafe = 148;
+      const bottomSafe = window.innerHeight - 172;
+      if (rect.top < topSafe || rect.bottom > bottomSafe) {
+        try {
+          wordObj.el.scrollIntoView({
+            behavior: prefersReducedMotion() ? 'auto' : 'smooth',
+            block: 'center'
+          });
+        } catch (e) {}
+      }
+    }
+
+    updateMiniPlayerUI();
+  }
+
+  function computeChunkSliceEnd(fullText, startChar, limit) {
+    if (startChar + limit >= fullText.length) return fullText.length;
+    const windowEnd = startChar + limit;
+    // Prefer sentence end within last 40% of window
+    const sentenceSlice = fullText.slice(startChar, windowEnd);
+    const minBreak = Math.floor(limit * 0.55);
+    let lastSent = -1;
+    const re = /[.!?।](?:\s|$)/g;
+    let m;
+    while ((m = re.exec(sentenceSlice))) {
+      if (m.index >= minBreak) lastSent = m.index + 1;
+    }
+    if (lastSent > 0) return startChar + lastSent;
+    const lastSpace = fullText.lastIndexOf(' ', windowEnd);
+    if (lastSpace > startChar + 20) return lastSpace;
+    return windowEnd;
+  }
+
+  function startFallbackWordTimer(myToken, wordIdx, endChar, runThroughEnd = false) {
+    clearFallbackTimer();
+    const step = (idx) => {
+      if (myToken !== state.speech.token || state.speech.paused) return;
+      if (!runThroughEnd && state.speech.boundarySeen) return;
+      const w = state.speech.words[idx];
+      if (!w) {
+        if (runThroughEnd) {
+          showToast('Finished reading answer.');
+          stopSpeech(true);
+        }
+        return;
+      }
+      if (!runThroughEnd && w.charStart >= endChar) return;
+      state.speech.syncMode = 'timer';
+      setActiveTtsWord(idx, w.lineIdx !== state.speech.activeLineIdxRendered);
+      const ms = Math.max(120, Math.round(((Math.max(2, w.spokenText.length) * 58) + 75) / Math.max(0.65, state.speech.rate)));
+      state.speech.fallbackTimer = window.setTimeout(() => step(idx + 1), ms);
+    };
+    const initialDelay = runThroughEnd
+      ? Math.max(180, Math.round(280 / Math.max(0.65, state.speech.rate)))
+      : 360;
+    state.speech.fallbackTimer = window.setTimeout(() => step(wordIdx + 1), initialDelay);
+  }
+
+  function speakFromWord(startWordIdx) {
+    const words = state.speech.words;
+    if (!state.speech.supported || !words.length) return;
+    const clampedIdx = Math.max(0, Math.min(words.length - 1, startWordIdx));
+    const startChar = words[clampedIdx].charStart;
+    const fullText = state.speech.fullText;
+    if (startChar >= fullText.length) {
       stopSpeech(true);
       return;
     }
 
-    const chunkText = state.speech.chunks[state.speech.chunkIndex];
-    const utterance = new SpeechSynthesisUtterance(chunkText);
+    const myToken = ++state.speech.token;
+    clearFallbackTimer();
+    cancelActiveUtterance();
+
+    state.speech.loading = false;
+    state.speech.paused = false;
+    setActiveTtsWord(clampedIdx, true);
+    updateAudioCardUI(state.speech.activeQId);
+
+    // If this browser/voice previously ended instantaneously without speaking,
+    // keep the mini-player + live word/line highlight + Pause/Resume/Seek smooth via timer sync.
+    if (state.speech.timerOnly) {
+      state.speech.syncMode = 'timer';
+      updateMiniPlayerUI();
+      startFallbackWordTimer(myToken, clampedIdx, fullText.length, true);
+      return;
+    }
+
+    const chunkLimit = getSpeechChunkLimit();
+    const endChar = computeChunkSliceEnd(fullText, startChar, chunkLimit);
+    const sliceText = fullText.slice(startChar, endChar).trim();
+    if (!sliceText) {
+      stopSpeech(true);
+      return;
+    }
+    const sliceWordCount = sliceText.split(/\s+/).filter(Boolean).length;
+
+    state.speech.charOffset = startChar;
+    state.speech.chunkEndChar = endChar;
+    state.speech.boundarySeen = false;
+
+    const utterance = new SpeechSynthesisUtterance(sliceText);
     state.speech.activeUtterance = utterance;
     const isHi = state.speech.mode === 'hinglish';
     const voice = pickPreferredVoice(state.speech.mode);
@@ -1113,36 +1327,80 @@
     utterance.rate = state.speech.rate;
     utterance.pitch = state.speech.pitch;
 
+    let spokenAt = Date.now();
+
     try {
       console.debug('[CCSU TTS]', {
         mode: state.speech.mode,
         lang: utterance.lang,
         voice: utterance.voice ? utterance.voice.name : null,
         rate: utterance.rate,
-        pitch: utterance.pitch,
-        chunk: `${state.speech.chunkIndex + 1}/${state.speech.chunks.length}`,
-        chars: chunkText.length,
-        text: chunkText
+        startWordIdx: clampedIdx,
+        charOffset: startChar,
+        chars: sliceText.length
       });
     } catch (e) {}
 
+    utterance.onstart = () => {
+      if (myToken !== state.speech.token) return;
+      spokenAt = Date.now();
+      startFallbackWordTimer(myToken, clampedIdx, endChar, false);
+    };
+
+    utterance.onboundary = (evt) => {
+      if (myToken !== state.speech.token || state.speech.paused) return;
+      if (evt && evt.name && evt.name !== 'word') return;
+      state.speech.boundarySeen = true;
+      state.speech.syncMode = 'boundary';
+      clearFallbackTimer();
+      const globalChar = state.speech.charOffset + (typeof evt.charIndex === 'number' ? evt.charIndex : 0);
+      const wIdx = findWordIndexByChar(state.speech.words, globalChar);
+      setActiveTtsWord(wIdx, true);
+    };
+
     utterance.onend = () => {
+      utterance.onstart = null;
+      utterance.onboundary = null;
       utterance.onend = null;
       utterance.onerror = null;
       if (state.speech.activeUtterance === utterance) state.speech.activeUtterance = null;
-      if (myToken !== state.speech.token) return;
-      state.speech.chunkIndex += 1;
-      speakNextChunk(myToken);
+      clearFallbackTimer();
+      if (myToken !== state.speech.token || state.speech.paused) return;
+
+      const elapsedMs = Date.now() - spokenAt;
+      // Guard against engines/headless browsers that fire onend instantly with zero audio
+      if (sliceWordCount >= 4 && elapsedMs < 220 && !state.speech.boundarySeen) {
+        state.speech.timerOnly = true;
+        state.speech.syncMode = 'timer';
+        updateMiniPlayerUI();
+        showToast('Audio output unavailable here — continuing with live reading highlight & seek controls.', 4500);
+        startFallbackWordTimer(myToken, state.speech.currentWordIdx || clampedIdx, fullText.length, true);
+        return;
+      }
+
+      if (endChar < fullText.length) {
+        const nextWordIdx = findWordIndexByChar(state.speech.words, endChar + 1);
+        if (nextWordIdx > clampedIdx && nextWordIdx < words.length) {
+          speakFromWord(nextWordIdx);
+          return;
+        }
+      }
+      // Finished reading entire answer
+      showToast('Finished reading answer.');
+      stopSpeech(true);
     };
 
     utterance.onerror = (evt) => {
+      utterance.onstart = null;
+      utterance.onboundary = null;
       utterance.onend = null;
       utterance.onerror = null;
       if (state.speech.activeUtterance === utterance) state.speech.activeUtterance = null;
-      if (myToken !== state.speech.token) return;
+      clearFallbackTimer();
+      if (myToken !== state.speech.token || state.speech.paused) return;
       const errType = evt && evt.error ? String(evt.error) : '';
-      stopSpeech(true);
       if (errType && errType !== 'canceled' && errType !== 'interrupted') {
+        stopSpeech(true);
         showToast('Audio playback unavailable (no TTS voice active on this device).');
       }
     };
@@ -1154,57 +1412,137 @@
     }
   }
 
-  async function playQuestionAudio(question, langMode) {
+  async function playQuestionAudio(question, langMode, startWordIdx = 0) {
     if (!state.speech.supported) {
       showToast('Audio Revision is not supported in this browser.');
       return;
     }
 
-    if (state.speech.activeQId === question.id && state.speech.paused) {
-      try {
-        window.speechSynthesis.resume();
-        state.speech.paused = false;
-        updateAudioCardUI(question.id);
-        return;
-      } catch (e) {}
+    if (state.speech.activeQId === question.id && state.speech.paused && startWordIdx === null) {
+      resumeQuestionAudio();
+      return;
     }
 
-    stopSpeech(true);
-    const fullText = buildSpeechText(question, langMode);
-    if (!fullText) return;
+    const card = document.querySelector(`[data-question-card="${CSS.escape(question.id)}"]`);
+    const tokenized = prepareTtsDom(card);
+    if (!tokenized || !tokenized.words.length) {
+      showToast('No answer text available to read yet.');
+      return;
+    }
 
-    const useHinglish = langMode === 'hinglish' || langMode === 'hi-full' || isHinglishText(fullText);
+    const useHinglish = langMode === 'hinglish' || langMode === 'hi-full' || isHinglishText(tokenized.fullText);
+    // Reset any prior utterance before mounting new question
+    state.speech.token += 1;
+    clearFallbackTimer();
+    cancelActiveUtterance();
+    clearTtsHighlight();
+
+    const prevId = state.speech.activeQId;
     state.speech.activeQId = question.id;
-    state.speech.paused = false;
-    state.speech.chunks = splitSpeechChunks(fullText);
-    state.speech.chunkIndex = 0;
+    state.speech.activeTitle = `${question.id} · ${String(question.question_en || '').slice(0, 42)}`;
+    state.speech.activeLangMode = langMode;
+    state.speech.words = tokenized.words;
+    state.speech.lines = tokenized.lines;
+    state.speech.fullText = tokenized.fullText;
     state.speech.mode = useHinglish ? 'hinglish' : 'en';
     state.speech.langCode = useHinglish ? 'hi-IN' : 'en-IN';
+    state.speech.loading = true;
+    state.speech.paused = false;
+    state.speech.timerOnly = false;
+    state.speech.syncMode = 'idle';
     const myToken = state.speech.token;
 
+    if (prevId && prevId !== question.id) updateAudioCardUI(prevId);
     updateAudioCardUI(question.id);
+    updateMiniPlayerUI();
+
     await ensureVoicesLoaded(800);
     if (myToken !== state.speech.token) return;
     refreshVoiceSelectors();
     if (useHinglish && syncSpeechVoices().length && !hasHindiVoice()) {
-      showToast('No Hindi (hi-IN) voice installed in this browser — Hinglish words like "faisla" may be spelled out. Install a Hindi voice or switch to English Answer.');
+      showToast('No Hindi (hi-IN) voice installed — Hinglish words may be spelled out. Install a Hindi voice or switch to English Answer.', 4500);
     }
-    speakNextChunk(myToken);
+
+    const targetIdx = typeof startWordIdx === 'number' ? startWordIdx : 0;
+    speakFromWord(targetIdx);
   }
 
   function pauseQuestionAudio(questionId) {
-    if (!state.speech.supported || state.speech.activeQId !== questionId) return;
-    try {
-      window.speechSynthesis.pause();
-      state.speech.paused = true;
-      updateAudioCardUI(questionId);
-    } catch (e) {
-      stopSpeech(true);
+    if (!state.speech.supported) return;
+    if (questionId && state.speech.activeQId !== questionId) return;
+    if (!state.speech.activeQId || state.speech.paused) return;
+
+    // Save exact position BEFORE canceling so Resume NEVER restarts from word 0
+    // (canceling cleanly avoids flaky mobile Chrome / Edge / Hindi SAPI5 pause bugs)
+    const curW = Math.max(0, Math.min(state.speech.words.length - 1, state.speech.currentWordIdx));
+    state.speech.pausedWordIdx = curW;
+    state.speech.pausedLineIdx = state.speech.currentLineIdx;
+    state.speech.pausedCharIdx = state.speech.words[curW] ? state.speech.words[curW].charStart : 0;
+    state.speech.paused = true;
+    state.speech.loading = false;
+    state.speech.token += 1;
+    clearFallbackTimer();
+    cancelActiveUtterance();
+    updateAudioCardUI(state.speech.activeQId);
+    updateMiniPlayerUI();
+  }
+
+  function resumeQuestionAudio() {
+    if (!state.speech.supported || !state.speech.activeQId || !state.speech.words.length) return;
+    const resumeIdx = Math.max(0, Math.min(state.speech.words.length - 1, state.speech.pausedWordIdx || state.speech.currentWordIdx || 0));
+    speakFromWord(resumeIdx);
+  }
+
+  function togglePlayPauseActive() {
+    if (!state.speech.supported) {
+      showToast('Audio Revision is not supported in this browser.');
+      return;
+    }
+    if (state.speech.activeQId) {
+      if (state.speech.paused) resumeQuestionAudio();
+      else pauseQuestionAudio(state.speech.activeQId);
+      return;
+    }
+    // Start reading the first visible question card if on Study View
+    const firstCard = document.querySelector('[data-question-card]');
+    if (firstCard && state.currentSubject) {
+      const qId = firstCard.getAttribute('data-question-card');
+      const qObj = findQuestionById(state.currentSubject, qId);
+      if (qObj) playQuestionAudio(qObj, getQuestionLang(qId), 0);
+    }
+  }
+
+  function seekTtsByWords(delta) {
+    if (!state.speech.activeQId || !state.speech.words.length) return;
+    const base = state.speech.paused ? state.speech.pausedWordIdx : state.speech.currentWordIdx;
+    const target = Math.max(0, Math.min(state.speech.words.length - 1, base + delta));
+    jumpTtsToWord(target, !state.speech.paused);
+  }
+
+  function seekTtsByLines(delta) {
+    if (!state.speech.activeQId || !state.speech.lines.length) return;
+    const baseLine = state.speech.paused ? state.speech.pausedLineIdx : state.speech.currentLineIdx;
+    const targetLine = Math.max(0, Math.min(state.speech.lines.length - 1, baseLine + delta));
+    const targetWord = state.speech.lines[targetLine].firstWordIdx;
+    jumpTtsToWord(targetWord, !state.speech.paused);
+  }
+
+  function jumpTtsToWord(wordIdx, autoPlay = true) {
+    if (!state.speech.words.length) return;
+    const clamped = Math.max(0, Math.min(state.speech.words.length - 1, wordIdx));
+    state.speech.pausedWordIdx = clamped;
+    state.speech.pausedLineIdx = state.speech.words[clamped].lineIdx;
+    state.speech.pausedCharIdx = state.speech.words[clamped].charStart;
+    if (autoPlay) {
+      speakFromWord(clamped);
+    } else {
+      setActiveTtsWord(clamped, true);
+      updateAudioCardUI(state.speech.activeQId);
     }
   }
 
   function updateAudioCardUI(questionId) {
-    const card = document.querySelector(`[data-question-card="${CSS.escape(questionId)}"]`);
+    const card = questionId ? document.querySelector(`[data-question-card="${CSS.escape(questionId)}"]`) : null;
     if (!card) return;
     const isActive = state.speech.activeQId === questionId;
     card.classList.toggle('is-speaking', isActive);
@@ -1214,9 +1552,12 @@
     const stopBtn = card.querySelector('[data-audio-action="stop"]');
 
     if (playBtn) {
-      playBtn.classList.toggle('is-playing', isActive && !state.speech.paused);
-      if (isActive && !state.speech.paused) {
-        playBtn.textContent = 'Playing…';
+      playBtn.classList.toggle('is-playing', isActive && !state.speech.paused && !state.speech.loading);
+      if (isActive && state.speech.loading) {
+        playBtn.textContent = 'Loading…';
+        playBtn.setAttribute('aria-label', 'Loading voice');
+      } else if (isActive && !state.speech.paused) {
+        playBtn.textContent = 'Playing';
         playBtn.setAttribute('aria-label', 'Audio playing');
       } else if (isActive && state.speech.paused) {
         playBtn.textContent = '▶ Resume';
@@ -2201,10 +2542,8 @@
               data-audio-speed="${escapeHtml(q.id)}"
               aria-label="Playback speed"
             >
-              <option value="0.9" ${state.speech.rate === 0.9 ? 'selected' : ''}>0.9x</option>
-              <option value="0.95" ${state.speech.rate === 0.95 ? 'selected' : ''}>0.95x</option>
-              <option value="1" ${state.speech.rate === 1 ? 'selected' : ''}>1.0x</option>
-              <option value="1.1" ${state.speech.rate === 1.1 ? 'selected' : ''}>1.1x</option>
+              <option value="0.75" ${state.speech.rate === 0.75 ? 'selected' : ''}>0.75x</option>
+              <option value="1" ${state.speech.rate === 1 ? 'selected' : ''}>1x</option>
               <option value="1.25" ${state.speech.rate === 1.25 ? 'selected' : ''}>1.25x</option>
               <option value="1.5" ${state.speech.rate === 1.5 ? 'selected' : ''}>1.5x</option>
             </select>
@@ -2394,11 +2733,38 @@
           b.setAttribute('aria-pressed', active ? 'true' : 'false');
         });
         const body = card.querySelector(`[data-answer-body="${CSS.escape(qId)}"]`);
-        if (body) body.innerHTML = renderAnswerForMode(subject, qObj, val);
+        if (body) {
+          body.innerHTML = renderAnswerForMode(subject, qObj, val);
+          body.classList.remove('answer-handoff');
+          void body.offsetWidth;
+          body.classList.add('answer-handoff');
+        }
+        syncTabGlide(card.querySelector('.lang-toggle'));
         const cardVoice = card.querySelector('[data-audio-voice]');
         if (cardVoice) {
           cardVoice.setAttribute('data-voice-bucket', (val === 'hinglish' || val === 'hi-full') ? 'hi' : 'en');
           refreshVoiceSelectors();
+        }
+      });
+    });
+
+    // Tap-to-play on any word inside the answer container
+    container.querySelectorAll('[data-answer-body]').forEach((body) => {
+      body.addEventListener('click', (e) => {
+        const wordEl = e.target.closest('.tts-word');
+        if (!wordEl) return;
+        const sel = window.getSelection ? window.getSelection().toString().trim() : '';
+        if (sel) return;
+        const card = body.closest('[data-question-card]');
+        if (!card) return;
+        const qId = card.getAttribute('data-question-card');
+        const qObj = findQuestionById(subject, qId);
+        if (!qObj) return;
+        const idx = Number(wordEl.getAttribute('data-word-idx')) || 0;
+        if (state.speech.activeQId === qId && state.speech.words.length) {
+          jumpTtsToWord(idx, true);
+        } else {
+          playQuestionAudio(qObj, getQuestionLang(qId), idx);
         }
       });
     });
@@ -2410,8 +2776,10 @@
         const qObj = findQuestionById(subject, qId);
         if (!qObj) return;
 
-        if (action === 'play') playQuestionAudio(qObj, getQuestionLang(qId));
-        else if (action === 'pause') pauseQuestionAudio(qId);
+        if (action === 'play') {
+          if (state.speech.activeQId === qId && state.speech.paused) resumeQuestionAudio();
+          else playQuestionAudio(qObj, getQuestionLang(qId), 0);
+        } else if (action === 'pause') pauseQuestionAudio(qId);
         else if (action === 'stop') stopSpeech(true);
       });
     });
@@ -2424,16 +2792,10 @@
           other.value = String(newRate);
         });
         const qId = sel.getAttribute('data-audio-speed');
-        if (state.speech.activeQId === qId && !state.speech.paused) {
-          const qObj = findQuestionById(subject, qId);
-          if (qObj) {
-            const savedChunk = state.speech.chunkIndex;
-            const myToken = ++state.speech.token;
-            try { window.speechSynthesis.cancel(); } catch (err) {}
-            state.speech.chunkIndex = savedChunk;
-            speakNextChunk(myToken);
-          }
+        if (state.speech.activeQId === qId && state.speech.words.length && !state.speech.paused) {
+          speakFromWord(state.speech.currentWordIdx);
         }
+        updateMiniPlayerUI();
       });
     });
 
@@ -2441,6 +2803,11 @@
       sel.addEventListener('change', () => handleVoiceSelection(sel));
     });
     refreshVoiceSelectors();
+    // Pre-wrap answer words lazily on idle or right after mount for instant Tap-to-Play
+    container.querySelectorAll('[data-question-card]').forEach((card) => {
+      prepareTtsDom(card);
+    });
+    syncAllTabGlides();
 
     container.querySelectorAll('[data-done-checkbox]').forEach((cb) => {
       cb.addEventListener('change', (e) => {
@@ -2458,6 +2825,22 @@
           if (span) span.textContent = checked ? '✅ Padh Liya (Done)' : '⬜ Padh Liya';
         }
         refreshStudyProgressUI(subject);
+
+        showToast(checked ? `Marked ${qId} as Done ✓` : `Unmarked ${qId}`, {
+          durationMs: 5000,
+          actionLabel: 'Undo',
+          onAction: () => {
+            setQuestionDone(subject.code, qId, !checked);
+            cb.checked = !checked;
+            if (card) card.classList.toggle('is-done', !checked);
+            if (label) {
+              label.classList.toggle('checked', !checked);
+              const sp = label.querySelector('span');
+              if (sp) sp.textContent = !checked ? '✅ Padh Liya (Done)' : '⬜ Padh Liya';
+            }
+            refreshStudyProgressUI(subject);
+          }
+        });
       });
     });
   }
@@ -3225,12 +3608,524 @@ STRICT INSTRUCTIONS:
   }
 
   /* ------------------------------------------------------------------------
+     Premium UI/UX Layer: Tab Pill Glide, Mini-Player, Command Palette,
+     Keyboard Shortcuts Cheat-Sheet & Global Shortcuts
+     ------------------------------------------------------------------------ */
+  function getSpeechChunkLimit() {
+    const isMobile =
+      typeof navigator !== 'undefined' &&
+      /Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent || '');
+    return isMobile ? 400 : 750;
+  }
+
+  function pickPreferredVoice(langMode) {
+    const voices = syncSpeechVoices();
+    if (!voices.length) return null;
+    const isHi = langMode === 'hinglish';
+    const bucket = isHi ? 'hi' : 'en';
+
+    if (isHi) {
+      const hiVoices = voices.filter((v) => {
+        const lang = String(v.lang || '').toLowerCase().replace('_', '-');
+        const name = String(v.name || '');
+        return lang.startsWith('hi-in') || lang === 'hi' || /हिन्दी|hindi/i.test(name);
+      });
+      if (!hiVoices.length) return null;
+      const savedUri = state.speech.selectedVoices.hi;
+      if (savedUri) {
+        const found = hiVoices.find((v) => v.voiceURI === savedUri || v.name === savedUri);
+        if (found) return found;
+      }
+      return rankIndianVoices(hiVoices, 'hi')[0];
+    }
+
+    const savedUri = state.speech.selectedVoices.en;
+    if (savedUri) {
+      const found = voices.find((v) => v.voiceURI === savedUri || v.name === savedUri);
+      if (found) return found;
+    }
+    const ranked = rankIndianVoices(voices, bucket);
+    return ranked[0] || voices[0];
+  }
+
+  function syncTabGlide(group) {
+    if (!group) return;
+    const active = group.querySelector('.lang-btn.active');
+    if (!active) return;
+    let pill = group.querySelector('.tab-glide-pill');
+    if (!pill) {
+      pill = document.createElement('span');
+      pill.className = 'tab-glide-pill';
+      pill.setAttribute('aria-hidden', 'true');
+      group.insertBefore(pill, group.firstChild);
+      group.classList.add('has-glide');
+    }
+    const left = active.offsetLeft - 3;
+    const top = active.offsetTop - 3;
+    pill.style.width = `${active.offsetWidth}px`;
+    pill.style.height = `${active.offsetHeight}px`;
+    pill.style.transform = `translate3d(${left}px, ${top}px, 0)`;
+  }
+
+  function syncAllTabGlides() {
+    window.requestAnimationFrame(() => {
+      document.querySelectorAll('.lang-toggle').forEach((grp) => syncTabGlide(grp));
+    });
+  }
+
+  function closeAllPopovers() {
+    state.speech.openPopover = null;
+    document.querySelectorAll('.mp-popover').forEach((p) => { p.hidden = true; });
+  }
+
+  function ensureGlobalOverlays() {
+    // Optional desktop-only Quick Search / Shortcuts buttons in navbar (keeps 360px mobile spotless)
+    const navActions = document.querySelector('.nav-actions');
+    if (navActions && !document.getElementById('navCmdBtn')) {
+      const cmdBtn = document.createElement('button');
+      cmdBtn.type = 'button';
+      cmdBtn.id = 'navCmdBtn';
+      cmdBtn.className = 'btn-nav-icon';
+      cmdBtn.setAttribute('aria-label', 'Quick search (Ctrl+K)');
+      cmdBtn.innerHTML = '<span aria-hidden="true">⌘</span><span class="nav-kbd">K</span>';
+      cmdBtn.addEventListener('click', () => openCommandPalette());
+      navActions.insertBefore(cmdBtn, navActions.firstChild);
+
+      const helpBtn = document.createElement('button');
+      helpBtn.type = 'button';
+      helpBtn.id = 'navShortcutsBtn';
+      helpBtn.className = 'btn-nav-icon';
+      helpBtn.setAttribute('aria-label', 'Keyboard shortcuts (?)');
+      helpBtn.textContent = '?';
+      helpBtn.addEventListener('click', () => openShortcutsModal());
+      navActions.insertBefore(helpBtn, cmdBtn.nextSibling);
+    }
+
+    // Floating Sticky Mini-Player
+    if (!document.getElementById('ttsMiniPlayer')) {
+      const mp = document.createElement('aside');
+      mp.id = 'ttsMiniPlayer';
+      mp.className = 'mini-player no-print';
+      mp.hidden = true;
+      mp.setAttribute('aria-label', 'Audio reader mini-player');
+      mp.innerHTML = `
+        <div class="mp-progress-track" aria-hidden="true"><div class="mp-progress-fill" id="mpProgressFill"></div></div>
+        <div class="mp-top">
+          <div class="mp-meta">
+            <span class="mp-title" id="mpTitle">CCSU Audio Reader</span>
+            <span class="mp-badge" id="mpLangBadge">en-IN</span>
+          </div>
+          <div class="mp-top-right">
+            <button type="button" class="mp-chip-btn" id="mpSpeedBtn" aria-haspopup="true" aria-expanded="false">1x</button>
+            <div class="mp-popover" id="mpSpeedPopover" hidden role="menu">
+              ${[0.75, 1, 1.25, 1.5]
+                .map((r) => `<button type="button" class="mp-popover-item" data-mp-speed="${r}" role="menuitem">${r}x</button>`)
+                .join('')}
+            </div>
+            <button type="button" class="mp-chip-btn" id="mpVoiceBtn" aria-haspopup="true" aria-expanded="false">Voice</button>
+            <div class="mp-popover" id="mpVoicePopover" hidden role="menu"></div>
+            <button type="button" class="mp-close-btn" id="mpCloseBtn" aria-label="Close audio player">×</button>
+          </div>
+        </div>
+        <div class="mp-controls">
+          <button type="button" class="mp-seek-btn" id="mpBack2L" aria-label="Back 2 lines">« 2L</button>
+          <button type="button" class="mp-seek-btn" id="mpBack2W" aria-label="Back 2 words">‹ 2W</button>
+          <button type="button" class="mp-play-btn" id="mpPlayPause" aria-label="Play or pause audio">⏸</button>
+          <button type="button" class="mp-seek-btn" id="mpFwd2W" aria-label="Forward 2 words">2W ›</button>
+          <button type="button" class="mp-seek-btn" id="mpFwd2L" aria-label="Forward 2 lines">2L »</button>
+        </div>
+        <div class="mp-status-row">
+          <span id="mpCounter">W 0/0 · L 0/0</span>
+          <span id="mpSyncBadge">Tap any word to jump</span>
+          <button type="button" class="mp-restart-link" id="mpRestartBtn">↺ Restart</button>
+        </div>
+      `;
+      document.body.appendChild(mp);
+
+      document.getElementById('mpBack2L').addEventListener('click', () => seekTtsByLines(-2));
+      document.getElementById('mpBack2W').addEventListener('click', () => seekTtsByWords(-2));
+      document.getElementById('mpPlayPause').addEventListener('click', () => togglePlayPauseActive());
+      document.getElementById('mpFwd2W').addEventListener('click', () => seekTtsByWords(2));
+      document.getElementById('mpFwd2L').addEventListener('click', () => seekTtsByLines(2));
+      document.getElementById('mpRestartBtn').addEventListener('click', () => jumpTtsToWord(0, true));
+      document.getElementById('mpCloseBtn').addEventListener('click', () => stopSpeech(true));
+
+      const speedBtn = document.getElementById('mpSpeedBtn');
+      const speedPop = document.getElementById('mpSpeedPopover');
+      const voiceBtn = document.getElementById('mpVoiceBtn');
+      const voicePop = document.getElementById('mpVoicePopover');
+
+      speedBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        const willOpen = speedPop.hidden;
+        closeAllPopovers();
+        speedPop.hidden = !willOpen;
+        speedBtn.setAttribute('aria-expanded', String(willOpen));
+        voiceBtn.setAttribute('aria-expanded', 'false');
+        speedPop.querySelectorAll('[data-mp-speed]').forEach((item) => {
+          item.classList.toggle('active', parseFloat(item.getAttribute('data-mp-speed')) === state.speech.rate);
+        });
+      });
+
+      speedPop.addEventListener('click', (e) => {
+        const item = e.target.closest('[data-mp-speed]');
+        if (!item) return;
+        const newRate = parseFloat(item.getAttribute('data-mp-speed')) || 1.0;
+        state.speech.rate = newRate;
+        document.querySelectorAll('[data-audio-speed]').forEach((other) => { other.value = String(newRate); });
+        closeAllPopovers();
+        if (state.speech.activeQId && state.speech.words.length && !state.speech.paused) {
+          speakFromWord(state.speech.currentWordIdx);
+        }
+        updateMiniPlayerUI();
+      });
+
+      voiceBtn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        const willOpen = voicePop.hidden;
+        closeAllPopovers();
+        if (willOpen) {
+          const bucket = state.speech.mode === 'hinglish' ? 'hi' : 'en';
+          const list = rankIndianVoices(getAvailableIndianVoices(null, bucket), bucket);
+          const savedUri = state.speech.selectedVoices[bucket] || '';
+          if (!list.length) {
+            voicePop.innerHTML = `<div class="mp-popover-item" style="opacity:0.75;">No ${bucket === 'hi' ? 'hi-IN' : 'en-IN'} voices found</div>`;
+          } else {
+            voicePop.innerHTML = [
+              `<button type="button" class="mp-popover-item ${!savedUri ? 'active' : ''}" data-mp-voice="" role="menuitem">Auto: ${escapeHtml(formatVoiceOptionLabel(list[0]))}</button>`,
+              ...list.map(
+                (v) => `<button type="button" class="mp-popover-item ${savedUri === v.voiceURI ? 'active' : ''}" data-mp-voice="${escapeHtml(v.voiceURI)}" role="menuitem">${escapeHtml(formatVoiceOptionLabel(v))}</button>`
+              )
+            ].join('');
+          }
+        }
+        voicePop.hidden = !willOpen;
+        voiceBtn.setAttribute('aria-expanded', String(willOpen));
+        speedBtn.setAttribute('aria-expanded', 'false');
+      });
+
+      voicePop.addEventListener('click', (e) => {
+        const item = e.target.closest('[data-mp-voice]');
+        if (!item) return;
+        const bucket = state.speech.mode === 'hinglish' ? 'hi' : 'en';
+        const chosenUri = item.getAttribute('data-mp-voice') || '';
+        saveVoicePref(bucket, chosenUri);
+        refreshVoiceSelectors();
+        closeAllPopovers();
+        showToast(chosenUri ? 'Indian voice preference saved.' : 'Using auto-selected best Indian voice.');
+        if (state.speech.activeQId && state.speech.words.length && !state.speech.paused) {
+          speakFromWord(state.speech.currentWordIdx);
+        }
+      });
+
+      document.addEventListener('click', (e) => {
+        if (!e.target.closest('.mp-top-right')) closeAllPopovers();
+      });
+    }
+
+    // Command Palette Modal (Ctrl/Cmd + K or /)
+    if (!document.getElementById('cmdModal')) {
+      const cm = document.createElement('div');
+      cm.id = 'cmdModal';
+      cm.className = 'legal-modal-backdrop no-print';
+      cm.hidden = true;
+      cm.setAttribute('role', 'dialog');
+      cm.setAttribute('aria-modal', 'true');
+      cm.setAttribute('aria-label', 'Quick search command palette');
+      cm.innerHTML = `
+        <div class="legal-modal-card" role="document" style="width:min(94vw,560px);">
+          <input type="search" id="cmdSearchInput" class="cmd-search-input" placeholder="Search subjects, codes, or jump to a question… (Esc to close)" autocomplete="off" />
+          <div id="cmdResults" class="cmd-results"></div>
+        </div>
+      `;
+      document.body.appendChild(cm);
+      cm.addEventListener('click', (e) => { if (e.target === cm) closeCommandPalette(); });
+    }
+
+    // Keyboard Shortcuts Cheat-Sheet Modal (?)
+    if (!document.getElementById('shortcutsModal')) {
+      const sm = document.createElement('div');
+      sm.id = 'shortcutsModal';
+      sm.className = 'legal-modal-backdrop no-print';
+      sm.hidden = true;
+      sm.setAttribute('role', 'dialog');
+      sm.setAttribute('aria-modal', 'true');
+      sm.setAttribute('aria-labelledby', 'shortcutsTitle');
+      sm.innerHTML = `
+        <div class="legal-modal-card" role="document">
+          <div class="legal-modal-header">
+            <h2 id="shortcutsTitle">Keyboard Shortcuts</h2>
+            <button type="button" class="legal-modal-close" id="shortcutsClose" aria-label="Close shortcuts dialog">×</button>
+          </div>
+          <div class="legal-modal-body">
+            <div class="shortcut-row"><span>Play / Pause audio reader</span><span class="shortcut-keys"><kbd class="kbd-key">Space</kbd></span></div>
+            <div class="shortcut-row"><span>Back / Forward 2 words</span><span class="shortcut-keys"><kbd class="kbd-key">←</kbd><kbd class="kbd-key">→</kbd></span></div>
+            <div class="shortcut-row"><span>Back / Forward 2 lines</span><span class="shortcut-keys"><kbd class="kbd-key">Shift</kbd><kbd class="kbd-key">←</kbd>/<kbd class="kbd-key">→</kbd></span></div>
+            <div class="shortcut-row"><span>Quick search / Command palette</span><span class="shortcut-keys"><kbd class="kbd-key">Ctrl/⌘</kbd><kbd class="kbd-key">K</kbd> or <kbd class="kbd-key">/</kbd></span></div>
+            <div class="shortcut-row"><span>Show this cheat-sheet</span><span class="shortcut-keys"><kbd class="kbd-key">?</kbd></span></div>
+            <div class="shortcut-row"><span>Close modals / dropdowns</span><span class="shortcut-keys"><kbd class="kbd-key">Esc</kbd></span></div>
+            <div class="shortcut-row"><span>Jump audio to any word</span><span class="shortcut-keys"><small>Click / Tap word</small></span></div>
+          </div>
+        </div>
+      `;
+      document.body.appendChild(sm);
+      document.getElementById('shortcutsClose').addEventListener('click', closeShortcutsModal);
+      sm.addEventListener('click', (e) => { if (e.target === sm) closeShortcutsModal(); });
+    }
+  }
+
+  function updateMiniPlayerUI() {
+    const mp = document.getElementById('ttsMiniPlayer');
+    if (!mp) return;
+    const isActive = Boolean(state.speech.activeQId);
+    mp.hidden = !isActive;
+    document.body.classList.toggle('has-mini-player', isActive);
+    if (!isActive) return;
+
+    const totalW = state.speech.words.length;
+    const totalL = state.speech.lines.length;
+    const curW = totalW ? Math.min(totalW, state.speech.currentWordIdx + 1) : 0;
+    const curL = totalL ? Math.min(totalL, state.speech.currentLineIdx + 1) : 0;
+    const pct = totalW ? curW / totalW : 0;
+
+    const fill = document.getElementById('mpProgressFill');
+    if (fill) fill.style.transform = `scaleX(${pct.toFixed(4)})`;
+    const title = document.getElementById('mpTitle');
+    if (title) title.textContent = state.speech.activeTitle || state.speech.activeQId;
+    const langBadge = document.getElementById('mpLangBadge');
+    if (langBadge) langBadge.textContent = state.speech.langCode || 'en-IN';
+    const speedBtn = document.getElementById('mpSpeedBtn');
+    if (speedBtn) speedBtn.textContent = `${state.speech.rate}x`;
+    const playBtn = document.getElementById('mpPlayPause');
+    if (playBtn) {
+      if (state.speech.loading) {
+        playBtn.textContent = '…';
+        playBtn.setAttribute('aria-label', 'Loading voice');
+      } else if (state.speech.paused) {
+        playBtn.textContent = '▶';
+        playBtn.setAttribute('aria-label', 'Resume audio');
+      } else {
+        playBtn.textContent = '⏸';
+        playBtn.setAttribute('aria-label', 'Pause audio');
+      }
+    }
+    const counter = document.getElementById('mpCounter');
+    if (counter) counter.textContent = `W ${curW}/${totalW} · L ${curL}/${totalL}`;
+    const syncBadge = document.getElementById('mpSyncBadge');
+    if (syncBadge) {
+      syncBadge.textContent = state.speech.paused
+        ? 'Paused · exact word saved'
+        : state.speech.syncMode === 'boundary'
+          ? 'Live word sync'
+          : state.speech.syncMode === 'timer'
+            ? 'Smart timer sync'
+            : 'Tap any word to jump';
+    }
+  }
+
+  let cmdSelectedIndex = 0;
+  let cmdItemsList = [];
+
+  async function openCommandPalette() {
+    ensureGlobalOverlays();
+    const modal = document.getElementById('cmdModal');
+    const input = document.getElementById('cmdSearchInput');
+    if (!modal || !input) return;
+    closeAllPopovers();
+    closeShortcutsModal();
+    modal.hidden = false;
+    document.body.style.overflow = 'hidden';
+    input.value = '';
+    const catalog = await loadCatalog();
+    const renderList = (queryRaw) => {
+      const q = String(queryRaw || '').trim().toLowerCase();
+      const resEl = document.getElementById('cmdResults');
+      if (!resEl) return;
+      cmdItemsList = [];
+      const chunks = [];
+
+      // Current subject questions first
+      if (state.currentSubject && Array.isArray(state.currentSubject.questions)) {
+        const matchedQs = state.currentSubject.questions.filter((item) => {
+          if (!q) return true;
+          return `${item.id} ${item.question_en || ''} ${item.question_hi || ''}`.toLowerCase().includes(q);
+        }).slice(0, q ? 8 : 5);
+        if (matchedQs.length) {
+          chunks.push(`<div class="cmd-group-label">Questions in ${escapeHtml(state.currentSubject.display_code || state.currentSubject.code)}</div>`);
+          matchedQs.forEach((item) => {
+            const idx = cmdItemsList.length;
+            cmdItemsList.push({ type: 'question', id: item.id });
+            chunks.push(`<button type="button" class="cmd-item ${idx === 0 ? 'selected' : ''}" data-cmd-idx="${idx}"><span><strong>${escapeHtml(item.id)}.</strong> ${escapeHtml(String(item.question_en || '').slice(0, 72))}</span><small>Sec ${escapeHtml(item.section)}</small></button>`);
+          });
+        }
+      }
+
+      // All subjects from catalog
+      const subjects = (catalog && catalog.subjects) || [];
+      const matchedSubj = subjects.filter((s) => {
+        if (!q) return true;
+        return `${s.code} ${s.display_code || ''} ${s.paper_code || ''} ${s.title || ''} ${s.course || ''} sem ${s.semester || ''}`.toLowerCase().includes(q);
+      }).slice(0, 8);
+      if (matchedSubj.length) {
+        chunks.push('<div class="cmd-group-label">Subjects</div>');
+        matchedSubj.forEach((s) => {
+          const idx = cmdItemsList.length;
+          cmdItemsList.push({ type: 'subject', code: s.code });
+          chunks.push(`<button type="button" class="cmd-item ${idx === 0 && !q ? '' : ''}" data-cmd-idx="${idx}"><span><strong>${escapeHtml(s.display_code || s.code)}</strong> — ${escapeHtml(String(s.title || '').slice(0, 56))}</span><small>${escapeHtml(s.course)} S${escapeHtml(s.semester)}</small></button>`);
+        });
+      }
+
+      if (!chunks.length) {
+        resEl.innerHTML = '<div class="empty-state" style="padding:20px; border:none;"><p style="margin:0;">No matches found. Try a code like BL-5006 or keyword like Murder.</p></div>';
+      } else {
+        resEl.innerHTML = chunks.join('');
+      }
+      cmdSelectedIndex = 0;
+      const first = resEl.querySelector('[data-cmd-idx="0"]');
+      if (first) first.classList.add('selected');
+    };
+
+    const runItem = (entry) => {
+      if (!entry) return;
+      closeCommandPalette();
+      if (entry.type === 'question') {
+        const el = document.getElementById(`q-${entry.id}`);
+        if (el) el.scrollIntoView({ behavior: prefersReducedMotion() ? 'auto' : 'smooth', block: 'start' });
+      } else if (entry.type === 'subject') {
+        window.location.href = `/subject/${encodeURIComponent(entry.code)}/`;
+      }
+    };
+
+    input.oninput = (e) => renderList(e.target.value);
+    input.onkeydown = (e) => {
+      const resEl = document.getElementById('cmdResults');
+      if (e.key === 'ArrowDown' && cmdItemsList.length) {
+        e.preventDefault();
+        cmdSelectedIndex = (cmdSelectedIndex + 1) % cmdItemsList.length;
+      } else if (e.key === 'ArrowUp' && cmdItemsList.length) {
+        e.preventDefault();
+        cmdSelectedIndex = (cmdSelectedIndex - 1 + cmdItemsList.length) % cmdItemsList.length;
+      } else if (e.key === 'Enter' && cmdItemsList[cmdSelectedIndex]) {
+        e.preventDefault();
+        runItem(cmdItemsList[cmdSelectedIndex]);
+        return;
+      } else {
+        return;
+      }
+      if (resEl) {
+        resEl.querySelectorAll('[data-cmd-idx]').forEach((b) => {
+          const on = Number(b.getAttribute('data-cmd-idx')) === cmdSelectedIndex;
+          b.classList.toggle('selected', on);
+          if (on) b.scrollIntoView({ block: 'nearest' });
+        });
+      }
+    };
+    const resEl = document.getElementById('cmdResults');
+    resEl.onclick = (e) => {
+      const btn = e.target.closest('[data-cmd-idx]');
+      if (!btn) return;
+      runItem(cmdItemsList[Number(btn.getAttribute('data-cmd-idx'))]);
+    };
+
+    renderList('');
+    input.focus();
+  }
+
+  function closeCommandPalette() {
+    const modal = document.getElementById('cmdModal');
+    if (!modal || modal.hidden) return;
+    modal.hidden = true;
+    document.body.style.overflow = '';
+  }
+
+  function openShortcutsModal() {
+    ensureGlobalOverlays();
+    const modal = document.getElementById('shortcutsModal');
+    if (!modal) return;
+    closeAllPopovers();
+    closeCommandPalette();
+    modal.hidden = false;
+    document.body.style.overflow = 'hidden';
+    const closeBtn = document.getElementById('shortcutsClose');
+    if (closeBtn) closeBtn.focus();
+  }
+
+  function closeShortcutsModal() {
+    const modal = document.getElementById('shortcutsModal');
+    if (!modal || modal.hidden) return;
+    modal.hidden = true;
+    document.body.style.overflow = '';
+  }
+
+  function initGlobalShortcuts() {
+    ensureGlobalOverlays();
+    window.addEventListener('resize', syncAllTabGlides);
+    document.addEventListener('keydown', (e) => {
+      const target = e.target;
+      const inField =
+        target &&
+        (target.tagName === 'INPUT' ||
+          target.tagName === 'TEXTAREA' ||
+          target.tagName === 'SELECT' ||
+          target.isContentEditable);
+
+      if (e.key === 'Escape') {
+        closeAllPopovers();
+        closeCommandPalette();
+        closeShortcutsModal();
+        return;
+      }
+
+      if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') {
+        e.preventDefault();
+        openCommandPalette();
+        return;
+      }
+
+      if (inField) return;
+
+      const cmdOpen = document.getElementById('cmdModal') && !document.getElementById('cmdModal').hidden;
+      const scOpen = document.getElementById('shortcutsModal') && !document.getElementById('shortcutsModal').hidden;
+      const legalOpen = document.getElementById('legalModal') && !document.getElementById('legalModal').hidden;
+      if (cmdOpen || scOpen || legalOpen) return;
+
+      if (e.key === '/') {
+        e.preventDefault();
+        openCommandPalette();
+        return;
+      }
+      if (e.key === '?') {
+        e.preventDefault();
+        openShortcutsModal();
+        return;
+      }
+      if (e.code === 'Space' && (state.speech.activeQId || document.querySelector('[data-question-card]'))) {
+        e.preventDefault();
+        togglePlayPauseActive();
+        return;
+      }
+      if (state.speech.activeQId) {
+        if (e.key === 'ArrowLeft') {
+          e.preventDefault();
+          if (e.shiftKey) seekTtsByLines(-2);
+          else seekTtsByWords(-2);
+        } else if (e.key === 'ArrowRight') {
+          e.preventDefault();
+          if (e.shiftKey) seekTtsByLines(2);
+          else seekTtsByWords(2);
+        }
+      }
+    });
+  }
+
+  /* ------------------------------------------------------------------------
      Bootstrap
      ------------------------------------------------------------------------ */
   initTheme();
   initSpeechVoices();
   initOfflineAndSw();
   initLegalModals();
+  initGlobalShortcuts();
 
   window.addEventListener('hashchange', () => {
     renderCurrentRoute();
