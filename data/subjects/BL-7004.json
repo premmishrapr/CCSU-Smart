@@ -12,8 +12,87 @@
     2024,
     2025
   ],
-  "status": "Auto-Processed via Gemini 2.5 Flash",
+  "status": "Global-Pooled Repeated Bank (2018–2025)",
   "questions": [
+    {
+      "id": "C3",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Explain the principles of cattle insurance in India. What are the essentials of cattle insurance? Explain in detail.",
+      "question_hi": "भारत में पशु बीमा के सिद्धांत की व्याख्या कीजिए। पशु बीमा के मुख्य तत्व क्या हैं? विस्तारपूर्वक समझाइए।",
+      "years": [
+        2018,
+        2019,
+        2020,
+        2024,
+        2025
+      ],
+      "repeat_count": 5,
+      "badge": "sure-shot",
+      "answer_en": "**Introduction** Cattle insurance is a specialized segment of rural insurance in India, designed to protect farmers against the loss of livestock due to death or permanent disability. **Principles of Cattle Insurance** 1. Principle of Indemnity: The insurer compensates the farmer for the actual market value of the cattle at the time of death. 2. Principle of Utmost Good Faith: The farmer must disclose the health status and age of the cattle accurately. 3. Principle of Insurable Interest: The policyholder must be the owner of the cattle. **Essentials of Cattle Insurance** 1. Identification: Every animal must be tagged (ear-tagging) or microchipped for unique identification. 2. Veterinary Certificate: A health certificate from a qualified veterinarian is mandatory for policy issuance. 3. Age Limit: Policies are generally available for cattle within a specific age range (e.g., 2 to 10 years). 4. Premium Payment: Premiums are often subsidized by the government under schemes like the Pashudhan Bima Yojana. **Exclusions** Death due to intentional slaughter, theft, or lack of proper care is generally excluded from coverage. **Conclusion** Cattle insurance is vital for the rural economy, acting as a safety net for small and marginal farmers whose livelihood depends heavily on their livestock.",
+      "answer_hinglish": "Summary: Cattle insurance farmers ko unke janwaron (cow, buffalo) ki maut ya disability se hone wale nuksan se bachata hai. Points: 1. Ear-tagging zaroori hai identification ke liye. 2. Vet ka certificate chahiye hota hai. 3. Government subsidies bhi milti hain. Memory Hook: 'Tag-Cert-Age' (Tagging, Certificate, Age limit). Exam Tip: Rural economy mein iska importance zaroor mention karein.",
+      "sections_seen": [
+        "A",
+        "B",
+        "C"
+      ],
+      "_needs_upgrade_from": "B"
+    },
+    {
+      "id": "C6",
+      "section": "C",
+      "marks": 20,
+      "question_en": "What are the types of fire insurance policy?",
+      "question_hi": "अग्नि बीमा पॉलिसी के प्रकार बताइए।",
+      "years": [
+        2018,
+        2019,
+        2020,
+        2024,
+        2025
+      ],
+      "repeat_count": 5,
+      "badge": "sure-shot",
+      "answer_en": "**Introduction** Fire insurance is a contract where the insurer, in exchange for a premium, agrees to indemnify the insured against loss or damage caused by fire or other perils covered under the policy.\n\n**Types of Fire Insurance Policies**\n* **Valued Policy:** The value of the subject matter is agreed upon at the time of contract, regardless of market value at the time of loss.\n* **Specific Policy:** The insurer is liable for a specific sum, which may be less than the actual value of the property.\n* **Floating Policy:** Covers goods lying in different locations under a single policy, common for warehouses.\n* **Comprehensive Policy:** Covers fire along with other risks like theft, explosion, or lightning.\n\n**Conclusion** The choice of policy depends on the nature of the business and the risk exposure. The principle of 'Indemnity' remains the core of all fire insurance contracts, ensuring the insured is restored to their pre-loss financial position.",
+      "answer_hinglish": "Fire insurance property ko aag se hone wale nuksan se bachata hai. Types: 1. Valued (fixed amount). 2. Specific (limit set hoti hai). 3. Floating (multiple locations). 4. Comprehensive (fire + theft). Memory Hook: 'F' for Fire, 'F' for Floating. Exam Tip: 'Principle of Indemnity' likhna mat bhoolna, ye fire insurance ka base hai.",
+      "years_in_section": [
+        2018,
+        2020,
+        2024
+      ],
+      "sections_seen": [
+        "A",
+        "B",
+        "C"
+      ]
+    },
+    {
+      "id": "C1",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Discuss the major types of motor insurance policies.",
+      "question_hi": "मोटरयान बीमा पॉलिसियों के मुख्य प्रकारों का वर्णन कीजिए।",
+      "years": [
+        2018,
+        2019,
+        2020,
+        2024
+      ],
+      "repeat_count": 4,
+      "badge": "sure-shot",
+      "answer_en": "**Introduction** Motor insurance in India is governed by the Motor Vehicles Act, 1988, which mandates third-party insurance to protect victims of road accidents. **Types of Policies** 1. Act Only Policy (Third-Party Liability): This is the mandatory minimum coverage required by law. It covers legal liability for death or bodily injury to third parties and damage to their property. 2. Comprehensive Policy: This provides wider coverage, including third-party liability plus own-damage to the vehicle caused by accidents, theft, fire, or natural calamities. 3. Package Policy: A combination of third-party cover and own-damage cover, often including personal accident cover for the owner-driver. 4. Add-on Covers: Optional riders like zero depreciation, engine protection, and roadside assistance that enhance the base policy. **Legal Framework** Section 146 of the Motor Vehicles Act, 1988, makes it compulsory for every vehicle owner to have third-party insurance before using the vehicle in a public place. **Landmark Case Law** In *New India Assurance Co. Ltd. v. C.M. Jaya (2002)*, the Supreme Court clarified that the liability of the insurer is limited to the statutory amount unless the policy specifically provides for higher coverage. **Conclusion** Motor insurance serves as a social security measure, ensuring that victims of motor accidents are not left without financial recourse, while also protecting the vehicle owner from unforeseen financial burdens.",
+      "answer_hinglish": "Summary: Motor insurance mein do main types hote hain: Third-party (compulsory) aur Comprehensive (optional but better). Points: 1. Third-party sirf dusron ke nuksan ko cover karta hai. 2. Comprehensive mein khud ki gaadi ka nuksan bhi cover hota hai. 3. Section 146 MV Act ke bina gaadi chalana illegal hai. Memory Hook: 'T' for Third-party (Targeted at others), 'C' for Comprehensive (Covers everything). Exam Tip: Section 146 ka zikr zaroor karna, ye examiner ko impress karta hai.",
+      "years_in_section": [
+        2018,
+        2019,
+        2024
+      ],
+      "sections_seen": [
+        "B",
+        "C"
+      ],
+      "_needs_upgrade_from": "B"
+    },
     {
       "id": "C2",
       "section": "C",
@@ -29,38 +108,41 @@
       "repeat_count": 4,
       "badge": "sure-shot",
       "answer_en": "**Introduction** Marine insurance is one of the oldest forms of insurance, governed in India by the Marine Insurance Act, 1963. It provides indemnity against losses incidental to marine adventure. **Scope of Marine Insurance** 1. Hull Insurance: Covers the physical damage to the ship or vessel itself. 2. Cargo Insurance: Covers the goods being transported by sea, air, or land against transit risks. 3. Freight Insurance: Protects the shipowner against the loss of freight charges if the cargo is not delivered. 4. Liability Insurance: Covers legal liabilities arising from collisions or damage to third-party property. **Essential Principles** 1. Insurable Interest: The insured must have a financial interest in the subject matter at the time of loss. 2. Utmost Good Faith (Uberrimae Fidei): Both parties must disclose all material facts. 3. Indemnity: The contract aims to restore the insured to the financial position held before the loss. **Marine Perils** These include perils of the sea (storms, sinking), fire, war risks, and piracy. **Conclusion** Marine insurance is the backbone of international trade. By distributing the risks of maritime transport, it encourages global commerce and provides stability to shipowners and exporters alike.",
-      "answer_hinglish": "Summary: Marine insurance samundari safar mein hone wale nuksan (cargo, ship, freight) ko cover karta hai. Points: 1. Hull insurance ship ke liye hota hai. 2. Cargo insurance saaman ke liye. 3. Utmost Good Faith iska sabse bada principle hai. Memory Hook: 'H-C-F' (Hull, Cargo, Freight). Exam Tip: Marine Insurance Act, 1963 ka naam zaroor likhein, ye answer ki authenticity badhata hai."
+      "answer_hinglish": "Summary: Marine insurance samundari safar mein hone wale nuksan (cargo, ship, freight) ko cover karta hai. Points: 1. Hull insurance ship ke liye hota hai. 2. Cargo insurance saaman ke liye. 3. Utmost Good Faith iska sabse bada principle hai. Memory Hook: 'H-C-F' (Hull, Cargo, Freight). Exam Tip: Marine Insurance Act, 1963 ka naam zaroor likhein, ye answer ki authenticity badhata hai.",
+      "years_in_section": [
+        2018,
+        2019,
+        2020,
+        2024
+      ],
+      "sections_seen": [
+        "A",
+        "C"
+      ],
+      "_needs_upgrade_from": "B"
     },
     {
-      "id": "C1",
+      "id": "C5",
       "section": "C",
       "marks": 20,
-      "question_en": "Discuss the major types of motor insurance policies.",
-      "question_hi": "मोटरयान बीमा पॉलिसियों के मुख्य प्रकारों का वर्णन कीजिए।",
+      "question_en": "Critically examine the meaning of the terms 'Nomination' and 'Assignment' as regards to Life Insurance Policy. Also differentiate between 'Nomination' and 'Assignment'.",
+      "question_hi": "जीवन बीमा पॉलिसी के संबंध में नामांकन और असाइनमेंट के अर्थ की समीक्षात्मक परीक्षण कीजिए तथा नामांकन और असाइनमेंट में अंतर भी बताइए।",
       "years": [
         2018,
         2019,
-        2024
-      ],
-      "repeat_count": 3,
-      "badge": "high-chance",
-      "answer_en": "**Introduction** Motor insurance in India is governed by the Motor Vehicles Act, 1988, which mandates third-party insurance to protect victims of road accidents. **Types of Policies** 1. Act Only Policy (Third-Party Liability): This is the mandatory minimum coverage required by law. It covers legal liability for death or bodily injury to third parties and damage to their property. 2. Comprehensive Policy: This provides wider coverage, including third-party liability plus own-damage to the vehicle caused by accidents, theft, fire, or natural calamities. 3. Package Policy: A combination of third-party cover and own-damage cover, often including personal accident cover for the owner-driver. 4. Add-on Covers: Optional riders like zero depreciation, engine protection, and roadside assistance that enhance the base policy. **Legal Framework** Section 146 of the Motor Vehicles Act, 1988, makes it compulsory for every vehicle owner to have third-party insurance before using the vehicle in a public place. **Landmark Case Law** In *New India Assurance Co. Ltd. v. C.M. Jaya (2002)*, the Supreme Court clarified that the liability of the insurer is limited to the statutory amount unless the policy specifically provides for higher coverage. **Conclusion** Motor insurance serves as a social security measure, ensuring that victims of motor accidents are not left without financial recourse, while also protecting the vehicle owner from unforeseen financial burdens.",
-      "answer_hinglish": "Summary: Motor insurance mein do main types hote hain: Third-party (compulsory) aur Comprehensive (optional but better). Points: 1. Third-party sirf dusron ke nuksan ko cover karta hai. 2. Comprehensive mein khud ki gaadi ka nuksan bhi cover hota hai. 3. Section 146 MV Act ke bina gaadi chalana illegal hai. Memory Hook: 'T' for Third-party (Targeted at others), 'C' for Comprehensive (Covers everything). Exam Tip: Section 146 ka zikr zaroor karna, ye examiner ko impress karta hai."
-    },
-    {
-      "id": "C3",
-      "section": "C",
-      "marks": 20,
-      "question_en": "Explain the principles of cattle insurance in India. What are the essentials of cattle insurance? Explain in detail.",
-      "question_hi": "भारत में पशु बीमा के सिद्धांत की व्याख्या कीजिए। पशु बीमा के मुख्य तत्व क्या हैं? विस्तारपूर्वक समझाइए।",
-      "years": [
         2024,
         2025
       ],
-      "repeat_count": 2,
-      "badge": "high-chance",
-      "answer_en": "**Introduction** Cattle insurance is a specialized segment of rural insurance in India, designed to protect farmers against the loss of livestock due to death or permanent disability. **Principles of Cattle Insurance** 1. Principle of Indemnity: The insurer compensates the farmer for the actual market value of the cattle at the time of death. 2. Principle of Utmost Good Faith: The farmer must disclose the health status and age of the cattle accurately. 3. Principle of Insurable Interest: The policyholder must be the owner of the cattle. **Essentials of Cattle Insurance** 1. Identification: Every animal must be tagged (ear-tagging) or microchipped for unique identification. 2. Veterinary Certificate: A health certificate from a qualified veterinarian is mandatory for policy issuance. 3. Age Limit: Policies are generally available for cattle within a specific age range (e.g., 2 to 10 years). 4. Premium Payment: Premiums are often subsidized by the government under schemes like the Pashudhan Bima Yojana. **Exclusions** Death due to intentional slaughter, theft, or lack of proper care is generally excluded from coverage. **Conclusion** Cattle insurance is vital for the rural economy, acting as a safety net for small and marginal farmers whose livelihood depends heavily on their livestock.",
-      "answer_hinglish": "Summary: Cattle insurance farmers ko unke janwaron (cow, buffalo) ki maut ya disability se hone wale nuksan se bachata hai. Points: 1. Ear-tagging zaroori hai identification ke liye. 2. Vet ka certificate chahiye hota hai. 3. Government subsidies bhi milti hain. Memory Hook: 'Tag-Cert-Age' (Tagging, Certificate, Age limit). Exam Tip: Rural economy mein iska importance zaroor mention karein."
+      "repeat_count": 4,
+      "badge": "sure-shot",
+      "answer_en": "**Meaning of Nomination** Nomination is the process of appointing a person to receive the policy money in the event of the insured's death. It is governed by Section 39 of the Insurance Act, 1938. The nominee acts as a trustee for the legal heirs.\n\n**Meaning of Assignment** Assignment is the transfer of rights, title, and interest in the policy from the policyholder (assignor) to another person (assignee). It is governed by Section 38 of the Insurance Act, 1938. It can be absolute or conditional.\n\n**Difference between Nomination and Assignment** Nomination does not transfer ownership; it only appoints a receiver. Assignment transfers the entire ownership of the policy. Nomination can be changed at any time, whereas absolute assignment is irrevocable.\n\n**Conclusion** While nomination is a simple way to designate a beneficiary, assignment is a legal transfer of rights. Both are essential tools in insurance management for estate planning.",
+      "answer_hinglish": "Simple Summary: Nomination sirf 'receiver' choose karna hai, Assignment 'owner' badalna hai. Points: 1. Nomination (Section 39): Sirf death ke baad paisa lene wala. 2. Assignment (Section 38): Policy ka malikana haq transfer karna. 3. Nomination revocable hai, absolute assignment nahi. Memory Hook: 'Nomination = Receiver, Assignment = Owner'. Exam Tip: Section 38 (Assignment) aur 39 (Nomination) yaad rakhein.",
+      "sections_seen": [
+        "A",
+        "B",
+        "C"
+      ],
+      "_needs_upgrade_from": "B"
     },
     {
       "id": "C4",
@@ -70,15 +152,24 @@
       "question_hi": "जीवन बीमा का महत्व और इसके लाभों का वर्णन कीजिए।",
       "years": [
         2019,
+        2020,
         2025
       ],
-      "repeat_count": 2,
+      "repeat_count": 3,
       "badge": "high-chance",
       "answer_en": "**Introduction** Life insurance is a contract of indemnity or assurance where the insurer agrees to pay a sum of money upon the death of the insured or after a specified period. It serves as a vital financial tool for risk mitigation and long-term savings.\n\n**Financial Security for Dependents** The primary purpose is to provide a safety net for the family of the insured. In the event of an untimely death, the sum assured ensures that the dependents are not left destitute.\n\n**Investment and Savings** Life insurance acts as a disciplined savings mechanism. Endowment plans and ULIPs allow policyholders to accumulate wealth over time, providing a lump sum at maturity for goals like education or marriage.\n\n**Tax Benefits** Under Section 80C of the Income Tax Act, premiums paid for life insurance are eligible for tax deductions, making it a tax-efficient investment strategy.\n\n**Loan Collateral** A life insurance policy can be assigned to a bank or financial institution as collateral to secure loans, providing liquidity during financial distress.\n\n**Risk Management** It transfers the financial risk of death or disability from the individual to the insurance company, promoting economic stability.\n\n**Landmark Case Laws** In *LIC of India v. Consumer Education and Research Centre (1995)*, the Supreme Court emphasized that life insurance is a social security measure and must be accessible to all, reflecting its public importance.\n\n**Conclusion** Life insurance is not merely a contract but a social necessity. It provides dual benefits of protection and investment, ensuring both individual and societal financial health.",
-      "answer_hinglish": "Simple Summary: Life insurance family ko financial protection aur savings ka double benefit deta hai. Points: 1. Family security (death benefit). 2. Savings aur investment (maturity benefit). 3. Tax saving (Section 80C). 4. Loan lene mein madad. Memory Hook: 'S-I-T' (Security, Investment, Tax). Exam Tip: 'Social Security' term zaroor likhein kyunki courts ise welfare measure maante hain."
+      "answer_hinglish": "Simple Summary: Life insurance family ko financial protection aur savings ka double benefit deta hai. Points: 1. Family security (death benefit). 2. Savings aur investment (maturity benefit). 3. Tax saving (Section 80C). 4. Loan lene mein madad. Memory Hook: 'S-I-T' (Security, Investment, Tax). Exam Tip: 'Social Security' term zaroor likhein kyunki courts ise welfare measure maante hain.",
+      "years_in_section": [
+        2019,
+        2025
+      ],
+      "sections_seen": [
+        "C"
+      ],
+      "_needs_upgrade_from": "B"
     },
     {
-      "id": "C5",
+      "id": "C7",
       "section": "C",
       "marks": 20,
       "question_en": "Discuss the procedure of settlement of life insurance claims.",
@@ -90,22 +181,42 @@
       "repeat_count": 2,
       "badge": "high-chance",
       "answer_en": "**Introduction** The settlement of a life insurance claim is the process by which the insurer fulfills its contractual obligation to pay the sum assured to the nominee or legal heir upon the occurrence of the insured event.\n\n**Intimation of Claim** The nominee must immediately inform the insurance company about the death of the insured. This includes submitting the death certificate and the original policy document.\n\n**Submission of Documents** The claimant must submit the 'Claim Form' along with proof of death, medical records, and the hospital discharge summary if the death occurred due to illness.\n\n**Investigation and Verification** The insurer verifies the authenticity of the documents. If the death occurs within three years of the policy inception, the insurer may conduct a deeper investigation under Section 45 of the Insurance Act, 1938.\n\n**Assessment of Claim** The claims department assesses the validity of the claim based on the terms and conditions of the policy, ensuring there was no material concealment of facts at the time of proposal.\n\n**Payment of Claim** Once approved, the insurer releases the payment via NEFT or cheque to the nominee. If there is a delay, the insurer is liable to pay interest as per IRDAI regulations.\n\n**Landmark Case Laws** In *Life Insurance Corporation of India v. Asha Goel (2001)*, the Supreme Court held that the insurer cannot repudiate a claim on vague grounds; the burden of proof lies on the insurer to prove material concealment.\n\n**Conclusion** The settlement process is designed to be transparent. While insurers have the right to investigate, they must act in good faith to ensure the nominee receives the benefit without undue hardship.",
-      "answer_hinglish": "Simple Summary: Claim settlement wo process hai jisme nominee ko policy ka paisa milta hai. Points: 1. Death intimation aur documents (Death certificate). 2. Claim form submission. 3. Insurer ki investigation (Section 45). 4. Final approval aur payment. Memory Hook: 'I-S-V-P' (Intimation, Submission, Verification, Payment). Exam Tip: Section 45 ka zikr zaroor karein, ye 'incontestability' clause hai."
+      "answer_hinglish": "Simple Summary: Claim settlement wo process hai jisme nominee ko policy ka paisa milta hai. Points: 1. Death intimation aur documents (Death certificate). 2. Claim form submission. 3. Insurer ki investigation (Section 45). 4. Final approval aur payment. Memory Hook: 'I-S-V-P' (Intimation, Submission, Verification, Payment). Exam Tip: Section 45 ka zikr zaroor karein, ye 'incontestability' clause hai.",
+      "years_in_section": [
+        2019,
+        2020
+      ],
+      "sections_seen": [
+        "C"
+      ],
+      "_needs_upgrade_from": "B"
     },
     {
       "id": "B1",
       "section": "B",
       "marks": 10,
-      "question_en": "Critically examine the meaning of the terms 'Nomination' and 'Assignment' as regards to Life Insurance Policy. Also differentiate between 'Nomination' and 'Assignment'.",
-      "question_hi": "जीवन बीमा पॉलिसी के संबंध में नामांकन और असाइनमेंट के अर्थ की समीक्षात्मक परीक्षण कीजिए तथा नामांकन और असाइनमेंट में अंतर भी बताइए।",
+      "question_en": "Define insurance.",
+      "question_hi": "बीमा की परिभाषा दीजिये।",
       "years": [
-        2018,
+        2019,
+        2020,
+        2024,
         2025
       ],
-      "repeat_count": 2,
-      "badge": "high-chance",
-      "answer_en": "**Meaning of Nomination** Nomination is the process of appointing a person to receive the policy money in the event of the insured's death. It is governed by Section 39 of the Insurance Act, 1938. The nominee acts as a trustee for the legal heirs.\n\n**Meaning of Assignment** Assignment is the transfer of rights, title, and interest in the policy from the policyholder (assignor) to another person (assignee). It is governed by Section 38 of the Insurance Act, 1938. It can be absolute or conditional.\n\n**Difference between Nomination and Assignment** Nomination does not transfer ownership; it only appoints a receiver. Assignment transfers the entire ownership of the policy. Nomination can be changed at any time, whereas absolute assignment is irrevocable.\n\n**Conclusion** While nomination is a simple way to designate a beneficiary, assignment is a legal transfer of rights. Both are essential tools in insurance management for estate planning.",
-      "answer_hinglish": "Simple Summary: Nomination sirf 'receiver' choose karna hai, Assignment 'owner' badalna hai. Points: 1. Nomination (Section 39): Sirf death ke baad paisa lene wala. 2. Assignment (Section 38): Policy ka malikana haq transfer karna. 3. Nomination revocable hai, absolute assignment nahi. Memory Hook: 'Nomination = Receiver, Assignment = Owner'. Exam Tip: Section 38 (Assignment) aur 39 (Nomination) yaad rakhein."
+      "repeat_count": 4,
+      "badge": "sure-shot",
+      "answer_en": "**Definition of Insurance** Insurance is a cooperative device to spread the risk of loss among a large number of people. It is a contract whereby one party (insurer) undertakes, in consideration of a premium, to pay the other party (insured) a sum of money upon the happening of a specified event. **Key Characteristics** * Risk Distribution: It shifts the burden of financial loss from an individual to a group. * Contractual Nature: It is governed by the Indian Contract Act, 1872. * Indemnity: In non-life insurance, it aims to restore the insured to their original financial position. Insurance is essentially a social device for reducing or eliminating the risk of loss to life and property.",
+      "answer_hinglish": "Insurance ek risk management tool hai jahan aap premium bharte ho aur badle mein company aapke loss ko cover karti hai. Summary: Risk ko share karna. Points: 1. Premium dena zaroori hai. 2. Loss hone par compensation milta hai. 3. Yeh ek legal contract hai. Memory Hook: 'Risk Transfer' - apna risk insurance company ko transfer kar dena. Exam Tip: Insurance Act, 1938 ka zikr zaroor karein.",
+      "years_in_section": [
+        2019,
+        2020,
+        2024
+      ],
+      "sections_seen": [
+        "A",
+        "B"
+      ],
+      "_needs_upgrade_from": "A"
     },
     {
       "id": "B2",
@@ -120,22 +231,15 @@
       "repeat_count": 2,
       "badge": "high-chance",
       "answer_en": "**Introduction** Social insurance in India is a state-sponsored mechanism designed to protect vulnerable sections of society against economic risks like sickness, unemployment, and old age. It is based on the principle of social solidarity and collective responsibility.\n\n**Key Features of Social Insurance**\n* Compulsory participation for specific groups.\n* Contributions are shared between employers, employees, and the state.\n* Benefits are defined by law rather than individual contract.\n* Focuses on social adequacy rather than individual equity.\n\n**Major Schemes in India**\n* Employees' State Insurance (ESI) Act, 1948: Provides medical, sickness, and maternity benefits to workers.\n* Employees' Provident Fund (EPF) Scheme: Ensures long-term financial security for employees upon retirement.\n* Pradhan Mantri Suraksha Bima Yojana: Provides accidental death and disability cover.\n\n**Legal Framework and Conclusion** The Constitution of India under Article 41 directs the State to provide public assistance in cases of unemployment, old age, and sickness. Social insurance is a vital tool for achieving the Directive Principles of State Policy, ensuring a minimum standard of living for the workforce.",
-      "answer_hinglish": "Social insurance ka matlab hai government-backed safety net. Summary: Yeh workers ko financial security deta hai. Points: 1. Compulsory contribution (employer/employee). 2. Legal protection against sickness/old age. 3. ESI aur EPF iske main examples hain. Memory Hook: 'Social' means 'Sabka' - sabki security. Exam Tip: Article 41 of Constitution zaroor mention karna."
-    },
-    {
-      "id": "B3",
-      "section": "B",
-      "marks": 10,
-      "question_en": "What are the types of fire insurance policy?",
-      "question_hi": "अग्नि बीमा पॉलिसी के प्रकार बताइए।",
-      "years": [
-        2018,
-        2019
+      "answer_hinglish": "Social insurance ka matlab hai government-backed safety net. Summary: Yeh workers ko financial security deta hai. Points: 1. Compulsory contribution (employer/employee). 2. Legal protection against sickness/old age. 3. ESI aur EPF iske main examples hain. Memory Hook: 'Social' means 'Sabka' - sabki security. Exam Tip: Article 41 of Constitution zaroor mention karna.",
+      "years_in_section": [
+        2020,
+        2024
       ],
-      "repeat_count": 2,
-      "badge": "high-chance",
-      "answer_en": "**Introduction** Fire insurance is a contract where the insurer, in exchange for a premium, agrees to indemnify the insured against loss or damage caused by fire or other perils covered under the policy.\n\n**Types of Fire Insurance Policies**\n* **Valued Policy:** The value of the subject matter is agreed upon at the time of contract, regardless of market value at the time of loss.\n* **Specific Policy:** The insurer is liable for a specific sum, which may be less than the actual value of the property.\n* **Floating Policy:** Covers goods lying in different locations under a single policy, common for warehouses.\n* **Comprehensive Policy:** Covers fire along with other risks like theft, explosion, or lightning.\n\n**Conclusion** The choice of policy depends on the nature of the business and the risk exposure. The principle of 'Indemnity' remains the core of all fire insurance contracts, ensuring the insured is restored to their pre-loss financial position.",
-      "answer_hinglish": "Fire insurance property ko aag se hone wale nuksan se bachata hai. Types: 1. Valued (fixed amount). 2. Specific (limit set hoti hai). 3. Floating (multiple locations). 4. Comprehensive (fire + theft). Memory Hook: 'F' for Fire, 'F' for Floating. Exam Tip: 'Principle of Indemnity' likhna mat bhoolna, ye fire insurance ka base hai."
+      "sections_seen": [
+        "A",
+        "B"
+      ]
     },
     {
       "id": "A1",
@@ -150,37 +254,14 @@
       "repeat_count": 2,
       "badge": "high-chance",
       "answer_en": "**Definition** Life insurance is a contract providing for the payment of a sum of money upon the death of the insured or upon the expiry of a specified term.\n\n**Main Kinds of Policies**\n* **Whole Life Policy:** The sum assured is payable only upon the death of the insured to the nominees.\n* **Endowment Policy:** The sum is payable either on death or at the end of a specified term, whichever is earlier.\n* **Term Insurance:** Provides coverage only for a specific period; if the insured survives, no benefit is paid.\n\n**Conclusion** These policies serve both protection and investment needs, forming the backbone of personal financial planning in India.",
-      "answer_hinglish": "Life insurance death ya maturity par paisa dene ka contract hai. Types: 1. Whole Life (death par hi paisa). 2. Endowment (death ya term end par). 3. Term (sirf specific time ke liye). Memory Hook: 'Endowment' means 'End' + 'Money'. Exam Tip: Life insurance mein 'Insurable Interest' hona zaroori hai."
-    },
-    {
-      "id": "A2",
-      "section": "A",
-      "marks": 4,
-      "question_en": "Define insurance.",
-      "question_hi": "बीमा की परिभाषा दीजिये।",
-      "years": [
-        2019,
-        2024
+      "answer_hinglish": "Life insurance death ya maturity par paisa dene ka contract hai. Types: 1. Whole Life (death par hi paisa). 2. Endowment (death ya term end par). 3. Term (sirf specific time ke liye). Memory Hook: 'Endowment' means 'End' + 'Money'. Exam Tip: Life insurance mein 'Insurable Interest' hona zaroori hai.",
+      "years_in_section": [
+        2024,
+        2025
       ],
-      "repeat_count": 2,
-      "badge": "high-chance",
-      "answer_en": "**Definition of Insurance** Insurance is a cooperative device to spread the risk of loss among a large number of people. It is a contract whereby one party (insurer) undertakes, in consideration of a premium, to pay the other party (insured) a sum of money upon the happening of a specified event. **Key Characteristics** * Risk Distribution: It shifts the burden of financial loss from an individual to a group. * Contractual Nature: It is governed by the Indian Contract Act, 1872. * Indemnity: In non-life insurance, it aims to restore the insured to their original financial position. Insurance is essentially a social device for reducing or eliminating the risk of loss to life and property.",
-      "answer_hinglish": "Insurance ek risk management tool hai jahan aap premium bharte ho aur badle mein company aapke loss ko cover karti hai. Summary: Risk ko share karna. Points: 1. Premium dena zaroori hai. 2. Loss hone par compensation milta hai. 3. Yeh ek legal contract hai. Memory Hook: 'Risk Transfer' - apna risk insurance company ko transfer kar dena. Exam Tip: Insurance Act, 1938 ka zikr zaroor karein."
-    },
-    {
-      "id": "A3",
-      "section": "A",
-      "marks": 4,
-      "question_en": "What is nomination?",
-      "question_hi": "नाम निर्देशन क्या है?",
-      "years": [
-        2019,
-        2024
-      ],
-      "repeat_count": 2,
-      "badge": "high-chance",
-      "answer_en": "**Meaning of Nomination** Nomination is the process of appointing a person (nominee) to receive the policy money in the event of the death of the policyholder. Under Section 39 of the Insurance Act, 1938, a holder of a policy of life insurance may nominate the person or persons to whom the money secured by the policy shall be paid. **Key Aspects** * Rights of Nominee: The nominee acts as a trustee and receives the money to distribute it to the legal heirs. * Revocability: The policyholder can change the nominee at any time during the policy term. * Legal Status: Nomination does not confer absolute ownership upon the nominee unless they are also the legal heir. Nomination simplifies the claim settlement process for the insurer.",
-      "answer_hinglish": "Nomination ka matlab hai ek 'receiver' appoint karna. Summary: Agar policyholder ki death ho jaye, toh paisa kise milega, ye nomination decide karta hai. Points: 1. Section 39 Insurance Act ke under hota hai. 2. Nominee sirf trustee hota hai, owner nahi. 3. Nomination kabhi bhi change kar sakte hain. Memory Hook: 'Nominee = Receiver'. Exam Tip: Ye zaroor likhein ki nominee legal heir nahi hota, sirf paisa collect karne wala hota hai."
+      "sections_seen": [
+        "A"
+      ]
     },
     {
       "id": "A4",
@@ -195,7 +276,14 @@
       "repeat_count": 2,
       "badge": "high-chance",
       "answer_en": "**Definition of Annuity** An annuity is a financial product where an individual makes a lump sum payment or a series of payments to an insurance company, which in turn provides a regular stream of income for a specified period or for the lifetime of the annuitant. **Key Features** * Regular Income: It is designed to provide financial security, especially during retirement. * Flexibility: It can be immediate (starts right away) or deferred (starts after a set period). * Contractual Obligation: The insurer is legally bound to pay the annuity amount regardless of market fluctuations. Annuity serves as an effective tool for long-term financial planning and post-retirement sustenance.",
-      "answer_hinglish": "Annuity ek retirement plan jaisa hai. Summary: Aap aaj paisa jama karte ho, aur future mein company aapko har mahine ya saal ek fixed amount deti hai. Points: 1. Regular income ka source hai. 2. Retirement ke liye best hai. 3. Lump sum ya installments mein invest kar sakte hain. Memory Hook: 'Annuity = Annual Income'. Exam Tip: Ise 'Pension Plan' se relate karke samjhayein."
+      "answer_hinglish": "Annuity ek retirement plan jaisa hai. Summary: Aap aaj paisa jama karte ho, aur future mein company aapko har mahine ya saal ek fixed amount deti hai. Points: 1. Regular income ka source hai. 2. Retirement ke liye best hai. 3. Lump sum ya installments mein invest kar sakte hain. Memory Hook: 'Annuity = Annual Income'. Exam Tip: Ise 'Pension Plan' se relate karke samjhayein.",
+      "years_in_section": [
+        2018,
+        2024
+      ],
+      "sections_seen": [
+        "A"
+      ]
     },
     {
       "id": "A5",
@@ -210,7 +298,14 @@
       "repeat_count": 2,
       "badge": "high-chance",
       "answer_en": "**Definition of Policy Holder**\n\nA policy holder is an individual or entity who enters into a contract of insurance with an insurer and holds the legal title to the insurance policy. Under Section 2(1)(d) of the Insurance Regulatory and Development Authority (IRDA) Act, 1999, a policy holder includes any person to whom the whole of the interest of the policy holder in the policy is assigned once.\n\n**Key Characteristics**\n* **Contractual Party:** The policy holder is the primary party who pays the premium in exchange for the insurer's promise to indemnify against a specified risk.\n* **Legal Rights:** They possess the right to claim benefits, nominate beneficiaries, and surrender or assign the policy.\n* **Obligations:** They are bound by the duty of 'utmost good faith' (uberrimae fidei) to disclose all material facts to the insurer.\n\nIn conclusion, the policy holder is the central figure in an insurance contract, acting as the bridge between the insured risk and the insurer's liability.",
-      "answer_hinglish": "Simple Summary: Policy holder wo insaan ya entity hai jo insurance company ke saath contract sign karta hai aur premium bharta hai. Ye policy ka legal owner hota hai.\n\nKey Points:\n* Ye wo person hai jiske naam par policy issue hoti hai.\n* Iske paas nominee change karne aur claim file karne ka right hota hai.\n* Isse saari important info insurer ko batani padti hai (Utmost Good Faith).\n\nMemory Hook: 'P' for Policy Holder, 'P' for Payer of Premium.\n\nExam Tip: IRDA Act, 1999 ka reference zaroor likhna, isse answer professional lagta hai."
+      "answer_hinglish": "Simple Summary: Policy holder wo insaan ya entity hai jo insurance company ke saath contract sign karta hai aur premium bharta hai. Ye policy ka legal owner hota hai.\n\nKey Points:\n* Ye wo person hai jiske naam par policy issue hoti hai.\n* Iske paas nominee change karne aur claim file karne ka right hota hai.\n* Isse saari important info insurer ko batani padti hai (Utmost Good Faith).\n\nMemory Hook: 'P' for Policy Holder, 'P' for Payer of Premium.\n\nExam Tip: IRDA Act, 1999 ka reference zaroor likhna, isse answer professional lagta hai.",
+      "years_in_section": [
+        2018,
+        2019
+      ],
+      "sections_seen": [
+        "A"
+      ]
     }
   ],
   "aliases": [

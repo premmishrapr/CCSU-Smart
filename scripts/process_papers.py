@@ -151,10 +151,10 @@ Analyze ALL attached past-year exam paper files for:
 STRICT INSTRUCTIONS:
 1. Ignore EVERY watermark, coaching logo, website URL, Telegram handle, phone number, handwritten scribble, or scanner artifact on the pages.
 2. Extract all exam questions across the uploaded papers, cluster equivalent/rephrased questions, and count exact years repeated (e.g., [2021, 2022, 2023, 2024, 2025]).
-3. Output CCSU's exact 100-mark exam pattern instructions while including ALL genuinely repeated questions (NO per-section cap of 5 / 3 / 5!):
-   - Section C (Detailed Answer Questions): 20 marks each, "Attempt any three questions. Each question carries 20 marks." (totalMarks: 60). Include EVERY distinct question that repeated in 2+ years (add 1x syllabus-central questions only if fewer than 5 exist), sorted highest repeatCount first.
-   - Section B (Short Answer Questions): 10 marks each, "Attempt any two questions. Each question carries 10 marks." (totalMarks: 20). Include EVERY distinct question that repeated in 2+ years (add 1x questions only if fewer than 3 exist), sorted highest repeatCount first.
-   - Section A (Very Short Answer Questions): 4 marks each, "Attempt all five questions. Each question carries 4 marks." (totalMarks: 20). Include EVERY distinct question that repeated in 2+ years (add 1x questions only if fewer than 5 exist), sorted highest repeatCount first.
+3. Pool ALL questions by section (A, B, C) across ALL uploaded years with ZERO per-section cap and ZERO reliance on original paper attempt counts:
+   - Section C (Detailed Answer Questions): 20 marks each. Include EVERY distinct question appearing in 2+ distinct years across the pool, sorted highest repeatCount first. Do NOT copy original "Attempt any 3" limits.
+   - Section B (Short Answer Questions): 10 marks each. Include EVERY distinct question appearing in 2+ distinct years across the pool, sorted highest repeatCount first. Do NOT copy original "Attempt any 2" limits.
+   - Section A (Very Short Answer Questions): 4 marks each. Include EVERY distinct question appearing in 2+ distinct years across the pool, sorted highest repeatCount first. Do NOT copy original "Attempt all 5" limits.
 4. Write 100% FRESH, ORIGINAL, legally/academically accurate answers (do NOT copy copyrighted guide text).
    - For Section C English answers, follow the 20-Mark Blueprint: clear Introduction -> 5 to 6 bold Headings with concrete sub-points -> Landmark Case Laws/Examples (only real, well-verified cases/examples; empty array if none apply) -> crisp Conclusion.
    - For Sections B and A English answers, provide concise structured answers proportional to marks.

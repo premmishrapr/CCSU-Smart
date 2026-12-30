@@ -208,9 +208,15 @@ def render_html_page(
 
   {ga4_snippet}
 
+  <!-- Typography Pairing: Plus Jakarta Sans + Noto Sans Devanagari + JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" />
+
   <link rel="stylesheet" href="/styles.css" />
 </head>
 <body>
+  <div class="reading-progress-bar no-print" id="readingProgressBar" aria-hidden="true"></div>
   <a class="skip-link" href="#app">Skip to content</a>
 
   <header class="navbar no-print" role="banner">
@@ -283,6 +289,13 @@ def render_html_page(
 
 def write_robots_txt(robots_path: Path = ROBOTS_PATH) -> Path:
     content = (
+        "User-agent: OAI-SearchBot\n"
+        "Allow: /\n"
+        "Disallow: /scripts/\n"
+        "Disallow: /raw_pdfs/\n"
+        "Disallow: /inbox_pdfs/\n"
+        "Disallow: /processed_pdfs/\n"
+        "\n"
         "User-agent: *\n"
         "Allow: /\n"
         "Disallow: /scripts/\n"
@@ -482,8 +495,8 @@ def build_all(catalog: dict[str, Any] | None = None) -> dict[str, int]:
         qs = full.get("questions") if isinstance(full.get("questions"), list) else []
         desc = (
             f"CCSU Meerut {cid} Sem {sem} {disp_code}{pc_note} — {subj_title}{yr_suffix}. "
-            f"{len(qs)} repeating questions with Exam-Ready English & 2-Minute Hinglish solved answers, "
-            f"One-Night Mode, and printable A4 PDF."
+            f"{len(qs)} repeated previous year questions (2+ appearances) with Exam-Ready English & Hinglish notes, "
+            f"Audio Reader, One-Night Mode, and printable A4 PDF."
         )
         if len(desc) > 295:
             desc = desc[:294].rsplit(" ", 1)[0] + "…"

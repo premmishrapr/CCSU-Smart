@@ -1,3 +1,10 @@
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /scripts/
+Disallow: /raw_pdfs/
+Disallow: /inbox_pdfs/
+Disallow: /processed_pdfs/
+
 User-agent: *
 Allow: /
 Disallow: /scripts/

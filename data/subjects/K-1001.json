@@ -12,7 +12,7 @@
     2024,
     2025
   ],
-  "status": "Auto-Processed via Gemini 2.5 Flash",
+  "status": "Global-Pooled Repeated Bank (2021–2025)",
   "questions": [
     {
       "id": "C1",
@@ -30,7 +30,18 @@
       "repeat_count": 5,
       "badge": "sure-shot",
       "answer_en": "**Introduction** Roscoe Pound, a leading American jurist, defined law as a tool for 'Social Engineering'. He viewed society as a complex structure where individual, public, and social interests constantly clash, and the law acts as an instrument to balance these competing claims with minimum friction. **The Concept of Social Engineering** Pound compared lawyers to engineers who must build a structure that satisfies the maximum number of human wants with the minimum sacrifice of other interests. **Classification of Interests** Pound categorized interests into three groups: 1. Private Interests: Individual claims regarding personality, domestic relations, and property. 2. Public Interests: Claims of the state as a juristic person, such as the integrity of the state and administration of justice. 3. Social Interests: Claims for the security of social institutions, general morals, and economic progress. **Balancing Mechanism** The law balances these by evaluating them at the same level of generality. If a private interest conflicts with a social interest, the social interest generally prevails to ensure collective welfare. **Criticism** Critics argue that Pound's theory lacks a clear hierarchy of values, making it subjective and difficult for judges to apply consistently. **Landmark Case Laws** In India, the Supreme Court applied this balancing act in 'Ashok Kumar Thakur v. Union of India', where individual rights were balanced against the social interest of reservation. **Conclusion** Pound's theory remains highly relevant in modern welfare states, as it shifts the focus of law from abstract rights to the practical satisfaction of human needs.",
-      "answer_hinglish": "Summary: Roscoe Pound ka kehna hai ki law ek 'Social Engineer' hai jo society ke conflict ko solve karta hai. Points: 1. Law ka goal hai maximum wants satisfy karna with minimum friction. 2. Interests 3 types ke hote hain: Private (individual), Public (state), aur Social (society). 3. Jab conflict hota hai, toh law social interest ko priority deta hai. Memory Hook: 'Engineering' = 'Balancing'. Exam Tip: Answer mein 'Social Engineering' aur 'Balancing of Interests' keywords zaroor likhein."
+      "answer_hinglish": "Summary: Roscoe Pound ka kehna hai ki law ek 'Social Engineer' hai jo society ke conflict ko solve karta hai. Points: 1. Law ka goal hai maximum wants satisfy karna with minimum friction. 2. Interests 3 types ke hote hain: Private (individual), Public (state), aur Social (society). 3. Jab conflict hota hai, toh law social interest ko priority deta hai. Memory Hook: 'Engineering' = 'Balancing'. Exam Tip: Answer mein 'Social Engineering' aur 'Balancing of Interests' keywords zaroor likhein.",
+      "years_in_section": [
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "sections_seen": [
+        "C"
+      ],
+      "_needs_upgrade_from": "B"
     },
     {
       "id": "C3",
@@ -40,32 +51,75 @@
       "question_hi": "हैंस कैलसन के शुद्ध विधि सिद्धान्त (विशुद्ध विधि सिद्धान्त) की व्याख्या कीजिए। उन मुख्य आधारों का उल्लेख कीजिए जिन पर इस सिद्धान्त की आलोचना की गई है?",
       "years": [
         2021,
-        2022,
         2023,
         2024,
         2025
       ],
-      "repeat_count": 5,
+      "repeat_count": 4,
       "badge": "sure-shot",
       "answer_en": "**Introduction** Hans Kelsen’s 'Pure Theory of Law' aims to isolate law from politics, ethics, sociology, and history. He argued that law should be studied as a 'normative science' free from external influences. **The Grundnorm** The core of Kelsen's theory is the 'Grundnorm' (Basic Norm), which is the source of validity for all other legal norms in a hierarchy. Every law derives its authority from a higher norm, ultimately tracing back to the Grundnorm. **Hierarchy of Norms** Kelsen proposed a pyramid structure where the Constitution sits at the top, and all subordinate legislation must conform to it. **Criticism** 1. The Grundnorm is often criticized as a 'fiction' or a vague concept. 2. It ignores the social and political reality of law. 3. It fails to explain how law functions in a revolutionary situation. **Landmark Case Laws** The concept of the 'Basic Structure' in 'Kesavananda Bharati v. State of Kerala' reflects a hierarchy of norms similar to Kelsen's, where the Constitution is supreme. **Conclusion** While Kelsen's theory is criticized for being too abstract, it remains a cornerstone of legal positivism, emphasizing the structural integrity of the legal system.",
-      "answer_hinglish": "Summary: Hans Kelsen ne kaha ki law ko politics aur morality se alag rakho (Pure Theory). Points: 1. Law ek 'Normative Science' hai. 2. 'Grundnorm' sabse upar hota hai (jaise Constitution). 3. Baaki saare laws isi Grundnorm se power lete hain. 4. Criticism: Yeh theory real-life social problems ko ignore karti hai. Memory Hook: Pure Theory = 'No Politics, Only Norms'. Exam Tip: 'Grundnorm' aur 'Hierarchy of Norms' diagrams zaroor banayein."
+      "answer_hinglish": "Summary: Hans Kelsen ne kaha ki law ko politics aur morality se alag rakho (Pure Theory). Points: 1. Law ek 'Normative Science' hai. 2. 'Grundnorm' sabse upar hota hai (jaise Constitution). 3. Baaki saare laws isi Grundnorm se power lete hain. 4. Criticism: Yeh theory real-life social problems ko ignore karti hai. Memory Hook: Pure Theory = 'No Politics, Only Norms'. Exam Tip: 'Grundnorm' aur 'Hierarchy of Norms' diagrams zaroor banayein.",
+      "years_in_section": [
+        2021,
+        2023,
+        2024
+      ],
+      "sections_seen": [
+        "B",
+        "C"
+      ],
+      "_needs_upgrade_from": "B"
     },
     {
-      "id": "C4",
+      "id": "C7",
       "section": "C",
       "marks": 20,
-      "question_en": "Critically examine John Austin's Imperative Theory of Law ('Law is the command of the sovereign'). Does this concept apply to the Indian Legal System?",
-      "question_hi": "जॉन ऑस्टिन के विधि के समादेश सिद्धान्त ('विधि सम्प्रभु का समादेश है') का समालोचनात्मक परीक्षण कीजिए। क्या यह अवधारणा भारतीय न्यायिक व्यवस्था पर लागू होती है?",
+      "question_en": "Write a detailed essay on the Realist Movement in Jurisprudence, examining the claim that American Realism is a combination of analytical positivism and sociological approaches.",
+      "question_hi": "विधिशास्त्र के यथार्थवादी आन्दोलन पर विस्तृत निबन्ध लिखिए। इस कथन की समीक्षा कीजिए कि अमरीकी यथार्थवाद विश्लेषणात्मक प्रत्यक्षवाद तथा समाजशास्त्रीय दृष्टिकोणों का मिश्रण है।",
       "years": [
         2021,
-        2022,
         2023,
+        2024,
         2025
       ],
       "repeat_count": 4,
       "badge": "sure-shot",
-      "answer_en": "**Introduction** John Austin, in his work 'The Province of Jurisprudence Determined', defined law as a command of the sovereign backed by a sanction. This theory, known as the Imperative Theory, posits that law is a command given by a political superior to a political inferior, enforced by the threat of punishment. **Key Elements of Austin's Theory** 1. Command: An expression of desire by the sovereign. 2. Duty: The obligation to obey the command. 3. Sanction: The evil or punishment inflicted upon disobedience. 4. Sovereign: A determinate human superior who is not in the habit of obedience to any other. **Criticisms of the Theory** 1. Ignores Customary Law: Customs exist without a specific sovereign command. 2. Ignores International Law: It lacks a central sovereign authority. 3. Nature of Law: Law is not just a command but also provides rights and facilities. 4. Sanction is not the only motive: People obey law due to habit or social utility. **Applicability to Indian Legal System** The Indian legal system does not strictly follow Austin's theory. While the Parliament is the supreme law-making body, it is bound by the Constitution of India. Unlike Austin's sovereign, the Indian Parliament is not absolute; it is subject to judicial review. **Landmark Case Laws** In 'Kesavananda Bharati v. State of Kerala', the Supreme Court established the Doctrine of Basic Structure, limiting the sovereign power of Parliament to amend the Constitution. **Conclusion** Austin's theory is too narrow for a democratic setup like India, where the Constitution, not a human sovereign, is supreme.",
-      "answer_hinglish": "Simple Summary: Austin ke hisab se law sirf ek order hai jo raja (sovereign) deta hai aur na manne par saza milti hai. Points: 1. Command, 2. Duty, 3. Sanction. Criticism: Custom aur International law ko ye theory ignore karti hai. India mein ye apply nahi hoti kyunki yahan Constitution supreme hai, Parliament nahi. Memory Hook: 'Austin = Command + Sanction'. Exam Tip: Mention zaroor karna ki India mein 'Constitutional Supremacy' hai, 'Parliamentary Sovereignty' nahi."
+      "answer_en": "**Introduction** The Realist Movement, primarily American, views law not as a set of abstract rules but as what judges actually do in courts. It rejects the 'mechanical' application of law, focusing on judicial behavior.\n\n**Analytical Positivism and Realism** Realists share the positivist view that law is a human creation, not divine. They accept the analytical focus on the state as the source of law but criticize the formalistic interpretation of statutes.\n\n**Sociological Influence** Realism draws from sociological jurisprudence by emphasizing the social impact of law. It argues that law must serve social needs and that judges are influenced by their personal background, psychology, and social environment.\n\n**Key Features of American Realism**\n* Law is in a state of flux and continuous change.\n* Law is a means to social ends, not an end in itself.\n* Distrust of traditional legal rules and concepts.\n* Focus on the 'law in action' rather than 'law in books'.\n\n**The Synthesis** American Realism is a hybrid: it uses the analytical rigor of positivism to define the legal system while adopting the sociological approach to evaluate the effectiveness of law in society.\n\n**Landmark Case Laws** In *Llewellyn v. Frank*, the focus shifted to judicial discretion. In India, the Supreme Court in *Kesavananda Bharati v. State of Kerala* reflects a realist approach by interpreting the Constitution based on the changing needs of society.\n\n**Conclusion** Realism serves as a bridge, reminding us that law is a living instrument shaped by human judgment and social reality.",
+      "answer_hinglish": "Realism ka matlab hai 'Law as it is, not as it ought to be'. Yeh movement kehti hai ki law woh hai jo judge court mein decide karte hain. 1. Yeh analytical positivism se 'state-made law' ka concept leta hai. 2. Sociological approach se yeh dekhta hai ki law ka society par kya asar padta hai. 3. Judges ke personal bias aur psychology ko importance deta hai. Memory Hook: 'Realism = What judges do, not what books say'. Exam Tip: Realism ko 'Law in Action' ke naam se yaad rakhein.",
+      "years_in_section": [
+        2023,
+        2024
+      ],
+      "sections_seen": [
+        "B",
+        "C"
+      ],
+      "_needs_upgrade_from": "B"
+    },
+    {
+      "id": "C9",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Write a short note on the revival and importance of Natural Law in the modern era.",
+      "question_hi": "आधुनिक युग में प्राकृतिक विधि के पुनरुत्थान तथा इसके महत्व पर एक संक्षिप्त टिप्पणी लिखिए।",
+      "years": [
+        2021,
+        2022,
+        2024,
+        2025
+      ],
+      "repeat_count": 4,
+      "badge": "sure-shot",
+      "answer_en": "**Introduction** Natural Law, which posits that law is based on morality and reason, saw a significant revival in the 20th century, particularly after the horrors of World War II. **Reasons for Revival** The failure of legal positivism to prevent totalitarian regimes led jurists like Lon Fuller and H.L.A. Hart to reconsider the link between law and morality. It was realized that law cannot be entirely separated from justice. **Importance in Modern Era** The revival emphasizes human rights and fundamental values. It acts as a check on arbitrary state power and provides a moral foundation for international law and constitutionalism. **Conclusion** The modern revival of Natural Law ensures that legal systems remain rooted in human dignity and justice, serving as a constant reminder that 'an unjust law is no law at all'.",
+      "answer_hinglish": "Simple Summary: Natural Law is the idea that law must be moral. It died out during the rise of Positivism but came back after WWII. Points: 1. Positivism failed to stop dictators, so people looked back to morality. 2. It is now the base for Human Rights. 3. It acts as a moral compass for modern legislation. Memory Hook: 'Natural Law = Moral Law'. Exam Tip: Mention that it is the backbone of modern Fundamental Rights in the Indian Constitution.",
+      "years_in_section": [
+        2022,
+        2025
+      ],
+      "sections_seen": [
+        "B",
+        "C"
+      ]
     },
     {
       "id": "C2",
@@ -81,7 +135,35 @@
       "repeat_count": 3,
       "badge": "high-chance",
       "answer_en": "**Introduction** Jurisprudence is the formal science of positive law. It is not merely a collection of rules but a systematic study of the fundamental principles that form the basis of legal systems. **Nature and Scope** The nature of jurisprudence is analytical, historical, and sociological. Its scope is vast, covering the origin, development, and purpose of law, including the relationship between law and morality. **Utility of Jurisprudence** It provides a grammar of law, helping lawyers and judges understand the underlying logic of statutes. It acts as the 'eye of law', enabling a deeper interpretation of legal provisions. **Synthesis of Principles** Jurisprudence is indeed a synthesis of essential principles. It extracts common threads from various legal systems to create a coherent framework. It bridges the gap between abstract philosophy and practical application. **Landmark Case Laws** In 'A.K. Gopalan v. State of Madras', the court utilized jurisprudential principles to interpret the scope of personal liberty. **Conclusion** Jurisprudence is the backbone of legal education, providing the intellectual foundation necessary for the evolution of justice.",
-      "answer_hinglish": "Summary: Jurisprudence law ka 'Philosophy' hai. Points: 1. Yeh law ka science aur grammar hai. 2. Iska scope bahut bada hai—origin se lekar morality tak. 3. Yeh sirf rules nahi, balki unke peeche ka logic samjhata hai. 4. Yeh legal principles ka synthesis hai. Memory Hook: Jurisprudence = 'Eye of Law'. Exam Tip: Salmond aur Austin ki definitions zaroor quote karein."
+      "answer_hinglish": "Summary: Jurisprudence law ka 'Philosophy' hai. Points: 1. Yeh law ka science aur grammar hai. 2. Iska scope bahut bada hai—origin se lekar morality tak. 3. Yeh sirf rules nahi, balki unke peeche ka logic samjhata hai. 4. Yeh legal principles ka synthesis hai. Memory Hook: Jurisprudence = 'Eye of Law'. Exam Tip: Salmond aur Austin ki definitions zaroor quote karein.",
+      "years_in_section": [
+        2021,
+        2023,
+        2024
+      ],
+      "sections_seen": [
+        "C"
+      ]
+    },
+    {
+      "id": "C4",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Critically examine John Austin's Imperative Theory of Law ('Law is the command of the sovereign'). Does this concept apply to the Indian Legal System?",
+      "question_hi": "जॉन ऑस्टिन के विधि के समादेश सिद्धान्त ('विधि सम्प्रभु का समादेश है') का समालोचनात्मक परीक्षण कीजिए। क्या यह अवधारणा भारतीय न्यायिक व्यवस्था पर लागू होती है?",
+      "years": [
+        2021,
+        2022,
+        2023
+      ],
+      "repeat_count": 3,
+      "badge": "high-chance",
+      "answer_en": "**Introduction** John Austin, in his work 'The Province of Jurisprudence Determined', defined law as a command of the sovereign backed by a sanction. This theory, known as the Imperative Theory, posits that law is a command given by a political superior to a political inferior, enforced by the threat of punishment. **Key Elements of Austin's Theory** 1. Command: An expression of desire by the sovereign. 2. Duty: The obligation to obey the command. 3. Sanction: The evil or punishment inflicted upon disobedience. 4. Sovereign: A determinate human superior who is not in the habit of obedience to any other. **Criticisms of the Theory** 1. Ignores Customary Law: Customs exist without a specific sovereign command. 2. Ignores International Law: It lacks a central sovereign authority. 3. Nature of Law: Law is not just a command but also provides rights and facilities. 4. Sanction is not the only motive: People obey law due to habit or social utility. **Applicability to Indian Legal System** The Indian legal system does not strictly follow Austin's theory. While the Parliament is the supreme law-making body, it is bound by the Constitution of India. Unlike Austin's sovereign, the Indian Parliament is not absolute; it is subject to judicial review. **Landmark Case Laws** In 'Kesavananda Bharati v. State of Kerala', the Supreme Court established the Doctrine of Basic Structure, limiting the sovereign power of Parliament to amend the Constitution. **Conclusion** Austin's theory is too narrow for a democratic setup like India, where the Constitution, not a human sovereign, is supreme.",
+      "answer_hinglish": "Simple Summary: Austin ke hisab se law sirf ek order hai jo raja (sovereign) deta hai aur na manne par saza milti hai. Points: 1. Command, 2. Duty, 3. Sanction. Criticism: Custom aur International law ko ye theory ignore karti hai. India mein ye apply nahi hoti kyunki yahan Constitution supreme hai, Parliament nahi. Memory Hook: 'Austin = Command + Sanction'. Exam Tip: Mention zaroor karna ki India mein 'Constitutional Supremacy' hai, 'Parliamentary Sovereignty' nahi.",
+      "sections_seen": [
+        "C"
+      ],
+      "_needs_upgrade_from": "B"
     },
     {
       "id": "C5",
@@ -96,52 +178,44 @@
       "repeat_count": 2,
       "badge": "high-chance",
       "answer_en": "**Introduction** Sir Henry Maine, in his work 'Ancient Law', observed that the development of progressive societies moves from 'Status' (fixed position by birth) to 'Contract' (individual freedom of choice). **Meaning of Status and Contract** 1. Status: A person's rights and duties are determined by their family or caste (e.g., slavery, feudalism). 2. Contract: A person's rights and duties are determined by their own free will and agreements. **Maine's Historical Analysis** Maine argued that as society progresses, the individual becomes the unit of legal life, replacing the family unit. This transition marks the shift from rigid social structures to individual autonomy. **Criticisms of the Theory** 1. Limited Scope: It only explains the evolution of Western legal systems. 2. Re-emergence of Status: Modern labor laws and welfare legislation often impose status-like obligations (e.g., minimum wage, worker rights). 3. Collective Bargaining: Modern contracts are often 'contracts of adhesion' where the individual has no real bargaining power. **Modern Applicability** In modern times, the trend has reversed in some areas. The state now intervenes in contracts to protect weaker parties, effectively creating new forms of 'status' through protective legislation. **Conclusion** While Maine's observation was revolutionary for the 19th century, the modern legal system is a blend of both status and contract, balancing individual freedom with social welfare.",
-      "answer_hinglish": "Simple Summary: Maine ne kaha ki pehle insaan ki pehchan uske ghar ya jaati (Status) se hoti thi, ab wo apne agreements (Contract) se hoti hai. Points: 1. Status = Birth-based rights. 2. Contract = Free will. Criticism: Aajkal labor laws ki wajah se wapas 'Status' jaisa control aa gaya hai. Memory Hook: 'Status to Contract = Birth to Choice'. Exam Tip: Ye zaroor likhna ki aajkal 'Welfare State' mein contract par bhi restrictions hote hain."
-    },
-    {
-      "id": "C6",
-      "section": "C",
-      "marks": 20,
-      "question_en": "Trace the historical evolution of Natural Law School. Discuss how human reason and wisdom formed the basis of natural law in contrast to divine dictate.",
-      "question_hi": "प्राकृतिक विधि विचारधारा के ऐतिहासिक विकास का वर्णन कीजिए। विवेचना कीजिए कि किस प्रकार मानव विवेक एवं बुद्धिमत्ता प्राकृतिक विधि का आधार बनी ना कि ईश्वर की दैवीय शक्ति।",
-      "years": [
+      "answer_hinglish": "Simple Summary: Maine ne kaha ki pehle insaan ki pehchan uske ghar ya jaati (Status) se hoti thi, ab wo apne agreements (Contract) se hoti hai. Points: 1. Status = Birth-based rights. 2. Contract = Free will. Criticism: Aajkal labor laws ki wajah se wapas 'Status' jaisa control aa gaya hai. Memory Hook: 'Status to Contract = Birth to Choice'. Exam Tip: Ye zaroor likhna ki aajkal 'Welfare State' mein contract par bhi restrictions hote hain.",
+      "years_in_section": [
         2022,
         2025
       ],
-      "repeat_count": 2,
-      "badge": "high-chance",
-      "answer_en": "**Introduction** The Natural Law School is the oldest school of jurisprudence, based on the belief that law is derived from nature, reason, and morality, rather than human-made statutes. **Historical Evolution** 1. Ancient Period: Greek philosophers like Socrates and Aristotle emphasized that law is based on 'Right Reason'. 2. Medieval Period: St. Thomas Aquinas linked natural law to divine will, arguing that human law must conform to divine law. 3. Modern Period: Thinkers like Hugo Grotius and John Locke shifted the focus to human reason, secularizing natural law. **Human Reason vs. Divine Dictate** 1. Shift to Secularism: Natural law evolved from being a 'divine command' to a 'rational necessity'. 2. Reason as the Basis: Philosophers argued that human beings possess the capacity to identify what is just and unjust through intellect. 3. Social Contract: Thinkers like Rousseau used reason to justify the existence of the state as a protector of natural rights. **Relevance in Modern Law** Natural law principles are the foundation of Human Rights and the 'Due Process' clause in the Indian Constitution. **Landmark Case Laws** In 'Maneka Gandhi v. Union of India', the Supreme Court interpreted 'procedure established by law' to include principles of natural justice, which is a modern application of natural law. **Conclusion** Natural law has transitioned from a theological concept to a rational, human-centric framework that protects individual dignity and justice.",
-      "answer_hinglish": "Simple Summary: Natural law ka matlab hai wo kanoon jo kudrati (nature) aur insaani dimag (reason) se nikla hai, na ki sirf bhagwan ya raja ke hukm se. Points: 1. Ancient (Greek) = Reason. 2. Medieval = Divine. 3. Modern = Human Rights. Memory Hook: 'Nature + Reason = Natural Law'. Exam Tip: Maneka Gandhi case ka zikr zaroor karna, ye 'Natural Justice' ka best example hai."
-    },
-    {
-      "id": "C7",
-      "section": "C",
-      "marks": 20,
-      "question_en": "Write a detailed essay on the Realist Movement in Jurisprudence, examining the claim that American Realism is a combination of analytical positivism and sociological approaches.",
-      "question_hi": "विधिशास्त्र के यथार्थवादी आन्दोलन पर विस्तृत निबन्ध लिखिए। इस कथन की समीक्षा कीजिए कि अमरीकी यथार्थवाद विश्लेषणात्मक प्रत्यक्षवाद तथा समाजशास्त्रीय दृष्टिकोणों का मिश्रण है।",
-      "years": [
-        2023,
-        2024
+      "sections_seen": [
+        "C"
       ],
-      "repeat_count": 2,
-      "badge": "high-chance",
-      "answer_en": "**Introduction** The Realist Movement, primarily American, views law not as a set of abstract rules but as what judges actually do in courts. It rejects the 'mechanical' application of law, focusing on judicial behavior.\n\n**Analytical Positivism and Realism** Realists share the positivist view that law is a human creation, not divine. They accept the analytical focus on the state as the source of law but criticize the formalistic interpretation of statutes.\n\n**Sociological Influence** Realism draws from sociological jurisprudence by emphasizing the social impact of law. It argues that law must serve social needs and that judges are influenced by their personal background, psychology, and social environment.\n\n**Key Features of American Realism**\n* Law is in a state of flux and continuous change.\n* Law is a means to social ends, not an end in itself.\n* Distrust of traditional legal rules and concepts.\n* Focus on the 'law in action' rather than 'law in books'.\n\n**The Synthesis** American Realism is a hybrid: it uses the analytical rigor of positivism to define the legal system while adopting the sociological approach to evaluate the effectiveness of law in society.\n\n**Landmark Case Laws** In *Llewellyn v. Frank*, the focus shifted to judicial discretion. In India, the Supreme Court in *Kesavananda Bharati v. State of Kerala* reflects a realist approach by interpreting the Constitution based on the changing needs of society.\n\n**Conclusion** Realism serves as a bridge, reminding us that law is a living instrument shaped by human judgment and social reality.",
-      "answer_hinglish": "Realism ka matlab hai 'Law as it is, not as it ought to be'. Yeh movement kehti hai ki law woh hai jo judge court mein decide karte hain. 1. Yeh analytical positivism se 'state-made law' ka concept leta hai. 2. Sociological approach se yeh dekhta hai ki law ka society par kya asar padta hai. 3. Judges ke personal bias aur psychology ko importance deta hai. Memory Hook: 'Realism = What judges do, not what books say'. Exam Tip: Realism ko 'Law in Action' ke naam se yaad rakhein."
+      "_needs_upgrade_from": "B"
     },
     {
-      "id": "C8",
-      "section": "C",
-      "marks": 20,
-      "question_en": "Write an exhaustive essay on the Economic Approach to Law, discussing the factors and circumstances that led to the development of Economic Jurisprudence.",
-      "question_hi": "विधि के आर्थिक दृष्टिकोण पर एक विस्तृत निबन्ध लिखिए तथा उन कारकों एवं परिस्थितियों की विवेचना कीजिए जिन्होंने आर्थिक विधिशास्त्र के विकास को अग्रसर किया।",
+      "id": "B2",
+      "section": "B",
+      "marks": 10,
+      "question_en": "Write a short note on Leon Duguit and his Doctrine of Social Solidarity.",
+      "question_hi": "लियोन डुगुइट तथा उनके 'सामाजिक समेकता (Social Solidarity)' के सिद्धान्त पर संक्षिप्त टिप्पणी लिखिए।",
       "years": [
         2021,
-        2022
+        2022,
+        2023,
+        2024,
+        2025
       ],
-      "repeat_count": 2,
-      "badge": "high-chance",
-      "answer_en": "**Introduction** Economic Jurisprudence analyzes law through the lens of efficiency, cost-benefit analysis, and resource allocation. It posits that legal rules should be designed to maximize social wealth.\n\n**Development of Economic Jurisprudence** The movement gained momentum in the 20th century, influenced by the Chicago School of Economics. It emerged as a response to the failure of traditional legal doctrines to address market inefficiencies.\n\n**Factors Leading to Development**\n* Need for efficiency in legal dispute resolution.\n* The influence of neoclassical economic theory on public policy.\n* Recognition that legal rights have economic consequences.\n\n**Core Principles**\n* Rational Choice: Individuals act to maximize their utility.\n* Wealth Maximization: Legal systems should aim to allocate resources to their most valued use.\n* Incentive Structure: Law acts as a system of incentives and disincentives.\n\n**Economic Approach in India** Indian law increasingly uses economic analysis in competition law, taxation, and corporate governance. The Insolvency and Bankruptcy Code (IBC) is a prime example of economic jurisprudence aimed at maximizing the value of assets.\n\n**Conclusion** Economic jurisprudence provides a pragmatic framework for law-making, ensuring that legal systems remain sustainable and efficient in a globalized economy.",
-      "answer_hinglish": "Economic Jurisprudence ka matlab hai law ko 'money aur efficiency' ke chashme se dekhna. 1. Iska main aim hai 'Wealth Maximization'. 2. Yeh dekhta hai ki koi law kitna cost-effective hai. 3. Law ko ek incentive ki tarah use karta hai taaki log sahi decision lein. Memory Hook: 'Law + Economics = Efficient Society'. Exam Tip: IBC (Insolvency and Bankruptcy Code) ka example zaroor likhein, yeh best example hai economic approach ka."
+      "repeat_count": 5,
+      "badge": "sure-shot",
+      "answer_en": "**Definition** Leon Duguit was a French jurist who rejected the concept of 'sovereignty' and replaced it with the concept of 'Social Solidarity'. **Core Principles** * Social Solidarity is the fact of social existence that individuals have common needs and interests. * Law is not a command of the sovereign but a rule to promote social interdependence. * The state exists only to serve the needs of the community. **Conclusion** Duguit’s theory emphasizes that the validity of law depends on its ability to foster cooperation and social cohesion.",
+      "answer_hinglish": "Summary: Duguit ne kaha ki 'sovereignty' kuch nahi hota, sab kuch 'Social Solidarity' hai. Points: 1. Insaan ki zarooratein ek dusre se judi hain. 2. Law ka kaam sirf society ko milakar rakhna hai. 3. State ka purpose sirf public service hai. Memory Hook: 'Duguit = Solidarity'. Exam Tip: Mention that he rejected the Austinian theory of sovereignty.",
+      "years_in_section": [
+        2021,
+        2023,
+        2024,
+        2025
+      ],
+      "sections_seen": [
+        "A",
+        "B"
+      ],
+      "_needs_upgrade_from": "A"
     },
     {
       "id": "B1",
@@ -151,48 +225,20 @@
       "question_hi": "सैविग्नी द्वारा प्रतिपादित विधि के 'लोक-चेतना (Volksgeist) सिद्धान्त' की व्याख्या कीजिए। इस कथन की विवेचना कीजिए कि 'कानून लोगों की वृद्धि के साथ बढ़ता है तथा उनकी शक्ति के साथ मजबूत होता है'।",
       "years": [
         2021,
-        2022,
-        2023,
-        2024,
-        2025
-      ],
-      "repeat_count": 5,
-      "badge": "sure-shot",
-      "answer_en": "**Savigny's Volksgeist Theory** Friedrich Carl von Savigny, the father of the Historical School, proposed that law is not an arbitrary act of a legislator but a product of the 'Volksgeist' or the national spirit of the people.\n\n**Key Propositions**\n* Law is found, not made: It evolves organically from the customs, traditions, and language of the people.\n* Organic Growth: Law grows with the growth of the people and strengthens as the national character matures.\n* Rejection of Codification: Savigny opposed premature codification, fearing it would stifle the natural evolution of law.\n\n**Critical Analysis** The theory emphasizes that law cannot be transplanted from one culture to another. In India, the recognition of personal laws (Hindu/Muslim law) reflects the importance of customs and the 'spirit of the people' in the legal framework.\n\n**Conclusion** While criticized for being too conservative, Savigny's theory remains vital for understanding that law must reflect the cultural identity of its society.",
-      "answer_hinglish": "Savigny kehte hain ki law 'banaaya nahi jaata, balki milta hai'. 1. Volksgeist ka matlab hai 'People's Spirit'. 2. Law wahi hota hai jo logon ke customs aur culture se nikla ho. 3. Jaise-jaise society grow karti hai, law bhi grow karta hai. Memory Hook: 'Law = Language/Customs of the people'. Exam Tip: Yeh likhna na bhoolein ki Savigny codification ke khilaaf the."
-    },
-    {
-      "id": "B2",
-      "section": "B",
-      "marks": 10,
-      "question_en": "Explain American Realism and Justice Holmes' view that 'the prophecies of what the courts will do in fact are what I mean by the law'.",
-      "question_hi": "अमेरिकी यथार्थवाद तथा जस्टिस होम्स के इस विचार की व्याख्या कीजिए कि 'न्यायालय वास्तव में क्या करेंगे, इससे सम्बन्धित भविष्यवाणी ही विधि है'।",
-      "years": [
-        2021,
-        2022,
-        2023,
-        2024,
-        2025
-      ],
-      "repeat_count": 5,
-      "badge": "sure-shot",
-      "answer_en": "**Introduction** American Realism views law not as a set of abstract rules, but as what judges actually do in court. It focuses on the human element in judicial decision-making. **Justice Holmes' Perspective** Justice Oliver Wendell Holmes famously stated, 'The prophecies of what the courts will do in fact, and nothing more pretentious, are what I mean by the law.' This means law is a prediction of judicial behavior rather than a collection of logical deductions. **Core Tenets of Realism** Realists argue that legal rules are often vague and that judicial decisions are influenced by personal biases, social factors, and the judge's temperament. They emphasize empirical study of court outcomes. **Conclusion** While criticized for ignoring the normative force of law, Realism remains vital for understanding the practical, human-centric nature of the judicial process.",
-      "answer_hinglish": "Simple Summary: American Realism bolsters the idea that law is what judges actually do, not just what is written in books. Points: 1. Holmes says law is just a prediction of court outcomes. 2. Judges are humans, so their personal views influence decisions. 3. Realists prefer facts over abstract logic. Memory Hook: 'Realism = Real life of a judge'. Exam Tip: Always mention that Holmes shifted focus from 'what law ought to be' to 'what law is in practice'."
-    },
-    {
-      "id": "B3",
-      "section": "B",
-      "marks": 10,
-      "question_en": "Write a short note on the revival and importance of Natural Law in the modern era.",
-      "question_hi": "आधुनिक युग में प्राकृतिक विधि के पुनरुत्थान तथा इसके महत्व पर एक संक्षिप्त टिप्पणी लिखिए।",
-      "years": [
-        2021,
         2024
       ],
       "repeat_count": 2,
       "badge": "high-chance",
-      "answer_en": "**Introduction** Natural Law, which posits that law is based on morality and reason, saw a significant revival in the 20th century, particularly after the horrors of World War II. **Reasons for Revival** The failure of legal positivism to prevent totalitarian regimes led jurists like Lon Fuller and H.L.A. Hart to reconsider the link between law and morality. It was realized that law cannot be entirely separated from justice. **Importance in Modern Era** The revival emphasizes human rights and fundamental values. It acts as a check on arbitrary state power and provides a moral foundation for international law and constitutionalism. **Conclusion** The modern revival of Natural Law ensures that legal systems remain rooted in human dignity and justice, serving as a constant reminder that 'an unjust law is no law at all'.",
-      "answer_hinglish": "Simple Summary: Natural Law is the idea that law must be moral. It died out during the rise of Positivism but came back after WWII. Points: 1. Positivism failed to stop dictators, so people looked back to morality. 2. It is now the base for Human Rights. 3. It acts as a moral compass for modern legislation. Memory Hook: 'Natural Law = Moral Law'. Exam Tip: Mention that it is the backbone of modern Fundamental Rights in the Indian Constitution."
+      "answer_en": "**Savigny's Volksgeist Theory** Friedrich Carl von Savigny, the father of the Historical School, proposed that law is not an arbitrary act of a legislator but a product of the 'Volksgeist' or the national spirit of the people.\n\n**Key Propositions**\n* Law is found, not made: It evolves organically from the customs, traditions, and language of the people.\n* Organic Growth: Law grows with the growth of the people and strengthens as the national character matures.\n* Rejection of Codification: Savigny opposed premature codification, fearing it would stifle the natural evolution of law.\n\n**Critical Analysis** The theory emphasizes that law cannot be transplanted from one culture to another. In India, the recognition of personal laws (Hindu/Muslim law) reflects the importance of customs and the 'spirit of the people' in the legal framework.\n\n**Conclusion** While criticized for being too conservative, Savigny's theory remains vital for understanding that law must reflect the cultural identity of its society.",
+      "answer_hinglish": "Savigny kehte hain ki law 'banaaya nahi jaata, balki milta hai'. 1. Volksgeist ka matlab hai 'People's Spirit'. 2. Law wahi hota hai jo logon ke customs aur culture se nikla ho. 3. Jaise-jaise society grow karti hai, law bhi grow karta hai. Memory Hook: 'Law = Language/Customs of the people'. Exam Tip: Yeh likhna na bhoolein ki Savigny codification ke khilaaf the.",
+      "years_in_section": [
+        2021,
+        2022,
+        2024
+      ],
+      "sections_seen": [
+        "B"
+      ]
     },
     {
       "id": "B4",
@@ -207,43 +253,14 @@
       "repeat_count": 2,
       "badge": "high-chance",
       "answer_en": "**Introduction** The metaphor 'Jurisprudence is the eye of law' signifies that just as the eye provides vision, jurisprudence provides the insight, perspective, and understanding necessary to interpret and apply the law effectively. **Significance of Jurisprudence** Jurisprudence acts as the grammar of law. It helps in understanding the origin, nature, and purpose of legal rules. Without it, law would be a mere collection of disconnected statutes. **Understanding Legal Philosophy** It enables lawyers and judges to look beyond the literal text of a statute. It bridges the gap between law and social reality, ensuring that legal systems evolve with changing societal needs. **Conclusion** Jurisprudence is indispensable for legal professionals as it provides the intellectual framework required to analyze complex legal problems and ensures that justice is served through informed interpretation.",
-      "answer_hinglish": "Simple Summary: Jurisprudence is the 'eye' because it helps us see the logic and purpose behind the law. Points: 1. It is the 'grammar' of law. 2. It helps in interpreting statutes correctly. 3. It connects law with society and ethics. Memory Hook: 'Eye = Vision = Understanding'. Exam Tip: Use the analogy that law is the body and jurisprudence is the eye that guides it."
-    },
-    {
-      "id": "A1",
-      "section": "A",
-      "marks": 4,
-      "question_en": "Write a short note on Leon Duguit and his Doctrine of Social Solidarity.",
-      "question_hi": "लियोन डुगुइट तथा उनके 'सामाजिक समेकता (Social Solidarity)' के सिद्धान्त पर संक्षिप्त टिप्पणी लिखिए।",
-      "years": [
-        2021,
+      "answer_hinglish": "Simple Summary: Jurisprudence is the 'eye' because it helps us see the logic and purpose behind the law. Points: 1. It is the 'grammar' of law. 2. It helps in interpreting statutes correctly. 3. It connects law with society and ethics. Memory Hook: 'Eye = Vision = Understanding'. Exam Tip: Use the analogy that law is the body and jurisprudence is the eye that guides it.",
+      "years_in_section": [
         2022,
-        2023,
-        2024,
-        2025
+        2023
       ],
-      "repeat_count": 5,
-      "badge": "sure-shot",
-      "answer_en": "**Definition** Leon Duguit was a French jurist who rejected the concept of 'sovereignty' and replaced it with the concept of 'Social Solidarity'. **Core Principles** * Social Solidarity is the fact of social existence that individuals have common needs and interests. * Law is not a command of the sovereign but a rule to promote social interdependence. * The state exists only to serve the needs of the community. **Conclusion** Duguit’s theory emphasizes that the validity of law depends on its ability to foster cooperation and social cohesion.",
-      "answer_hinglish": "Summary: Duguit ne kaha ki 'sovereignty' kuch nahi hota, sab kuch 'Social Solidarity' hai. Points: 1. Insaan ki zarooratein ek dusre se judi hain. 2. Law ka kaam sirf society ko milakar rakhna hai. 3. State ka purpose sirf public service hai. Memory Hook: 'Duguit = Solidarity'. Exam Tip: Mention that he rejected the Austinian theory of sovereignty."
-    },
-    {
-      "id": "A4",
-      "section": "A",
-      "marks": 4,
-      "question_en": "What do you understand by Kelsen's concept of 'Grundnorm' (Ground Norm)?",
-      "question_hi": "कैलसन की 'मूल मानक (Grundnorm)' की अवधारणा से आप क्या समझते हैं?",
-      "years": [
-        2021,
-        2022,
-        2023,
-        2024,
-        2025
-      ],
-      "repeat_count": 5,
-      "badge": "sure-shot",
-      "answer_en": "**Definition of Grundnorm**\n\nHans Kelsen, a prominent legal positivist, introduced the concept of 'Grundnorm' (Basic Norm) as the foundation of his Pure Theory of Law. It is the ultimate source of validity for all other legal norms within a legal system.\n\n**Key Characteristics**\n* **Hierarchy of Norms:** Kelsen views law as a pyramid of norms where each norm derives its validity from a superior norm.\n* **Ultimate Validity:** The Grundnorm is the presupposed starting point that gives authority to the Constitution and subsequent statutes.\n* **Non-Derivation:** It does not derive its validity from any higher norm; it is the 'highest' norm that must be presupposed for the legal order to be binding.\n\n**Conclusion**\nIn essence, the Grundnorm acts as the 'constitutional bedrock' that provides the necessary legal authorization for the entire hierarchy of a state's legal system.",
-      "answer_hinglish": "Simple Summary: Kelsen ke hisaab se Grundnorm wo 'Basic Norm' hai jisse poora legal system power leta hai. Ye pyramid ke top par hota hai. Points: 1. Ye sabse upar ka law hai. 2. Isse upar koi aur law nahi hota. 3. Poora Constitution isi se valid maana jaata hai. Memory Hook: 'Grund' means Ground/Base, so it is the base of all laws. Exam Tip: Kelsen ki 'Pure Theory of Law' ka naam zaroor likhein."
+      "sections_seen": [
+        "B"
+      ]
     },
     {
       "id": "A2",
@@ -259,7 +276,15 @@
       "repeat_count": 3,
       "badge": "high-chance",
       "answer_en": "**Introduction** Manu is considered the first lawgiver of Ancient India, and his work, 'Manusmriti', forms the foundation of Hindu Jurisprudence. **Key Contributions** * He defined 'Dharma' as the duty of every individual towards society and the state. * He established the concept of 'Danda' (punishment) as a necessary tool to maintain order and prevent anarchy. * He emphasized the king's duty to protect subjects and uphold justice. **Conclusion** Manu's contribution remains vital as it introduced the systematic classification of laws and moral duties in ancient Indian society.",
-      "answer_hinglish": "Summary: Manu ancient India ke pehle lawgiver maane jaate hain. Points: 1. Manusmriti unka main work hai. 2. Dharma ka matlab duty bataya. 3. Danda (punishment) ko law maintain karne ke liye zaroori bataya. Memory Hook: 'Manu = Manusmriti = Dharma'. Exam Tip: Always mention 'Danda' as it is the core of his legal philosophy."
+      "answer_hinglish": "Summary: Manu ancient India ke pehle lawgiver maane jaate hain. Points: 1. Manusmriti unka main work hai. 2. Dharma ka matlab duty bataya. 3. Danda (punishment) ko law maintain karne ke liye zaroori bataya. Memory Hook: 'Manu = Manusmriti = Dharma'. Exam Tip: Always mention 'Danda' as it is the core of his legal philosophy.",
+      "years_in_section": [
+        2022,
+        2023,
+        2024
+      ],
+      "sections_seen": [
+        "A"
+      ]
     },
     {
       "id": "A3",
@@ -275,38 +300,32 @@
       "repeat_count": 3,
       "badge": "high-chance",
       "answer_en": "**Introduction** Jeremy Bentham is the father of Analytical Positivism, who separated law from morality. **Key Contributions** * He introduced 'Utilitarianism', which states that the goal of law is 'the greatest happiness of the greatest number'. * He distinguished between 'Expository Jurisprudence' (what law is) and 'Censorial Jurisprudence' (what law ought to be). * He rejected Natural Law theories as 'nonsense upon stilts'. **Conclusion** Bentham's analytical approach paved the way for modern legal positivism and legislative reform.",
-      "answer_hinglish": "Summary: Bentham ne law aur morality ko alag kiya. Points: 1. Utilitarianism: Law ka aim sabka bhala hona chahiye. 2. Law ko 'is' aur 'ought' mein divide kiya. 3. Natural law ko reject kiya. Memory Hook: 'Bentham = Greatest Happiness'. Exam Tip: Use the term 'Analytical Positivism' clearly in your answer."
+      "answer_hinglish": "Summary: Bentham ne law aur morality ko alag kiya. Points: 1. Utilitarianism: Law ka aim sabka bhala hona chahiye. 2. Law ko 'is' aur 'ought' mein divide kiya. 3. Natural law ko reject kiya. Memory Hook: 'Bentham = Greatest Happiness'. Exam Tip: Use the term 'Analytical Positivism' clearly in your answer.",
+      "sections_seen": [
+        "A"
+      ]
     },
     {
-      "id": "A5",
+      "id": "A4",
       "section": "A",
       "marks": 4,
-      "question_en": "Write a short note on Salmond's definition and legal views on Jurisprudence.",
-      "question_hi": "सामण्ड की विधिशास्त्र सम्बन्धी परिभाषा एवं विचारों पर संक्षेप में टिप्पणी लिखिए।",
+      "question_en": "What do you understand by Kelsen's concept of 'Grundnorm' (Ground Norm)?",
+      "question_hi": "कैलसन की 'मूल मानक (Grundnorm)' की अवधारणा से आप क्या समझते हैं?",
       "years": [
         2021,
-        2023
+        2024
       ],
       "repeat_count": 2,
       "badge": "high-chance",
-      "answer_en": "**Salmond's Definition**\n\nJohn Salmond defined Jurisprudence as 'the science of the first principles of the civil law.' He emphasized that jurisprudence deals with the study of law as it is, rather than as it ought to be.\n\n**Key Legal Views**\n* **Nature of Law:** Salmond viewed law as the body of principles recognized and applied by the State in the administration of justice.\n* **Classification:** He divided jurisprudence into 'Analytical,' 'Historical,' and 'Ethical' branches, focusing on the systematic study of legal concepts.\n* **Focus on Justice:** He believed that the ultimate purpose of law is the administration of justice, and jurisprudence provides the framework for understanding this process.\n\n**Conclusion**\nSalmond’s contribution remains significant as he shifted the focus of jurisprudence toward a systematic, scientific analysis of legal principles and their practical application in courts.",
-      "answer_hinglish": "Simple Summary: Salmond ne Jurisprudence ko 'Civil Law ke pehle principles ka vigyan' (science) kaha hai. Points: 1. Law wo hai jo State courts mein apply karta hai. 2. Inhone Jurisprudence ko 3 parts mein baanta: Analytical, Historical, aur Ethical. 3. Inka focus 'Administration of Justice' par tha. Memory Hook: Salmond = Science of Law. Exam Tip: Salmond ki definition ko quotes mein likhein aur 'Science of Law' keyword highlight karein."
-    },
-    {
-      "id": "A6",
-      "section": "A",
-      "marks": 4,
-      "question_en": "Is Jurisprudence the study of the law of one nation?",
-      "question_hi": "क्या न्यायशास्त्र एक राष्ट्र के कानून का अध्ययन है?",
-      "years": [
-        2024,
-        2025
+      "answer_en": "**Definition of Grundnorm**\n\nHans Kelsen, a prominent legal positivist, introduced the concept of 'Grundnorm' (Basic Norm) as the foundation of his Pure Theory of Law. It is the ultimate source of validity for all other legal norms within a legal system.\n\n**Key Characteristics**\n* **Hierarchy of Norms:** Kelsen views law as a pyramid of norms where each norm derives its validity from a superior norm.\n* **Ultimate Validity:** The Grundnorm is the presupposed starting point that gives authority to the Constitution and subsequent statutes.\n* **Non-Derivation:** It does not derive its validity from any higher norm; it is the 'highest' norm that must be presupposed for the legal order to be binding.\n\n**Conclusion**\nIn essence, the Grundnorm acts as the 'constitutional bedrock' that provides the necessary legal authorization for the entire hierarchy of a state's legal system.",
+      "answer_hinglish": "Simple Summary: Kelsen ke hisaab se Grundnorm wo 'Basic Norm' hai jisse poora legal system power leta hai. Ye pyramid ke top par hota hai. Points: 1. Ye sabse upar ka law hai. 2. Isse upar koi aur law nahi hota. 3. Poora Constitution isi se valid maana jaata hai. Memory Hook: 'Grund' means Ground/Base, so it is the base of all laws. Exam Tip: Kelsen ki 'Pure Theory of Law' ka naam zaroor likhein.",
+      "years_in_section": [
+        2021,
+        2024
       ],
-      "repeat_count": 2,
-      "badge": "high-chance",
-      "answer_en": "**Jurisprudence: Beyond National Boundaries**\n\nNo, Jurisprudence is not the study of the law of a single nation. It is the formal science of law in a general sense. While a specific national law (like the Indian Penal Code) deals with the rules of a particular country, Jurisprudence examines the fundamental principles, concepts, and philosophy that underpin all legal systems.\n\nJurisprudence explores the nature of law, the relationship between law and morality, and the purpose of justice. It is often called the 'eye of the law' because it provides the theoretical framework for understanding how laws function globally. Scholars like Salmond and Holland define it as the study of the first principles of the legal system. Therefore, it is a universal study, not limited to the statutes or customs of one specific nation.",
-      "answer_hinglish": "**Simple Summary**\nJurisprudence ek nation ke law tak limited nahi hai. Ye law ka 'general science' hai jo legal concepts ke piche ke logic ko samajhta hai.\n\n- Ye law ki philosophy aur nature ko study karta hai.\n- Ye universal principles batata hai jo har country ke legal system mein apply hote hain.\n- Ise 'Eye of the Law' kaha jata hai kyunki ye law ko samajhne ka nazariya deta hai.\n\n**Memory Hook**\nJurisprudence = 'Juri' (Law) + 'Prudence' (Wisdom). Wisdom kisi ek desh ki nahi, puri duniya ki hoti hai.\n\n**Exam Tip**\nAnswer mein 'General Science of Law' term zaroor likhein, isse examiner ko clear ho jata hai ki aapka concept strong hai.",
-      "explanation_hi_full": "**Jurisprudence: Ek Vyapak Adhyayan**\n\nJurisprudence kisi ek desh ke kanoon ka adhyayan nahi hai, balki ye 'General Science of Law' hai. Jab hum kisi ek desh ke kanoon (jaise BNS 2023/IPC 1860) ko padhte hain, toh hum sirf uske rules aur sections dekhte hain. Lekin Jurisprudence mein hum ye samajhte hain ki 'Kanoon kya hai?', 'Nyay kya hai?', aur 'Kanoon ka samaj se kya sambandh hai?'.\n\n**Mukhya Bindu**\n- Jurisprudence ko 'Law ka Netra' (Eye of the Law) kaha jata hai.\n- Ye legal concepts jaise Rights, Duties, Ownership, aur Possession ka vishleshan karta hai.\n- Salmond ke anusar, ye kanoon ke prathmik siddhanton (first principles) ka vigyan hai.\n\n**Ek Udaharan**\nBharat mein BNS 2023 (purana IPC 1860) ke antargat 'Murder' ki paribhasha di gayi hai. Jurisprudence ye nahi batayega ki murder ki saza kya hai, balki ye batayega ki 'Crime' kya hota hai aur kanoon ko saza dene ka adhikar kahan se milta hai. Isliye, Jurisprudence ek universal subject hai jo kisi bhi desh ki seemaon mein nahi bandha hai. Exam mein ise 'Analytical study of legal principles' ke roop mein likhein."
+      "sections_seen": [
+        "A"
+      ]
     }
   ],
   "aliases": [

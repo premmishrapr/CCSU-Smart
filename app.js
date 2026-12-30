@@ -42,9 +42,31 @@
     showHindi: 'ccsu_smart_show_hi',
     voicePrefs: 'ccsu_smart_tts_voice_v1',
     syncScale: 'ccsu_smart_tts_sync_v1',
+    fontScale: 'ccsu_smart_font_scale_v1',
     homeScroll: 'ccsu_smart_home_scroll_v1',
     sessionApiKey: 'ccsu_smart_gemini_key_session'
   };
+
+  function loadFontScale() {
+    try {
+      const raw = parseFloat(localStorage.getItem(STORAGE_KEYS.fontScale));
+      if (!Number.isNaN(raw) && raw >= 0.88 && raw <= 1.28) {
+        return Math.round(raw * 100) / 100;
+      }
+    } catch (e) {}
+    return 1.0;
+  }
+
+  function applyFontScale(val) {
+    const clamped = Math.max(0.88, Math.min(1.28, Math.round((Number(val) || 1.0) * 100) / 100));
+    state.readerFontScale = clamped;
+    document.documentElement.style.setProperty('--reader-font-scale', String(clamped));
+    try { localStorage.setItem(STORAGE_KEYS.fontScale, String(clamped)); } catch (e) {}
+    document.querySelectorAll('[data-font-scale-label]').forEach((el) => {
+      el.textContent = `${Math.round(clamped * 100)}%`;
+    });
+    return clamped;
+  }
 
   function loadSyncScale() {
     try {
@@ -125,6 +147,8 @@
     searchDebounceTimer: null,
     currentSubject: null,
     oneNightMode: false,
+    zenMode: false,
+    readerFontScale: loadFontScale(),
     showHindi: loadShowHindi(),
     langModeByQ: new Map(), // questionId -> 'en' | 'hinglish'
     globalLang: 'en',
@@ -482,25 +506,19 @@
         id: 'C',
         title: 'Section C — Detailed Answer Questions',
         shortTitle: 'Section C',
-        defaultAttempt: 'Attempt any three questions.',
-        defaultMarks: maxMarks === 50 ? 10 : 20,
-        defaultAttemptCount: 3
+        defaultMarks: maxMarks === 50 ? 10 : 20
       },
       B: {
         id: 'B',
         title: 'Section B — Short Answer Questions',
         shortTitle: 'Section B',
-        defaultAttempt: 'Attempt any two questions.',
-        defaultMarks: maxMarks === 50 ? 5 : 10,
-        defaultAttemptCount: 2
+        defaultMarks: maxMarks === 50 ? 5 : 10
       },
       A: {
         id: 'A',
         title: 'Section A — Very Short Answer Questions',
         shortTitle: 'Section A',
-        defaultAttempt: 'Attempt all five questions.',
-        defaultMarks: maxMarks === 50 ? 2 : 4,
-        defaultAttemptCount: 5
+        defaultMarks: maxMarks === 50 ? 2 : 4
       }
     };
 
@@ -517,29 +535,27 @@
         id: secId,
         title: `Section ${secId}`,
         shortTitle: `Section ${secId}`,
-        defaultAttempt: 'Answer as directed.',
-        defaultMarks: qList[0]?.marks || 0,
-        defaultAttemptCount: qList.length
+        defaultMarks: qList[0]?.marks || 0
       };
       const marksPerQ = Number(qList[0]?.marks) || m.defaultMarks;
-      const attemptCount = Math.min(m.defaultAttemptCount, qList.length);
       const repCount = qList.filter((q) => {
         const rc = Number(q.repeat_count) || (Array.isArray(q.years) ? q.years.length : 0);
         return rc >= 2;
       }).length;
       const impCount = qList.length - repCount;
+      const qWord = qList.length === 1 ? 'Question' : 'Questions';
       const countSummary = impCount === 0
-        ? `${qList.length} repeated Qs listed — ${marksPerQ} marks each`
+        ? `Section ${secId} — ${qList.length} Repeated ${qWord} (${marksPerQ} Marks each)`
         : repCount === 0
-          ? `${qList.length} Qs listed — ${marksPerQ} marks each`
-          : `${qList.length} Qs listed: ${repCount} repeated, ${impCount} important — ${marksPerQ} marks each`;
+          ? `Section ${secId} — ${qList.length} ${qWord} (${marksPerQ} Marks each)`
+          : `Section ${secId} — ${qList.length} ${qWord} (${repCount} Repeated · ${marksPerQ} Marks each)`;
       sections.push({
         id: secId,
         title: m.title,
         shortTitle: m.shortTitle,
         marksPerQuestion: marksPerQ,
-        attemptInstruction: `${m.defaultAttempt} (${countSummary})`,
-        totalMarks: marksPerQ * attemptCount,
+        attemptInstruction: countSummary,
+        totalMarks: marksPerQ * qList.length,
         questions: qList
       });
     }
@@ -567,9 +583,19 @@
     applyTheme(saved === 'dark' ? 'dark' : 'light');
 
     if (btn) {
-      btn.addEventListener('click', () => {
+      btn.addEventListener('click', (e) => {
         const current = document.documentElement.getAttribute('data-theme');
-        applyTheme(current === 'dark' ? 'light' : 'dark');
+        const next = current === 'dark' ? 'light' : 'dark';
+        const rect = btn.getBoundingClientRect();
+        const x = e.clientX || (rect.left + rect.width / 2);
+        const y = e.clientY || (rect.top + rect.height / 2);
+        document.documentElement.style.setProperty('--vt-x', `${Math.round(x)}px`);
+        document.documentElement.style.setProperty('--vt-y', `${Math.round(y)}px`);
+        if (typeof document.startViewTransition === 'function' && !prefersReducedMotion()) {
+          document.startViewTransition(() => applyTheme(next));
+        } else {
+          applyTheme(next);
+        }
       });
     }
   }
@@ -1727,9 +1753,9 @@
   const SITE_BASE_URL = 'https://ccsu-smart.web.app';
   const OG_IMAGE_URL = `${SITE_BASE_URL}/icons/og-image.png`;
   const SEO_DEFAULTS = {
-    title: 'CCSU Smart — CCSU BALLB, LLB & BCOMLLB Solved Papers (English & Hinglish)',
+    title: 'CCSU Smart — CCSU B.A. LL.B., LL.B. & B.Com. LL.B. Previous Year Questions, Notes & Audio Reader',
     description:
-      'Free CCSU Meerut BALLB, LLB & BCOMLLB 5-year repeating question papers and solved answers in Exam-Ready English & 2-Minute Hinglish (64 subjects), with verified dual BNS/IPC, BNSS/CrPC & BSA/IEA sections, One-Night Mode, Audio Revision, and A4 PDF print.',
+      'Free CCSU Meerut B.A. LL.B., LL.B. & B.Com. LL.B. previous year repeated questions, English & Hinglish solved notes, dual BNS/IPC, BNSS/CrPC & BSA/IEA citations, One-Night Mode, Audio Reader, and printable A4 PDFs (64 subjects).',
     url: `${SITE_BASE_URL}/`
   };
 
@@ -1897,8 +1923,8 @@
       <section class="hero">
         <div class="container">
           <div class="hero-eyebrow">🎓 ${escapeHtml(catalog.university || 'Chaudhary Charan Singh University (CCSU), Meerut')}</div>
-          <h1>5-Year Repeating Papers &amp; Solved Answers</h1>
-          <p>Study smart with bilingual English &amp; Hindi repeating questions, repeat frequency badges, One-Night Mode, Audio Revision, and clean A4 PDF printouts.</p>
+          <h1>CCSU B.A. LL.B. Previous Year Questions, Notes &amp; Audio Reader</h1>
+          <p>Study smart with section-pooled repeated questions (2+ appearances), bilingual English &amp; Hindi notes, One-Night Mode, Audio Revision, and clean A4 PDF printouts across B.A. LL.B., LL.B. &amp; B.Com. LL.B.</p>
 
           <div class="search-wrap">
             <span class="search-icon" aria-hidden="true">🔍</span>
@@ -2014,6 +2040,7 @@
     `;
 
     bindHomeEvents(courses, subjects);
+    observeRevealCards(document.getElementById('subjectResultsArea'));
 
     if (savedScroll && savedScroll.y > 0) {
       window.requestAnimationFrame(() => {
@@ -2104,21 +2131,24 @@
       `;
     }
 
+    const isBento = !isSearch && filteredSubjects.length >= 5;
+    const ringCircumference = 2 * Math.PI * 11;
     return `
-      <div class="subject-grid">
+      <div class="subject-grid ${isBento ? 'is-bento' : ''}">
         ${filteredSubjects
           .map((s) => {
             const prog = countSubjectProgress(s.code, s.question_count || 0);
             const waUrl = buildWhatsAppShareUrl(s, 'answers');
             const yrsRange = formatYearsRange(s.years_covered);
+            const dashOffset = ringCircumference * (1 - Math.max(0, Math.min(100, prog.pct)) / 100);
             return `
-              <article class="subject-card">
+              <article class="subject-card" data-sem-accent="${escapeHtml(s.semester)}">
                 <div class="subject-card-top">
                   <div style="display:flex; flex-wrap:wrap; gap:6px; align-items:center;">
                     <span class="code-pill">${escapeHtml(s.display_code || s.code)}</span>
                     ${s.paper_code ? `<span class="paper-code-tag">${escapeHtml(s.paper_code)}</span>` : ''}
                   </div>
-                  <span class="ready-badge">🔥 Repeating Ready</span>
+                  <span class="ready-badge">🔥 Repeated Bank</span>
                 </div>
 
                 <div>
@@ -2131,20 +2161,21 @@
                   </div>
                 </div>
 
-                ${
-                  prog.doneCount > 0
-                    ? `
-                    <div class="mini-progress" aria-label="Revision progress">
-                      <div class="mini-progress-label">
-                        <span>Aapki Taiyari</span>
-                        <span>${prog.pct}% (${prog.doneCount}/${prog.total})</span>
-                      </div>
-                      <div class="progress-track">
-                        <div class="progress-fill" style="width:${prog.pct}%"></div>
-                      </div>
-                    </div>`
-                    : ''
-                }
+                <div class="card-progress-row" aria-label="Revision progress">
+                  <svg class="progress-ring" viewBox="0 0 28 28" aria-hidden="true">
+                    <circle class="progress-ring-track" cx="14" cy="14" r="11"></circle>
+                    <circle class="progress-ring-fill" cx="14" cy="14" r="11" stroke-dasharray="${ringCircumference.toFixed(2)}" stroke-dashoffset="${dashOffset.toFixed(2)}"></circle>
+                  </svg>
+                  <div class="card-progress-info">
+                    <div class="mini-progress-label">
+                      <span>${prog.doneCount > 0 ? 'Aapki Taiyari' : 'Start Revision'}</span>
+                      <span>${prog.pct}% (${prog.doneCount}/${prog.total})</span>
+                    </div>
+                    <div class="progress-track">
+                      <div class="progress-fill" style="width:${prog.pct}%"></div>
+                    </div>
+                  </div>
+                </div>
 
                 <div class="card-actions">
                   <a href="/subject/${encodeURIComponent(s.code)}/?view=paper" class="btn btn-secondary">
@@ -2216,6 +2247,7 @@
     if (area) {
       area.innerHTML = renderSubjectCardsMarkup(filtered, Boolean(q));
       bindEmptyStateButtons(courses, subjects);
+      observeRevealCards(area);
     }
     const semShare = document.getElementById('semesterShareControls');
     if (semShare) {
@@ -2414,6 +2446,12 @@
             <h1>${escapeHtml(subject.display_code || subject.code)}${subject.paper_code ? ` (${escapeHtml(subject.paper_code)})` : ''} — ${escapeHtml(subject.title)}</h1>
           </div>
           <div class="header-quick-actions">
+            <div class="comfort-toolbar" role="group" aria-label="Reading comfort controls">
+              <button type="button" class="comfort-btn" data-font-delta="-0.08" aria-label="Decrease reading font size">A−</button>
+              <span class="comfort-scale-label" data-font-scale-label>${Math.round((state.readerFontScale || 1) * 100)}%</span>
+              <button type="button" class="comfort-btn" data-font-delta="0.08" aria-label="Increase reading font size">A+</button>
+              <button type="button" class="comfort-btn ${state.zenMode ? 'active' : ''}" data-zen-toggle aria-pressed="${state.zenMode ? 'true' : 'false'}" title="Focus / Zen reading mode">◎ Focus</button>
+            </div>
             <button
               type="button"
               class="btn-hindi-toggle ${state.showHindi ? 'active' : ''}"
@@ -2584,7 +2622,7 @@
         anyVisible = true;
         return `
           <section class="study-section" id="section-${escapeHtml(sec.id)}">
-            <div class="study-section-header">
+            <div class="study-section-header" data-sec="${escapeHtml(sec.id)}">
               <h2>${escapeHtml(sec.title)}</h2>
               <span>${escapeHtml(sec.attemptInstruction)}</span>
             </div>
@@ -2623,9 +2661,10 @@
         data-question-card="${escapeHtml(q.id)}"
       >
         <div class="q-badges">
+          <span class="sec-pill" data-sec="${escapeHtml(q.section)}">Sec ${escapeHtml(q.section)}</span>
           <span class="heat-badge ${badge.cls}">${badge.icon} ${escapeHtml(badge.label)}</span>
           ${yearsText ? `<span class="years-badge">Years: ${escapeHtml(yearsText)}</span>` : ''}
-          <span class="marks-badge">Sec ${escapeHtml(q.section)} · ${escapeHtml(q.marks)} Marks</span>
+          <span class="marks-badge">${escapeHtml(q.marks)} Marks</span>
         </div>
 
         <h3 class="q-title">${escapeHtml(q.id)}. ${escapeHtml(q.question_en)}</h3>
@@ -2773,9 +2812,19 @@
       .filter(Boolean);
     return paragraphs
       .map((p) => {
+        const plainHead = p.replace(/\*/g, '').slice(0, 72).toLowerCase();
         const safe = escapeHtml(p)
           .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
           .replace(/\n/g, '<br />');
+        if (/(statutory provision|sections?\s*\/\s*articles?|dual citation|constitutional framework|relevant sections?|key sections?)/i.test(plainHead)) {
+          return `<div class="notion-callout is-statute"><p>${safe}</p></div>`;
+        }
+        if (/(landmark case|case laws?|decided cases?|judicial pronouncement)/i.test(plainHead)) {
+          return `<div class="notion-callout is-case"><p>${safe}</p></div>`;
+        }
+        if (/(exam\s*(hall\s*)?tip|exam presentation|memory hook)/i.test(plainHead)) {
+          return `<div class="notion-callout is-tip"><p>${safe}</p></div>`;
+        }
         return `<p>${safe}</p>`;
       })
       .join('');
@@ -2969,6 +3018,12 @@
           label.classList.toggle('checked', checked);
           const span = label.querySelector('span');
           if (span) span.textContent = checked ? '✅ Padh Liya (Done)' : '⬜ Padh Liya';
+          if (checked) {
+            label.classList.remove('just-popped');
+            void label.offsetWidth;
+            label.classList.add('just-popped');
+            spawnConfettiBurst(label);
+          }
         }
         refreshStudyProgressUI(subject);
 
@@ -3059,8 +3114,32 @@
     }
 
     const contentPane = document.getElementById('studyContentPane');
-    if (contentPane) bindStudyCardInteractions(contentPane, subject);
+    if (contentPane) {
+      bindStudyCardInteractions(contentPane, subject);
+      observeRevealCards(contentPane);
+    }
     refreshVoiceSelectors();
+    applyFontScale(state.readerFontScale);
+    document.body.classList.toggle('zen-mode', Boolean(state.zenMode));
+
+    document.querySelectorAll('[data-font-delta]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const delta = parseFloat(btn.getAttribute('data-font-delta')) || 0;
+        applyFontScale((state.readerFontScale || 1) + delta);
+      });
+    });
+
+    document.querySelectorAll('[data-zen-toggle]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        state.zenMode = !state.zenMode;
+        document.body.classList.toggle('zen-mode', state.zenMode);
+        document.querySelectorAll('[data-zen-toggle]').forEach((b) => {
+          b.classList.toggle('active', state.zenMode);
+          b.setAttribute('aria-pressed', state.zenMode ? 'true' : 'false');
+        });
+        showToast(state.zenMode ? 'Focus / Zen Reading Mode ON' : 'Focus Mode OFF');
+      });
+    });
   }
 
   /* ------------------------------------------------------------------------
@@ -3098,7 +3177,7 @@
         </header>
 
         <p class="paper-general-note">
-          <strong>Note:</strong> Attempt all sections as per instructions. Frequency badges show appearances across past university examinations${years.length ? ` (${escapeHtml(years.join(', '))})` : ''}.
+          <strong>Combined Repeated Question Bank:</strong> Includes every question that appeared 2 or more times across analyzed past university examinations${years.length ? ` (${escapeHtml(years.join(', '))})` : ''} with no artificial per-section cap. Frequency badges show exact appearance years.
         </p>
 
         ${sections
@@ -3106,7 +3185,7 @@
             (sec) => `
             <section class="paper-section">
               <h3 class="paper-section-title">${escapeHtml(sec.title)}</h3>
-              <p class="paper-section-note">${escapeHtml(sec.attemptInstruction)} (Total: ${escapeHtml(sec.totalMarks)} Marks)</p>
+              <p class="paper-section-note">${escapeHtml(sec.attemptInstruction)}</p>
               ${sec.questions
                 .map((q) => {
                   const badge = getBadgeMeta(q);
@@ -3160,6 +3239,12 @@
             <h1>${escapeHtml(subject.display_code || subject.code)} — Repeating Paper Blueprint</h1>
           </div>
           <div class="header-quick-actions">
+            <div class="comfort-toolbar" role="group" aria-label="Reading comfort controls">
+              <button type="button" class="comfort-btn" data-font-delta="-0.08" aria-label="Decrease reading font size">A−</button>
+              <span class="comfort-scale-label" data-font-scale-label>${Math.round((state.readerFontScale || 1) * 100)}%</span>
+              <button type="button" class="comfort-btn" data-font-delta="0.08" aria-label="Increase reading font size">A+</button>
+              <button type="button" class="comfort-btn ${state.zenMode ? 'active' : ''}" data-zen-toggle aria-pressed="${state.zenMode ? 'true' : 'false'}" title="Focus / Zen reading mode">◎ Focus</button>
+            </div>
             <button
               type="button"
               class="btn-hindi-toggle ${state.showHindi ? 'active' : ''}"
@@ -4301,9 +4386,102 @@ STRICT INSTRUCTIONS:
   }
 
   /* ------------------------------------------------------------------------
+     Visual Delight Helpers (Reading Progress, Spotlight, Reveal, Confetti)
+     ------------------------------------------------------------------------ */
+  let revealObserver = null;
+
+  function observeRevealCards(rootEl) {
+    if (!rootEl || prefersReducedMotion() || typeof IntersectionObserver !== 'function') return;
+    const cards = Array.from(rootEl.querySelectorAll('.subject-card, .question-card'));
+    if (!cards.length) return;
+    if (revealObserver) revealObserver.disconnect();
+    revealObserver = new IntersectionObserver(
+      (entries, obs) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.remove('reveal-pending');
+            entry.target.classList.add('reveal-visible');
+            obs.unobserve(entry.target);
+          }
+        });
+      },
+      { rootMargin: '40px 0px', threshold: 0.04 }
+    );
+    const vh = window.innerHeight || 800;
+    cards.forEach((card, idx) => {
+      const rect = card.getBoundingClientRect();
+      if (rect.top < vh * 1.05) {
+        // Above-the-fold stays instantly visible (zero CLS/LCP delay)
+        card.classList.add('reveal-visible');
+      } else {
+        card.classList.add('reveal-pending');
+        card.style.transitionDelay = `${Math.min(idx % 6, 4) * 32}ms`;
+        revealObserver.observe(card);
+      }
+    });
+  }
+
+  function spawnConfettiBurst(anchorEl) {
+    if (!anchorEl || prefersReducedMotion()) return;
+    const rect = anchorEl.getBoundingClientRect();
+    const cx = rect.left + rect.width * 0.5;
+    const cy = rect.top + rect.height * 0.5;
+    const colors = ['#10b981', '#6366f1', '#f59e0b', '#0ea5e9', '#a855f7', '#ec4899'];
+    for (let i = 0; i < 8; i++) {
+      const dot = document.createElement('span');
+      dot.className = 'confetti-dot';
+      const angle = (Math.PI * 2 * i) / 8 + (Math.random() * 0.35 - 0.175);
+      const dist = 28 + Math.random() * 24;
+      dot.style.left = `${cx}px`;
+      dot.style.top = `${cy}px`;
+      dot.style.background = colors[i % colors.length];
+      dot.style.setProperty('--tx', `${Math.cos(angle) * dist}px`);
+      dot.style.setProperty('--ty', `${Math.sin(angle) * dist - 12}px`);
+      document.body.appendChild(dot);
+      window.setTimeout(() => dot.remove(), 720);
+    }
+  }
+
+  function initVisualDelight() {
+    applyFontScale(state.readerFontScale);
+
+    // Reading progress hairline bar (rAF-throttled, GPU scaleX)
+    const bar = document.getElementById('readingProgressBar');
+    if (bar) {
+      let ticking = false;
+      const updateBar = () => {
+        ticking = false;
+        const max = document.documentElement.scrollHeight - window.innerHeight;
+        const ratio = max > 0 ? Math.max(0, Math.min(1, window.scrollY / max)) : 0;
+        bar.style.transform = `scaleX(${ratio.toFixed(4)})`;
+      };
+      window.addEventListener('scroll', () => {
+        if (!ticking) {
+          ticking = true;
+          window.requestAnimationFrame(updateBar);
+        }
+      }, { passive: true });
+      window.addEventListener('resize', updateBar, { passive: true });
+      updateBar();
+    }
+
+    // Desktop hover spotlight radial cursor-follow on subject cards
+    if (window.matchMedia && window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
+      document.addEventListener('pointermove', (e) => {
+        const card = e.target.closest ? e.target.closest('.subject-card') : null;
+        if (!card) return;
+        const r = card.getBoundingClientRect();
+        card.style.setProperty('--mouse-x', `${(e.clientX - r.left).toFixed(1)}px`);
+        card.style.setProperty('--mouse-y', `${(e.clientY - r.top).toFixed(1)}px`);
+      }, { passive: true });
+    }
+  }
+
+  /* ------------------------------------------------------------------------
      Bootstrap
      ------------------------------------------------------------------------ */
   initTheme();
+  initVisualDelight();
   initSpeechVoices();
   initOfflineAndSw();
   initLegalModals();
