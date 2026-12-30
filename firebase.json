@@ -4,16 +4,22 @@
     "ignore": [
       "firebase.json",
       "**/.*",
+      ".git/**",
+      ".github/**",
+      ".firebase/**",
       "**/node_modules/**",
       "scripts/**",
       "raw_pdfs/**",
       "inbox_pdfs/**",
       "processed_pdfs/**",
+      "incoming_papers/**",
+      "tools/**",
       "data/archive/**",
       "data/archive_pre_v23/**",
       "README.md",
       "*.py",
-      "*.pyc"
+      "*.pyc",
+      "*.log"
     ],
     "headers": [
       {

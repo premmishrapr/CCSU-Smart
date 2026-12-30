@@ -144,6 +144,13 @@
       activeUtterance: null,
       activeWordEl: null,
       activeLineIdxRendered: -1,
+      isPlaying: false,
+      isPaused: false,
+      savedWordIndex: 0,
+      savedCharIndex: 0,
+      utteranceRunId: 0,
+      pendingCancelTimer: null,
+      pendingSpeakTimer: null,
       langCode: 'en-IN',
       mode: 'en',
       voices: [],
@@ -732,7 +739,18 @@
     }
   }
 
-  function cancelActiveUtterance() {
+  function clearPendingSpeechTimers() {
+    if (state.speech.pendingCancelTimer) {
+      window.clearTimeout(state.speech.pendingCancelTimer);
+      state.speech.pendingCancelTimer = null;
+    }
+    if (state.speech.pendingSpeakTimer) {
+      window.clearTimeout(state.speech.pendingSpeakTimer);
+      state.speech.pendingSpeakTimer = null;
+    }
+  }
+
+  function detachActiveUtterance() {
     if (state.speech.activeUtterance) {
       state.speech.activeUtterance.onstart = null;
       state.speech.activeUtterance.onboundary = null;
@@ -740,9 +758,26 @@
       state.speech.activeUtterance.onerror = null;
       state.speech.activeUtterance = null;
     }
+  }
+
+  function cancelActiveUtterance() {
+    detachActiveUtterance();
     try {
       window.speechSynthesis.cancel();
     } catch (e) {}
+  }
+
+  function scheduleCancelSpeech(runId) {
+    if (state.speech.pendingCancelTimer) {
+      window.clearTimeout(state.speech.pendingCancelTimer);
+    }
+    state.speech.pendingCancelTimer = window.setTimeout(() => {
+      state.speech.pendingCancelTimer = null;
+      if (state.speech.utteranceRunId !== runId) return;
+      try {
+        window.speechSynthesis.cancel();
+      } catch (e) {}
+    }, 0);
   }
 
   function clearTtsHighlight() {
@@ -760,16 +795,23 @@
 
   function stopSpeech(rerenderButtons = true) {
     if (!state.speech.supported) return;
+    state.speech.utteranceRunId += 1;
     state.speech.token += 1;
+    const cancelRunId = state.speech.utteranceRunId;
     clearFallbackTimer();
-    cancelActiveUtterance();
+    clearPendingSpeechTimers();
+    detachActiveUtterance();
     clearTtsHighlight();
 
     const prevId = state.speech.activeQId;
     state.speech.activeQId = null;
     state.speech.activeTitle = '';
     state.speech.loading = false;
+    state.speech.isPlaying = false;
+    state.speech.isPaused = false;
     state.speech.paused = false;
+    state.speech.savedWordIndex = 0;
+    state.speech.savedCharIndex = 0;
     state.speech.words = [];
     state.speech.lines = [];
     state.speech.fullText = '';
@@ -787,6 +829,7 @@
     closeAllPopovers();
     if (rerenderButtons && prevId) updateAudioCardUI(prevId);
     updateMiniPlayerUI();
+    scheduleCancelSpeech(cancelRunId);
   }
 
   function scoreIndianVoice(voice, target) {
@@ -1248,10 +1291,32 @@
     return windowEnd;
   }
 
+  function computeWordDurationMs(wordObj, nextWordObj, mode, rate) {
+    const raw = String((wordObj && (wordObj.rawText || wordObj.spokenText)) || '');
+    const spoken = String((wordObj && wordObj.spokenText) || raw);
+    const hasDevanagari = /[\u0900-\u097F]/.test(raw);
+    const isHindiLike = mode === 'hinglish' || hasDevanagari;
+    const len = Math.min(14, Math.max(1, spoken.replace(/[^\w\u0900-\u097F]/g, '').length));
+
+    // Calibrated to calm Indian TTS pacing (~125–145 WPM at 1.0x including punctuation pauses)
+    let ms = isHindiLike ? (220 + len * 36) : (205 + len * 36);
+
+    // Small natural pauses on punctuation and line breaks
+    if (/[.!?।]["')\]»]*$/.test(raw)) ms += 260;
+    else if (/[;:—–]["')\]»]*$/.test(raw)) ms += 170;
+    else if (/[,]["')\]»]*$/.test(raw)) ms += 120;
+    else if (nextWordObj && nextWordObj.lineIdx !== wordObj.lineIdx) ms += 130;
+
+    return Math.max(160, Math.round(ms / Math.max(0.65, rate || 1.0)));
+  }
+
   function startFallbackWordTimer(myToken, wordIdx, endChar, runThroughEnd = false) {
     clearFallbackTimer();
+    const firstWord = state.speech.words[wordIdx];
+    const secondWord = state.speech.words[wordIdx + 1] || null;
+
     const step = (idx) => {
-      if (myToken !== state.speech.token || state.speech.paused) return;
+      if (myToken !== state.speech.token || state.speech.isPaused || state.speech.paused) return;
       if (!runThroughEnd && state.speech.boundarySeen) return;
       const w = state.speech.words[idx];
       if (!w) {
@@ -1263,13 +1328,20 @@
       }
       if (!runThroughEnd && w.charStart >= endChar) return;
       state.speech.syncMode = 'timer';
+      state.speech.savedWordIndex = idx;
+      state.speech.savedCharIndex = w.charStart;
       setActiveTtsWord(idx, w.lineIdx !== state.speech.activeLineIdxRendered);
-      const ms = Math.max(120, Math.round(((Math.max(2, w.spokenText.length) * 58) + 75) / Math.max(0.65, state.speech.rate)));
+      const nextW = state.speech.words[idx + 1] || null;
+      const ms = computeWordDurationMs(w, nextW, state.speech.mode, state.speech.rate);
       state.speech.fallbackTimer = window.setTimeout(() => step(idx + 1), ms);
     };
-    const initialDelay = runThroughEnd
-      ? Math.max(180, Math.round(280 / Math.max(0.65, state.speech.rate)))
-      : 360;
+
+    // Wait a realistic first-word interval (550ms grace scaled by rate) so real onboundary events
+    // arrive first and cancel this fallback timer before any drift or double-advancing occurs.
+    const baseFirstMs = firstWord
+      ? computeWordDurationMs(firstWord, secondWord, state.speech.mode, state.speech.rate)
+      : Math.round(450 / Math.max(0.65, state.speech.rate || 1.0));
+    const initialDelay = runThroughEnd ? baseFirstMs : Math.max(550, baseFirstMs);
     state.speech.fallbackTimer = window.setTimeout(() => step(wordIdx + 1), initialDelay);
   }
 
@@ -1284,12 +1356,18 @@
       return;
     }
 
+    const myRunId = ++state.speech.utteranceRunId;
     const myToken = ++state.speech.token;
     clearFallbackTimer();
-    cancelActiveUtterance();
+    clearPendingSpeechTimers();
+    detachActiveUtterance();
 
     state.speech.loading = false;
+    state.speech.isPaused = false;
     state.speech.paused = false;
+    state.speech.isPlaying = true;
+    state.speech.savedWordIndex = clampedIdx;
+    state.speech.savedCharIndex = startChar;
     setActiveTtsWord(clampedIdx, true);
     updateAudioCardUI(state.speech.activeQId);
 
@@ -1331,6 +1409,7 @@
 
     try {
       console.debug('[CCSU TTS]', {
+        runId: myRunId,
         mode: state.speech.mode,
         lang: utterance.lang,
         voice: utterance.voice ? utterance.voice.name : null,
@@ -1342,19 +1421,21 @@
     } catch (e) {}
 
     utterance.onstart = () => {
-      if (myToken !== state.speech.token) return;
+      if (myRunId !== state.speech.utteranceRunId || !state.speech.isPlaying || state.speech.isPaused) return;
       spokenAt = Date.now();
       startFallbackWordTimer(myToken, clampedIdx, endChar, false);
     };
 
     utterance.onboundary = (evt) => {
-      if (myToken !== state.speech.token || state.speech.paused) return;
+      if (myRunId !== state.speech.utteranceRunId || !state.speech.isPlaying || state.speech.isPaused) return;
       if (evt && evt.name && evt.name !== 'word') return;
       state.speech.boundarySeen = true;
       state.speech.syncMode = 'boundary';
       clearFallbackTimer();
       const globalChar = state.speech.charOffset + (typeof evt.charIndex === 'number' ? evt.charIndex : 0);
       const wIdx = findWordIndexByChar(state.speech.words, globalChar);
+      state.speech.savedWordIndex = wIdx;
+      state.speech.savedCharIndex = state.speech.words[wIdx] ? state.speech.words[wIdx].charStart : globalChar;
       setActiveTtsWord(wIdx, true);
     };
 
@@ -1365,7 +1446,8 @@
       utterance.onerror = null;
       if (state.speech.activeUtterance === utterance) state.speech.activeUtterance = null;
       clearFallbackTimer();
-      if (myToken !== state.speech.token || state.speech.paused) return;
+      // Silently ignore stale cancelled/interrupted utterances from rapid Pause/Play clicking
+      if (myRunId !== state.speech.utteranceRunId || !state.speech.isPlaying || state.speech.isPaused) return;
 
       const elapsedMs = Date.now() - spokenAt;
       // Guard against engines/headless browsers that fire onend instantly with zero audio
@@ -1397,7 +1479,8 @@
       utterance.onerror = null;
       if (state.speech.activeUtterance === utterance) state.speech.activeUtterance = null;
       clearFallbackTimer();
-      if (myToken !== state.speech.token || state.speech.paused) return;
+      // Silently ignore canceled/interrupted events from our instant pause or rapid clicking
+      if (myRunId !== state.speech.utteranceRunId || !state.speech.isPlaying || state.speech.isPaused) return;
       const errType = evt && evt.error ? String(evt.error) : '';
       if (errType && errType !== 'canceled' && errType !== 'interrupted') {
         stopSpeech(true);
@@ -1405,11 +1488,18 @@
       }
     };
 
-    try {
-      window.speechSynthesis.speak(utterance);
-    } catch (e) {
-      stopSpeech(true);
-    }
+    // Defer cancel()+speak() off the click frame so UI paints "Playing" instantaneously (0ms perceived latency)
+    // and rapid Pause/Play clicking cancels stale timers before they ever hit speechSynthesis.
+    state.speech.pendingSpeakTimer = window.setTimeout(() => {
+      state.speech.pendingSpeakTimer = null;
+      if (myRunId !== state.speech.utteranceRunId || !state.speech.isPlaying || state.speech.isPaused) return;
+      try {
+        window.speechSynthesis.cancel();
+        window.speechSynthesis.speak(utterance);
+      } catch (e) {
+        if (myRunId === state.speech.utteranceRunId) stopSpeech(true);
+      }
+    }, 0);
   }
 
   async function playQuestionAudio(question, langMode, startWordIdx = 0) {
@@ -1432,9 +1522,11 @@
 
     const useHinglish = langMode === 'hinglish' || langMode === 'hi-full' || isHinglishText(tokenized.fullText);
     // Reset any prior utterance before mounting new question
+    state.speech.utteranceRunId += 1;
     state.speech.token += 1;
     clearFallbackTimer();
-    cancelActiveUtterance();
+    clearPendingSpeechTimers();
+    detachActiveUtterance();
     clearTtsHighlight();
 
     const prevId = state.speech.activeQId;
@@ -1447,6 +1539,8 @@
     state.speech.mode = useHinglish ? 'hinglish' : 'en';
     state.speech.langCode = useHinglish ? 'hi-IN' : 'en-IN';
     state.speech.loading = true;
+    state.speech.isPlaying = false;
+    state.speech.isPaused = false;
     state.speech.paused = false;
     state.speech.timerOnly = false;
     state.speech.syncMode = 'idle';
@@ -1455,6 +1549,7 @@
     if (prevId && prevId !== question.id) updateAudioCardUI(prevId);
     updateAudioCardUI(question.id);
     updateMiniPlayerUI();
+    scheduleCancelSpeech(state.speech.utteranceRunId);
 
     await ensureVoicesLoaded(800);
     if (myToken !== state.speech.token) return;
@@ -1470,26 +1565,45 @@
   function pauseQuestionAudio(questionId) {
     if (!state.speech.supported) return;
     if (questionId && state.speech.activeQId !== questionId) return;
-    if (!state.speech.activeQId || state.speech.paused) return;
+    if (!state.speech.activeQId || state.speech.isPaused) return;
 
-    // Save exact position BEFORE canceling so Resume NEVER restarts from word 0
-    // (canceling cleanly avoids flaky mobile Chrome / Edge / Hindi SAPI5 pause bugs)
+    // INSTANT PAUSE (0ms perceived latency):
+    // 1. Freeze/save exact word & char index from latest onboundary or fallback timer.
     const curW = Math.max(0, Math.min(state.speech.words.length - 1, state.speech.currentWordIdx));
+    const curChar = state.speech.words[curW] ? state.speech.words[curW].charStart : 0;
+    state.speech.savedWordIndex = curW;
+    state.speech.savedCharIndex = curChar;
     state.speech.pausedWordIdx = curW;
     state.speech.pausedLineIdx = state.speech.currentLineIdx;
-    state.speech.pausedCharIdx = state.speech.words[curW] ? state.speech.words[curW].charStart : 0;
+    state.speech.pausedCharIdx = curChar;
+
+    // 2. Flip state & invalidate old utterance callbacks immediately.
+    state.speech.isPaused = true;
     state.speech.paused = true;
+    state.speech.isPlaying = false;
     state.speech.loading = false;
+    const myRunId = ++state.speech.utteranceRunId;
     state.speech.token += 1;
+
+    // 3. Stop highlight & queued timers and detach stale handlers synchronously.
     clearFallbackTimer();
-    cancelActiveUtterance();
+    clearPendingSpeechTimers();
+    detachActiveUtterance();
+
+    // 4. Paint "Paused" button, icon & badge FIRST (before speechSynthesis.cancel IPC).
     updateAudioCardUI(state.speech.activeQId);
     updateMiniPlayerUI();
+
+    // 5. Cut audio immediately via cancel() off the click frame (never blocks UI paint).
+    scheduleCancelSpeech(myRunId);
   }
 
   function resumeQuestionAudio() {
     if (!state.speech.supported || !state.speech.activeQId || !state.speech.words.length) return;
-    const resumeIdx = Math.max(0, Math.min(state.speech.words.length - 1, state.speech.pausedWordIdx || state.speech.currentWordIdx || 0));
+    const resumeIdx = Math.max(
+      0,
+      Math.min(state.speech.words.length - 1, state.speech.savedWordIndex || state.speech.pausedWordIdx || state.speech.currentWordIdx || 0)
+    );
     speakFromWord(resumeIdx);
   }
 
@@ -1530,9 +1644,12 @@
   function jumpTtsToWord(wordIdx, autoPlay = true) {
     if (!state.speech.words.length) return;
     const clamped = Math.max(0, Math.min(state.speech.words.length - 1, wordIdx));
+    const charStart = state.speech.words[clamped].charStart;
+    state.speech.savedWordIndex = clamped;
+    state.speech.savedCharIndex = charStart;
     state.speech.pausedWordIdx = clamped;
     state.speech.pausedLineIdx = state.speech.words[clamped].lineIdx;
-    state.speech.pausedCharIdx = state.speech.words[clamped].charStart;
+    state.speech.pausedCharIdx = charStart;
     if (autoPlay) {
       speakFromWord(clamped);
     } else {
@@ -3913,8 +4030,8 @@ STRICT INSTRUCTIONS:
     if (counter) counter.textContent = `W ${curW}/${totalW} · L ${curL}/${totalL}`;
     const syncBadge = document.getElementById('mpSyncBadge');
     if (syncBadge) {
-      syncBadge.textContent = state.speech.paused
-        ? 'Paused · exact word saved'
+      syncBadge.textContent = state.speech.isPaused || state.speech.paused
+        ? 'Paused'
         : state.speech.syncMode === 'boundary'
           ? 'Live word sync'
           : state.speech.syncMode === 'timer'
