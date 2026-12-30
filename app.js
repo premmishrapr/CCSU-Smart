@@ -523,12 +523,22 @@
       };
       const marksPerQ = Number(qList[0]?.marks) || m.defaultMarks;
       const attemptCount = Math.min(m.defaultAttemptCount, qList.length);
+      const repCount = qList.filter((q) => {
+        const rc = Number(q.repeat_count) || (Array.isArray(q.years) ? q.years.length : 0);
+        return rc >= 2;
+      }).length;
+      const impCount = qList.length - repCount;
+      const countSummary = impCount === 0
+        ? `${qList.length} repeated Qs listed — ${marksPerQ} marks each`
+        : repCount === 0
+          ? `${qList.length} Qs listed — ${marksPerQ} marks each`
+          : `${qList.length} Qs listed: ${repCount} repeated, ${impCount} important — ${marksPerQ} marks each`;
       sections.push({
         id: secId,
         title: m.title,
         shortTitle: m.shortTitle,
         marksPerQuestion: marksPerQ,
-        attemptInstruction: `${m.defaultAttempt} (${qList.length} repeated Qs listed · ${marksPerQ} marks each)`,
+        attemptInstruction: `${m.defaultAttempt} (${countSummary})`,
         totalMarks: marksPerQ * attemptCount,
         questions: qList
       });
@@ -3541,7 +3551,7 @@ Analyze ALL attached past-year exam paper PDFs/images for:
 
 STRICT INSTRUCTIONS:
 1. Ignore all scanned watermarks, website URLs, coaching stamps, and phone numbers.
-2. Extract repeating questions with both English ("question_en") and Hindi Devanagari ("question_hi") text, exact years repeated ("years"), "repeat_count", and "badge" ("sure-shot" for 4-5x repeated, "high-chance" for 2-3x repeated).
+2. Extract EVERY unique repeating question (count >= 2, NO per-section cap of 5/3/5) with both English ("question_en") and Hindi Devanagari ("question_hi") text, exact years repeated ("years"), "repeat_count", and "badge" ("sure-shot" for 4-5x repeated, "high-chance" for 2-3x repeated, "important" for 1x).
 3. Organize questions in CCSU sections C (20 marks), B (10 marks), and A (4 marks) — or 10/5/2 for 50-mark papers.
 4. For every question, write fresh, original Exam-Ready English ("answer_en") and simple 2-Minute Hinglish ("answer_hinglish") explanations as well-formatted strings using **Heading** markers and blank lines between paragraphs.
 5. Return ONLY valid JSON matching this exact flat CCSU Smart schema:

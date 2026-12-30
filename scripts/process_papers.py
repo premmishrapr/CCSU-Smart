@@ -151,10 +151,10 @@ Analyze ALL attached past-year exam paper files for:
 STRICT INSTRUCTIONS:
 1. Ignore EVERY watermark, coaching logo, website URL, Telegram handle, phone number, handwritten scribble, or scanner artifact on the pages.
 2. Extract all exam questions across the uploaded papers, cluster equivalent/rephrased questions, and count exact years repeated (e.g., [2021, 2022, 2023, 2024, 2025]).
-3. Output CCSU's exact 100-mark exam pattern:
-   - Section C (Detailed Answer Questions): 5 questions, 20 marks each, "Attempt any three questions. Each question carries 20 marks." (totalMarks: 60). Prioritize the top repeated Sure-Shot questions first.
-   - Section B (Short Answer Questions): 3 questions, 10 marks each, "Attempt any two questions. Each question carries 10 marks." (totalMarks: 20).
-   - Section A (Very Short Answer Questions): 5 questions, 4 marks each, "Attempt all five questions. Each question carries 4 marks." (totalMarks: 20).
+3. Output CCSU's exact 100-mark exam pattern instructions while including ALL genuinely repeated questions (NO per-section cap of 5 / 3 / 5!):
+   - Section C (Detailed Answer Questions): 20 marks each, "Attempt any three questions. Each question carries 20 marks." (totalMarks: 60). Include EVERY distinct question that repeated in 2+ years (add 1x syllabus-central questions only if fewer than 5 exist), sorted highest repeatCount first.
+   - Section B (Short Answer Questions): 10 marks each, "Attempt any two questions. Each question carries 10 marks." (totalMarks: 20). Include EVERY distinct question that repeated in 2+ years (add 1x questions only if fewer than 3 exist), sorted highest repeatCount first.
+   - Section A (Very Short Answer Questions): 4 marks each, "Attempt all five questions. Each question carries 4 marks." (totalMarks: 20). Include EVERY distinct question that repeated in 2+ years (add 1x questions only if fewer than 5 exist), sorted highest repeatCount first.
 4. Write 100% FRESH, ORIGINAL, legally/academically accurate answers (do NOT copy copyrighted guide text).
    - For Section C English answers, follow the 20-Mark Blueprint: clear Introduction -> 5 to 6 bold Headings with concrete sub-points -> Landmark Case Laws/Examples (only real, well-verified cases/examples; empty array if none apply) -> crisp Conclusion.
    - For Sections B and A English answers, provide concise structured answers proportional to marks.
@@ -163,7 +163,7 @@ STRICT INSTRUCTIONS:
    - "sure_shot" (repeatLabel: "Sure-Shot (4–5x Repeated)") for questions appearing 4 or more times
    - "high_chance" (repeatLabel: "High Chance (2–3x Repeated)") for questions appearing 2–3 times
    - "ai_important" (repeatLabel: "AI Important") for core syllabus high-probability questions
-6. Use sequential question IDs: {code}-C1..C5, {code}-B1..B3, {code}-A1..A5, and sequential paper numbers "1" through "13".
+6. Use sequential question IDs within each section: {code}-C1..Cn, {code}-B1..Bn, {code}-A1..An, and sequential paper numbers "1" through the total question count.
 7. Return ONLY valid JSON matching the exact schema below (no markdown code fences, no commentary):
 
 {{

@@ -84,9 +84,10 @@
       "question_hi": "दायित्व को परिभाषित कीजिए। दायित्व के प्रकार क्या हैं? दायित्व के विभिन्न सिद्धांतों की विवेचना कीजिए।",
       "years": [
         2022,
+        2023,
         2024
       ],
-      "repeat_count": 2,
+      "repeat_count": 3,
       "badge": "high-chance",
       "answer_en": "**Introduction** Liability is the essential condition of the law. In jurisprudence, it refers to the state of being bound by law to do or perform something. Salmond defines it as the bond of necessity that exists between the wrongdoer and the remedy of the wrong. It arises when a legal duty is violated. **1. Kinds of Liability** Liability is primarily classified into two types: (a) Civil Liability: It aims at the enforcement of rights and provides compensation to the aggrieved party. (b) Criminal Liability: It aims at the punishment of the offender for the breach of public duty. **2. Remedial vs. Penal Liability** Remedial liability arises when the law seeks to enforce a specific performance or compensation (e.g., breach of contract). Penal liability arises when the law seeks to punish the offender for a crime (e.g., Section 103 BNS (formerly Section 302 IPC)). **3. Vicarious Liability** This is the liability of one person for the act of another. It is based on the principle 'Qui facit per alium facit per se' (he who acts through another acts himself). Example: An employer is liable for the torts committed by an employee during the course of employment. **4. Strict and Absolute Liability** Strict liability implies liability without fault. In Rylands v. Fletcher, the rule of strict liability was established. Absolute liability, as defined in M.C. Mehta v. Union of India, is a stricter version where no exceptions are allowed for hazardous industries. **5. Theories of Liability** (a) Theory of Remedial Liability: Focuses on restitution and restoring the status quo. (b) Theory of Penal Liability: Focuses on deterrence, retribution, and reformation. **Landmark Case Laws** (i) Rylands v. Fletcher (1868): Established the rule of Strict Liability. (ii) M.C. Mehta v. Union of India (1987): Established the doctrine of Absolute Liability for hazardous enterprises. **Conclusion** Liability is the cornerstone of legal accountability. Whether civil or criminal, it ensures that justice is served by holding individuals responsible for their actions or omissions, thereby maintaining social order.",
       "answer_hinglish": "Liability ka matlab hai 'legal zimmedari'. Jab aap koi kanooni duty todte hain, toh aap par liability aati hai. Simple words mein, yeh woh bond hai jo wrongdoer ko punishment ya compensation ke liye bandhta hai. **Key Points:** 1. Civil Liability: Compensation dilati hai (e.g., contract todna). 2. Criminal Liability: Punishment milti hai (e.g., Section 103 BNS (formerly Section 302 IPC) mein murder ki saza). 3. Vicarious Liability: Jab aap kisi aur ki galti ke liye zimmedar hote hain (jaise boss employee ke liye). 4. Strict/Absolute Liability: Galti na hone par bhi zimmedari (hazardous industries). **Memory Hook:** 'V-S-A' (Vicarious, Strict, Absolute) - ye teen types yaad rakho. **Exam Tip:** Answer likhte waqt Rylands v. Fletcher aur M.C. Mehta case ka zikr zaroor karna, isse marks badhte hain. Hamesha yaad rakho ki civil mein 'compensation' aur criminal mein 'punishment' main focus hota hai."
@@ -108,6 +109,22 @@
       "answer_hinglish": "Legislation ka matlab hai law banane ki process. Simple words mein, jab koi authorized body (jaise Parliament) rules banati hai, toh use legislation kehte hain. **Key Points**: 1. Supreme Legislation: Ye Parliament banati hai, isse upar koi nahi. 2. Subordinate Legislation: Ye local bodies ya executive banate hain, jo Parliament ke under kaam karte hain. 3. Delegated Legislation: Jab Parliament apni power executive ko deti hai rules banane ke liye. **Memory Hook**: 'Supreme' matlab 'Boss' (Parliament), 'Subordinate' matlab 'Assistant' (Local bodies). **Exam Tip**: Hamesha mention karo ki legislation modern legal system ka backbone hai. Example ke liye likho: Bharatiya Nyaya Sanhita, 2023 (formerly Indian Penal Code, 1860) ek Supreme Legislation hai. Answer mein flow maintain rakhna aur headings bold zaroor karna."
     },
     {
+      "id": "B3",
+      "section": "B",
+      "marks": 10,
+      "question_en": "Write in short about the principle of vicarious liability.",
+      "question_hi": "प्रतिनिधिक उत्तरदायित्व के सिद्धांत के विषय में संक्षेप में लिखिए।",
+      "years": [
+        2022,
+        2023,
+        2024
+      ],
+      "repeat_count": 3,
+      "badge": "high-chance",
+      "answer_en": "**Concept of Vicarious Liability** Vicarious liability refers to the legal responsibility of one person for the wrongful acts of another. It is based on the maxim 'Qui facit per alium facit per se' (he who acts through another, acts himself). **Essential Elements** 1. Relationship: There must be a recognized relationship, such as Master-Servant or Principal-Agent. 2. Course of Employment: The act must be committed during the course of employment. **Application in Law** While primarily a tort law concept, it is also recognized in criminal law. For example, Section 154 BNS (formerly Section 153A IPC) or corporate liability cases where the employer is held liable for the acts of employees. **Conclusion** This principle ensures that victims are compensated by those who have the capacity to pay, typically the employer, thereby maintaining social order.",
+      "answer_hinglish": "Simple Summary: Jab ek insaan ki galti ke liye dusra insaan (usually boss) liable hota hai, use vicarious liability kehte hain. Points: 1. Master-Servant relationship hona chahiye. 2. Galti kaam ke dauran (course of employment) honi chahiye. 3. Maxim: 'Qui facit per alium facit per se'. Memory Hook: 'Boss is the Boss of liability'. Exam Tip: Section 154 BNS (formerly Section 153A IPC) ka reference dena mat bhoolna."
+    },
+    {
       "id": "B2",
       "section": "B",
       "marks": 10,
@@ -121,21 +138,6 @@
       "badge": "high-chance",
       "answer_en": "**Introduction** The debate between declaratory theory and creative theory is central to jurisprudence. While the declaratory theory (Blackstone) suggests judges only discover law, the creative theory (Austin, Salmond) asserts that judges actively shape law through judicial precedents. **Declaratory Theory** This theory posits that judges are merely mouthpieces of the law. They do not create new rules but interpret existing customs or statutes. **Creative Theory** Modern jurists argue that judges fill gaps in legislation. When statutes are silent or ambiguous, judicial interpretation creates new legal principles. **Judicial Precedent** Under Article 141 of the Constitution of India, the law declared by the Supreme Court is binding on all courts. This confirms that judicial decisions act as a source of law. **Landmark Case Laws** In *Golaknath v. State of Punjab*, the Supreme Court exercised creative power to interpret constitutional amendments. In *Vishaka v. State of Rajasthan*, the court laid down guidelines for sexual harassment, effectively creating law where legislation was absent. **Conclusion** Judges do both: they declare existing law and, through interpretation and filling legislative lacunae, act as law-makers.",
       "answer_hinglish": "Simple Summary: Judges sirf law declare nahi karte, balki gaps fill karke naya law banate bhi hain. Points: 1. Declaratory theory kehti hai judge sirf law discover karte hain. 2. Creative theory kehti hai judge law banate hain (judge-made law). 3. Article 141 ke under SC ka decision law ban jata hai. Memory Hook: 'Judge = Interpreter + Creator'. Exam Tip: Vishaka case ka example zaroor likhna, ye proof hai ki judges law create kar sakte hain."
-    },
-    {
-      "id": "B3",
-      "section": "B",
-      "marks": 10,
-      "question_en": "Write in short about the principle of vicarious liability.",
-      "question_hi": "प्रतिनिधिक उत्तरदायित्व के सिद्धांत के विषय में संक्षेप में लिखिए।",
-      "years": [
-        2022,
-        2023
-      ],
-      "repeat_count": 2,
-      "badge": "high-chance",
-      "answer_en": "**Concept of Vicarious Liability** Vicarious liability refers to the legal responsibility of one person for the wrongful acts of another. It is based on the maxim 'Qui facit per alium facit per se' (he who acts through another, acts himself). **Essential Elements** 1. Relationship: There must be a recognized relationship, such as Master-Servant or Principal-Agent. 2. Course of Employment: The act must be committed during the course of employment. **Application in Law** While primarily a tort law concept, it is also recognized in criminal law. For example, Section 154 BNS (formerly Section 153A IPC) or corporate liability cases where the employer is held liable for the acts of employees. **Conclusion** This principle ensures that victims are compensated by those who have the capacity to pay, typically the employer, thereby maintaining social order.",
-      "answer_hinglish": "Simple Summary: Jab ek insaan ki galti ke liye dusra insaan (usually boss) liable hota hai, use vicarious liability kehte hain. Points: 1. Master-Servant relationship hona chahiye. 2. Galti kaam ke dauran (course of employment) honi chahiye. 3. Maxim: 'Qui facit per alium facit per se'. Memory Hook: 'Boss is the Boss of liability'. Exam Tip: Section 154 BNS (formerly Section 153A IPC) ka reference dena mat bhoolna."
     },
     {
       "id": "A1",
@@ -211,6 +213,22 @@
       "badge": "high-chance",
       "answer_en": "**Legal Status of Unborn Child**\n\nIn jurisprudence, an unborn child is considered a 'legal person' for limited purposes, provided they are born alive. While they lack full legal personality, the law protects their proprietary and inheritance rights.\n\n* **Conditional Personality:** The law treats an unborn child as a person in existence for the purpose of acquiring property or inheritance, subject to the condition of being born alive.\n* **Protection of Interests:** Legal systems, including Indian law, recognize the unborn child's right to property and protection against harm.\n* **Relevant Provisions:** Under Section 13 of the Transfer of Property Act, 1882, a transfer can be made for the benefit of an unborn person.\n\n**Landmark Case Laws**\nIn *Elliott v. Lord Joicey*, the court emphasized that the legal fiction of treating an unborn child as born is limited to cases where it is for the child's benefit.\n\n**Conclusion**\nThus, an unborn child is a 'juristic person' in a limited sense, primarily to ensure their future rights are secured upon birth.",
       "answer_hinglish": "**Simple Summary:** Jurisprudence mein unborn child ko 'legal person' maana jaata hai, lekin sirf tab jab wo zinda paida ho (born alive). Ye sirf unke rights aur property protect karne ke liye hai.\n\n* **Conditional Rights:** Unborn child property inherit kar sakta hai, par ye tabhi valid hai agar wo alive birth le.\n* **Legal Fiction:** Law ek 'fiction' create karta hai ki unborn child pehle se exist karta hai taaki uske future interests safe rahein.\n* **Property Law:** Transfer of Property Act ka Section 13 unborn child ko property transfer karne ki permission deta hai.\n\n**Memory Hook:** 'Born alive' is the key—no life, no legal personality.\n\n**Exam Tip:** Mention that this is a 'contingent' personality, not a full-fledged human right status."
+    },
+    {
+      "id": "A6",
+      "section": "A",
+      "marks": 4,
+      "question_en": "What is the meaning of Judicial Precedent?",
+      "question_hi": "न्यायिक मिसाल (Judicial Precedent) का क्या अर्थ है?",
+      "years": [
+        2022,
+        2023
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Meaning of Judicial Precedent**\n\nJudicial Precedent refers to the process where judges follow the principles laid down in previous court decisions while deciding new cases with similar facts. It is based on the doctrine of Stare Decisis, which means to stand by decided matters. This practice ensures consistency, certainty, and predictability in the legal system.\n\n**Types of Precedents**\n\n1. Original Precedent: When a judge creates a new rule of law because no existing rule applies.\n2. Declaratory Precedent: When a judge applies an existing rule to a new case.\n\nIn India, Article 141 of the Constitution mandates that the law declared by the Supreme Court is binding on all courts within the territory of India. Precedents prevent arbitrary decisions and provide stability to the administration of justice.",
+      "answer_hinglish": "**Simple Summary**\nJudicial Precedent ka matlab hai purane court ke faislon ko naye cases mein as a guideline use karna.\n\n- Stare Decisis: Purane faislon ka samman karna.\n- Article 141: Supreme Court ka faisla sabhi courts par binding hai.\n- Consistency: Isse law mein stability aati hai.\n- Binding Nature: Lower courts ko higher courts ke decisions manne padte hain.\n\n**Memory Hook**\n'Precedent' = 'Past-cedent' (Past ke faisle jo present mein kaam aayein).\n\n**Exam Tip**\nArticle 141 zaroor likhein, ye aapke answer ko strong banata hai.",
+      "explanation_hi_full": "**Nyayik Misal (Judicial Precedent) ka Arth**\n\nJudicial Precedent ka saral arth hai 'purane faislon ka anukaran karna'. Jab kisi court ke samne koi aisa mamla aata hai jiske facts pehle ke kisi mamle se milte-julte hain, toh judge purane faisle (precedent) ko dhyan mein rakhte hue apna nirnay sunata hai. Isse 'Stare Decisis' kaha jata hai, jiska matlab hai 'faisla kiye gaye mamlon par adig rehna'.\n\n**Samvaidhanik Pravdhan aur Mahatva**\n\nBharat mein, Article 141 of the Constitution of India yeh spasht karta hai ki Supreme Court dwara ghoshit kiya gaya kanoon desh ke sabhi nyayalayon ke liye badhyakari (binding) hai. Yeh vyavastha kanoon mein nishchitta (certainty) aur ekroopta (uniformity) lati hai.\n\n**Ek Udaharan**\n\nMan lijiye Supreme Court ne kisi case mein 'Right to Privacy' ko Fundamental Right mana hai. Ab kisi bhi lower court mein agar privacy se juda koi mamla aata hai, toh judge ko Supreme Court ke us purane faisle ko hi base manna hoga. Yeh system judge ko apni marzi se faisla lene se rokta hai aur nyayik bhedbhav ko khatam karta hai.\n\n**Exam Writing Tip**\nAnswer likhte waqt Article 141 ka zikr zaroor karein aur 'Stare Decisis' shabd ka prayog karein, isse examiner par achha prabhav padta hai."
     }
   ],
   "aliases": [

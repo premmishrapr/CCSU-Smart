@@ -21,12 +21,13 @@
       "question_en": "Draft a resume for the post of sales executive in a pvt. company. Invent necessary details.",
       "question_hi": "एक निजी कंपनी में सेल्स एग्जीक्यूटिव के पद के लिए बायोडाटा (रिज्यूमे) तैयार कीजिए। आवश्यक विवरण अपनी ओर से जोड़ें।",
       "years": [
+        2022,
         2023,
         2024,
         2025
       ],
-      "repeat_count": 3,
-      "badge": "high-chance",
+      "repeat_count": 4,
+      "badge": "sure-shot",
       "answer_en": "**Introduction**\n\nA resume is a formal document that provides an overview of an individual's professional qualifications, educational background, work experience, and key skills. For the post of a Sales Executive in a private company, the resume must highlight communication abilities, target achievement track record, negotiation skills, and commercial awareness.\n\n**Contact Information and Personal Profile**\n\n* Name: Rahul Sharma\n* Address: 45, Civil Lines, Meerut, Uttar Pradesh - 250001\n* Phone: +91-9876543210\n* Email: rahul.sharma@email.com\n* Profile Summary: A dynamic and result-oriented Sales Professional with over 3 years of experience in B2B and B2C markets, excelling in revenue generation, client relationship management, and exceeding sales quotas.\n\n**Educational Qualifications**\n\n* Bachelor of Arts and Bachelor of Laws (B.A. LL.B.) from CCSU Campus, Meerut (2020–2025) with 68%.\n* Senior Secondary (Class XII) from UP Board (2020) with 75%.\n* High School (Class X) from UP Board (2018) with 80%.\n\n**Work Experience**\n\n* Designation: Junior Sales Executive\n* Company: Apex Retail Solutions Pvt. Ltd., Noida\n* Duration: July 2023 – Present\n* Key Responsibilities:\n  - Generated new client leads and closed sales deals resulting in a 25% increase in quarterly revenue.\n  - Conducted product presentations and market analysis to identify potential growth sectors.\n  - Resolved customer queries promptly to ensure high retention rates.\n\n**Key Skills and Competencies**\n\n* Excellent negotiation and persuasion skills\n* Strong client relationship management (CRM)\n* Target-oriented and comfortable working under pressure\n* Proficient in MS Office, Excel, and CRM software\n\n**Conclusion**\n\nA well-structured resume acts as the first point of contact between a candidate and the employer, effectively summarizing professional competency and making a strong impression for the role of a Sales Executive.",
       "answer_hinglish": "**Simple Summary**\nSales Executive ke post ke liye ek professional resume ka format diya gaya hai jisme personal details, education, aur work experience ko highlight kiya jata hai.\n* **Contact & Summary**: Apni contact details aur brief professional background likhein.\n* **Education & Skills**: Apni degree aur sales skills jaise negotiation aur CRM ka zikr karein.\n* **Work Experience**: Apne pichle kaam aur achievements ko points mein batayein.\n* **Memory Hook**: \"Contact - Education - Experience - Skills\" sequence yaad rakhein.\n* **Exam Tip**: Resume ko hamesha clean aur point-wise format mein draft karein taaki examiner ko padhne mein asani ho."
     },
@@ -47,6 +48,22 @@
       "answer_hinglish": "**Simple Summary**\n- Yeh question Hindi paragraph ka English translation maang raha hai jo ki books ki importance par hai.\n\n**Key Points**\n- Books are a storehouse of knowledge.\n- Yeh humein alag-alag subjects par information deti hain.\n- Yeh knowledge aur entertainment dono ka best medium hain.\n\n**Memory Hook**\n- Books = Storehouse of knowledge + Information + Entertainment.\n\n**Exam Tip**\n- Simple present tense ka use karein aur sentences ko active voice mein rakhein."
     },
     {
+      "id": "C4",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Write a report in about 300 words on the annual sports day celebrations at your college.",
+      "question_hi": "अपने कॉलेज में वार्षिक खेलकूद दिवस समारोह पर लगभग 300 शब्दों में एक रिपोर्ट लिखिए।",
+      "years": [
+        2023,
+        2024,
+        2025
+      ],
+      "repeat_count": 3,
+      "badge": "high-chance",
+      "answer_en": "**Introduction**\n\nAn annual sports day report captures the energy, participation, and competitive spirit of an academic institution's student body. Below is a structured, comprehensive report on the Annual Sports Day celebrations.\n\n**Event Overview & Inauguration**\n\n- **Date and Venue:** Conducted on the 15th of February at the university sports grounds.\n- **Chief Guest:** The event was inaugurated by the Honourable Vice-Chancellor, who hoisted the sports flag and declared the meet open.\n- **Torch Relay:** A ceremonial torch relay was conducted by the university's star athletes.\n\n**Key Athletic Events & Competitions**\n\n- **Track Events:** High-intensity races including 100m, 200m, 400m relays, and hurdle races witnessed enthusiastic participation.\n- **Field Events:** Shot put, long jump, discus throw, and high jump competitions showcased raw athletic talent.\n- **Inter-Departmental Matches:** Tug-of-war and basketball finals created electrifying excitement among spectators.\n\n**Prize Distribution & Closing Ceremony**\n\n- **Medals and Trophies:** Winners were awarded medals and certificates by the Chief Guest.\n- **Team Championship:** The Law Department clinched the overall rolling sports trophy for securing the highest cumulative points.\n- **Vote of Thanks:** The Director of Physical Education delivered the vote of thanks, praising the committee's hard work.\n\n**Conclusion**\n\nAnnual sports day fosters discipline, teamwork, and physical fitness among students, reinforcing the adage that a healthy mind resides in a healthy body.",
+      "answer_hinglish": "**Simple Summary**\n- College ke Annual Sports Day par ek formal report likhni hai.\n\n**Key Points**\n- Inauguration by Vice-Chancellor with flag hoisting and torch relay.\n- Track and field events jaise 100m race, long jump, aur tug-of-war.\n- Prizes distribution aur Law Department ka trophy jeetna.\n\n**Memory Hook**\n- Report format = Heading -> Introduction -> Events -> Prize Distribution -> Conclusion.\n\n**Exam Tip**\n- Report hamesha past tense mein likhi jaati hai aur headings ka proper use karein."
+    },
+    {
       "id": "C3",
       "section": "C",
       "marks": 20,
@@ -62,21 +79,6 @@
       "answer_hinglish": "**Simple Summary**\n- Yeh question Sahara desert wale passage ka Hindi translation maang raha hai.\n\n**Key Points**\n- Sahara world ka sabse bada desert hai.\n- Kuch jagahon par sadi (century) mein sirf ek baar baarish hoti hai.\n- Neeche fresh water ke bade reserves (aquifers) hain jo fossil water kehlate hain.\n\n**Memory Hook**\n- Sahara = sabse bada desert + underground fossil water.\n\n**Exam Tip**\n- Technical terms jaise 'aquifer' ko Hindi mein 'जल-भृत' likhein taaki examiner par accha impression pade."
     },
     {
-      "id": "C4",
-      "section": "C",
-      "marks": 20,
-      "question_en": "Write a report in about 300 words on the annual sports day celebrations at your college.",
-      "question_hi": "अपने कॉलेज में वार्षिक खेलकूद दिवस समारोह पर लगभग 300 शब्दों में एक रिपोर्ट लिखिए।",
-      "years": [
-        2024,
-        2025
-      ],
-      "repeat_count": 2,
-      "badge": "high-chance",
-      "answer_en": "**Introduction**\n\nAn annual sports day report captures the energy, participation, and competitive spirit of an academic institution's student body. Below is a structured, comprehensive report on the Annual Sports Day celebrations.\n\n**Event Overview & Inauguration**\n\n- **Date and Venue:** Conducted on the 15th of February at the university sports grounds.\n- **Chief Guest:** The event was inaugurated by the Honourable Vice-Chancellor, who hoisted the sports flag and declared the meet open.\n- **Torch Relay:** A ceremonial torch relay was conducted by the university's star athletes.\n\n**Key Athletic Events & Competitions**\n\n- **Track Events:** High-intensity races including 100m, 200m, 400m relays, and hurdle races witnessed enthusiastic participation.\n- **Field Events:** Shot put, long jump, discus throw, and high jump competitions showcased raw athletic talent.\n- **Inter-Departmental Matches:** Tug-of-war and basketball finals created electrifying excitement among spectators.\n\n**Prize Distribution & Closing Ceremony**\n\n- **Medals and Trophies:** Winners were awarded medals and certificates by the Chief Guest.\n- **Team Championship:** The Law Department clinched the overall rolling sports trophy for securing the highest cumulative points.\n- **Vote of Thanks:** The Director of Physical Education delivered the vote of thanks, praising the committee's hard work.\n\n**Conclusion**\n\nAnnual sports day fosters discipline, teamwork, and physical fitness among students, reinforcing the adage that a healthy mind resides in a healthy body.",
-      "answer_hinglish": "**Simple Summary**\n- College ke Annual Sports Day par ek formal report likhni hai.\n\n**Key Points**\n- Inauguration by Vice-Chancellor with flag hoisting and torch relay.\n- Track and field events jaise 100m race, long jump, aur tug-of-war.\n- Prizes distribution aur Law Department ka trophy jeetna.\n\n**Memory Hook**\n- Report format = Heading -> Introduction -> Events -> Prize Distribution -> Conclusion.\n\n**Exam Tip**\n- Report hamesha past tense mein likhi jaati hai aur headings ka proper use karein."
-    },
-    {
       "id": "C5",
       "section": "C",
       "marks": 20,
@@ -89,6 +91,22 @@
       "badge": "important",
       "answer_en": "**Introduction**\n\n'Justice' is a powerful social-problem play written by the prominent English dramatist John Galsworthy, first produced in 1910. The play is a scathing critique of the rigid English judicial system, prison administration, and solitary confinement of the early 20th century. Galsworthy uses his dramatic art not merely for entertainment, but as a vehicle for social reform and legal introspection.\n\n**Central Theme of the Play**\n\n* **Flaws in the Legal System**: The central theme highlights how blind adherence to rigid statutory laws without considering human sympathy leads to grave injustice.\n* **Horrors of Solitary Confinement**: Galsworthy exposes the psychological destruction caused by prolonged isolation and harsh prison conditions on minor offenders.\n* **Class Inequality**: The play illustrates the disparity in justice delivery where the rich easily escape while the poor suffer severely for minor desperate acts.\n* **Redemption vs. Punishment**: It questions whether punitive measures truly reform criminals or push them further into despair and eventual ruin.\n\n**Plot Construction and Act-wise Analysis**\n\n* **Act I**: The play opens at the office of a firm of solicitors, James & Walter How. A young clerk, William Falder, forges a cheque to forge funds to rescue Ruth Honeywill, an abused married woman whom he loves, from her violent husband.\n* **Act II**: Falder is arrested and tried in court. Despite his defense counsel pleading mitigating circumstances of emotional distress and desperation, the letter of the law prevails.\n* **Act III**: The action shifts to the prison. It depicts the brutal routine and the devastating psychological impact of solitary confinement on Falder, breaking his spirit completely.\n* **Act IV**: After release, Falder struggles to rehabilitate due to a criminal record and police surveillance. Cornered by the police again for using a forged reference, he commits suicide by jumping from a gallery, leading to the tragic climax.\n\n**Characterization and Dramatic Technique**\n\n* **William Falder**: A weak, emotional, and sympathetic protagonist more sinned against than sinning.\n* **Ruth Honeywill**: The catalyst for the plot, representing victimized womanhood.\n* **Realism**: The play employs strict social realism, mirroring real-life courtroom and prison conditions of the era.\n* **Well-Made Play Structure**: The plot progresses logically from crime to trial, imprisonment, and tragic consequence.\n\n**Landmark Impact and Legislative Reforms**\n\n* The play created such a massive public and political outcry upon its staging in 1910 that then Home Secretary Winston Churchill introduced prison reforms in the British Parliament.\n* It remains a classic text in legal literature emphasizing that justice must be tempered with mercy.\n\n**Conclusion**\n\nJohn Galsworthy's 'Justice' is a masterpiece of legal drama that transcends its time. By dissecting plot construction and moral themes, Galsworthy successfully demonstrates that strict legal justice devoid of human compassion can often result in ultimate tragedy.",
       "answer_hinglish": "**Simple Summary**\nJohn Galsworthy ka play 'Justice' (1910) British judicial system ki kamiya aur solitary confinement ke dardnak asar ko dikhata hai.\n* **Central Theme**: Kanoon ki sakhti aur human sympathy ki kami kaise ek chhote apradhi ko barbad kar deti hai.\n* **Plot Summary**: Falder naam ka clerk pyaar mein ek chheque forge karta hai, pakda jata hai, jail mein toot jata hai, aur ant mein suicide kar leta hai.\n* **Impact**: Is play ke baad British Parliament mein prison reforms aaye the.\n* **Memory Hook**: \"Falder's Crime -> Court Trial -> Prison Torment -> Tragic Suicide\".\n* **Exam Tip**: Play ke acts aur Winston Churchill ke prison reforms ka zikr zaroor karein."
+    },
+    {
+      "id": "B3",
+      "section": "B",
+      "marks": 10,
+      "question_en": "Write a letter to your friend inviting him for vacation at your place.",
+      "question_hi": "अपने मित्र को अपने यहाँ छुट्टियों में आमंत्रित करते हुए एक पत्र लिखिए।",
+      "years": [
+        2023,
+        2024,
+        2025
+      ],
+      "repeat_count": 3,
+      "badge": "high-chance",
+      "answer_en": "**Introduction**\n\nAn informal letter to a friend is a personal communication used to share experiences, invite loved ones, and maintain cordial relationships. When inviting a friend for a vacation, the tone should be warm, enthusiastic, and descriptive.\n\n**Body of the Letter**\n\n* **Sender's Address and Date**: 12, Civil Lines, Meerut, U.P. - 250001 | October 15, 2024.\n* **Salutation**: Dear Aman,\n* **Opening**: Hope this letter finds you in the best of health and spirits. It has been a long time since we last met.\n* **Invitation Details**: With the upcoming semester break, I am writing to invite you to spend a week at my place in Meerut. We plan to visit local historical sites, enjoy homemade food, and take a short trip to the nearby hills.\n* **Closing**: Looking forward to your positive reply. Convey my regards to your parents.\n* **Sign-off**: Yours affectionately, / Warmly, Rahul.",
+      "answer_hinglish": "**Simple Summary**\nApne dost ko vacation ke liye apne ghar invite karte hue ek informal letter ka format hai.\n* **Format**: Upar apni address aur date, phir \"Dear [Name]\" likhein.\n* **Content**: Lambe samay baad milne ki khushi aur vacation plans (ghoomne jana, khana peena) share karein.\n* **Closing**: \"Yours affectionately\" ke sath letter khatam karein.\n* **Memory Hook**: \"Address -> Date -> Salutation -> Invitation -> Warm Closing\".\n* **Exam Tip**: Informal letters mein polite aur friendly language ka use karein."
     },
     {
       "id": "B1",
@@ -121,19 +139,20 @@
       "answer_hinglish": "**Simple Summary:** Ye passage mahan vicharon aur intellectual freedom ke baare mein hai jo ordinary baaton se upar uthkar sochte hain.\n\n- **High Plane of Thought:** Mahan log bade aur universal vishayon par sochte hain.\n- **Intellectual Freedom:** Asli azaadi man ki vishal soch mein hai.\n- **Detachment:** Choti-moti baaton aur materialistic cheezon se upar uthna zaroori hai.\n\n**Memory Hook:** Thinkers = High Plane = Fresh Air of Freedom.\n\n**Exam Tip:** Passage ke questions ke answers hamesha text ke context ke hisaab se likhein, apne man se lambe opinions na dein."
     },
     {
-      "id": "B3",
+      "id": "B4",
       "section": "B",
       "marks": 10,
-      "question_en": "Write a letter to your friend inviting him for vacation at your place.",
-      "question_hi": "अपने मित्र को अपने यहाँ छुट्टियों में आमंत्रित करते हुए एक पत्र लिखिए।",
+      "question_en": "Write a letter to the Municipal Commissioner regarding the cleaning of public places in your city.",
+      "question_hi": "अपने शहर में सार्वजनिक स्थानों की सफाई की आवश्यकता के संबंध में नगर आयुक्त को एक पत्र लिखिए।",
       "years": [
-        2024,
-        2025
+        2023,
+        2024
       ],
       "repeat_count": 2,
       "badge": "high-chance",
-      "answer_en": "**Introduction**\n\nAn informal letter to a friend is a personal communication used to share experiences, invite loved ones, and maintain cordial relationships. When inviting a friend for a vacation, the tone should be warm, enthusiastic, and descriptive.\n\n**Body of the Letter**\n\n* **Sender's Address and Date**: 12, Civil Lines, Meerut, U.P. - 250001 | October 15, 2024.\n* **Salutation**: Dear Aman,\n* **Opening**: Hope this letter finds you in the best of health and spirits. It has been a long time since we last met.\n* **Invitation Details**: With the upcoming semester break, I am writing to invite you to spend a week at my place in Meerut. We plan to visit local historical sites, enjoy homemade food, and take a short trip to the nearby hills.\n* **Closing**: Looking forward to your positive reply. Convey my regards to your parents.\n* **Sign-off**: Yours affectionately, / Warmly, Rahul.",
-      "answer_hinglish": "**Simple Summary**\nApne dost ko vacation ke liye apne ghar invite karte hue ek informal letter ka format hai.\n* **Format**: Upar apni address aur date, phir \"Dear [Name]\" likhein.\n* **Content**: Lambe samay baad milne ki khushi aur vacation plans (ghoomne jana, khana peena) share karein.\n* **Closing**: \"Yours affectionately\" ke sath letter khatam karein.\n* **Memory Hook**: \"Address -> Date -> Salutation -> Invitation -> Warm Closing\".\n* **Exam Tip**: Informal letters mein polite aur friendly language ka use karein."
+      "answer_en": "**Formal Letter to the Municipal Commissioner**\n\nTo,\nThe Municipal Commissioner,\nMunicipal Corporation,\nMeerut, Uttar Pradesh.\n\nDate: October 24, 2024\n\nSubject: Urgent need for improved sanitation and cleaning of public places.\n\nRespected Sir/Madam,\n\nI am writing to bring to your kind attention the deteriorating state of cleanliness in our city, particularly in public parks and market areas. As a concerned citizen, I have observed that garbage collection is irregular, leading to overflowing bins and the accumulation of waste on roadsides.\n\nThese public spaces are essential for the health and recreation of residents. However, the current lack of maintenance has turned these areas into breeding grounds for mosquitoes and stray animals, posing a significant health risk to children and the elderly. The foul smell and unhygienic conditions are making it difficult for people to visit these places.\n\nUnder the constitutional mandate of Article 21, every citizen has the right to live in a clean and healthy environment. The Supreme Court in the landmark case of Ratlam Municipal Council v. Vardhichand (1980) clearly held that the municipality cannot plead lack of funds to avoid its statutory duty of maintaining public sanitation. The court emphasized that a clean environment is a fundamental right.\n\nI, therefore, request you to kindly direct the sanitation department to ensure daily cleaning of public parks and markets. Installing more dustbins and ensuring regular waste disposal would greatly improve the situation. I hope for your prompt action in this matter to restore the beauty and hygiene of our city.\n\nYours faithfully,\n\n[Your Name]\n[Your Address]\n[Contact Number]",
+      "answer_hinglish": "**Simple Summary**\nYeh letter Municipal Commissioner ko city ki safai ke liye likha gaya hai. Isme bataya gaya hai ki public places par gandagi se bimariyan phail rahi hain aur administration ko apni zimmedari nibhani chahiye.\n\n- Public places ki safai zaroori hai.\n- Garbage collection irregular hai.\n- Ratlam Municipal Council case ka reference diya gaya hai.\n- Commissioner se immediate action ki appeal ki gayi hai.\n\n**Memory Hook**\n'Clean City, Healthy Life' - Yaad rakhein ki safai hamara fundamental right hai, isliye Commissioner ko letter likhna hamara haq hai.\n\n**Exam Tip**\nLetter mein hamesha formal tone rakhein aur date/address format sahi follow karein. Case law ka zikr karne se answer ka weight badh jata hai.",
+      "explanation_hi_full": "**Detailed Explanation of the Letter**\n\nEk formal letter likhte waqt structure ka dhyan rakhna bahut zaroori hai. Section B ke liye aapko 250-300 words mein apni baat kehni hoti hai. Is letter mein humne Municipal Commissioner ko city ki safai ke liye appeal ki hai.\n\n**Legal Context and Statutory Duty**\nBharat ke Constitution ka Article 21 'Right to Life' ki baat karta hai. Supreme Court ne kai baar kaha hai ki 'Right to Life' ka matlab sirf zinda rehna nahi, balki ek 'decent' aur 'clean' environment mein rehna hai. Municipal Corporations ka yeh statutory duty hai ki woh public health aur sanitation maintain karein.\n\n**Landmark Case Law**\nIs topic ke liye 'Ratlam Municipal Council v. Vardhichand (1980)' sabse important case hai. Is case mein Supreme Court ne saaf kaha tha ki agar municipality ke paas funds ki kami hai, toh bhi woh safai karne se mana nahi kar sakti. Yeh unki primary duty hai. Agar woh aisa nahi karte, toh court unhe direction de sakti hai.\n\n**Exam Writing Tip**\n1. Hamesha 'To' aur 'Subject' se shuru karein.\n2. Body mein problem, uska effect, aur solution ka sequence rakhein.\n3. Case law ka reference dene se examiner ko pata chalta hai ki aapko law ki samajh hai. \n4. Language simple rakhein aur word limit ka dhyan rakhein. \n\nIs tarah ke letters mein hamesha 'Respected Sir/Madam' aur 'Yours faithfully' ka use karein. Yeh formal English ka standard format hai jo CCSU exams mein marks dilane mein madad karta hai."
     },
     {
       "id": "A1",
@@ -142,12 +161,13 @@
       "question_en": "Change active into passive voice.",
       "question_hi": "एक्टिव वॉइस को पैसिव वॉइस में बदलिए।",
       "years": [
+        2022,
         2023,
         2024,
         2025
       ],
-      "repeat_count": 3,
-      "badge": "high-chance",
+      "repeat_count": 4,
+      "badge": "sure-shot",
       "answer_en": "**Definition of Active and Passive Voice**\n\nVoice is the form of a verb that indicates whether the subject of a sentence performs the action (Active Voice) or receives the action (Passive Voice).\n\n**Rules for Conversion**\n- **Subject-Object Interchange**: The object of the active sentence becomes the subject of the passive sentence.\n- **Verb Form**: Always use the third form of the main verb (V3) preceded by an appropriate form of 'to be'.\n\n**Conclusion**\nPassive voice is frequently used in legal documents when the focus is on the action or the victim rather than the doer.",
       "answer_hinglish": "**Simple Summary**: Jab subject kaam kare toh Active Voice, aur jab subject par kaam ho toh Passive Voice.\n- **Interchange**: Active ka object passive ka subject ban jata hai.\n- **Verb Form**: Hamesha V3 (third form of verb) ka use hota hai.\n**Memory Hook**: Object becomes Subject, and V3 is a must.\n**Exam Tip**: Tense ka dhyan rakhte hue 'is/am/are/was/were' ke sath V3 lagayein."
     },
@@ -158,14 +178,32 @@
       "question_en": "Change the narration of the following sentences.",
       "question_hi": "निम्नलिखित वाक्यों के नरेशन (Narration) बदलिए।",
       "years": [
+        2022,
         2023,
         2024,
         2025
       ],
-      "repeat_count": 3,
-      "badge": "high-chance",
+      "repeat_count": 4,
+      "badge": "sure-shot",
       "answer_en": "**Definition of Narration (Direct and Indirect Speech)**\n\nNarration involves reporting the words of a speaker either by quoting the exact words (Direct Speech) or by reporting the substance without quoting the exact words (Indirect Speech).\n\n**Key Rules for Transformation**\n- **Tense Shift**: Present tenses shift into corresponding past tenses when the reporting verb is in the past tense.\n- **Pronoun Change**: Pronouns of the direct speech change according to the subject and object of the reporting verb.\n\n**Conclusion**\nCorrect transformation of narration is vital for precise reporting in legal depositions and witness accounts.",
       "answer_hinglish": "**Simple Summary**: Kisi ki baat ko khud ke shabdo me kehna (Indirect) ya exact kehna (Direct) Narration kehlata hai.\n- **Tense Change**: Agar reporting verb past me hai, toh andar ka tense bhi past me badal jayega.\n- **Pronouns**: Subject aur object ke hisaab se pronouns (he, she, I, you) change hote hain.\n**Memory Hook**: Direct means exact quotes; Indirect means reported meaning.\n**Exam Tip**: Reporting verb ka tense zaroor check karein ki wo present/future me hai ya past me."
+    },
+    {
+      "id": "A4",
+      "section": "A",
+      "marks": 4,
+      "question_en": "Fill in the blanks with the correct prepositions.",
+      "question_hi": "रिक्त स्थानों में सही प्रीपोज़ीशन (prepositions) भरिए।",
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "repeat_count": 4,
+      "badge": "sure-shot",
+      "answer_en": "**Definition of Prepositions**\n\nA preposition is a word used to link nouns, pronouns, or phrases to other words within a sentence. They show spatial, temporal, or logical relationships between various elements.\n\n**Common Rules for Prepositions**\n- **In/On/At**: 'In' is used for enclosed spaces and months/years; 'On' is used for surfaces and days; 'At' is used for specific points and times.\n- **To/For**: 'To' indicates movement or direction towards a destination; 'For' indicates purpose or intended recipient.\n\n**Conclusion**\nMastering prepositions ensures accuracy in legal drafting and professional communication.",
+      "answer_hinglish": "**Simple Summary**: Prepositions batate hain ki ek word ka doosre word se kya relation hai (jaise place ya time ke terms me).\n- **In/On/At**: 'In' bade areas ya months ke liye, 'On' din ya surfaces ke liye, aur 'At' exact time ke liye use hota hai.\n- **To/For**: Direction ke liye 'To' aur purpose ke liye 'For' lagate hain.\n**Memory Hook**: Preposition = Position batane wala shabd.\n**Exam Tip**: Fill-in-the-blank questions me context ke hisaab se correct preposition choose karein."
     },
     {
       "id": "A3",
@@ -182,22 +220,6 @@
       "badge": "high-chance",
       "answer_en": "**Definition of Adjectives and Adverbs**\n\nAdjectives are words that qualify or describe nouns and pronouns by providing more details about their quality, quantity, or state. Adverbs are words that modify verbs, adjectives, or other adverbs by indicating manner, time, place, or degree.\n\n* **Adjective Form:** Describes a person, place, or thing (e.g., 'She is a *quick* learner').\n* **Adverb Form:** Describes how an action is performed (e.g., 'She learns *quickly*').\n* **Usage Distinction:** Adjectives answer questions like 'What kind?', while adverbs answer 'How?', 'When?', or 'Where?'.\n\n**Conclusion:** Understanding the distinction between adjectives and adverbs is fundamental for precise legal drafting and clear communication.",
       "answer_hinglish": "**Simple Summary:** Adjective kisi noun ya pronoun ki विशेषता (quality) batata hai, aur adverb kisi verb, adjective ya doosre adverb ki विशेषता batata hai.\n\n* **Adjective:** Noun ko describe karta hai (jaise: 'fast car').\n* **Adverb:** Verb ya action ko describe karta hai (jaise: 'runs fast').\n* **Key Rule:** Adjective noun ke saath lagta hai, adverb action ke manner ko dikhata hai.\n\n**Memory Hook:** Ad-Junk-Noun (Adjective = Noun modifier) aur Add-Verb (Adverb = Verb modifier).\n\n**Exam Tip:** Fill-in-the-blanks mein sentence ka structure dekhein; agar verb ki विशेषता batani ho toh adverb (-ly form) bharein."
-    },
-    {
-      "id": "A4",
-      "section": "A",
-      "marks": 4,
-      "question_en": "Fill in the blanks with the correct prepositions.",
-      "question_hi": "रिक्त स्थानों में सही प्रीपोज़ीशन (prepositions) भरिए।",
-      "years": [
-        2023,
-        2024,
-        2025
-      ],
-      "repeat_count": 3,
-      "badge": "high-chance",
-      "answer_en": "**Definition of Prepositions**\n\nA preposition is a word used to link nouns, pronouns, or phrases to other words within a sentence. They show spatial, temporal, or logical relationships between various elements.\n\n**Common Rules for Prepositions**\n- **In/On/At**: 'In' is used for enclosed spaces and months/years; 'On' is used for surfaces and days; 'At' is used for specific points and times.\n- **To/For**: 'To' indicates movement or direction towards a destination; 'For' indicates purpose or intended recipient.\n\n**Conclusion**\nMastering prepositions ensures accuracy in legal drafting and professional communication.",
-      "answer_hinglish": "**Simple Summary**: Prepositions batate hain ki ek word ka doosre word se kya relation hai (jaise place ya time ke terms me).\n- **In/On/At**: 'In' bade areas ya months ke liye, 'On' din ya surfaces ke liye, aur 'At' exact time ke liye use hota hai.\n- **To/For**: Direction ke liye 'To' aur purpose ke liye 'For' lagate hain.\n**Memory Hook**: Preposition = Position batane wala shabd.\n**Exam Tip**: Fill-in-the-blank questions me context ke hisaab se correct preposition choose karein."
     },
     {
       "id": "A5",

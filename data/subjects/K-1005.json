@@ -15,6 +15,23 @@
   "status": "Auto-Processed via Gemini 2.5 Flash",
   "questions": [
     {
+      "id": "C3",
+      "section": "C",
+      "marks": 20,
+      "question_en": "What do you understand by a Contingent Contract? Discuss the legal rules relating to enforcement of contingent contracts.",
+      "question_hi": "आकस्मिकताश्रित (समाश्रित) संविदा से आप क्या समझते हैं? ऐसी संविदाओं के प्रवर्तन से संबंधित नियमों की विवेचना कीजिए।",
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "repeat_count": 4,
+      "badge": "sure-shot",
+      "answer_en": "**Introduction** A contingent contract is a contract to do or not to do something, if some event, collateral to such contract, does or does not happen (Section 31). **Legal Rules for Enforcement** 1. Enforcement of contracts contingent on an event happening: These can be enforced only when the event occurs (Section 32). 2. Enforcement of contracts contingent on an event not happening: These can be enforced when the happening of that event becomes impossible (Section 33). 3. When event on which contract is contingent to be deemed impossible: If the future event is the conduct of a living person, it is impossible if that person does anything to make it so (Section 34). 4. Contracts contingent on specified event happening within fixed time: These become void if the time expires or the event becomes impossible (Section 35). **Landmark Case Laws** In *Chandulal Harjivandas v. CIT*, the court clarified that the event must be collateral to the contract, not a part of the consideration. **Conclusion** Contingent contracts depend on uncertain future events. Their validity and enforcement are strictly governed by the timing and possibility of the occurrence of the specified event.",
+      "answer_hinglish": "Simple Summary: Contingent contract matlab 'agar-magar' wali contract. Agar ye hua toh main ye karunga. Points: 1. Event hona zaroori hai (Section 32). 2. Event na hona (Section 33). 3. Time limit ka dhyan rakhna (Section 35). 4. Event collateral hona chahiye. Memory Hook: 'C-E-T' (Collateral, Event, Time). Exam Tip: Section 31 se 36 tak ka reference dena aur yaad rakhna ki event 'uncertain' hona chahiye."
+    },
+    {
       "id": "C1",
       "section": "C",
       "marks": 20,
@@ -47,22 +64,6 @@
       "answer_hinglish": "Simple Summary: Contract toote toh nuksan ki bharpai (damages) milti hai. Points: 1. Ordinary damages (jo natural loss ho). 2. Special damages (agar pehle se pata ho). 3. Loss kam karne ki duty (mitigation). 4. Penalty nahi, sirf compensation. Memory Hook: 'H-M-L' (Hadley rule, Mitigation, Liquidated damages). Exam Tip: Hadley v. Baxendale case ka naam aur principle zaroor mention karna, ye damages ka foundation hai."
     },
     {
-      "id": "C3",
-      "section": "C",
-      "marks": 20,
-      "question_en": "What do you understand by a Contingent Contract? Discuss the legal rules relating to enforcement of contingent contracts.",
-      "question_hi": "आकस्मिकताश्रित (समाश्रित) संविदा से आप क्या समझते हैं? ऐसी संविदाओं के प्रवर्तन से संबंधित नियमों की विवेचना कीजिए।",
-      "years": [
-        2022,
-        2023,
-        2025
-      ],
-      "repeat_count": 3,
-      "badge": "high-chance",
-      "answer_en": "**Introduction** A contingent contract is a contract to do or not to do something, if some event, collateral to such contract, does or does not happen (Section 31). **Legal Rules for Enforcement** 1. Enforcement of contracts contingent on an event happening: These can be enforced only when the event occurs (Section 32). 2. Enforcement of contracts contingent on an event not happening: These can be enforced when the happening of that event becomes impossible (Section 33). 3. When event on which contract is contingent to be deemed impossible: If the future event is the conduct of a living person, it is impossible if that person does anything to make it so (Section 34). 4. Contracts contingent on specified event happening within fixed time: These become void if the time expires or the event becomes impossible (Section 35). **Landmark Case Laws** In *Chandulal Harjivandas v. CIT*, the court clarified that the event must be collateral to the contract, not a part of the consideration. **Conclusion** Contingent contracts depend on uncertain future events. Their validity and enforcement are strictly governed by the timing and possibility of the occurrence of the specified event.",
-      "answer_hinglish": "Simple Summary: Contingent contract matlab 'agar-magar' wali contract. Agar ye hua toh main ye karunga. Points: 1. Event hona zaroori hai (Section 32). 2. Event na hona (Section 33). 3. Time limit ka dhyan rakhna (Section 35). 4. Event collateral hona chahiye. Memory Hook: 'C-E-T' (Collateral, Event, Time). Exam Tip: Section 31 se 36 tak ka reference dena aur yaad rakhna ki event 'uncertain' hona chahiye."
-    },
-    {
       "id": "C4",
       "section": "C",
       "marks": 20,
@@ -86,9 +87,10 @@
       "question_hi": "अवयस्क के संविदात्मक दायित्व की विवेचना कीजिए। क्या एक व्यक्ति वयस्क होने पर अवयस्कता में किए गए करार का अनुसमर्थन कर सकता है?",
       "years": [
         2023,
+        2024,
         2025
       ],
-      "repeat_count": 2,
+      "repeat_count": 3,
       "badge": "high-chance",
       "answer_en": "**Introduction** Under the Indian Contract Act, 1872, a minor (a person under 18 years) is incompetent to contract. Any agreement with a minor is void ab initio. **Contractual Liability of a Minor** 1. Void Agreement: An agreement with a minor is a nullity from the beginning. 2. No Estoppel: A minor is not estopped from pleading minority even if they misrepresented their age. 3. Liability for Necessaries: Under Section 68, if a minor is supplied with necessaries, the supplier is entitled to reimbursement from the minor's property, not personal liability. 4. No Specific Performance: Courts will not grant specific performance against a minor. **Ratification** A minor cannot ratify an agreement upon attaining majority because a void agreement cannot be validated. A new contract is required after attaining the age of majority. **Landmark Case Law** Mohori Bibee v. Dharmodas Ghose (1903) is the leading authority establishing that a minor's agreement is void ab initio. **Conclusion** The law protects minors from their own immaturity. Since the agreement is void, there is no legal obligation to perform, and ratification is legally impossible.",
       "answer_hinglish": "Simple Summary: Minor ke saath contract 'Void Ab Initio' (shuru se hi null) hota hai. Minor ki koi personal liability nahi hoti. Key points: 1. Minor ka agreement void hai. 2. Section 68: Sirf 'necessaries' (roti, kapda, makaan) ke liye minor ki property liable ho sakti hai. 3. Ratification: Minor hone par kiya gaya agreement bada hone par valid nahi ho sakta. Memory Hook: 'Minor = Void'. Exam Tip: Mohori Bibee case ka naam zaroor likhna, ye answer ki jaan hai."
@@ -101,9 +103,10 @@
       "question_hi": "भारतीय संविदा अधिनियम में वर्णित अर्ध-संविदात्मक दायित्वों (धारा 68 से 72) से संबंधित उपबंधों की विवेचना कीजिए।",
       "years": [
         2022,
+        2023,
         2025
       ],
-      "repeat_count": 2,
+      "repeat_count": 3,
       "badge": "high-chance",
       "answer_en": "**Introduction** Quasi-contracts are not real contracts but are based on the principle of 'Unjust Enrichment' (Nemo debet locupletari ex aliena jactura). The law creates an obligation similar to a contract to prevent one party from gaining an unfair advantage. **Provisions (Sections 68-72)** 1. Section 68: Claim for necessaries supplied to a person incapable of contracting (e.g., a minor or lunatic). 2. Section 69: Reimbursement of money paid by one person on behalf of another who is bound to pay. 3. Section 70: Obligation of a person enjoying the benefit of a non-gratuitous act. 4. Section 71: Responsibility of a finder of goods (bailee). 5. Section 72: Liability of a person to whom money is paid or thing delivered by mistake or under coercion. **Nature of Obligation** These are legal obligations imposed by law, not by the consent of parties. The remedy is usually a claim for damages or restitution. **Conclusion** Quasi-contracts ensure justice by preventing unjust enrichment. They fill the gap where no formal contract exists but equity demands compensation.",
       "answer_hinglish": "Simple Summary: Quasi-contract asli contract nahi hote, ye law banata hai taaki kisi ka unfair fayda na ho (Unjust Enrichment). Key points: 1. Section 68: Necessaries ka paisa wapas lena. 2. Section 69: Kisi aur ka bill pay karna. 3. Section 70: Free mein service ka fayda uthana. 4. Section 71: Khoyi hui cheez milna (Finder of goods). 5. Section 72: Galti se paisa transfer hona. Memory Hook: 'N-R-B-F-M' (Necessaries, Reimbursement, Benefit, Finder, Mistake). Exam Tip: 'Unjust Enrichment' term zaroor use karna."
@@ -134,10 +137,11 @@
       "years": [
         2022,
         2023,
+        2024,
         2025
       ],
-      "repeat_count": 3,
-      "badge": "high-chance",
+      "repeat_count": 4,
+      "badge": "sure-shot",
       "answer_en": "Introduction: Under Section 25 of the Indian Contract Act, 1872, the general rule is that an agreement made without consideration is void ('nudum pactum'). However, Section 25 provides specific exceptions where such agreements are valid and enforceable. **1. Natural Love and Affection (Sec 25(1)):** An agreement is valid if it is expressed in writing, registered under the law, and made on account of natural love and affection between parties standing in a near relation to each other (e.g., Rajlukhy Dabee v. Bhootnath Mookerjee). **2. Voluntary Compensation (Sec 25(2)):** A promise to compensate wholly or in part a person who has already voluntarily done something for the promisor is enforceable. **3. Time-Barred Debt (Sec 25(3)):** A written and signed promise by a debtor to pay a debt barred by the law of limitation is valid. **4. Completed Gifts (Sec 25 Explanation 1):** The rule does not affect the validity of any gift actually made between donors and donees. **5. Agency (Sec 185):** No consideration is necessary to create an agency. Conclusion: While consideration is fundamental to form a valid contract, Section 25 ensures justice and protects genuine moral obligations and familial commitments through its statutory exceptions.",
       "answer_hinglish": "Simple Summary: General rule ye hai ki bina consideration (paisa ya badle ki cheez) ke contract void hota hai, lekin Section 25 ke andar kuch khaas exceptions hain jahan bina consideration ke bhi agreement valid mana jata hai. - 1. Natural Love & Affection: Agar family ke log paas ke relation mein hain, agreement written aur registered hai, toh pyar-mohabbat mein kiya gaya wada valid hai. - 2. Voluntary Services: Agar kisi ne aapke liye bina bole pehle kuch kiya aur aap baad mein use pay karne ka wada karte hain, toh wo valid hai. - 3. Time-Barred Debt: Agar purana udhaar jo time nikalne ki wajah se court mein nahi manga ja sakta tha, use dene ka written promise kiya jaye toh contract valid hai. Memory Hook: Yaad rakho 'Love, Past Help, Old Debt, Gifts, aur Agency' ke liye consideration zaroori nahi hai. Exam Tip: Section 25 zaroor likhein aur Rajlukhy Dabee case ka reference dein."
     },

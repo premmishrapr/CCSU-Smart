@@ -84,9 +84,10 @@
       "question_hi": "अपराधशास्त्र के विभिन्न सम्प्रदायों की विवेचना कीजिए, विशेषकर शास्त्रीय एवं समाजशास्त्रीय सम्प्रदाय के सन्दर्भ में।",
       "years": [
         2021,
-        2022
+        2022,
+        2024
       ],
-      "repeat_count": 2,
+      "repeat_count": 3,
       "badge": "high-chance",
       "answer_en": "**Introduction** Criminology schools explain the 'why' behind criminal behavior. These schools provide the theoretical foundation for understanding crime. **Classical School** Founded by Cesare Beccaria, it posits that humans have free will and choose crime based on a cost-benefit analysis. It advocates for proportionate punishment. **Sociological School** This school argues that crime is a product of social environment, poverty, and lack of opportunity. It emphasizes social reform over individual punishment. **Positive School** Led by Lombroso, it focuses on biological and psychological factors, suggesting that criminals are 'born' rather than 'made'. **Eclectic School** This school combines elements from all other schools, acknowledging that crime is a result of multiple factors including biological, social, and psychological. **Landmark Perspectives** The Sociological school is highly relevant in modern Indian jurisprudence, focusing on socio-economic factors behind crimes like theft or robbery under Section 303 BNS (formerly Section 379 IPC). **Conclusion** While the Classical school provides the basis for legal punishment, the Sociological school provides the basis for social policy and crime prevention.",
       "answer_hinglish": "Criminology ke schools crime ke karan batate hain. Points: 1. Classical: Free will aur cost-benefit analysis. 2. Sociological: Society aur environment zimmedar hai. 3. Positive: Biological factors (born criminal). 4. Eclectic: Sabka mix. Memory Hook: 'C-S-P-E' (Classical, Sociological, Positive, Eclectic). Exam Tip: Classical school mein Beccaria ka naam aur Sociological mein social factors zaroor likhein."
@@ -139,6 +140,22 @@
       "answer_hinglish": "Simple Summary: Punishment wo penalty hai jo state crime karne wale ko deti hai. Points: 1. Sirf court hi punishment de sakta hai. 2. Crime ka proof hona zaroori hai (e.g., BNS/IPC ke under). 3. Punishment crime ke level ke hisaab se honi chahiye. Memory Hook: 'Authority + Offense + Proportionality'. Exam Tip: Punishment ke 4 main theories (Deterrent, Retributive, Preventive, Reformative) ka zaroor mention karein."
     },
     {
+      "id": "B4",
+      "section": "B",
+      "marks": 10,
+      "question_en": "What are the problems of Indian prisons and prison reforms?",
+      "question_hi": "भारतीय जेलों की समस्याएं और जेल सुधार क्या हैं?",
+      "years": [
+        2021,
+        2024
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Introduction**\nIndian prisons face significant challenges that hinder the rehabilitation of inmates. Despite the constitutional mandate for humane treatment, the system struggles with systemic issues that often turn prisons into centers of criminality rather than correction.\n\n**Major Problems in Indian Prisons**\n- Overcrowding: Most Indian jails operate far beyond their capacity, leading to poor sanitation and health issues.\n- Under-trial Prisoners: A large percentage of inmates are under-trials who have not been convicted, often spending years in jail for minor offenses.\n- Lack of Rehabilitation: Prisons often lack vocational training, mental health support, and education, failing to prepare inmates for reintegration into society.\n- Custodial Violence: Reports of torture and custodial deaths remain a persistent concern, violating the fundamental rights of prisoners.\n\n**Prison Reforms and Judicial Intervention**\nPrison reforms are essential to uphold the dignity of individuals. The Supreme Court has played a vital role in this area. In the landmark case of Sunil Batra v. Delhi Administration (1978), the Court held that prisoners do not lose their fundamental rights upon incarceration. The Court emphasized that solitary confinement and bar fetters should only be used in exceptional circumstances.\n\n**Conclusion**\nTo improve the system, the government must focus on the implementation of the Model Prison Manual. Reforms should prioritize the separation of under-trials from convicts, improvement of legal aid services, and the introduction of modern correctional programs. The focus must shift from purely retributive punishment to restorative justice, ensuring that prisons serve as places of reform rather than mere warehouses for human beings.",
+      "answer_hinglish": "**Simple Summary**\nIndian prisons mein overcrowding aur under-trials ki badi problem hai. Prison reforms ka maqsad prisoners ko sudharna hai, na ki sirf saza dena.\n\n- Overcrowding: Capacity se zyada prisoners.\n- Under-trials: Bina conviction ke lambe samay tak jail mein rehna.\n- Rights: Prisoners ke paas bhi basic human rights hote hain.\n- Reforms: Vocational training aur legal aid zaroori hai.\n\n**Memory Hook**\n'O-U-R' (Overcrowding, Under-trials, Rehabilitation).\n\n**Exam Tip**\nSunil Batra case zaroor mention karein, ye prison rights ka sabse important case hai.",
+      "explanation_hi_full": "**Indian Prisons: Samasya aur Sudhar**\nBharat mein prison system ka mukhya uddeshya 'Reformative Theory' hai, lekin reality mein jails overcrowding aur lack of resources se jujh rahi hain. Prison Act, 1894 aaj bhi primary law hai, lekin Supreme Court ne samay-samay par ismein sudhar ki baat kahi hai.\n\n**Mukhya Samasyaein**\n1. Overcrowding: Jails ki capacity se kahin zyada prisoners rakhe ja rahe hain, jisse hygiene aur health ki serious problem hoti hai.\n2. Under-trials: CrPC Section 436A (BNSS Section 481) ke bawajood, bahut se log apni maximum sentence ka aadha hissa bina trial ke hi kaat lete hain.\n3. Human Rights Violation: Custodial violence aur torture prisoners ke Article 21 (Right to Life and Liberty) ka ullanghan hai.\n\n**Landmark Case Law**\nSunil Batra v. Delhi Administration (1978) mein Supreme Court ne clear kiya ki 'Prisoner is a person'. Court ne kaha ki jail mein kisi bhi tarah ka inhuman treatment, jaise ki unnecessary solitary confinement ya bar fetters, illegal hai. Is case ne prisoners ke fundamental rights ko protect kiya.\n\n**Prison Reforms**\n- Legal Aid: Article 39A ke tehat har prisoner ko free legal aid milni chahiye taaki wo apna case lad sakein.\n- Vocational Training: Prisoners ko skill-based training di jani chahiye taaki release ke baad wo society mein settle ho sakein.\n- Model Prison Manual: Government ko is manual ko strictly implement karna chahiye taaki jail administration mein transparency aaye.\n\n**Exam Writing Tip**\nAnswer likhte waqt 'Sunil Batra' case aur 'Article 21' ka zikr zaroor karein. Points mein answer likhne se marks zyada milte hain. Conclusion mein 'Restorative Justice' ka concept zaroor likhein."
+    },
+    {
       "id": "A1",
       "section": "A",
       "marks": 4,
@@ -153,6 +170,22 @@
       "badge": "high-chance",
       "answer_en": "**Definition of Criminology** Criminology is the scientific study of crime, criminals, criminal behavior, and the efforts of society to prevent and control crime. It encompasses the study of the causes of crime and the effectiveness of the penal system. **Key Aspects** 1. Analysis of criminal behavior patterns. 2. Evaluation of the justice system, including police and courts. 3. Study of victimology and social impact. Criminology is an interdisciplinary field combining sociology, psychology, and law to understand why individuals violate the law.",
       "answer_hinglish": "Simple Summary: Criminology crime aur criminal ke dimag ko samajhne ki science hai. Points: 1. Crime kyun hota hai? 2. Criminals ka behavior kaisa hota hai? 3. Crime ko kaise roka jaye? Conclusion: Ye sociology aur law ka mix hai jo crime ko root se samajhta hai."
+    },
+    {
+      "id": "A4",
+      "section": "A",
+      "marks": 4,
+      "question_en": "Define Economic Crime.",
+      "question_hi": "आर्थिक अपराध को परिभाषित कीजिए।",
+      "years": [
+        2021,
+        2022,
+        2024
+      ],
+      "repeat_count": 3,
+      "badge": "high-chance",
+      "answer_en": "**Socio-Economic Crime (White-Collar Crime)**\n\nSocio-economic crimes refer to illegal acts committed by persons of upper socio-economic status during the course of their occupation, violating public trust and causing widespread financial damage to society. In India, key legislations such as the Prevention of Corruption Act, 1988, and the Companies Act, 2013, specifically target these offenses.\n\n* **Nature of Offense:** Unlike traditional crimes motivated by passion or poverty, these crimes are driven by greed, stealth, and professional expertise, often leaving no direct individual complainant.\n* **Impact:** They inflict severe harm on the national economy, public health, and governmental integrity, eroding the moral fabric of society.\n* **Landmark Case:** In *State of Gujarat v. Mohanlal Jitamalji Porwal (1987)*, the Supreme Court emphasized that economic offenses are committed with cool calculation and deliberate design, posing a grave threat to the economic fabric of the nation.\n\n**Conclusion:** Socio-economic crimes are grave threats that require stringent legislative frameworks and specialized judicial mechanisms rather than conventional penal treatment.",
+      "answer_hinglish": "**Simple Summary:**\nSocio-economic crimes wo illegal acts hote hain jo amtor par high-status ya professional log (jaise businessmen, bankers, ya bureaucrats) apni job ya business ke dauran karte hain. Inka maqsad greed (lalach) hota hai aur inmein physical violence nahi balki financial fraud hota hai.\n\n**Key Points:**\n* Yeh crimes 'White-Collar Crimes' kehlate hain kyunki yeh padhe-likhe aur amir logon dwara kiye jaate hain.\n* Inka koi ek single victim nahi hota, balki poori society aur desh ki economy suffer karti hai.\n* Inhe pakadna mushkil hota hai kyunki yeh specialized knowledge aur fake records ke peeche chupaye jaate hain.\n\n**Memory Hook:**\nSocho ki 'Suit-boot wala chor' jo bank ya company se paisa uda kar bhaag jaye — woh socio-economic criminal hai.\n\n**Exam Tip:**\nExam mein 'White-collar crime' term zaroor use karein aur *State of Gujarat v. Mohanlal Jitamalji Porwal* case ka reference dein taaki examiner impress ho."
     },
     {
       "id": "A2",
@@ -183,21 +216,6 @@
       "badge": "high-chance",
       "answer_en": "Parole is a conditional release of a convicted prisoner before the completion of their full sentence, allowing them to serve the remaining term outside prison under the supervision of a designated officer. Rooted in the reformative theory of punishment, it aims to facilitate the inmate's rehabilitation and successful reintegration into society.\n\nKey aspects of parole include:\n\n1. Legal Framework: Governed primarily by the Prisons Act, 1894, and specific state prison manual rules, which prescribe eligibility criteria based on good conduct and the nature of the crime.\n2. Conditions of Release: The prisoner must adhere to strict guidelines, such as reporting regularly to authorities, maintaining peaceful behavior, and staying within a specified jurisdiction.\n3. Revocation: Parole is a privilege, not a right; any violation of its conditions results in immediate cancellation and return to custody to serve the remainder of the sentence.\n\nIn conclusion, parole serves as a vital correctional tool that balances institutional discipline with humanitarian rehabilitation.",
       "answer_hinglish": "**Simple Summary**\n\nImagine kisi prisoner ne jail mein achha behavior dikhaya aur apni saza ka bada hissa kaat liya, toh use thode time ke liye shartiya (conditional) taur par bahar bheja jaata hai—taki wo family se jud sake aur samaj me wapas fit ho sake. Isi temporary release ko Parole kehte hain.\n\n**Key Points**\n\n- Ye ek privilege hai, fundamental right nahi. Agar rules tode toh wapas jail.\n- Good conduct aur rehabilitation iska main base hota hai.\n- State prison manuals aur Prisons Act ke rules ke mutabiq yeh diya jata hai.\n- Release ke baad ek parole officer ke under reporting karni padti hai.\n\n**Memory Hook**\n\nP se Prisoner, P se Parole, aur P se Privilege! Jaise mobile ka trial version milta hai, waise hi jail se bahar aane ka trial version hai parole.\n\n**Exam Tip**\n\nJab bhi 4-number me ye question aaye, ise 'Reformative Theory of Punishment' se zaroor link karna. Ek chhota sa point likh dena ki parole right nahi balki privilege hai, full marks pakke!"
-    },
-    {
-      "id": "A4",
-      "section": "A",
-      "marks": 4,
-      "question_en": "Define Economic Crime.",
-      "question_hi": "आर्थिक अपराध को परिभाषित कीजिए।",
-      "years": [
-        2021,
-        2022
-      ],
-      "repeat_count": 2,
-      "badge": "high-chance",
-      "answer_en": "**Socio-Economic Crime (White-Collar Crime)**\n\nSocio-economic crimes refer to illegal acts committed by persons of upper socio-economic status during the course of their occupation, violating public trust and causing widespread financial damage to society. In India, key legislations such as the Prevention of Corruption Act, 1988, and the Companies Act, 2013, specifically target these offenses.\n\n* **Nature of Offense:** Unlike traditional crimes motivated by passion or poverty, these crimes are driven by greed, stealth, and professional expertise, often leaving no direct individual complainant.\n* **Impact:** They inflict severe harm on the national economy, public health, and governmental integrity, eroding the moral fabric of society.\n* **Landmark Case:** In *State of Gujarat v. Mohanlal Jitamalji Porwal (1987)*, the Supreme Court emphasized that economic offenses are committed with cool calculation and deliberate design, posing a grave threat to the economic fabric of the nation.\n\n**Conclusion:** Socio-economic crimes are grave threats that require stringent legislative frameworks and specialized judicial mechanisms rather than conventional penal treatment.",
-      "answer_hinglish": "**Simple Summary:**\nSocio-economic crimes wo illegal acts hote hain jo amtor par high-status ya professional log (jaise businessmen, bankers, ya bureaucrats) apni job ya business ke dauran karte hain. Inka maqsad greed (lalach) hota hai aur inmein physical violence nahi balki financial fraud hota hai.\n\n**Key Points:**\n* Yeh crimes 'White-Collar Crimes' kehlate hain kyunki yeh padhe-likhe aur amir logon dwara kiye jaate hain.\n* Inka koi ek single victim nahi hota, balki poori society aur desh ki economy suffer karti hai.\n* Inhe pakadna mushkil hota hai kyunki yeh specialized knowledge aur fake records ke peeche chupaye jaate hain.\n\n**Memory Hook:**\nSocho ki 'Suit-boot wala chor' jo bank ya company se paisa uda kar bhaag jaye — woh socio-economic criminal hai.\n\n**Exam Tip:**\nExam mein 'White-collar crime' term zaroor use karein aur *State of Gujarat v. Mohanlal Jitamalji Porwal* case ka reference dein taaki examiner impress ho."
     },
     {
       "id": "A5",

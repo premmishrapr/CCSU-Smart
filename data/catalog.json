@@ -1,6 +1,6 @@
 {
   "university": "Chaudhary Charan Singh University (CCSU), Meerut",
-  "generated_at": "2026-12-27",
+  "generated_at": "2026-12-30",
   "courses": [
     {
       "id": "BALLB",
@@ -49,7 +49,7 @@
         2024,
         2025
       ],
-      "question_count": 13,
+      "question_count": 14,
       "data_file": "data/subjects/BL-1001.json",
       "aliases": [
         "101-BCL-1001",
@@ -77,7 +77,7 @@
         2023,
         2025
       ],
-      "question_count": 14,
+      "question_count": 16,
       "data_file": "data/subjects/BL-1002.json",
       "aliases": [
         "NS-3345",
@@ -99,7 +99,7 @@
         2022,
         2025
       ],
-      "question_count": 15,
+      "question_count": 19,
       "data_file": "data/subjects/BL-1003.json",
       "aliases": [
         "103",
@@ -123,7 +123,7 @@
         2024,
         2025
       ],
-      "question_count": 12,
+      "question_count": 13,
       "data_file": "data/subjects/BL-1004.json",
       "aliases": [
         "NS-3347",
@@ -145,7 +145,7 @@
         2022,
         2025
       ],
-      "question_count": 14,
+      "question_count": 16,
       "data_file": "data/subjects/BL-1005.json",
       "aliases": [
         "NS-3348",
@@ -189,7 +189,7 @@
         2025,
         2026
       ],
-      "question_count": 14,
+      "question_count": 15,
       "data_file": "data/subjects/BL-2002.json",
       "aliases": [
         "NS-3350",
@@ -213,7 +213,7 @@
         2024,
         2025
       ],
-      "question_count": 13,
+      "question_count": 15,
       "data_file": "data/subjects/BL-2003.json",
       "aliases": [
         "NP-3351",
@@ -239,7 +239,7 @@
         2025,
         2026
       ],
-      "question_count": 14,
+      "question_count": 15,
       "data_file": "data/subjects/BL-2004.json",
       "aliases": [
         "NS-3352",
@@ -263,7 +263,7 @@
         2025,
         2026
       ],
-      "question_count": 14,
+      "question_count": 16,
       "data_file": "data/subjects/BL-2005.json",
       "aliases": [
         "205",
@@ -331,7 +331,7 @@
         2024,
         2025
       ],
-      "question_count": 13,
+      "question_count": 15,
       "data_file": "data/subjects/BL-3004.json",
       "aliases": [
         "304-BCL3004",
@@ -358,7 +358,7 @@
         2024,
         2025
       ],
-      "question_count": 13,
+      "question_count": 17,
       "data_file": "data/subjects/BL-3005.json",
       "aliases": [
         "305-BCL-3005",
@@ -386,7 +386,7 @@
         2024,
         2025
       ],
-      "question_count": 13,
+      "question_count": 14,
       "data_file": "data/subjects/BL-3006.json",
       "aliases": [
         "NP-3401",
@@ -436,7 +436,7 @@
         2025,
         2026
       ],
-      "question_count": 15,
+      "question_count": 23,
       "data_file": "data/subjects/BL-4002A.json",
       "aliases": [
         "NS-3437",
@@ -461,7 +461,7 @@
         2025,
         2026
       ],
-      "question_count": 15,
+      "question_count": 17,
       "data_file": "data/subjects/BL-4003.json",
       "aliases": [
         "NS-3438",
@@ -483,7 +483,7 @@
         2025,
         2026
       ],
-      "question_count": 13,
+      "question_count": 15,
       "data_file": "data/subjects/BL-4004.json",
       "aliases": [
         "404",
@@ -528,7 +528,7 @@
         2025,
         2026
       ],
-      "question_count": 14,
+      "question_count": 15,
       "data_file": "data/subjects/BL-5002.json",
       "aliases": [
         "502",
@@ -550,7 +550,7 @@
         2024,
         2025
       ],
-      "question_count": 13,
+      "question_count": 15,
       "data_file": "data/subjects/BL-5003.json",
       "aliases": [
         "503",
@@ -619,7 +619,7 @@
         2024,
         2025
       ],
-      "question_count": 13,
+      "question_count": 14,
       "data_file": "data/subjects/BL-5006.json",
       "display_code": "BL-5006 / BL-5001",
       "aliases": [
@@ -658,7 +658,7 @@
         2025,
         2026
       ],
-      "question_count": 13,
+      "question_count": 14,
       "data_file": "data/subjects/BL-6001.json",
       "aliases": [
         "IPC",
@@ -693,7 +693,7 @@
         2025,
         2026
       ],
-      "question_count": 14,
+      "question_count": 16,
       "data_file": "data/subjects/BL-6002.json",
       "aliases": [
         "602",
@@ -718,7 +718,7 @@
         2024,
         2025
       ],
-      "question_count": 13,
+      "question_count": 14,
       "data_file": "data/subjects/BL-6003.json",
       "aliases": [
         "NS-3448",
@@ -743,7 +743,7 @@
         2023,
         2024
       ],
-      "question_count": 13,
+      "question_count": 14,
       "data_file": "data/subjects/BL-6004.json",
       "aliases": [
         "NS-3449",
@@ -767,7 +767,7 @@
         2023,
         2024
       ],
-      "question_count": 13,
+      "question_count": 14,
       "data_file": "data/subjects/BL-6005.json",
       "aliases": [
         "NS-3450",
@@ -786,13 +786,14 @@
       "paper_code": "ENV3447 / NS-3446",
       "max_marks": 100,
       "years_covered": [
+        2019,
         2022,
         2023,
         2024,
         2025,
         2026
       ],
-      "question_count": 13,
+      "question_count": 17,
       "data_file": "data/subjects/BL-6006.json",
       "aliases": [
         "NS-3446",
@@ -863,7 +864,7 @@
         2024,
         2025
       ],
-      "question_count": 13,
+      "question_count": 15,
       "data_file": "data/subjects/BL-7003.json",
       "aliases": [
         "NS-3522",
@@ -911,7 +912,7 @@
         2022,
         2024
       ],
-      "question_count": 13,
+      "question_count": 14,
       "data_file": "data/subjects/BL-7004A.json",
       "aliases": [
         "704A",
@@ -957,7 +958,7 @@
         2025,
         2026
       ],
-      "question_count": 12,
+      "question_count": 16,
       "data_file": "data/subjects/BL-8001.json",
       "aliases": [
         "801",
@@ -979,7 +980,7 @@
         2025,
         2026
       ],
-      "question_count": 15,
+      "question_count": 20,
       "data_file": "data/subjects/BL-8002.json",
       "aliases": [
         "802",
@@ -1001,7 +1002,7 @@
         2024,
         2026
       ],
-      "question_count": 13,
+      "question_count": 15,
       "data_file": "data/subjects/BL-8003.json",
       "aliases": [
         "803",
@@ -1068,7 +1069,7 @@
         2024,
         2025
       ],
-      "question_count": 13,
+      "question_count": 20,
       "data_file": "data/subjects/BL-9002.json",
       "aliases": [
         "902",
@@ -1090,7 +1091,7 @@
         2023,
         2024
       ],
-      "question_count": 13,
+      "question_count": 14,
       "data_file": "data/subjects/BL-9004.json",
       "aliases": [
         "904",
@@ -1134,7 +1135,7 @@
         2024,
         2025
       ],
-      "question_count": 13,
+      "question_count": 14,
       "data_file": "data/subjects/BL-9010.json",
       "aliases": [
         "CrPC",
@@ -1162,7 +1163,7 @@
         2023,
         2025
       ],
-      "question_count": 13,
+      "question_count": 16,
       "data_file": "data/subjects/BL-9011.json",
       "aliases": [
         "IEA",
@@ -1186,7 +1187,7 @@
         2023,
         2024
       ],
-      "question_count": 14,
+      "question_count": 16,
       "data_file": "data/subjects/BCL-5002.json",
       "aliases": [
         "502",
@@ -1240,7 +1241,7 @@
         2024,
         2025
       ],
-      "question_count": 17,
+      "question_count": 18,
       "data_file": "data/subjects/K-1001.json",
       "aliases": [
         "101",
@@ -1263,7 +1264,7 @@
         2024,
         2025
       ],
-      "question_count": 15,
+      "question_count": 16,
       "data_file": "data/subjects/K-1002.json",
       "aliases": [
         "102",
@@ -1366,7 +1367,7 @@
         2025,
         2026
       ],
-      "question_count": 15,
+      "question_count": 17,
       "data_file": "data/subjects/K-3001.json",
       "aliases": [
         "301",
@@ -1390,7 +1391,7 @@
         2025,
         2026
       ],
-      "question_count": 14,
+      "question_count": 18,
       "data_file": "data/subjects/K-3002.json",
       "aliases": [
         "302",
@@ -1437,7 +1438,7 @@
         2024,
         2025
       ],
-      "question_count": 20,
+      "question_count": 21,
       "data_file": "data/subjects/K-3004.json",
       "aliases": [
         "304",
@@ -1483,7 +1484,7 @@
         2024,
         2025
       ],
-      "question_count": 14,
+      "question_count": 16,
       "data_file": "data/subjects/K-5001.json",
       "aliases": [
         "501",
@@ -1505,7 +1506,7 @@
         2024,
         2025
       ],
-      "question_count": 13,
+      "question_count": 18,
       "data_file": "data/subjects/K-5004.json",
       "aliases": [
         "12254(A)",
@@ -1532,7 +1533,7 @@
         2024,
         2025
       ],
-      "question_count": 14,
+      "question_count": 18,
       "data_file": "data/subjects/K-5005.json",
       "aliases": [
         "505",
@@ -1590,7 +1591,7 @@
         2025,
         2026
       ],
-      "question_count": 13,
+      "question_count": 17,
       "data_file": "data/subjects/K-5007.json",
       "aliases": [
         "11315",

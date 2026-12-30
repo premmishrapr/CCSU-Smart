@@ -41,11 +41,12 @@
       "question_hi": "भारतीय संविदा अधिनियम के अंतर्गत किन करारों को अभिव्यक्त रूप से शून्य घोषित किया गया है? विवेचना कीजिए।",
       "years": [
         2021,
+        2022,
         2023,
         2024,
         2025
       ],
-      "repeat_count": 4,
+      "repeat_count": 5,
       "badge": "sure-shot",
       "answer_en": "**Introduction** The Indian Contract Act, 1872, explicitly declares certain agreements as void under Sections 24 to 30. These agreements are void ab initio, meaning they have no legal effect from the beginning. **Agreements Expressly Declared Void** 1. Agreements in restraint of marriage (Section 26). 2. Agreements in restraint of trade (Section 27). 3. Agreements in restraint of legal proceedings (Section 28). 4. Agreements void for uncertainty (Section 29). 5. Agreements by way of wager (Section 30). **Key Provisions** 1. Restraint of Trade: Any agreement preventing a person from exercising a lawful profession or business is void, subject to exceptions like sale of goodwill. 2. Wager: Agreements based on uncertain events where one party wins and another loses are void. **Legal Consequences** Such agreements cannot be enforced in a court of law. If any consideration was paid, it may be recoverable under Section 65 if the agreement is discovered to be void. **Conclusion** The law declares these agreements void to protect public policy, individual liberty, and to prevent speculative activities that do not contribute to economic growth.",
       "answer_hinglish": "Simple Summary: Kuch agreements law ki nazar mein shuru se hi 'void' (bekaar) hote hain. Points: 1. Shaadi rokne wale agreements (Section 26). 2. Business ya trade rokne wale (Section 27). 3. Court jane se rokne wale (Section 28). 4. Betting ya wager (Section 30). Memory Hook: 'W-T-M-U' (Wager, Trade, Marriage, Uncertainty). Exam Tip: Section 27 (Restraint of Trade) ka exception 'Sale of Goodwill' zaroor mention karna.",
@@ -60,10 +61,11 @@
       "years": [
         2021,
         2022,
+        2023,
         2024,
         2025
       ],
-      "repeat_count": 4,
+      "repeat_count": 5,
       "badge": "sure-shot",
       "answer_en": "**Introduction** When a party fails to perform their contractual obligation, it constitutes a breach. The law provides various remedies to the aggrieved party under Sections 73 to 75 of the Indian Contract Act. **Remedies for Breach** 1. Rescission: The aggrieved party can terminate the contract. 2. Damages: Monetary compensation for the loss suffered (Section 73). 3. Specific Performance: A court order directing the party to perform the act. 4. Injunction: A court order preventing a party from doing a specific act. 5. Quantum Meruit: A claim for 'as much as earned' for work already done. **Damages and Quantum Meruit** 1. Section 73 provides for compensatory damages for losses naturally arising from the breach. 2. Quantum Meruit applies when a party has performed part of the contract and the other party prevents completion. **Landmark Case Laws** Hadley v. Baxendale established the rule that damages are limited to those that were foreseeable at the time of the contract. **Conclusion** Remedies are designed to place the injured party in the position they would have occupied had the contract been performed, ensuring justice and fairness.",
       "answer_hinglish": "Simple Summary: Jab koi contract tode, toh victim party ko jo compensation ya relief milta hai, use remedies kehte hain. Points: 1. Damages (Section 73) - Paisa maangna. 2. Quantum Meruit - Jitna kaam kiya utna paisa. 3. Specific Performance - Kaam pura karwana. 4. Injunction - Kaam rokna. Memory Hook: 'Hadley v. Baxendale' case yaad rakho, jo damages ke liye famous hai. Exam Tip: Quantum Meruit ka matlab 'as much as earned' zaroor likhna."
@@ -75,12 +77,13 @@
       "question_en": "Define consideration and discuss the rule 'No consideration, no contract' with its exceptions.",
       "question_hi": "प्रतिफल को परिभाषित कीजिए और 'प्रतिफल नहीं तो संविदा नहीं' के नियम तथा इसके अपवादों की विवेचना कीजिए।",
       "years": [
+        2021,
         2022,
         2023,
         2024,
         2025
       ],
-      "repeat_count": 4,
+      "repeat_count": 5,
       "badge": "sure-shot",
       "answer_en": "**Introduction** Consideration is the 'price' paid for the promise. Under Section 2(d) of the Indian Contract Act, 1872, when at the desire of the promisor, the promisee or any other person has done or abstained from doing something, such act or abstinence is called consideration. **The Rule: No Consideration, No Contract** Section 25 of the Act establishes that an agreement made without consideration is void. It ensures that a contract is a bargain, not a mere gratuitous promise. **Exceptions to the Rule** 1. Natural Love and Affection: Agreements in writing and registered, made on account of natural love and affection between parties standing in near relation (Section 25(1)). 2. Past Voluntary Services: A promise to compensate a person who has already voluntarily done something for the promisor (Section 25(2)). 3. Time-Barred Debt: A written promise to pay a debt barred by the law of limitation (Section 25(3)). 4. Agency: No consideration is required to create an agency (Section 185). 5. Completed Gifts: The rule does not apply to gifts actually made. **Landmark Case Laws** In *Currie v. Misa*, consideration was defined as a benefit to one party or a detriment to the other. In *Chinnaya v. Ramayya*, it was held that consideration may move from the promisee or any other person. **Conclusion** Consideration is the essential element that distinguishes a contract from a gift. While the law mandates it, the exceptions under Section 25 provide necessary flexibility for social and commercial realities.",
       "answer_hinglish": "Simple Summary: Consideration ka matlab hai 'kuch ke badle kuch'. Bina consideration ke contract void hota hai. Exceptions: 1. Love and affection (written/registered). 2. Past voluntary service. 3. Time-barred debt. 4. Agency. 5. Gifts. Memory Hook: 'Price of Promise'. Exam Tip: Section 2(d) aur Section 25 ko zaroor mention karein, ye base hai.",
@@ -128,12 +131,13 @@
       "question_en": "What is Public Policy? Discuss agreements opposed to public policy.",
       "question_hi": "लोक नीति क्या है? लोक नीति के विरुद्ध करारों की विवेचना कीजिए।",
       "years": [
+        2021,
         2022,
         2023,
         2024,
         2025
       ],
-      "repeat_count": 4,
+      "repeat_count": 5,
       "badge": "sure-shot",
       "answer_en": "**Definition of Public Policy** Public Policy refers to the principles under which the freedom of contract is restricted by law for the good of the community. It is based on the maxim 'ex dolo malo non oritur actio' (no action arises from a fraudulent act). **Agreements Opposed to Public Policy** Under Section 23, the object of an agreement is unlawful if it is opposed to public policy. These include: 1. Trading with an enemy. 2. Stifling prosecution. 3. Maintenance and Champerty. 4. Interference with the course of justice. 5. Marriage brokerage contracts. **Legal Effect** Any agreement opposed to public policy is void. The courts do not enforce such agreements because they are harmful to the public interest. **Conclusion** Public policy is a 'horse of unruly nature' (as per *Richardson v. Mellish*). Courts interpret it based on the prevailing social and moral standards to prevent harm to the state and society.",
       "answer_hinglish": "Simple Summary: Public policy matlab wo kaam jo society ke liye harmful ho. Section 23 ke andar aise agreements void hote hain. Examples: Dushman desh se trade karna, court ke kaam mein rukawat daalna. Memory Hook: 'Public Interest > Private Interest'. Exam Tip: Section 23 ka reference dein aur batayein ki ye 'void' hote hain."
@@ -145,15 +149,50 @@
       "question_en": "Define Quasi-contracts and explain the provisions related to them.",
       "question_hi": "कल्प-संविदा (क्वासी-कॉन्ट्रैक्ट) को परिभाषित कीजिए और इससे संबंधित प्रावधानों की व्याख्या कीजिए।",
       "years": [
+        2021,
         2022,
         2023,
         2024,
         2025
       ],
-      "repeat_count": 4,
+      "repeat_count": 5,
       "badge": "sure-shot",
       "answer_en": "**Introduction** Quasi-contracts are not actual contracts but are obligations imposed by law to prevent unjust enrichment. Under the Indian Contract Act, 1872, these are termed 'Certain Relations Resembling those Created by Contract' (Sections 68-72). **Key Provisions** 1. Section 68: Supply of necessaries to a person incapable of contracting. 2. Section 69: Reimbursement of money paid due by another in which he is interested. 3. Section 70: Obligation of a person enjoying the benefit of a non-gratuitous act. 4. Section 71: Responsibility of a finder of goods. 5. Section 72: Liability of a person to whom money is paid or thing delivered by mistake or under coercion. **Principle of Unjust Enrichment** The core principle is that no person should be allowed to enrich themselves at the expense of another. **Landmark Case Law** In State of West Bengal v. B.K. Mondal & Sons, the Supreme Court held that Section 70 applies where a person lawfully does something for another without intending to do so gratuitously. **Conclusion** Quasi-contracts are based on the equitable doctrine of 'quantum meruit', ensuring justice where no formal agreement exists.",
       "answer_hinglish": "Simple Summary: Quasi-contract wo hota hai jahan koi formal agreement nahi hota, par law kehta hai ki aapko payment karni padegi taaki kisi ka unfair fayda na ho. Key points: 1. Necessaries supply karna (Sec 68). 2. Kisi aur ka bill pay karna (Sec 69). 3. Kisi ke kaam ka fayda uthana (Sec 70). 4. Khoya hua samaan milna (Sec 71). 5. Galti se paisa milna (Sec 72). Memory Hook: 'Law of Fairness'—agar aapne kisi ka fayda uthaya hai, toh paise dene honge. Exam Tip: Section 68-72 ka reference zaroor dein aur 'Unjust Enrichment' term use karein."
+    },
+    {
+      "id": "B4",
+      "section": "B",
+      "marks": 10,
+      "question_en": "Explain the concept of Coercion and its effect on a contract.",
+      "question_hi": "प्रपीड़न (Coercion) की अवधारणा और अनुबंध पर इसके प्रभाव की व्याख्या कीजिए।",
+      "years": [
+        2022,
+        2023,
+        2024
+      ],
+      "repeat_count": 3,
+      "badge": "high-chance",
+      "answer_en": "**Concept of Coercion under Indian Contract Act**\nUnder Section 15 of the Indian Contract Act, 1872, 'Coercion' means committing or threatening to commit any act forbidden by the Indian Penal Code (now Bharatiya Nyaya Sanhita, 2023), or the unlawful detaining, or threatening to detain, any property, to the prejudice of any person whatever, with the intention of causing any person to enter into an agreement.\n\n**Essential Elements of Coercion**\n- **Act Forbidden by Law**: Committing or threatening to commit any crime or prohibited act such as assault, murder, extortion, or suicide.\n- **Unlawful Detention of Property**: Unlawfully keeping or threatening to hold back someone's property to force agreement.\n- **Intention to Force Agreement**: The act or threat must be carried out specifically to obtain consent for a contract.\n- **Target of Coercion**: The threat or coercion can be directed against any person or property, not necessarily restricted to the contracting party.\n\n**Landmark Case Law**\n*Chikkam Ammiraju v. Chikkam Seshamma (1917)*: In this case, a husband threatened to commit suicide unless his wife and son executed a deed transferring property to his brother. The Madras High Court held that a threat to commit suicide is an act forbidden under criminal law, and therefore, the consent was obtained by coercion.\n\n**Effect of Coercion on Contract**\n- **Voidable at Option (Section 19)**: When consent to an agreement is caused by coercion, the contract is voidable at the option of the party whose consent was so caused. The aggrieved party can elect to cancel or enforce it.\n- **Restitution and Refund (Section 64 & Section 72)**: Under Section 64, any benefit received under a rescinded voidable contract must be restored. Under Section 72, money paid or property delivered under coercion must be repaid or returned.",
+      "answer_hinglish": "**Simple Summary**\nCoercion (Section 15) ka matlab hai kisi vyakti ko criminal dhamki ya property illegal tarike se rok kar contract sign karne par majboor karna.\n\n- **Section 15**: Penal law dwara forbidden koi kaam karna/dhamki dena ya property detaining.\n- **Effect (Section 19)**: Contract aggrieved party ke option par Voidable hota hai.\n- **Restitution (Section 72)**: Coercion me liya gaya paisa ya goods wapas karna padta hai.\n\n**Memory Hook**\n\"Coercion = Criminal Force or Property Block.\" Legal darr ya physical dhamki se liya consent free consent nahi hota.\n\n**Exam Tip**\nSection 15 ke saath Section 19 (Voidable) aur Section 72 (Restitution) dono mention karein, aur *Chikkam Ammiraju* case zaroor likhein.",
+      "explanation_hi_full": "**Coercion (प्रपीड़न) Ka Arth aur Kanooni Praavdhan**\nIndian Contract Act, 1872 ki **Section 15** ke tehat, Coercion tab mana jata hai jab koi vyakti kisi dusre vyakti ko agreement karne par majboor karne ke uddeshya se:\n1. Bharatiya Nyaya Sanhita, 2023 [purana IPC] dwara pratibandhit (forbidden) koi karya karta hai ya karne ki dhamki deta hai.\n2. Kisi ki property ko gair-kanooni tarike se rokta hai (unlawfully detaining) ya rokne ki dhamki deta hai.\n\n**Coercion Ke Mukhya Tatva (Essential Elements)**\n- **Penal Law Ka Ullaṅghan**: Aisa koi kaam karna jo kanoon me apradh hai (jaise maar-peet, extortion, ya suicide ki dhamki).\n- **Property Ko Rokna**: Kisi ki property ko illegal tarike se kabze me lena taaki wo contract sign kar de.\n- **Intention (Uddeshya)**: Aisi dhamki ka mukhya maqsad samne wale ko contract me pravesh karwana hota hai.\n- **Kisi Bhi Vyakti Ke Khilaaf**: Coercion zaroori nahi ki sirf contracting party par ho, ye uske parivaar ya kisi teesre vyakti ke khilaaf bhi ho sakta hai.\n\n**Mukhya Case Law**\n*Chikkam Ammiraju v. Chikkam Seshamma (1917)*: Is mamle me ek pati ne apni patni aur bete ko dhamki di ki agar unhone property pati ke bhai ke naam nahi ki, toh wo suicide kar lega. Madras High Court ne decision diya ki suicide ki dhamki dena penal law dwara forbidden hai, isliye ye consent Coercion se li gayi thi aur contract voidable tha.\n\n**Contract Par Coercion Ka Prabhaav (Effect)**\n- **Section 19 (Voidable Contract)**: Coercion se banaya gaya contract peedit paksh (aggrieved party) ke option par **Voidable** hota hai. Wo chahe toh contract cancel kara sakta hai.\n- **Section 72 (Restitution)**: Agar coercion ke tehat koi paisa ya property li gayi hai, toh use wapas (repay/restore) karna padega.\n\n**Exam Writing Tip**\nExam me Section 15 ke sath Section 19 (Voidable option) aur Section 72 (Restitution) dono cite karein aur *Chikkam Ammiraju* case law zaroor likhein."
+    },
+    {
+      "id": "B5",
+      "section": "B",
+      "marks": 10,
+      "question_en": "Explain the essentials of a valid offer and acceptance.",
+      "question_hi": "वैध प्रस्ताव और स्वीकृति के आवश्यक तत्वों की व्याख्या कीजिए।",
+      "years": [
+        2021,
+        2022,
+        2025
+      ],
+      "repeat_count": 3,
+      "badge": "high-chance",
+      "answer_en": "**Introduction to Offer and Acceptance**\n\nUnder the Indian Contract Act, 1872, a contract begins with an agreement, which is formed by a valid offer and its acceptance. Section 2(a) defines a proposal (offer), and Section 2(b) defines acceptance.\n\n**Essentials of a Valid Offer**\n\n- Intention to create legal relations: The offer must be made with the intention to be legally bound. Social invitations do not create contracts (Balfour v. Balfour).\n- Certain and definite terms: The terms must be clear and not vague.\n- Communication: An offer is only effective when it is communicated to the offeree.\n- Distinguished from invitation to treat: An offer is different from an invitation to offer, like displaying goods in a shop window (Fisher v. Bell).\n\n**Essentials of a Valid Acceptance**\n\n- Absolute and unqualified: Acceptance must match the terms of the offer exactly. Any change makes it a counter-offer.\n- Expressed in a usual or reasonable manner: If the offeror prescribes a mode, it must be followed.\n- Communication: Acceptance must be communicated to the offeror. Silence does not amount to acceptance (Felthouse v. Bindley).\n- Made before the offer lapses: Acceptance must happen while the offer is still open.\n\n**Conclusion**\n\nOffer and acceptance are the foundation of any contract. Without these two elements, there is no consensus ad idem (meeting of minds), and therefore, no enforceable agreement exists under the law.\n\n**Exam Tip**\n\nAlways mention Section 2(a) and 2(b) clearly. Use the case of Balfour v. Balfour to explain the necessity of legal intention.",
+      "answer_hinglish": "**Simple Summary**\nContract tab banta hai jab koi offer deta hai aur dusra use accept karta hai. Section 2(a) offer hai aur 2(b) acceptance.\n\n- Offer clear hona chahiye aur legal intention honi chahiye.\n- Acceptance bina kisi badlav ke (unqualified) honi chahiye.\n- Offer aur acceptance dono communicate hone chahiye.\n- Silence acceptance nahi hoti.\n\n**Memory Hook**\nO-A-C (Offer, Acceptance, Communication). Bina communication ke contract nahi hota.\n\n**Exam Tip**\nSection 2(a) aur 2(b) ko underline karein aur Balfour v. Balfour ka zikr zaroor karein.",
+      "explanation_hi_full": "**Prastav aur Swikriti ka Arth**\n\nIndian Contract Act, 1872 ki dhara 2(a) ke anusar, jab ek vyakti dusre ke samne apni ichha rakhta hai, toh use 'Proposal' ya 'Offer' kehte hain. Jab wahi vyakti us prastav ko apni sahamati deta hai, toh dhara 2(b) ke anusar wo 'Acceptance' ban jati hai.\n\n**Vaidh Prastav ke Tatva**\n\n1. Legal Intention: Offer ka uddeshya legal rishta banana hona chahiye. Balfour v. Balfour case mein court ne kaha ki social ya domestic agreements mein legal intention nahi hoti.\n2. Certainty: Offer ki shartein spasht honi chahiye. Agar offer vague hai, toh wo valid nahi hai.\n3. Communication: Offer tab tak valid nahi jab tak wo samne wale vyakti ko pata na chale.\n\n**Vaidh Swikriti ke Tatva**\n\n1. Absolute and Unqualified: Acceptance waisi hi honi chahiye jaisa offer diya gaya hai. Agar aap sharton mein badlav karte hain, toh wo 'Counter-offer' ban jata hai.\n2. Communication: Acceptance ka offeror tak pahunchna zaroori hai. Felthouse v. Bindley case mein court ne mana ki 'chup rehna' acceptance nahi hai.\n3. Prescribed Mode: Agar offeror ne koi tarika bataya hai, toh acceptance usi tarike se honi chahiye.\n\n**Exam Writing Tip**\n\nUttar likhte samay dhara 2(a) aur 2(b) ka citation zaroor dein. Case laws ko bold mein likhein taaki examiner ka dhyan jaye. Hamesha yaad rakhein ki 'Consensus ad idem' (meeting of minds) hona bahut zaroori hai. Bina communication ke koi bhi contract poora nahi hota."
     },
     {
       "id": "A1",
@@ -180,12 +219,13 @@
       "question_en": "Distinguish between offer and invitation to offer.",
       "question_hi": "प्रस्ताव और प्रस्ताव के आमंत्रण के बीच अंतर स्पष्ट कीजिए।",
       "years": [
+        2021,
         2022,
         2023,
         2024,
         2025
       ],
-      "repeat_count": 4,
+      "repeat_count": 5,
       "badge": "sure-shot",
       "answer_en": "**Definition** An offer (Section 2a) is a final expression of willingness to enter into a contract, whereas an invitation to offer is merely an invitation to others to make an offer. **Key Differences** 1. Intent: An offer shows a clear intent to be bound; an invitation to offer is just a preliminary negotiation. 2. Result: Acceptance of an offer creates a binding contract; acceptance of an invitation only leads to an offer. 3. Example: Display of goods in a shop window is an invitation to offer, not an offer. **Conclusion** The distinction lies in the intention of the parties to create legal relations immediately upon acceptance.",
       "answer_hinglish": "Simple Summary: Offer wo hai jisse accept karte hi contract ban jaye. Invitation to offer sirf ek 'nautanki' hai jisse aap samne wale ko offer dene ke liye bula rahe ho. Points: 1. Offer = Final commitment. 2. Invitation = Negotiation ki shuruat. 3. Shop window mein price tag 'invitation' hai, 'offer' nahi. Memory Hook: 'Offer = Yes bolte hi deal done; Invitation = Yes bolne par sirf baat shuru hogi'. Exam Tip: 'Carlill v. Carbolic Smoke Ball Co.' ka example yaad rakhein."
@@ -197,12 +237,14 @@
       "question_en": "Define consideration.",
       "question_hi": "प्रतिफल को परिभाषित कीजिए।",
       "years": [
+        2021,
         2022,
+        2023,
         2024,
         2025
       ],
-      "repeat_count": 3,
-      "badge": "high-chance",
+      "repeat_count": 5,
+      "badge": "sure-shot",
       "answer_en": "**Introduction**\nConsideration is an essential element for the validity of most contracts, often expressed as 'something in return'.\n\n**Definition (Section 2(d))**\nUnder Section 2(d) of the Indian Contract Act, 1872, consideration is defined as: when, at the desire of the promisor, the promisee or any other person has done or abstained from doing, or does or abstains from doing, or promises to do or to abstain from doing something, such act or abstinence or promise is called a consideration for the promise.\n\n**Conclusion**\nConsideration is the price of the promise and must be lawful and real.",
       "answer_hinglish": "**2-Minute Breakdown**\n*   **Simple Summary:** Consideration ka matlab hai \"kuch ke badle kuch\" (Quid pro quo).\n*   **Key Points:** Defined under Section 2(d); can move from promisee or any other person.\n*   **Memory Hook:** \"No consideration, no contract (with minor exceptions).\"\n*   **Exam Tip:** Section 2(d) definition ko quotes me likhein."
     },
@@ -213,12 +255,14 @@
       "question_en": "What is meant by void agreement?",
       "question_hi": "शून्य करार से आप क्या समझते हैं?",
       "years": [
+        2021,
         2022,
+        2023,
         2024,
         2025
       ],
-      "repeat_count": 3,
-      "badge": "high-chance",
+      "repeat_count": 5,
+      "badge": "sure-shot",
       "answer_en": "**Definition of Void Agreement** A void agreement is defined under Section 2(g) of the Indian Contract Act, 1872, as an agreement not enforceable by law. It lacks legal validity from its inception (void ab initio).\n\n**Key Characteristics**\n* It creates no legal rights or obligations between the parties.\n* It is not enforceable in a court of law.\n* It does not result in a valid contract.\n\n**Examples** Agreements in restraint of trade (Section 27) or agreements by way of wager (Section 30) are void. In conclusion, a void agreement is a nullity that the law refuses to recognize or enforce.",
       "answer_hinglish": "Simple Summary: Void agreement woh hota hai jo shuruat se hi kanooni taur par valid nahi hota. Isse court enforce nahi kar sakta. Points: 1. Isme koi legal right nahi banta. 2. Yeh shuru se hi 'void ab initio' hota hai. 3. Example: Betting ya wager wale contracts. Memory Hook: 'Void = Zero' (Legal value zero). Exam Tip: Section 2(g) zaroor likhna, yeh definition ka base hai."
     },

@@ -15,6 +15,24 @@
   "status": "Auto-Processed via Gemini 2.5 Flash",
   "questions": [
     {
+      "id": "C3",
+      "section": "C",
+      "marks": 20,
+      "question_en": "What is Negligence? Is Negligence a separate tort. Discuss its essential ingredient.",
+      "question_hi": "असावधानी क्या है? क्या असावधानी एक पृथक अपकृत्य है इसके आवश्यक तत्वों की विवेचना कीजिए।",
+      "years": [
+        2022,
+        2023,
+        2024,
+        2025,
+        2026
+      ],
+      "repeat_count": 5,
+      "badge": "sure-shot",
+      "answer_en": "**Introduction**\nNegligence is both an independent tort and a specific mode of committing damage. In legal terms, negligence is the breach of a legal duty to take care, which results in unintended injury to the plaintiff. It occurs when a person acts without the standard of care that a reasonable, prudent person would exercise under similar circumstances.\n\n**Is Negligence a Separate Tort?**\n* Historical View: Jurists like Salmond considered negligence merely as a state of mind or a mode of committing other torts (like trespass or nuisance).\n* Modern View: Supported by Winfield and approved by the House of Lords in Donoghue v. Stevenson, negligence is recognized as a distinct and independent tort.\n* Independent Scope: Today, negligence has its own defined essential elements, standard of care, and remedial framework, making it a separate cause of action.\n\n**Essential Ingredients of Negligence**\n* Duty of Care: The defendant must owe a legal duty of care to the plaintiff (Neighbor Principle).\n* Breach of Duty: The defendant failed to measure up to the standard of care expected of a reasonable person.\n* Consequential Damage: The plaintiff must have suffered actual damage, injury, or loss as a direct result of the breach.\n\n**The 'Neighbor Principle' and Standard of Care**\n* Donoghue v. Stevenson (1932): Lord Atkin propounded the 'Neighbor Principle'—you must take reasonable care to avoid acts or omissions which you can reasonably foresee would injure your neighbor.\n* Standard of Care: Not perfection, but the care exercised by an ordinary, prudent, and reasonable person in the same situation.\n\n**Defenses in Negligence Actions**\n* Contributory Negligence: The plaintiff's own failure to take reasonable care contributed to the injury.\n* Volenti Non Fit Injuria: Voluntary assumption of risk by the plaintiff.\n* Inevitable Accident: An accident that could not have been prevented by the exercise of ordinary care and caution.\n\n**Landmark Case Laws / Examples**\n* Donoghue v. Stevenson (1932): A consumer found a decomposed snail in a ginger beer bottle manufactured by the defendant and fell ill, establishing the modern law of negligence and duty of care.\n* Municipal Corporation of Delhi v. Subhagwanti (AIR 1966 SC): A clock tower in Chandni Chowk collapsed, killing people. The Supreme Court held the Municipal Corporation negligent for failing to inspect and repair the aging structure.\n\n**Conclusion**\nNegligence as a separate tort forms the bedrock of modern civil liability, especially in professional malpractice, road accidents, and product liability. By establishing the duty of care and the neighbor principle, tort law ensures that careless conduct causing harm does not go unpunished.",
+      "answer_hinglish": "**Simple Summary**\nNegligence (laaparwahi) tab hoti hai jab kisi ke paas duty of care ho, wo use breach kare, aur samne wale ko nuksan ho jaye.\n\n* **Is it a separate tort?** Yes, modern law recognizes negligence as a standalone tort with its own essentials.\n* **Essentials:** Duty of care, Breach of duty, aur Actual damage.\n* **Neighbor Principle:** Lord Atkin ne Donoghue v. Stevenson mein kaha tha ki hume un sabka dhyan rakhna chahiye jo humare acts se affect ho sakte hain.\n* **Defenses:** Contributory negligence aur Volenti non fit injuria.\n\n**Memory Hook**\n3 Essentials = Duty + Breach + Damage (DBD).\n\n**Exam Tip**\nAlways mention Donoghue v. Stevenson and the 'Neighbor Principle' when explaining negligence and duty of care."
+    },
+    {
       "id": "C1",
       "section": "C",
       "marks": 20,
@@ -45,23 +63,6 @@
       "badge": "high-chance",
       "answer_en": "**Introduction**\nDefamation is an injury to a person's reputation, good name, or standing in society. In the Law of Torts, defamation is a civil wrong (tort) and can also be a criminal offense under Section 356 of BNS (formerly Section 499 IPC). It protects an individual's right to reputation, which is considered an integral part of the right to life and personal liberty under Article 21 of the Indian Constitution.\n\n**Definition and Essential Ingredients of Defamation**\n* Definition: Publishing false statements about someone that lowers their reputation in the estimation of right-thinking members of society generally.\n* Statement must be defamatory: It must tend to expose the person to hatred, contempt, or ridicule.\n* Statement must refer to the plaintiff: A reasonable person must understand that the statement refers to the complainant.\n* Statement must be published: Communication of the defamatory matter to at least one third party other than the person defamed is mandatory.\n\n**Distinction Between Libel and Slander**\n* Form of Representation: Libel is defamation in a permanent form (written, printed, pictures, films), whereas slander is in a transient form (spoken words, gestures).\n* Legal Status in England vs. India: In English criminal law, libel is both a crime and a tort, while slander is only a civil wrong. In Indian criminal law under Section 356 BNS (formerly Section 499 IPC), both libel and slander are criminal offenses.\n* Actionability: Libel is actionable per se (without proving actual special damage), whereas slander is generally actionable only on proof of special damage (with few exceptions like imputation of unchastity or contagious disease).\n\n**Defenses Available in Defamation Suits**\n* Justification or Truth: If the defamatory statement is substantially true, it is a complete defense under civil law.\n* Fair Comment: Expression of an opinion on a matter of public interest made in good faith without malice.\n* Privilege: Absolute privilege (parliamentary/judicial proceedings) and Qualified privilege (privileged occasions like employer giving a reference).\n\n**Landmark Case Laws / Examples**\n* D.P. Choudhary v. Manjul Lata (AIR 1997 Raj): A false newspaper report claimed a girl had eloped with a boy, causing severe social ridicule. The paper was held liable for defamation.\n* Ram Jethmalani v. Smt. Indira Gandhi (2001): Emphasized the limits of qualified privilege and the necessity of establishing good faith and public interest when making defamatory allegations.\n\n**Conclusion**\nDefamation balances freedom of speech with the fundamental right to protect one's personal reputation. While free speech is essential in a democracy, the law ensures that malicious or negligent falsehoods causing reputational injury are duly penalized through civil damages and criminal sanctions.",
       "answer_hinglish": "**Simple Summary**\nDefamation (manhani) tab hoti hai jab aap kisi ke reputation ko false statement se damage karte ho.\n\n* **Libel:** Permanent form mein defamation (jaise written article, video, ya print). Yeh actionable per se hai.\n* **Slander:** Temporary form mein defamation (jaise boli gayi baatein ya gestures). Isme actual loss prove karna padta hai.\n* **Criminal Law:** Section 356 BNS (formerly Section 499 IPC) ke andar defamation ek crime bhi hai.\n* **Defenses:** Sach bolna (Truth), Fair comment, aur Privilege.\n\n**Memory Hook**\nL for Libel = Letter/Written (Permanent). S for Slander = Spoken (Temporary).\n\n**Exam Tip**\nClearly differentiate Libel and Slander using a tabular approach or bulleted contrast points, and mention the publication requirement."
-    },
-    {
-      "id": "C3",
-      "section": "C",
-      "marks": 20,
-      "question_en": "What is Negligence? Is Negligence a separate tort. Discuss its essential ingredient.",
-      "question_hi": "असावधानी क्या है? क्या असावधानी एक पृथक अपकृत्य है इसके आवश्यक तत्वों की विवेचना कीजिए।",
-      "years": [
-        2022,
-        2023,
-        2025,
-        2026
-      ],
-      "repeat_count": 4,
-      "badge": "sure-shot",
-      "answer_en": "**Introduction**\nNegligence is both an independent tort and a specific mode of committing damage. In legal terms, negligence is the breach of a legal duty to take care, which results in unintended injury to the plaintiff. It occurs when a person acts without the standard of care that a reasonable, prudent person would exercise under similar circumstances.\n\n**Is Negligence a Separate Tort?**\n* Historical View: Jurists like Salmond considered negligence merely as a state of mind or a mode of committing other torts (like trespass or nuisance).\n* Modern View: Supported by Winfield and approved by the House of Lords in Donoghue v. Stevenson, negligence is recognized as a distinct and independent tort.\n* Independent Scope: Today, negligence has its own defined essential elements, standard of care, and remedial framework, making it a separate cause of action.\n\n**Essential Ingredients of Negligence**\n* Duty of Care: The defendant must owe a legal duty of care to the plaintiff (Neighbor Principle).\n* Breach of Duty: The defendant failed to measure up to the standard of care expected of a reasonable person.\n* Consequential Damage: The plaintiff must have suffered actual damage, injury, or loss as a direct result of the breach.\n\n**The 'Neighbor Principle' and Standard of Care**\n* Donoghue v. Stevenson (1932): Lord Atkin propounded the 'Neighbor Principle'—you must take reasonable care to avoid acts or omissions which you can reasonably foresee would injure your neighbor.\n* Standard of Care: Not perfection, but the care exercised by an ordinary, prudent, and reasonable person in the same situation.\n\n**Defenses in Negligence Actions**\n* Contributory Negligence: The plaintiff's own failure to take reasonable care contributed to the injury.\n* Volenti Non Fit Injuria: Voluntary assumption of risk by the plaintiff.\n* Inevitable Accident: An accident that could not have been prevented by the exercise of ordinary care and caution.\n\n**Landmark Case Laws / Examples**\n* Donoghue v. Stevenson (1932): A consumer found a decomposed snail in a ginger beer bottle manufactured by the defendant and fell ill, establishing the modern law of negligence and duty of care.\n* Municipal Corporation of Delhi v. Subhagwanti (AIR 1966 SC): A clock tower in Chandni Chowk collapsed, killing people. The Supreme Court held the Municipal Corporation negligent for failing to inspect and repair the aging structure.\n\n**Conclusion**\nNegligence as a separate tort forms the bedrock of modern civil liability, especially in professional malpractice, road accidents, and product liability. By establishing the duty of care and the neighbor principle, tort law ensures that careless conduct causing harm does not go unpunished.",
-      "answer_hinglish": "**Simple Summary**\nNegligence (laaparwahi) tab hoti hai jab kisi ke paas duty of care ho, wo use breach kare, aur samne wale ko nuksan ho jaye.\n\n* **Is it a separate tort?** Yes, modern law recognizes negligence as a standalone tort with its own essentials.\n* **Essentials:** Duty of care, Breach of duty, aur Actual damage.\n* **Neighbor Principle:** Lord Atkin ne Donoghue v. Stevenson mein kaha tha ki hume un sabka dhyan rakhna chahiye jo humare acts se affect ho sakte hain.\n* **Defenses:** Contributory negligence aur Volenti non fit injuria.\n\n**Memory Hook**\n3 Essentials = Duty + Breach + Damage (DBD).\n\n**Exam Tip**\nAlways mention Donoghue v. Stevenson and the 'Neighbor Principle' when explaining negligence and duty of care."
     },
     {
       "id": "C4",
@@ -102,10 +103,11 @@
       "years": [
         2022,
         2023,
+        2024,
         2025,
         2026
       ],
-      "repeat_count": 4,
+      "repeat_count": 5,
       "badge": "sure-shot",
       "answer_en": "**Introduction**\n\n'Volenti non fit injuria' is a well-established Latin maxim in the law of torts meaning \"to a willing person, injury is not done.\" It operates as a complete defense where a plaintiff voluntarily consents to run the risk of harm, thereby barring them from claiming damages against the defendant for any resulting injury.\n\n**Essentials of the Defence**\n\n- **Free Consent:** The consent must be voluntary, given without fraud, coercion, or undue influence.\n- **Knowledge of Risk:** The plaintiff must have full knowledge and appreciation of the nature and extent of the risk involved.\n- **Voluntary Assumption of Risk:** The plaintiff must freely choose to encounter the risk, often manifested in sports participation, employment hazards, or adventurous activities.\n\n**Exceptions and Limitations**\n\n- **Rescue Cases:** The maxim does not apply when a rescuer voluntarily rushes to save someone endangered by the defendant's negligence (*Merrington v. Ironbridge*) because public policy encourages rescue.\n- **Unfair Contract Terms:** Consent cannot be arbitrarily assumed through disclaimers that violate consumer protection or contract laws.\n- **Illegality (Ex turpi causa):** The defence fails if the act consented to involves a criminal violation or severe illegality.\n\n**Landmark Case Law**\n\n- ***Hall v. Brooklands Auto Racing Club* (1933):** Spectator at a car race injured when a car flew into the stand. Held, the spectator voluntarily consented to the obvious risks of motor racing; hence, the maxim applied.\n\n**Conclusion**\n\nVolenti non fit injuria balances personal autonomy with defendant liability. While consent exonerates the defendant, courts carefully scrutinize whether the risk was genuinely understood and freely accepted by the plaintiff.",
       "answer_hinglish": "**Simple Summary**\n'Volenti non fit injuria' ka matlab hai ki jo vyakti apni marzi se kisi khatre ya risk ko accept karta hai, agar use nuksan ho jaye toh woh defendant par case nahi kar sakta.\n\n- **Key Conditions:** Plaintiff ko risk ka pata hona chahiye aur consent bina coercion ke free honi chahiye.\n- **Exception:** Rescue cases mein yeh rule lagoo nahi hota (jaise kisi ki jaan bachane mein khud khatre mein padna).\n- **Case:** *Hall v. Brooklands Auto Racing Club* (race track par spectator injured hone par maxin apply hui).\n\n**Memory Hook**\nVoluntary consent = No tort / No compensation.\n\n**Exam Tip**\nMaxim ka literal meaning likhein, essential elements batayein aur rescue case exception ko highlight karein."
@@ -161,26 +163,29 @@
       "question_hi": "प्रो. सामण्ड द्वारा दी गई अपकृत्य की परिभाषा लिखिये।",
       "years": [
         2022,
-        2024
+        2024,
+        2025
       ],
-      "repeat_count": 2,
+      "repeat_count": 3,
       "badge": "high-chance",
       "answer_en": "**Definition of Tort by Prof. Salmond**\n\nProf. Salmond defined Tort as: \"A civil wrong for which the remedy is a common law action for unliquidated damages and which is not exclusively the breach of a contract or the breach of a trust or other merely equitable obligation.\"\n\n**Key Elements of Salmond's Definition:**\n* **Civil Wrong:** A tort is fundamentally a civil wrong, distinct from criminal offenses which involve state punishment.\n* **Unliquidated Damages:** The primary remedy in tort law is unliquidated damages, meaning damages that are not pre-determined and are assessed by the court based on the injury.\n* **Exclusion of Breach of Contract/Trust:** It clearly separates tortious liability from contractual breaches or violations of equitable duties.\n\n**Conclusion:**\nProf. Salmond's definition highlights the core nature of tort law as an independent civil remedy system based on unliquidated damages.",
       "answer_hinglish": "**Simple Summary:** Prof. Salmond ke anusar, tort ek aisi civil wrong (civil galati) hai jiska main remedy unliquidated damages (court dwara tay kiye gaye damages) maangna hai, aur yeh contract ya trust ka breach nahi hota.\n* **Civil Wrong:** Yeh criminal nahi civil matter hai.\n* **Unliquidated Damages:** Court decide karega kitna compensation milega.\n* **Distinct from Contract:** Contract ya trust todna tort nahi alag category hai.\n* **Memory Hook:** Salmond = Civil Wrong + Unliquidated Damages + No Contract.\n* **Exam Tip:** Salmond ki exact definition likh kar aana marks acche milenge."
     },
     {
-      "id": "A2",
+      "id": "A5",
       "section": "A",
       "marks": 4,
-      "question_en": "Public Nuisance Explain.",
-      "question_hi": "लोक उपद्रव-स्पष्ट कीजिये।",
+      "question_en": "Define 'Defamation'.",
+      "question_hi": "'मानहानि' को परिभाषित कीजिए।",
       "years": [
-        2022
+        2024,
+        2025,
+        2026
       ],
-      "repeat_count": 1,
-      "badge": "important",
-      "answer_en": "**Public Nuisance**\n\nPublic Nuisance is an unlawful act or omission that endangers the lives, safety, health, property, or comfort of the public, or which obstructs the public in the exercise of common rights. It is both a crime under criminal law and a tort under the law of torts.\n\n**Key Characteristics of Public Nuisance:**\n* **Widespread Effect:** It affects a class or community of persons rather than a single individual.\n* **Special Damage:** For an individual to sue in tort for public nuisance, they must prove \"special damage\"—meaning injury greater in degree and kind than that suffered by the general public.\n* **Statutory Recognition:** In India, public nuisances are also punishable under criminal provisions such as Section 268 of the IPC (corresponding to Section 270 of the BNS).\n\n**Conclusion:**\nPublic nuisance protects collective community rights, requiring proof of special individual harm to claim private civil remedies in tort.",
-      "answer_hinglish": "**Simple Summary:** Public nuisance ek aisi activity ya omission hai jo general public ki health, safety, ya comfort ko nuksan pahunchati hai.\n* **Widespread Effect:** Yeh pure community ya public ko affect karti hai, kisi ek vyakti ko nahi.\n* **Special Damage:** Agar kisi individual ko court jana hai, toh use prove karna padega ki use baaki public se zyada alag (special) nuksan hua hai.\n* **Memory Hook:** Public Nuisance = Community Problem + Special Damage Required for Tort Suit.\n* **Exam Tip:** Special damage ka point zaroor likhein kyunki CCSU exams mein ispe short notes frequent aate hain."
+      "repeat_count": 3,
+      "badge": "high-chance",
+      "answer_en": "**Introduction**\n\nDefamation is the publication of a false statement which injures the reputation of another person in the estimation of ordinary right-thinking members of society generally, or which tends to shun or avoid that person.\n\n**Essential Ingredients of Defamation**\n\n* **The statement must be defamatory:** It must lower the plaintiff's reputation in the eyes of the public.\n* **The statement must refer to the plaintiff:** It must be clear to the readers or listeners that the statement is about the plaintiff.\n* **The statement must be published:** It must be communicated to at least one person other than the plaintiff.\n\n**Conclusion**\n\nDefamation acts as a civil wrong (tort) under the law of torts attracting damages, and under criminal law, it is punishable under Section 356 BNS (formerly Section 499 IPC).",
+      "answer_hinglish": "**Simple Summary**\nDefamation (Manhani) ka matlab hai kisi ke khilaf koi aisi jhoothi baat bolna ya likhna jisse samaj mein uski izzat ya reputation kharab ho.\n\n* **Izzat ko Nuksan:** Statement aisi honi chahiye jo kisi ki image ko neecha dikhaye.\n* **Vyakti ki Pehchan:** Jhoothi baat sidhe taur par ussi vyakti ke baare mein honi chahiye.\n* **Publication:** Woh jhoothi baat kisi aur teesre vyakti tak pahuchni zaroori hai (sirf akele mein kehna defamation nahi hai).\n\n**Memory Hook**\n'False, Published, Reputation Down' — Jhoothi baat, sabke samne aana, aur image kharab hona.\n\n**Exam Tip**\nYeh bhi bata dein ki defamation dono civil wrong (tort) aur criminal offence (Section 356 BNS / Section 499 IPC) hai."
     },
     {
       "id": "A3",
@@ -213,18 +218,50 @@
       "answer_hinglish": "**Simple Summary**\nConsumer Protection Act, 1986 ko banane ka main maqsad aam grahakon (consumers) ke adhikaaron ki raksha karna aur unhe dhokhebaaz vyapariyon se bachana tha.\n\n* **Grahak Suraksha:** Aisi cheezon aur services se bachana jo jaan ya property ke liye khatarnak hon.\n* **Sahi Jankari:** Saman ki quality, price aur quantity ke baare mein poori jankari dena.\n* **Tez Nyay:** Consumer courts (District, State, National) ke zariye saste aur jaldi faisle dilana.\n\n**Memory Hook**\n'3-P' yaad rakho: Protection, Provision of information, aur Prompt redressal.\n\n**Exam Tip**\nAnswer mein zaroor mention karein ki 1986 act ab replace ho chuka hai Consumer Protection Act, 2019 se, lekin iska mool uddeshya grahak hit hi hai."
     },
     {
-      "id": "A5",
+      "id": "A6",
       "section": "A",
       "marks": 4,
-      "question_en": "Define 'Defamation'.",
-      "question_hi": "'मानहानि' को परिभाषित कीजिए।",
+      "question_en": "Explain the concept of 'Res Ipsa Loquitur'.",
+      "question_hi": "'Res Ipsa Loquitur' की अवधारणा की व्याख्या कीजिए।",
       "years": [
+        2023,
         2025
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Meaning of Res Ipsa Loquitur**\n\nRes Ipsa Loquitur is a Latin phrase meaning 'the thing speaks for itself'. It is a rule of evidence in the Law of Torts used in negligence cases. Normally, the plaintiff must prove that the defendant was negligent. However, under this doctrine, the court presumes negligence because the accident is of a type that does not happen without someone's carelessness.\n\n**Essential Conditions**\n\nFor this rule to apply, three conditions must be met: \n- The event must be of a kind that ordinarily does not occur without negligence.\n- The thing causing the damage must be under the exclusive control of the defendant.\n- There is no explanation for the cause of the accident.\n\n**Leading Case**\n\nIn *Byrne v. Boadle (1863)*, a barrel of flour fell from a window onto a passerby. The court held that the accident itself proved negligence.",
+      "answer_hinglish": "**Simple Summary**\nRes Ipsa Loquitur ka matlab hai 'cheez khud bolti hai'. Jab koi accident itna obvious ho ki bina negligence ke ho hi nahi sakta, tab court defendant ko hi zimmedar maanti hai.\n\n- Accident tabhi hota hai jab koi laparwah ho.\n- Woh cheez defendant ke control mein honi chahiye.\n- Plaintiff ko proof dene ki zaroorat nahi padti.\n\n**Memory Hook**\n'Res' (Thing) 'Ipsa' (Itself) 'Loquitur' (Speaks) — The accident tells the story itself.\n\n**Exam Tip**\nAlways mention that this is a rule of evidence, not a separate tort. It shifts the burden of proof to the defendant.",
+      "explanation_hi_full": "**Res Ipsa Loquitur ki Avdharna**\n\n'Res Ipsa Loquitur' ek Latin siddhant hai jiska arth hai 'ghatna swayam bolti hai'. Tort law mein, aam taur par negligence (laparwahi) sabit karne ka bojh plaintiff par hota hai. Lekin, jab koi durghatna aisi ho jo bina laparwahi ke sambhav hi na ho, tab court is siddhant ka prayog karti hai. Ismein yeh mana jata hai ki accident ka hona hi apne aap mein saboot hai ki defendant ne laparwahi ki hai.\n\n**Zaroori Shartein**\n\n1. Ghatna aisi honi chahiye jo bina laparwahi ke na ho.\n2. Jis cheez se nuksan hua, woh defendant ke poore control mein honi chahiye.\n3. Accident ka koi aur karan spasht na ho.\n\n**Mahatvapurn Case Law**\n\n*Byrne v. Boadle (1863)* mein, ek vyakti sadak se guzar raha tha tab upar ki khidki se aate ka barrel uspar gira. Court ne kaha ki barrel ka girna hi is baat ka saboot hai ki wahan laparwahi hui thi, kyunki barrel apne aap nahi gir sakta. \n\n**Exam Writing Tip**\nUttar likhte samay yeh zaroor batayein ki yeh 'Burden of Proof' (saboot ka bojh) ko defendant par shift kar deta hai. Yeh Indian Evidence Act, 2023 (Section 101-104) ke context mein ek important evidentiary rule hai."
+    },
+    {
+      "id": "A7",
+      "section": "A",
+      "marks": 4,
+      "question_en": "What is the 'Pigeon Hole Theory' in the law of torts?",
+      "question_hi": "अपकृत्य विधि में 'पिजन होल थ्योरी' (कबूतरखाना सिद्धांत) क्या है?",
+      "years": [
+        2023,
+        2026
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**The Pigeon Hole Theory**\n\nThe Pigeon Hole Theory was proposed by the famous jurist Sir John Salmond. According to this theory, the law of torts does not consist of a single general principle of liability. Instead, it is a collection of specific, well-defined wrongs, such as assault, battery, defamation, and negligence. These are like individual pigeon holes in a post office.\n\nIf a plaintiff's case falls into one of these specific 'holes' or categories, the defendant is liable. If the act does not fit into any recognized category, there is no tort. This theory emphasizes that tort law is a closed system of specific wrongs. While modern law has evolved to recognize broader principles, this theory remains fundamental to understanding the historical structure of tortious liability.",
+      "answer_hinglish": "**Simple Summary**\nSalmond ka kehna tha ki Tort koi ek general law nahi hai, balki ye alag-alag 'pigeon holes' (khano) ka collection hai.\n\n- Agar aapka case kisi defined tort (jaise defamation ya negligence) mein fit hota hai, toh hi aapko relief milega.\n- Agar koi act kisi pigeon hole mein nahi aata, toh wo tort nahi mana jayega.\n- Ye theory tort law ko ek 'closed system' maanti hai.\n\n**Memory Hook**: Post office ke pigeon holes—agar letter sahi khane mein gaya, toh delivery hogi, warna nahi.\n\n**Exam Tip**: Salmond ka naam zaroor likhein, ye theory 'Law of Torts' vs 'Law of Tort' ki debate ke liye famous hai.",
+      "explanation_hi_full": "**Pigeon Hole Theory ka Arth**\n\nSir John Salmond dwara di gayi 'Pigeon Hole Theory' apkritya vidhi (Law of Torts) ka ek mahatvapurn siddhant hai. Salmond ka manna tha ki 'Law of Torts' koi ek general principle nahi hai, balki ye kuch nishchit (specific) galtiyon ka samuh hai. Inhe unhone 'pigeon holes' kaha hai.\n\n**Siddhant ki Vyakhya**\n\n- Is theory ke anusar, har tort ek alag khane mein band hai. Jaise defamation, negligence, ya trespass.\n- Agar kisi vyakti ka karya inme se kisi ek khane mein fit baithta hai, toh use tort mana jayega aur defendant liable hoga.\n- Agar koi karya kisi bhi recognized pigeon hole mein nahi aata, toh wo tort nahi hai.\n\n**Ek Udaharan**\n\nMaaniye kisi ne aapki reputation kharab ki, toh ye 'Defamation' ke pigeon hole mein aayega. Lekin agar koi aisa kaam hua jo kisi bhi defined tort ki category mein nahi aata, toh court use tort nahi maanege.\n\n**Exam Tip**\nAnswer likhte waqt Salmond ka naam aur 'Closed System' shabd ka prayog zaroor karein. Ye theory batati hai ki tort law ka vikas kaise hua."
+    },
+    {
+      "id": "A2",
+      "section": "A",
+      "marks": 4,
+      "question_en": "Public Nuisance Explain.",
+      "question_hi": "लोक उपद्रव-स्पष्ट कीजिये।",
+      "years": [
+        2022
       ],
       "repeat_count": 1,
       "badge": "important",
-      "answer_en": "**Introduction**\n\nDefamation is the publication of a false statement which injures the reputation of another person in the estimation of ordinary right-thinking members of society generally, or which tends to shun or avoid that person.\n\n**Essential Ingredients of Defamation**\n\n* **The statement must be defamatory:** It must lower the plaintiff's reputation in the eyes of the public.\n* **The statement must refer to the plaintiff:** It must be clear to the readers or listeners that the statement is about the plaintiff.\n* **The statement must be published:** It must be communicated to at least one person other than the plaintiff.\n\n**Conclusion**\n\nDefamation acts as a civil wrong (tort) under the law of torts attracting damages, and under criminal law, it is punishable under Section 356 BNS (formerly Section 499 IPC).",
-      "answer_hinglish": "**Simple Summary**\nDefamation (Manhani) ka matlab hai kisi ke khilaf koi aisi jhoothi baat bolna ya likhna jisse samaj mein uski izzat ya reputation kharab ho.\n\n* **Izzat ko Nuksan:** Statement aisi honi chahiye jo kisi ki image ko neecha dikhaye.\n* **Vyakti ki Pehchan:** Jhoothi baat sidhe taur par ussi vyakti ke baare mein honi chahiye.\n* **Publication:** Woh jhoothi baat kisi aur teesre vyakti tak pahuchni zaroori hai (sirf akele mein kehna defamation nahi hai).\n\n**Memory Hook**\n'False, Published, Reputation Down' — Jhoothi baat, sabke samne aana, aur image kharab hona.\n\n**Exam Tip**\nYeh bhi bata dein ki defamation dono civil wrong (tort) aur criminal offence (Section 356 BNS / Section 499 IPC) hai."
+      "answer_en": "**Public Nuisance**\n\nPublic Nuisance is an unlawful act or omission that endangers the lives, safety, health, property, or comfort of the public, or which obstructs the public in the exercise of common rights. It is both a crime under criminal law and a tort under the law of torts.\n\n**Key Characteristics of Public Nuisance:**\n* **Widespread Effect:** It affects a class or community of persons rather than a single individual.\n* **Special Damage:** For an individual to sue in tort for public nuisance, they must prove \"special damage\"—meaning injury greater in degree and kind than that suffered by the general public.\n* **Statutory Recognition:** In India, public nuisances are also punishable under criminal provisions such as Section 268 of the IPC (corresponding to Section 270 of the BNS).\n\n**Conclusion:**\nPublic nuisance protects collective community rights, requiring proof of special individual harm to claim private civil remedies in tort.",
+      "answer_hinglish": "**Simple Summary:** Public nuisance ek aisi activity ya omission hai jo general public ki health, safety, ya comfort ko nuksan pahunchati hai.\n* **Widespread Effect:** Yeh pure community ya public ko affect karti hai, kisi ek vyakti ko nahi.\n* **Special Damage:** Agar kisi individual ko court jana hai, toh use prove karna padega ki use baaki public se zyada alag (special) nuksan hua hai.\n* **Memory Hook:** Public Nuisance = Community Problem + Special Damage Required for Tort Suit.\n* **Exam Tip:** Special damage ka point zaroor likhein kyunki CCSU exams mein ispe short notes frequent aate hain."
     }
   ],
   "aliases": [

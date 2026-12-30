@@ -45,21 +45,23 @@ CATALOG_PATH = DATA_DIR / "catalog.json"
 SITEMAP_PATH = PROJECT_ROOT / "sitemap.xml"
 SITE_BASE_URL = "https://ccsu-smart.web.app"
 
-# Step B (answer writing) uses Flash-Lite first for speed & quota efficiency.
+# Step B (answer writing) uses fast active Flash-Lite models first (2.5-* deprecated -> 404).
 MODEL_FALLBACK_CHAIN: list[str] = [
     "gemini-3.5-flash-lite",
-    "gemini-3.8-flash",
     "gemini-3.1-flash-lite",
-    "gemini-3.5-flash",
     "gemini-3.6-flash",
-]
-# Step A (cross-PDF repetition analysis) uses the stronger Flash model first for multi-document reasoning.
-STEP_A_MODEL_CHAIN: list[str] = [
     "gemini-3.8-flash",
-    "gemini-3.6-flash",
+    "gemini-3.7-flash",
     "gemini-3.5-flash",
+]
+# Step A (cross-PDF repetition analysis) prioritizes reliable active models first.
+STEP_A_MODEL_CHAIN: list[str] = [
     "gemini-3.5-flash-lite",
     "gemini-3.1-flash-lite",
+    "gemini-3.6-flash",
+    "gemini-3.8-flash",
+    "gemini-3.7-flash",
+    "gemini-3.5-flash",
 ]
 DEFAULT_MODEL = MODEL_FALLBACK_CHAIN[0]
 ANSWER_BATCH_SIZE = 3
@@ -1165,13 +1167,14 @@ STRICT MANUAL-COMPILATION METHODOLOGY (Follow step-by-step):
    - Also recognize old-Act vs new-2023-Act phrasing equivalents (CrPC == BNSS, IEA == BSA, IPC == BNS).
    - Pick the clearest, most exam-standard wording (preferring new 2023 Act wording where applicable) as `question_en`, with an accurate Devanagari Hindi translation as `question_hi`.
    - Record the EXACT sorted list of distinct exam `years` (e.g., `[2021, 2023, 2024, 2025]`) where that concept actually appeared in the PDFs. NEVER invent or guess a year that is not present in the PDFs! Set `repeat_count = len(years)`.
-4. NO ARTIFICIAL 13–15 CAP — INCLUDE ALL 2+ YEAR REPEATS:
-   - Include **EVERY** distinct question that appeared in **2 or more years** (`repeat_count >= 2`). Do NOT drop genuine 2x/3x repeats to fit an arbitrary cap; 18–22+ total questions are completely welcome when genuine repeats exist!
-   - Add 1-year questions (`repeat_count == 1`, selecting the most syllabus-central exam topics) **ONLY** if a section has fewer than its minimum exam slots:
+4. NO PER-SECTION CAP (NEVER CAP AT 5/3/5 OR 13–15) — INCLUDE ALL 2+ YEAR REPEATS:
+   - Include **EVERY** unique question/concept that appeared in **2 or more years** (`repeat_count >= 2`) across Sections A, B, and C. Do NOT drop any genuine 2x/3x/4x/5x repeat to fit an arbitrary limit!
+   - Also preserve any existing solved questions listed above even if single-occurrence (`repeat_count == 1`).
+   - Add new 1-year questions (`repeat_count == 1`, selecting the most syllabus-central exam topics) **ONLY** if a section has fewer than its minimum exam slots:
      * Section C minimum: 5 questions
      * Section B minimum: 3 questions
      * Section A minimum: 5 questions
-   - If a section already meets or exceeds its minimum using 2+ year repeats, do NOT pad it with unnecessary 1-year questions.
+   - If a section already meets or exceeds its minimum using 2+ year repeats, do NOT pad it with unnecessary new 1-year questions.
 5. SORTING & BADGES:
    - Within EACH section (`C`, `B`, `A`), strictly sort questions by **`repeat_count` descending** (5x -> 4x -> 3x -> 2x -> 1x).
    - Assign sequential IDs after sorting: `C1, C2, ...`, `B1, B2, ...`, `A1, A2, ...`.
@@ -1285,28 +1288,34 @@ def normalize_subject_data(
     title = canon["title"]
     aliases = canon.get("aliases", [])
 
-    # Carry over already-populated answers ONLY when question_en matches closely (never blindly by reused ID).
-    existing_by_text: list[tuple[set[str], str, Any, Any]] = []
+    # Carry over already-populated answers (including explanation_hi_full) ONLY when question_en matches closely.
+    existing_by_text: list[tuple[set[str], str, Any, Any, Any]] = []
     if existing_data and isinstance(existing_data.get("questions"), list):
         for eq in existing_data["questions"]:
             en_text = str(eq.get("question_en") or "").strip()
             if en_text:
-                existing_by_text.append((_question_concept_tokens(en_text), en_text.lower(), eq.get("answer_en", ""), eq.get("answer_hinglish", "")))
+                existing_by_text.append((
+                    _question_concept_tokens(en_text),
+                    en_text.lower(),
+                    eq.get("answer_en", ""),
+                    eq.get("answer_hinglish", ""),
+                    eq.get("explanation_hi_full", ""),
+                ))
 
-    def _find_matching_existing_answer(new_q_text: str) -> tuple[Any, Any]:
+    def _find_matching_existing_answer(new_q_text: str) -> tuple[Any, Any, Any]:
         low = str(new_q_text or "").strip().lower()
         if not low:
-            return "", ""
+            return "", "", ""
         new_toks = _question_concept_tokens(low)
-        best_score, best_pair = 0.0, ("", "")
-        for old_toks, old_low, old_en, old_hi in existing_by_text:
+        best_score, best_triple = 0.0, ("", "", "")
+        for old_toks, old_low, old_en, old_hi, old_hi_full in existing_by_text:
             if low == old_low:
-                return old_en, old_hi
+                return old_en, old_hi, old_hi_full
             if new_toks and old_toks:
                 score = len(new_toks & old_toks) / len(new_toks | old_toks)
                 if score > best_score:
-                    best_score, best_pair = score, (old_en, old_hi)
-        return best_pair if best_score >= 0.55 else ("", "")
+                    best_score, best_triple = score, (old_en, old_hi, old_hi_full)
+        return best_triple if best_score >= 0.55 else ("", "", "")
 
     all_years = set(years_hint)
     c_marks, b_marks, a_marks = (10, 5, 2) if max_marks == 50 else (20, 10, 4)
@@ -1341,27 +1350,31 @@ def normalize_subject_data(
 
         ans_en = q.get("answer_en")
         ans_hi = q.get("answer_hinglish")
-        old_en, old_hi = _find_matching_existing_answer(str(q.get("question_en") or ""))
+        ans_hi_full = q.get("explanation_hi_full")
+        old_en, old_hi, old_hi_full = _find_matching_existing_answer(str(q.get("question_en") or ""))
         if not str(ans_en or "").strip() and str(old_en or "").strip():
             ans_en = old_en
         if not str(ans_hi or "").strip() and str(old_hi or "").strip():
             ans_hi = old_hi
+        if not str(ans_hi_full or "").strip() and str(old_hi_full or "").strip():
+            ans_hi_full = old_hi_full
 
-        normalized_qs.append(
-            {
-                "_orig_idx": orig_idx,
-                "id": "",
-                "section": sec,
-                "marks": marks,
-                "question_en": str(q.get("question_en") or "").strip(),
-                "question_hi": str(q.get("question_hi") or "").strip(),
-                "years": yrs,
-                "repeat_count": repeat_count,
-                "badge": badge,
-                "answer_en": ans_en if ans_en is not None else "",
-                "answer_hinglish": ans_hi if ans_hi is not None else "",
-            }
-        )
+        item_out = {
+            "_orig_idx": orig_idx,
+            "id": "",
+            "section": sec,
+            "marks": marks,
+            "question_en": str(q.get("question_en") or "").strip(),
+            "question_hi": str(q.get("question_hi") or "").strip(),
+            "years": yrs,
+            "repeat_count": repeat_count,
+            "badge": badge,
+            "answer_en": ans_en if ans_en is not None else "",
+            "answer_hinglish": ans_hi if ans_hi is not None else "",
+        }
+        if str(ans_hi_full or "").strip():
+            item_out["explanation_hi_full"] = str(ans_hi_full).strip()
+        normalized_qs.append(item_out)
 
     # Strictly sort within each section by repeat_count descending (5x -> 4x -> 3x -> 2x -> 1x),
     # then most recent year descending, then assign clean sequential IDs (C1..Cn, B1..Bn, A1..An).

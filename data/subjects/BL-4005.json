@@ -42,9 +42,10 @@
         2019,
         2022,
         2023,
-        2024
+        2024,
+        2026
       ],
-      "repeat_count": 4,
+      "repeat_count": 5,
       "badge": "sure-shot",
       "answer_en": "**Introduction** The Universal Declaration of Human Rights (UDHR), adopted by the UN General Assembly on December 10, 1948, serves as the foundational document for international human rights law, establishing a common standard for all peoples and nations. **Historical Context** It was drafted in the aftermath of World War II to prevent future atrocities, emphasizing the inherent dignity and equal rights of all human beings. **Core Principles** The declaration covers civil, political, economic, social, and cultural rights, including the right to life, liberty, freedom from torture, and the right to a fair trial. **Significance** It acts as a moral compass for international relations and has inspired numerous national constitutions, including the Indian Constitution, particularly the Fundamental Rights and Directive Principles. **Legal Status** Technically, the UDHR is a resolution of the UN General Assembly and is not a treaty, meaning it is not legally binding in the strict sense. However, many of its provisions have attained the status of Customary International Law, making them binding on all states regardless of formal ratification. **Conclusion** While not a treaty, the UDHR remains the most influential document in human rights history, serving as the bedrock for the International Bill of Human Rights.",
       "answer_hinglish": "UDHR 1948 UN ka ek declaration hai jo human rights ka base hai. Iska main aim world war ke baad human dignity protect karna tha. Points: 1. Ye legally binding treaty nahi hai, par iske rules ab 'customary international law' ban chuke hain. 2. Indian Constitution ke Fundamental Rights isse kafi inspire hain. Memory Hook: '10 Dec = Human Rights Day'. Exam Tip: Answer mein mention karein ki ye 'soft law' hai jo time ke saath 'hard law' jaisa effect rakhta hai."
@@ -106,12 +107,30 @@
       "years": [
         2022,
         2023,
-        2024
+        2024,
+        2026
       ],
-      "repeat_count": 3,
-      "badge": "high-chance",
+      "repeat_count": 4,
+      "badge": "sure-shot",
       "answer_en": "**Introduction**\nThe National Commission for Women (NCW) is a statutory body established in January 1992 under the National Commission for Women Act, 1990. Its primary mandate is to review constitutional and legal safeguards for women, recommend remedial legislative measures, facilitate redressal of grievances, and advise the government on all policy matters affecting women.\n\n**Composition of the Commission**\nAs per Section 3 of the Act, the Commission consists of a Chairperson and five members who are nominated by the Central Government. The composition must include persons of ability, integrity, and standing who have had experience in law, trade unionism, management of industry, women's voluntary organizations, administration, economic development, health, education, or social welfare. At least one member each must belong to the Scheduled Castes (SCs) and Scheduled Tribes (STs). Additionally, a Member-Secretary is appointed by the Central Government to manage the administration.\n\n**Powers and Functions**\n**Investigation and Inquiry:** The Commission has the power to investigate and examine matters relating to safeguards provided for women under the Constitution and other laws, suo motu or on complaints.\n**Constitutional Review:** It reviews existing provisions of the Constitution and legislation affecting women and recommends amendments to plug loopholes and meet changing social needs.\n**Suo Motu Notice:** It takes suo motu notice of deprivation of women's rights and takes up issues arising out of such matters with appropriate authorities.\n**Litigation and Legal Aid:** It funds litigation involving issues affecting a large body of women and inspects jails, remand homes, and other institutions where women are housed under custody.\n\n**Landmark Case Laws / Examples**\nThe effectiveness of statutory commissions in protecting human rights was underscored by the Supreme Court in landmark rulings relating to gender justice, such as *Vishaka v. State of Rajasthan* (1997), which laid down guidelines against sexual harassment at the workplace and empowered bodies like the NCW to monitor implementation.\n\n**Conclusion**\nThe National Commission for Women serves as the apex national watchdog for gender rights in India. Despite limitations such as a lack of binding prosecution powers, its investigative interventions and policy advocacy play a crucial role in safeguarding women's dignity and human rights.",
       "answer_hinglish": "**Simple Summary**\nNational Commission for Women (NCW) 1992 mein bani ek statutory body hai jo aurton ke khilaaf ho rahe anyay ko rokne, unke rights protect karne aur laws ko better banane ke liye sarkar ko advise karti hai.\n\n**Key Points**\n- **Composition:** Isme 1 Chairperson aur 5 Members hote hain jinhe Central Government appoint karti hai, aur SC/ST se ek member hona zaroori hai.\n- **Functions:** Yeh women rights violation par suo motu (khud se) action leti hai, jails/remand homes inspect karti hai, aur laws mein changes suggest karti hai.\n- **Powers:** Iske paas civil court ki powers hoti hain summons bhejne aur documents mangane ke liye.\n\n**Memory Hook**\nNCW = 'N' se 'Nari' (Women), 'C' se 'Commission', 'W' se 'Watchdog'. Yeh nari ki raksha karne wala watchdog hai.\n\n**Exam Tip**\nComposition (Section 3) aur main functions ko headings ke sath bullet points mein likho taaki examiner poore marks de."
+    },
+    {
+      "id": "B3",
+      "section": "B",
+      "marks": 10,
+      "question_en": "Briefly explain the concept of collective rights.",
+      "question_hi": "सामूहिक अधिकारों की अवधारणा की संक्षिप्त व्याख्या कीजिए।",
+      "years": [
+        2019,
+        2023,
+        2024,
+        2026
+      ],
+      "repeat_count": 4,
+      "badge": "sure-shot",
+      "answer_en": "**Introduction** Collective rights, also known as third-generation rights or solidarity rights, refer to the rights held by groups, communities, or peoples rather than individuals. These rights emphasize the interdependence of humanity and the necessity of cooperation for global well-being. **Key Characteristics** * They focus on the collective welfare of society. * They are often non-justiciable in nature compared to civil rights. * They include the right to development, a healthy environment, and peace. **Scope of Collective Rights** * Right to Self-Determination: The right of a people to determine their political status and pursue economic, social, and cultural development. * Right to Development: The principle that all nations have a right to participate in and benefit from economic progress. * Right to a Healthy Environment: The collective entitlement to clean air, water, and sustainable ecosystems. **Conclusion** Collective rights represent the evolution of human rights from individual protection to the broader preservation of humanity, ensuring that the survival and progress of the community are prioritized alongside individual liberties.",
+      "answer_hinglish": "Summary: Collective rights group-based rights hote hain, jaise environment ya development. Points: 1. Ye rights pure community ke liye hote hain. 2. Isme self-determination aur clean environment shamil hai. 3. Ye individual rights se alag, group welfare par focus karte hain. Memory Hook: 'C' for Collective, 'C' for Community. Exam Tip: Answer mein 'Third Generation Rights' term zaroor likhna, isse marks acche milte hain."
     },
     {
       "id": "B2",
@@ -127,21 +146,6 @@
       "badge": "high-chance",
       "answer_en": "**Introduction**\nHuman rights are universal moral entitlements that every human being possesses simply by virtue of being human, regardless of race, sex, nationality, ethnicity, language, religion, or any other status. They represent the minimum standards necessary for people to live with dignity, freedom, and equality in a civilized society.\n\n**Nature and Evolution of Human Rights**\n**Universal and Inalienable:** Human rights apply to all human beings everywhere and cannot be taken away except in specific situations and according to due process.\n**Historical Development:** The evolution spans from ancient philosophical roots and the Magna Carta (1215) to the French Declaration of the Rights of Man and of the Citizen (1789), leading up to the modern era marked by the Universal Declaration of Human Rights (UDHR) in 1948.\n**Generations of Rights:** Human rights are categorized into civil and political rights (First Generation), economic, social, and cultural rights (Second Generation), and collective solidarity rights like environmental protection and development (Third Generation).\n\n**Importance in a Democratic Society**\n**Protection of Minorities and Vulnerable Groups:** Democracies thrive when dissent is protected and minority rights are shielded from majoritarian tyranny.\n**Rule of Law and Accountability:** Human rights act as a check against arbitrary state action, ensuring accountability of executive and legislative organs.\n**Personal Autonomy:** They guarantee freedoms of speech, expression, movement, and belief, which are foundational to democratic participation.\n\n**Importance in the 21st Century**\n**Digital Age Challenges:** In the modern era, human rights extend to digital privacy, cybersecurity, and freedom of expression online against state and corporate surveillance.\n**Global Crises:** They provide a normative framework for addressing transnational issues such as climate migration, pandemics, and global economic inequality.\n\n**Landmark Case Laws / Examples**\nIn India, the Supreme Court has expanded the scope of Article 21 of the Constitution to encompass a broad spectrum of human rights, famously held in *Maneka Gandhi v. Union of India* (1978) that procedure established by law must be just, fair, and reasonable, incorporating international human rights standards.\n\n**Conclusion**\nHuman rights are not static; they evolve with civilization. In the 21st century and within democratic setups, they remain the bedrock of justice, protecting human dignity against technological intrusion, authoritarian tendencies, and social marginalization.",
       "answer_hinglish": "**Simple Summary**\nHuman rights woh fundamental rights hain jo har insaan ko paida hote hi milte hain taaki woh dignity ke sath jee sakein. Yeh democracy aur 21st century ki technology aur global challenges ke daur mein aur bhi zyada important ho gaye hain.\n\n**Key Points**\n- **Nature:** Yeh universal, inalienable aur interdependent hote hain.\n- **Evolution:** Magna Carta aur French Revolution se shuru hokar 1948 ke UDHR aur modern generations tak develop hue hain.\n- **Democratic Importance:** Yeh majority ki tyranny se bachate hain aur freedom of speech aur rule of law ensure karte hain.\n- **21st Century:** Digital privacy, climate change aur AI ke daur mein human rights ki demand aur badh gayi hai.\n\n**Memory Hook**\nUDHR (1948) is the 'Bible of Human Rights'.\n\n**Exam Tip**\nManeka Gandhi case (Article 21) ka zaroor mention karo jab bhi India mein human rights ke expansion ki baat aaye."
-    },
-    {
-      "id": "B3",
-      "section": "B",
-      "marks": 10,
-      "question_en": "Briefly explain the concept of collective rights.",
-      "question_hi": "सामूहिक अधिकारों की अवधारणा की संक्षिप्त व्याख्या कीजिए।",
-      "years": [
-        2019,
-        2023
-      ],
-      "repeat_count": 2,
-      "badge": "high-chance",
-      "answer_en": "**Introduction** Collective rights, also known as third-generation rights or solidarity rights, refer to the rights held by groups, communities, or peoples rather than individuals. These rights emphasize the interdependence of humanity and the necessity of cooperation for global well-being. **Key Characteristics** * They focus on the collective welfare of society. * They are often non-justiciable in nature compared to civil rights. * They include the right to development, a healthy environment, and peace. **Scope of Collective Rights** * Right to Self-Determination: The right of a people to determine their political status and pursue economic, social, and cultural development. * Right to Development: The principle that all nations have a right to participate in and benefit from economic progress. * Right to a Healthy Environment: The collective entitlement to clean air, water, and sustainable ecosystems. **Conclusion** Collective rights represent the evolution of human rights from individual protection to the broader preservation of humanity, ensuring that the survival and progress of the community are prioritized alongside individual liberties.",
-      "answer_hinglish": "Summary: Collective rights group-based rights hote hain, jaise environment ya development. Points: 1. Ye rights pure community ke liye hote hain. 2. Isme self-determination aur clean environment shamil hai. 3. Ye individual rights se alag, group welfare par focus karte hain. Memory Hook: 'C' for Collective, 'C' for Community. Exam Tip: Answer mein 'Third Generation Rights' term zaroor likhna, isse marks acche milte hain."
     },
     {
       "id": "A1",

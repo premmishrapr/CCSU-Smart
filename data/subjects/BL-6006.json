@@ -6,6 +6,7 @@
   "paper_code": "ENV3447 / NS-3446",
   "max_marks": 100,
   "years_covered": [
+    2019,
     2022,
     2023,
     2024,
@@ -21,13 +22,14 @@
       "question_en": "Discuss the role of Public Interest Litigation in the protection of environment with the help of decided cases.",
       "question_hi": "पर्यावरण संरक्षण में लोक हित वाद की भूमिका की विवेचना कीजिए। निर्णित वादों की सहायता से उत्तर लिखिए।",
       "years": [
+        2019,
         2022,
         2023,
         2024,
         2025,
         2026
       ],
-      "repeat_count": 5,
+      "repeat_count": 6,
       "badge": "sure-shot",
       "answer_en": "**Introduction** Public Interest Litigation (PIL) has emerged as a potent judicial tool in India to protect the environment, allowing citizens to approach courts for the enforcement of the fundamental right to a clean environment under Article 21. **Concept and Scope** PIL relaxes the traditional rule of 'locus standi', enabling any public-spirited individual or organization to file a petition on behalf of the environment. **Judicial Activism** The judiciary has interpreted Article 21 to include the right to live in a pollution-free environment. **Key Functions** Courts use PIL to issue directions to state agencies, monitor industrial compliance, and prevent ecological degradation. **Landmark Case Laws** In M.C. Mehta v. Union of India (Taj Trapezium Case), the Supreme Court ordered industries around the Taj Mahal to switch to natural gas to prevent acid rain. In Vellore Citizens' Welfare Forum v. Union of India, the court applied the 'Precautionary Principle' and 'Polluter Pays Principle' to protect the Palar River. **Conclusion** PIL has transformed environmental jurisprudence in India, making the judiciary the ultimate guardian of ecological balance.",
       "answer_hinglish": "PIL ka matlab hai ki koi bhi insaan environment ke liye court ja sakta hai, chahe wo directly affected ho ya nahi. **Summary:** PIL ne environment protection ko fundamental right bana diya hai. **Points:** 1. Locus standi ki rule ko relax kiya gaya. 2. Article 21 ke andar clean environment ka right mila. 3. M.C. Mehta case mein Taj Mahal ko bachane ke liye industries ko shift kiya gaya. **Memory Hook:** 'PIL = Public ka Interest, Environment ka Protection'. **Exam Tip:** Case laws (M.C. Mehta) zaroor likhna, marks zyada milenge."
@@ -39,13 +41,14 @@
       "question_en": "Explain the powers and functions of the State Pollution Control Board under the Water (Prevention and Control of Pollution) Act, 1974.",
       "question_hi": "जल (प्रदूषण निवारण एवं नियंत्रण) अधिनियम 1974 के अंतर्गत राज्य प्रदूषण नियंत्रण बोर्ड के कार्यों एवं शक्तियों का उल्लेख कीजिए।",
       "years": [
+        2019,
         2022,
         2023,
         2024,
         2025,
         2026
       ],
-      "repeat_count": 5,
+      "repeat_count": 6,
       "badge": "sure-shot",
       "answer_en": "**Introduction** The State Pollution Control Board (SPCB) is established under Section 4 of the Water (Prevention and Control of Pollution) Act, 1974, to manage water quality and prevent pollution at the state level. **Composition** The SPCB consists of a Chairman, members representing the state government, local authorities, and industrial interests, and a full-time Member-Secretary. **Powers of SPCB** The board has the power to inspect industrial plants, take samples of effluents, and enter any premises for the purpose of performing its functions under Section 23. **Functions of SPCB** The primary functions include: (i) Planning comprehensive programs for the prevention and control of water pollution. (ii) Advising the State Government on matters concerning water pollution. (iii) Laying down standards for sewage and trade effluents. (iv) Collecting and disseminating information regarding water pollution. **Enforcement Powers** Under Section 33, the Board can approach courts to restrain any person from causing water pollution. **Conclusion** The SPCB acts as the primary regulatory body ensuring that industrial and domestic waste does not contaminate state water bodies.",
       "answer_hinglish": "SPCB state level par paani ko saaf rakhne ka kaam karti hai. **Summary:** 1974 Act ke under SPCB ko paani ke pollution ko rokne ki power di gayi hai. **Points:** 1. Industrial plants ko inspect karna. 2. Effluents ke samples lena. 3. State govt ko advice dena. 4. Pollution standards set karna. **Memory Hook:** 'SPCB = State Paani Control Board'. **Exam Tip:** Section 4 (Constitution) aur Section 23 (Power to inspect) mention karna zaroori hai."
@@ -74,12 +77,13 @@
       "question_en": "Discuss the constitutional provisions relating to the protection of the environment in India.",
       "question_hi": "भारतीय संविधान के अंतर्गत पर्यावरण संरक्षण संबंधी प्रावधानों की विवेचना कीजिए।",
       "years": [
+        2019,
         2022,
         2024,
         2025
       ],
-      "repeat_count": 3,
-      "badge": "high-chance",
+      "repeat_count": 4,
+      "badge": "sure-shot",
       "answer_en": "**Introduction** The Indian Constitution is one of the few in the world that explicitly incorporates provisions for environmental protection, reflecting the state's duty to protect the natural heritage.\n\n**Constitutional Mandates**\n* Article 48A (Directive Principles): Directs the State to protect and improve the environment and safeguard forests and wildlife.\n* Article 51A(g) (Fundamental Duties): Imposes a duty on every citizen to protect and improve the natural environment, including forests, lakes, rivers, and wildlife.\n* Article 21 (Right to Life): The Supreme Court has interpreted the right to a healthy environment as an integral part of the Right to Life.\n* Article 253: Empowers Parliament to make laws for implementing international environmental agreements.\n* Article 246: Distributes legislative powers between the Union and States regarding environmental subjects in the Seventh Schedule.\n\n**Landmark Case Laws**\n* M.C. Mehta v. Union of India (Oleum Gas Leak Case): Established the principle of Absolute Liability.\n* Subhash Kumar v. State of Bihar: Affirmed that the right to life includes the right to pollution-free water and air.\n\n**Conclusion** The constitutional framework provides a robust foundation for environmental jurisprudence, balancing development with ecological sustainability.",
       "answer_hinglish": "Summary: Constitution mein environment protect karna state aur citizen dono ki zimmedari hai. Points: 1. Art 48A: State ka duty. 2. Art 51A(g): Citizen ka duty. 3. Art 21: Right to life mein clean environment shamil hai. 4. Art 253: International laws implement karna. Memory Hook: '48A-State, 51A(g)-Citizen, 21-Life'. Exam Tip: M.C. Mehta case zaroor likhna, ye environmental law ka base hai."
     },
@@ -99,6 +103,38 @@
       "answer_hinglish": "Summary: 1986 Act ke under Central Govt ke paas environment bachane ki power hai. Points: 1. Standards set karna. 2. Industry par restrictions lagana. 3. Inspection aur sample lena. 4. Closure order dena (Section 5). Memory Hook: '3-Standard, 5-Direction, 10-Entry, 11-Sample'. Exam Tip: Section 5 (Power to issue directions) sabse important hai, ise highlight karein."
     },
     {
+      "id": "C6",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Discuss the salient features of the Environment (Protection) Act, 1986.",
+      "question_hi": "पर्यावरण (संरक्षण) अधिनियम, 1986 की मुख्य विशेषताओं की विवेचना कीजिए।",
+      "years": [
+        2019,
+        2023
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**1. Introduction and Core Concept**\n\nThe Environment (Protection) Act, 1986 (EPA) is a landmark legislation in India, enacted in the aftermath of the Bhopal Gas Tragedy. It serves as an umbrella legislation designed to provide a framework for the coordination of central and state authorities established under previous laws, such as the Water Act and the Air Act. The primary objective of the EPA is to protect and improve the environment and to prevent hazards to human beings, other living creatures, plants, and property. It empowers the Central Government to take all necessary measures to protect the quality of the environment.\n\n**2. Statutory Provisions**\n\nThe Act is comprehensive, consisting of 26 sections divided into four chapters. Key provisions include Section 3, which empowers the Central Government to take measures to protect and improve the environment. Section 5 grants the government the power to issue directions, including the closure, prohibition, or regulation of any industry or operation. Section 7 prohibits the discharge of environmental pollutants in excess of prescribed standards. Section 15 provides for penalties, stating that failure to comply with the provisions of the Act can lead to imprisonment up to five years or a fine up to one lakh rupees, or both.\n\n**3. Essential Ingredients and Regulatory Framework**\n\nThe Act focuses on standard-setting and enforcement. It defines 'environment' broadly to include water, air, land, and the inter-relationship between them and human beings. Essential ingredients include the power to establish environmental laboratories, the appointment of government analysts, and the authority to enter and inspect premises. For example, if a chemical factory is releasing toxic waste into a river, the Central Government can invoke Section 5 to order the immediate shutdown of that factory until it installs a functional Effluent Treatment Plant (ETP).\n\n**4. Landmark Case Laws**\n\nIn the case of M.C. Mehta v. Union of India (1987), known as the Oleum Gas Leak case, the Supreme Court established the principle of 'Absolute Liability'. The court held that an enterprise engaged in hazardous activities is strictly and absolutely liable to compensate for any harm caused. In Vellore Citizens' Welfare Forum v. Union of India (1996), the Supreme Court applied the 'Precautionary Principle' and 'Polluter Pays Principle' under the EPA, directing the closure of tanneries polluting the Palar River. These cases highlight how the EPA acts as a tool for judicial activism to protect public health.\n\n**5. Exceptions and Limitations**\n\nWhile the EPA is powerful, it is often criticized for being 'top-down' and centralized. Unlike the Water or Air Acts, which allow for public complaints, the EPA restricts the right of a citizen to file a complaint directly unless they give a 60-day notice to the government. This is a significant procedural hurdle. Furthermore, the Act does not provide for specific environmental courts, though the National Green Tribunal (NGT) Act, 2010, has since filled this gap by providing a specialized forum for environmental disputes.\n\n**6. Conclusion and Exam Presentation Tip**\n\nThe Environment (Protection) Act, 1986, remains the backbone of Indian environmental jurisprudence. It transformed the approach from reactive to proactive, allowing the government to set standards and enforce compliance. To score high in a 20-mark question, always draw a flow chart showing the hierarchy of powers under the Act, mention the Bhopal Gas Tragedy as the catalyst, and ensure you cite at least two landmark cases. Conclude by stating that while the Act is robust, its success depends on the strict implementation by the Pollution Control Boards.",
+      "answer_hinglish": "**Simple Summary**\n\nEnvironment (Protection) Act, 1986, India ka sabse important 'Umbrella Act' hai jo Bhopal Gas Tragedy ke baad aaya. Iska main goal environment ko protect karna aur pollution ko control karna hai.\n\n**Key Points**\n- Central Government ko power deta hai ki wo pollution rokne ke liye koi bhi industry band kar sakti hai.\n- 'Polluter Pays' aur 'Precautionary Principle' jaise concepts ko legal force deta hai.\n- Section 15 ke under jail aur fine ka provision hai.\n- Citizen complaint ke liye 60-day notice dena mandatory hai.\n\n**Memory Hook**\n\nEPA = E (Empowerment of Govt), P (Pollution Control), A (Absolute Liability).\n\n**Exam Tip**\n\nAnswer mein M.C. Mehta case zaroor likhein, ye examiner par achha impression dalta hai.",
+      "explanation_hi_full": "**1. Introduction aur Core Concept**\n\nEnvironment (Protection) Act, 1986 (EPA) India ka sabse bada environmental law hai. Ye act 1986 mein Bhopal Gas Tragedy ke baad laya gaya tha taaki environment ke protection ke liye ek strong framework ban sake. Isse 'Umbrella Legislation' isliye kehte hain kyunki ye baki sabhi environmental laws (jaise Water Act aur Air Act) ko ek saath jodta hai aur Central Government ko supreme powers deta hai. Iska main aim environment ko improve karna aur human life ko khatron se bachana hai.\n\n**2. Statutory Provisions**\n\nIs act mein 26 sections hain. Section 3 sabse important hai, jo Central Government ko power deta hai ki wo environment protect karne ke liye koi bhi kadam utha sakti hai. Section 5 ke under government kisi bhi factory ko band karne ka order de sakti hai agar wo pollution faila rahi ho. Section 7 kehta hai ki koi bhi industry prescribed standards se zyada pollution release nahi kar sakti. Section 15 mein punishment hai—5 saal tak ki jail ya 1 lakh tak ka fine, ya dono.\n\n**3. Essential Ingredients aur Examples**\n\nEPA ka scope bahut bada hai. Ismein 'Environment' ka matlab hai water, air, land aur inka human beings ke saath relation. Is act ke under government environmental labs bana sakti hai aur analysts appoint kar sakti hai. Example ke liye, agar koi textile mill bina treatment ke chemical pani mein chhod rahi hai, toh government Section 5 ka use karke usse turant band kar sakti hai.\n\n**4. Landmark Case Laws**\n\nM.C. Mehta v. Union of India (1987) mein Supreme Court ne 'Absolute Liability' ka principle diya. Court ne kaha ki agar koi company hazardous kaam kar rahi hai, toh accident hone par wo puri tarah zimmedar hogi, chahe usne kitni bhi safety rakhi ho. Vellore Citizens' Welfare Forum v. Union of India (1996) mein court ne 'Polluter Pays Principle' aur 'Precautionary Principle' ko EPA ke saath jod kar tanneries ko band karne ka order diya. Ye cases dikhate hain ki EPA judicial activism ka ek bada hathiyar hai.\n\n**5. Exceptions aur Limitations**\n\nEPA ki ek badi kami ye hai ki koi aam aadmi seedhe court mein complaint nahi kar sakta. Use pehle 60 din ka notice Central Government ko dena padta hai. Ye process thoda lamba hai. Iske alawa, ye act kaafi centralized hai, matlab saari power Delhi (Central Govt) ke paas hai. Lekin NGT Act 2010 ke aane se ab environmental cases ke liye ek specialized court mil gaya hai.\n\n**6. Exam Writing Tip**\n\nExam mein answer likhte waqt pehle Bhopal Gas Tragedy ka zikr karein. Phir sections ko bullet points mein likhein. Case laws ko 'Facts, Issue, Held' ke format mein likhein. Conclusion mein likhein ki EPA sirf ek law nahi, balki sustainable development ka tool hai. Diagram zaroor banayein."
+    },
+    {
+      "id": "C7",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Discuss the powers and functions of the Wildlife Advisory Board under the Wildlife (Protection) Act, 1972.",
+      "question_hi": "वन्यजीव (संरक्षण) अधिनियम, 1972 के अंतर्गत वन्यजीव सलाहकार बोर्ड की शक्तियों और कार्यों की विवेचना कीजिए।",
+      "years": [
+        2022,
+        2023
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Introduction and Core Concept**\n\nThe Wildlife (Protection) Act, 1972, is a landmark legislation in India designed to protect wild animals, birds, and plants. To ensure the effective implementation of this Act, the government established the Wildlife Advisory Board. The Board acts as a crucial advisory body to the State Government, providing expert guidance on matters related to the conservation and management of wildlife. It serves as a bridge between policy-making and ground-level execution, ensuring that ecological balance is maintained while addressing the needs of local communities and wildlife habitats.\n\n**Statutory Provisions**\n\nThe constitution and functions of the Wildlife Advisory Board are governed by Section 6 of the Wildlife (Protection) Act, 1972. According to this section, the State Government is mandated to constitute a Wildlife Advisory Board for the state. The composition of the Board includes the Minister in charge of Forests as the Chairperson, members of the State Legislature, officers of the Forest Department, and representatives from NGOs or individuals interested in wildlife conservation. This multi-stakeholder approach ensures that decisions are not just bureaucratic but also scientifically and socially informed.\n\n**Powers and Functions of the Board**\n\nUnder Section 7 of the Act, the Board is entrusted with several critical functions. Firstly, it advises the State Government on the selection of areas to be declared as Sanctuaries, National Parks, and Closed Areas. Secondly, it provides guidance on the formulation of policies for the protection and conservation of wildlife. Thirdly, it suggests measures for the harmonization of the needs of tribal and other forest-dwelling communities with the requirements of wildlife protection. Fourthly, it advises on any matter relating to the amendment of any schedule of the Act. Essentially, the Board acts as the eyes and ears of the government regarding wildlife health and habitat integrity.\n\n**Landmark Case Laws**\n\nIn the case of *T.N. Godavarman Thirumulpad v. Union of India (1997)*, the Supreme Court emphasized the role of advisory bodies and state authorities in protecting forest wealth. Although the case focused on the broader scope of the Forest Conservation Act, the principles laid down regarding the 'Precautionary Principle' and 'Sustainable Development' are directly applicable to the functions of the Wildlife Advisory Board. The Court held that the state must act as a trustee of natural resources. Another relevant case is *Centre for Environmental Law, WWF-India v. Union of India (2013)*, where the Court highlighted the necessity of expert advice in the relocation of endangered species like the Asiatic Lion. The Board's role in providing such expert input is vital to avoid legal challenges and ecological disasters.\n\n**Exceptions and Limitations**\n\nWhile the Board is powerful in its advisory capacity, it is important to note that its recommendations are generally not binding on the State Government. The Board does not have executive powers to arrest offenders or seize property; those powers lie with the Forest Officers and Wildlife Wardens under the Act. Furthermore, the Board's effectiveness is often limited by the frequency of its meetings and the political will of the state government to implement its suggestions. It is a consultative body, not a judicial or enforcement authority.\n\n**Conclusion and Exam Presentation Tip**\n\nThe Wildlife Advisory Board is the backbone of wildlife governance at the state level. By integrating scientific expertise with administrative power, it ensures that India's biodiversity is protected for future generations. For a 20-mark answer, always draw a flow chart showing the composition of the Board (Chairperson, Secretary, Members). Use sub-headings for each function mentioned in Section 7. Conclude by linking the Board's role to the constitutional duty under Article 51A(g) of the Indian Constitution, which mandates every citizen to protect and improve the natural environment, including wildlife. This adds depth to your answer and demonstrates a holistic understanding of the law.",
+      "answer_hinglish": "**Simple Summary**\n\nWildlife Advisory Board (WAB) ek advisory body hai jo Wildlife Protection Act, 1972 ke section 6 aur 7 ke under banti hai. Iska kaam state government ko wildlife conservation ke liye advice dena hai.\n\n**Key Points**\n- Section 6: Board ka formation aur members.\n- Section 7: Board ke functions jaise National Parks aur Sanctuaries select karna.\n- Ye body sirf advice deti hai, ye executive authority nahi hai.\n- Iska main goal wildlife aur tribal rights ke beech balance banana hai.\n\n**Memory Hook**\n\n'6-7-Advice': Section 6 mein Board banta hai, Section 7 mein Board advice deta hai.\n\n**Exam Tip**\n\nAnswer mein 'Section 6' (Composition) aur 'Section 7' (Functions) ko bold mein likhein aur flow chart zaroor banayein.",
+      "explanation_hi_full": "**Introduction aur Core Concept**\n\nWildlife (Protection) Act, 1972 ka main maqsad India ke wild animals aur plants ko bachana hai. Is Act ko implement karne ke liye, har state mein ek 'Wildlife Advisory Board' ka hona zaroori hai. Ye board ek advisory body hai jo state government ko wildlife management ke liye expert advice deti hai. Iska kaam ye ensure karna hai ki development aur conservation ke beech balance bana rahe.\n\n**Statutory Provisions**\n\nAct ka Section 6 batata hai ki State Government ko ek Board banana hoga. Isme Forest Minister Chairperson hote hain, aur isme MLAs, forest officers, aur wildlife experts shamil hote hain. Section 7 mein iske functions bataye gaye hain. Ye section bahut important hai kyunki ye board ki powers ko define karta hai.\n\n**Board ke Functions (Section 7)**\n\nBoard ke main kaam ye hain: 1. Sanctuaries aur National Parks ke liye areas select karna. 2. Wildlife protection ke liye policies banana. 3. Forest mein rehne wale logon aur wildlife ke beech conflict kam karne ke liye suggestions dena. 4. Wildlife schedule mein changes ke liye advice dena. 5. Government dwara puche gaye kisi bhi wildlife related matter par rai dena.\n\n**Landmark Case Laws**\n\n*T.N. Godavarman Thirumulpad v. Union of India (1997)* mein Supreme Court ne kaha ki state government ko natural resources ka trustee hona chahiye. Is case ne 'Sustainable Development' ka concept diya, jo WAB ke kaam mein bahut important hai. *Centre for Environmental Law, WWF-India v. Union of India (2013)* mein Court ne kaha ki wildlife conservation ke liye expert advice lena mandatory hai, jisse WAB ka role aur bhi bada ho jata hai.\n\n**Exceptions aur Limitations**\n\nWAB ke paas 'Advisory' power hai, 'Executive' power nahi. Iska matlab ye hai ki board ki advice maanna ya na maanna state government ki marzi par depend karta hai. Board ke paas police jaisi powers (arrest ya seizure) nahi hoti. Ye sirf ek consultative body hai jo policy banane mein madad karti hai.\n\n**Exam Writing Tip**\n\nExam mein answer likhte waqt Section 6 aur 7 ka reference zaroor dein. Ek diagram banayein jisme dikhayein ki Board mein kaun-kaun hota hai. Conclusion mein Article 51A(g) ka zikr karein, jo hamara fundamental duty hai wildlife ko protect karna. Ye aapke answer ko ek legal aur constitutional touch dega. Yaad rakhein, law ke paper mein sections aur case laws likhne se marks zyada milte hain. Simple language ka use karein aur points mein answer likhein."
+    },
+    {
       "id": "B1",
       "section": "B",
       "marks": 10,
@@ -113,6 +149,39 @@
       "badge": "high-chance",
       "answer_en": "**Introduction** Forest conservation is vital for maintaining ecological balance and supporting biodiversity.\n\n**Special Purposes for Forest Protection**\n* Climate Regulation: Forests act as carbon sinks, mitigating global warming and regulating rainfall patterns.\n* Soil Conservation: Tree roots prevent soil erosion and maintain soil fertility, essential for agriculture.\n* Biodiversity Habitat: Forests provide essential habitats for diverse flora and fauna, preventing species extinction.\n* Water Cycle Maintenance: Forests facilitate groundwater recharge and maintain the flow of rivers.\n\n**Conclusion** Protecting forests is not just an environmental necessity but a prerequisite for human survival and sustainable development.",
       "answer_hinglish": "Summary: Forests humare liye oxygen, pani, aur climate control ka source hain. Points: 1. Climate change rokna. 2. Soil erosion bachana. 3. Wildlife ka ghar. 4. Water cycle maintain karna. Memory Hook: 'C-S-W-B' (Climate, Soil, Water, Biodiversity). Exam Tip: Forest Conservation Act, 1980 ka mention zaroor karein."
+    },
+    {
+      "id": "B3",
+      "section": "B",
+      "marks": 10,
+      "question_en": "Discuss the provisions of Section 133 of Cr.P.C. in relation to environmental protection.",
+      "question_hi": "पर्यावरण संरक्षण के संदर्भ में दण्ड प्रक्रिया संहिता (Cr.P.C.) की धारा 133 के उपबन्धों की व्याख्या कीजिए।",
+      "years": [
+        2019,
+        2022,
+        2024
+      ],
+      "repeat_count": 3,
+      "badge": "high-chance",
+      "answer_en": "**Introduction** Section 152 of the Bharatiya Nagarik Suraksha Sanhita, 2023 (formerly Section 133 of the Code of Criminal Procedure, 1973) serves as a potent tool for the abatement of public nuisances, including those causing environmental degradation. **Scope of the Provision** The provision empowers the District Magistrate or Sub-Divisional Magistrate to pass conditional orders for the removal of public nuisances. It covers obstructions, dangerous buildings, and trades or occupations injurious to the health or physical comfort of the community. **Environmental Application** Courts have interpreted this section to include air and water pollution as forms of public nuisance. It allows for immediate executive intervention to prevent harm to the environment before it becomes irreversible. **Landmark Case Laws** In *Ratlam Municipal Council v. Vardichand*, the Supreme Court held that the Magistrate must exercise powers under this section to ensure a clean environment, emphasizing that financial constraints of a municipality cannot justify public health hazards. **Conclusion** Section 152 BNSS (formerly Section 133 CrPC) remains a vital summary procedure for environmental protection, bridging the gap between executive action and judicial oversight.",
+      "answer_hinglish": "Summary: Section 152 BNSS (formerly Section 133 CrPC) Magistrate ko power deta hai public nuisance hatane ki. Environment ke case mein, agar koi factory ya activity pollution faila rahi hai, toh Magistrate order de sakta hai use band karne ka. Points: 1. Yeh ek summary power hai, yani turant action. 2. Pollution ko 'public nuisance' mana gaya hai. 3. Ratlam Municipal Council case mein SC ne kaha ki pollution rokna duty hai. Memory Hook: '152 BNSS = Public Nuisance ka khatma'. Exam Tip: Hamesha mention karein ki yeh ek 'executive' power hai, judicial nahi."
+    },
+    {
+      "id": "B4",
+      "section": "B",
+      "marks": 10,
+      "question_en": "Discuss the impact of Ozone layer depletion on the environment.",
+      "question_hi": "पर्यावरण पर ओजोन परत के क्षरण के प्रभाव की विवेचना कीजिए।",
+      "years": [
+        2019,
+        2024,
+        2025
+      ],
+      "repeat_count": 3,
+      "badge": "high-chance",
+      "answer_en": "**Introduction to Ozone Depletion**\n\nThe ozone layer is a protective shield in the Earth's stratosphere that absorbs harmful ultraviolet (UV) radiation from the sun. Ozone depletion refers to the thinning of this layer, primarily caused by human-made chemicals like Chlorofluorocarbons (CFCs). When these chemicals reach the stratosphere, they break down ozone molecules, allowing dangerous UV-B rays to reach the Earth's surface.\n\n**Impact on Human Health**\n\nThe most direct impact of ozone depletion is on human health. Increased exposure to UV-B radiation is linked to a higher incidence of skin cancer, including melanoma. It also causes cataracts and other eye damage, leading to vision impairment. Furthermore, excessive UV radiation suppresses the human immune system, making individuals more susceptible to infectious diseases.\n\n**Impact on Ecosystems and Agriculture**\n\nOzone depletion significantly harms terrestrial and aquatic ecosystems. UV radiation damages the DNA of plants, which stunts growth and reduces agricultural productivity. Many crops, such as rice and wheat, are sensitive to UV exposure, leading to lower yields and food insecurity. In oceans, increased UV radiation harms phytoplankton, which are the base of the marine food chain. This disruption affects fish populations and the entire marine biodiversity.\n\n**Legal Framework and Conclusion**\n\nInternationally, the Vienna Convention and the Montreal Protocol are the primary legal instruments aimed at phasing out ozone-depleting substances. In India, the Environment (Protection) Act, 1986, provides the legislative framework to regulate such pollutants. Protecting the ozone layer is essential for maintaining the Earth's climate balance. Without urgent global cooperation to reduce chemical emissions, the long-term survival of various species and human health remains at significant risk.",
+      "answer_hinglish": "**Simple Summary**\nOzone layer hamari earth ko sun ki harmful UV rays se bachati hai. CFCs jaise chemicals ki wajah se ye layer patli ho rahi hai, jisse UV rays seedhe earth par aa rahi hain.\n\n- Skin cancer aur cataracts ka khatra badh jata hai.\n- Plants ki growth kam ho jati hai, jisse food shortage ho sakti hai.\n- Marine life (phytoplankton) destroy ho rahi hai.\n- Montreal Protocol aur Environment Protection Act, 1986 isse control karte hain.\n\n**Memory Hook**\nO-Z-O-N-E: O (Ozone), Z (Zero protection), O (Out of control UV), N (Negative health impact), E (Environment damage).\n\n**Exam Tip**\nAnswer mein Montreal Protocol ka zaroor mention karein, kyunki ye ozone protection ka sabse important international agreement hai.",
+      "explanation_hi_full": "**Ozone Parat ka Ksharan aur Uske Prabhav**\n\nOzone layer hamare atmosphere ki stratosphere mein ek suraksha kavach ki tarah hai. Jab hum CFCs (Chlorofluorocarbons) ka upyog karte hain, toh ye chemicals upar jakar ozone molecules ko tod dete hain. Isse 'Ozone Hole' banta hai.\n\n**Mukhya Prabhav**\n\n1. Swasthya par asar: UV-B kirano ke karan skin cancer aur aankhon mein motiyabind (cataract) jaisi bimariyan badh rahi hain. Ye hamari immunity ko bhi kamzor karti hain.\n2. Krishi aur Vanaspati: UV radiation se faslon ki growth ruk jati hai. Isse photosynthesis ki prakriya prabhavit hoti hai, jisse global food security par khatra mandrata hai.\n3. Jal-jeevan: Samudra mein paye jane wale phytoplankton, jo marine food chain ka base hain, UV rays se mar rahe hain. Isse machliyon aur anya samudri jeevon ka santulan bigad raha hai.\n\n**Vidhi Pravdhan (Legal Provisions)**\n\nBharat mein, Environment (Protection) Act, 1986 ke antargat ozone-depleting substances ko regulate kiya gaya hai. International level par, 'Montreal Protocol' sabse mahatvapurn hai, jiska uddeshya CFCs ka production aur consumption band karna hai. M.C. Mehta v. Union of India (1987) jaise mamlon mein Supreme Court ne paryavaran sanrakshan par zor diya hai, jo ozone layer jaise muddo par bhi lagu hota hai.\n\n**Exam Writing Tip**\nPariksha mein 'Montreal Protocol' aur 'Environment Protection Act, 1986' ka zikr zaroor karein. Points mein answer likhne se marks ache milte hain aur examiner ko samajhne mein aasani hoti hai. Diagram ke roop mein ek chhota sa stratosphere ka layer dikha sakte hain."
     },
     {
       "id": "B2",
@@ -130,33 +199,19 @@
       "answer_hinglish": "Summary: National Park Wildlife Protection Act 1972 ke under banta hai taaki nature ko protect kiya ja sake. Points: 1. Biodiversity bachana: Plants aur animals ko safe environment dena. 2. Human interference zero: Yahan grazing ya hunting allowed nahi hoti. 3. Research: Scientists yahan study karte hain ki ecosystem kaise kaam karta hai. Memory Hook: 'National Park = Nature ka safe house'. Exam Tip: 'Absolute protection' aur 'No human activity' keywords zaroor likhein."
     },
     {
-      "id": "B3",
-      "section": "B",
-      "marks": 10,
-      "question_en": "Discuss the provisions of Section 133 of Cr.P.C. in relation to environmental protection.",
-      "question_hi": "पर्यावरण संरक्षण के संदर्भ में दण्ड प्रक्रिया संहिता (Cr.P.C.) की धारा 133 के उपबन्धों की व्याख्या कीजिए।",
-      "years": [
-        2022,
-        2024
-      ],
-      "repeat_count": 2,
-      "badge": "high-chance",
-      "answer_en": "**Introduction** Section 152 of the Bharatiya Nagarik Suraksha Sanhita, 2023 (formerly Section 133 of the Code of Criminal Procedure, 1973) serves as a potent tool for the abatement of public nuisances, including those causing environmental degradation. **Scope of the Provision** The provision empowers the District Magistrate or Sub-Divisional Magistrate to pass conditional orders for the removal of public nuisances. It covers obstructions, dangerous buildings, and trades or occupations injurious to the health or physical comfort of the community. **Environmental Application** Courts have interpreted this section to include air and water pollution as forms of public nuisance. It allows for immediate executive intervention to prevent harm to the environment before it becomes irreversible. **Landmark Case Laws** In *Ratlam Municipal Council v. Vardichand*, the Supreme Court held that the Magistrate must exercise powers under this section to ensure a clean environment, emphasizing that financial constraints of a municipality cannot justify public health hazards. **Conclusion** Section 152 BNSS (formerly Section 133 CrPC) remains a vital summary procedure for environmental protection, bridging the gap between executive action and judicial oversight.",
-      "answer_hinglish": "Summary: Section 152 BNSS (formerly Section 133 CrPC) Magistrate ko power deta hai public nuisance hatane ki. Environment ke case mein, agar koi factory ya activity pollution faila rahi hai, toh Magistrate order de sakta hai use band karne ka. Points: 1. Yeh ek summary power hai, yani turant action. 2. Pollution ko 'public nuisance' mana gaya hai. 3. Ratlam Municipal Council case mein SC ne kaha ki pollution rokna duty hai. Memory Hook: '152 BNSS = Public Nuisance ka khatma'. Exam Tip: Hamesha mention karein ki yeh ek 'executive' power hai, judicial nahi."
-    },
-    {
       "id": "A1",
       "section": "A",
       "marks": 4,
       "question_en": "What do you mean by Acid Rain?",
       "question_hi": "अम्लीय वर्षा से आप क्या समझते हैं?",
       "years": [
+        2019,
         2023,
         2025,
         2026
       ],
-      "repeat_count": 3,
-      "badge": "high-chance",
+      "repeat_count": 4,
+      "badge": "sure-shot",
       "answer_en": "**Definition** Acid rain refers to precipitation (rain, snow, or fog) that contains elevated levels of sulfuric and nitric acids, caused by the emission of sulfur dioxide and nitrogen oxides into the atmosphere. **Key Characteristics** - It is primarily caused by industrial emissions and vehicular exhaust. - It causes severe damage to aquatic life, forests, and historical monuments like the Taj Mahal. - It alters soil chemistry, leaching essential nutrients. Acid rain is a transboundary environmental issue requiring strict emission control regulations.",
       "answer_hinglish": "Summary: Jab baarish mein pollution (sulfur aur nitrogen oxides) mil jata hai, toh woh acid ban jati hai. Points: 1. Industrial smoke aur gaadiyon ka dhuan iska main reason hai. 2. Yeh Taj Mahal jaisi buildings aur trees ko damage karti hai. 3. Pani mein milkar machliyon ko maarti hai. Memory Hook: 'Polluted air + Rain = Acid Rain'. Exam Tip: Taj Mahal ka example zaroor dein, yeh CCSU exams mein bahut popular hai."
     },
@@ -167,12 +222,13 @@
       "question_en": "Define Environment.",
       "question_hi": "पर्यावरण को परिभाषित कीजिए।",
       "years": [
+        2019,
         2022,
         2023,
         2025
       ],
-      "repeat_count": 3,
-      "badge": "high-chance",
+      "repeat_count": 4,
+      "badge": "sure-shot",
       "answer_en": "**Definition of Environment** The term 'Environment' is derived from the French word 'Environner', meaning to surround. Under Section 2(a) of the Environment (Protection) Act, 1986, environment includes water, air, and land and the inter-relationship which exists among and between water, air, and land, and human beings, other living creatures, plants, micro-organism and property. **Key Components** * Physical components: Air, water, and soil. * Biological components: Flora, fauna, and human beings. * Interaction: The complex web of relationships between living and non-living elements. In conclusion, environment is the sum total of all external conditions and influences that affect the life and development of an organism.",
       "answer_hinglish": "Simple Summary: Environment ka matlab hai hamare aas-paas ki sabhi cheezein jo humein effect karti hain. Points: 1. Isme air, water, land aur sabhi living organisms aate hain. 2. Ye sab ek-dusre se connected hain. Memory Hook: 'Environner' (French word) = Surroundings. Exam Tip: Section 2(a) of Environment Protection Act, 1986 zaroor likhein, ye definition ka base hai."
     },
@@ -221,6 +277,22 @@
       "badge": "high-chance",
       "answer_en": "**Definition** Radioactive pollution is the physical pollution of living organisms and their environment as a result of the release of radioactive substances into the environment during nuclear explosions, nuclear weapons production, and testing, or accidents at nuclear power plants.\n\n**Key Characteristics**\n* It involves the emission of ionizing radiation like alpha, beta, and gamma rays.\n* It is invisible, odorless, and tasteless, making it difficult to detect without specialized equipment.\n* It causes long-term genetic mutations and severe health hazards like cancer.\n\n**Legal Framework**\n* The Atomic Energy Act, 1962, regulates the control and use of radioactive substances in India.\n* The Environment (Protection) Act, 1986, provides the overarching framework for managing hazardous substances, including radioactive waste.\n\n**Conclusion** Radioactive pollution is a critical environmental threat that requires strict regulatory oversight and international cooperation to prevent catastrophic ecological damage.",
       "answer_hinglish": "Summary: Radioactive pollution tab hota hai jab environment mein harmful radiation release hoti hai, jaise nuclear plants ya weapons testing se. Yeh radiation dikhti nahi hai par body ke cells ko destroy kar deti hai. Points: 1. Yeh ionizing radiation (alpha, beta, gamma) emit karta hai. 2. Isse cancer aur genetic defects hote hain. 3. Atomic Energy Act, 1962 isse control karta hai. Memory Hook: 'Invisible Killer' - kyunki yeh bina dikhe DNA damage kar deta hai. Exam Tip: Answer mein Atomic Energy Act, 1962 ka zaroor mention karein, marks ache milenge."
+    },
+    {
+      "id": "A6",
+      "section": "A",
+      "marks": 4,
+      "question_en": "What is Marine Pollution?",
+      "question_hi": "समुद्री प्रदूषण क्या है?",
+      "years": [
+        2019,
+        2024
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Meaning of Marine Pollution**\n\nMarine pollution refers to the introduction of harmful substances, such as chemicals, industrial waste, oil, or plastic, into the ocean. This pollution negatively impacts marine ecosystems, human health, and economic activities like fishing and tourism. According to the United Nations Convention on the Law of the Sea (UNCLOS), it is defined as the introduction by man of substances or energy into the marine environment which results in harm to living resources, hazards to human health, and hindrance to marine activities.\n\n**Legal Framework**\n\nIn India, the Environment (Protection) Act, 1986, provides the primary framework to control marine pollution. Furthermore, the Merchant Shipping Act, 1958, regulates oil spills from ships. The Indian Coast Guard is the primary authority responsible for preventing and combating oil spills in India's maritime zones.",
+      "answer_hinglish": "**Simple Summary**\nMarine pollution ka matlab hai samudra mein kachra, tel (oil), ya chemicals milana jisse marine life aur insano ko nuksan ho.\n\n- Samudra mein plastic aur industrial waste dalna.\n- Oil spills se machliyon aur samudri jeevon ki maut.\n- UNCLOS ke mutabik, ye environment ko harm karta hai.\n\n**Memory Hook**\n'M-O-P' (Marine, Ocean, Pollution) = Harmful substances + Ocean = Disaster.\n\n**Exam Tip**\nEnvironment (Protection) Act, 1986 ka zikr zaroor karein, ye marks badhane mein madad karega.",
+      "explanation_hi_full": "**Marine Pollution Kya Hai?**\n\nMarine pollution ka matlab hai jab insani gatividhiyon ke karan samudra mein aise padarth ya energy chhod di jati hai jo wahan ke paryavaran ko nuksan pahunchati hai. Ismein plastic, industrial waste, aur oil spills sabse bade karan hain. Jab ye cheezein samudra mein milti hain, toh ye samudri jeevon (marine life) ke liye zeher ban jati hain aur insani sehat par bhi bura asar dalti hain.\n\n**Kanooni Pravdhan (Statutory Provisions)**\n\nBharat mein marine pollution ko rokne ke liye 'Environment (Protection) Act, 1986' ke antargat niyam banaye gaye hain. Iske alawa, 'Merchant Shipping Act, 1958' ke tahat jahazon se hone wale oil spills ko control kiya jata hai. Bharat ne UNCLOS (United Nations Convention on the Law of the Sea) ko bhi ratify kiya hai, jo samudri seemaon ki suraksha aur pradushan rokne ke liye international guidelines deta hai.\n\n**Ek Udaharan**\n\nMan lijiye ek bada cargo ship samudra ke beech mein oil leak karta hai. Isse 'Oil Spill' hota hai, jisse samudra ki satah par tel ki ek moti parat ban jati hai. Isse machliyon ko oxygen nahi milti aur samudri pakshi marne lagte hain. Yeh 'Marine Pollution' ka ek classic example hai.\n\n**Exam Writing Tip**\nAnswer likhte waqt 'Environment (Protection) Act, 1986' aur 'Merchant Shipping Act' ka naam zaroor likhein, isse examiner par achha prabhav padta hai."
     }
   ],
   "aliases": [

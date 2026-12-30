@@ -23,10 +23,11 @@
       "years": [
         2019,
         2022,
+        2023,
         2024,
         2025
       ],
-      "repeat_count": 4,
+      "repeat_count": 5,
       "badge": "sure-shot",
       "answer_en": "**Introduction** The Indian Constitution adopts a federal structure with a clear division of legislative powers between the Union and the States, primarily governed by Article 246 and the Seventh Schedule. **The Three-Fold Distribution** The Seventh Schedule contains three lists: (1) Union List (97 items) where Parliament has exclusive power; (2) State List (66 items) where States have exclusive power; and (3) Concurrent List (47 items) where both can legislate. **Parliamentary Power over State List** Parliament can legislate on State List matters under specific circumstances: (1) National Interest (Art. 249), (2) Proclamation of Emergency (Art. 250), (3) Agreement between States (Art. 252), (4) International Treaties (Art. 253), and (5) President's Rule (Art. 356). **Doctrine of Pith and Substance** Courts use this doctrine to determine the true nature of a law if it incidentally encroaches upon another list. **Landmark Case Laws** In *State of Rajasthan v. G. Chawla*, the court held that the legislative power must be interpreted broadly. In *Prafulla Kumar v. Bank of Commerce*, the court emphasized that incidental encroachment does not invalidate a law. **Conclusion** The scheme ensures federal balance while empowering the Union to maintain national integrity during crises.",
       "answer_hinglish": "Summary: India mein legislative power Seventh Schedule ke teen lists (Union, State, Concurrent) mein banti hai. Parliament normally State list mein interfere nahi karti, par kuch special cases mein kar sakti hai. Points: (1) National interest (Art 249), (2) Emergency (Art 250), (3) States ki request (Art 252), (4) International treaties (Art 253). Memory Hook: 'NE-A-I-P' (National, Emergency, Agreement, International, President's Rule). Exam Tip: Pith and Substance doctrine ka zikr zaroor karna, ye answer ko professional banata hai."
@@ -41,9 +42,10 @@
         2019,
         2022,
         2023,
+        2024,
         2025
       ],
-      "repeat_count": 4,
+      "repeat_count": 5,
       "badge": "sure-shot",
       "answer_en": "**Introduction** Article 368 empowers Parliament to amend the Constitution, ensuring it remains a living document while protecting its core values. **Procedure for Amendment** Amendments are categorized into three: (1) Simple majority, (2) Special majority (2/3rd present and voting + absolute majority), and (3) Special majority plus ratification by half of the State Legislatures. **The Doctrine of Basic Structure** The power to amend is not absolute. The Supreme Court in *Kesavananda Bharati v. State of Kerala (1973)* established that Parliament cannot alter the 'Basic Structure' of the Constitution. **Evolution of Judicial Review** In *Shankari Prasad v. Union of India*, the court initially held that fundamental rights could be amended. However, in *Golaknath v. State of Punjab*, the court restricted this power. Finally, the 24th Amendment and the *Kesavananda* verdict balanced the power. **Landmark Case Laws** *Minerva Mills v. Union of India* reaffirmed that limited amending power is itself a basic feature. **Conclusion** Article 368 is a tool for progress, but the Basic Structure doctrine acts as a necessary check against arbitrary constitutional changes.",
       "answer_hinglish": "Summary: Art 368 Parliament ko Constitution badalne ki power deta hai, par ye power unlimited nahi hai. Points: (1) Simple majority, (2) Special majority, (3) Special majority + 50% states ki consent. Basic Structure doctrine ka matlab hai ki Parliament Constitution ka 'core' (jaise Democracy, Secularism) nahi badal sakti. Memory Hook: 'K-G-M' (Kesavananda, Golaknath, Minerva Mills). Exam Tip: Kesavananda Bharati case ka naam aur year (1973) bold mein likhna, ye marks badhata hai."
@@ -56,11 +58,12 @@
       "question_hi": "संविधान के अनुच्छेद 356 के अंतर्गत राष्ट्रपति शासन से आप क्या समझते हैं? इसे संविधान का सबसे दुरुपयोग किया हुआ उपबंध क्यों कहते हैं? उदाहरणों सहित उत्तर दीजिए।",
       "years": [
         2019,
+        2022,
         2023,
         2025
       ],
-      "repeat_count": 3,
-      "badge": "high-chance",
+      "repeat_count": 4,
+      "badge": "sure-shot",
       "answer_en": "**Introduction** Article 356 allows the President to impose 'President's Rule' in a State if the constitutional machinery fails. **Grounds for Imposition** The President acts on the report of the Governor or otherwise if satisfied that the government of the State cannot be carried on in accordance with the Constitution. **Why it is Criticized** It is often called the most abused provision because it has been used frequently to dismiss opposition-led State governments for political gains. **Judicial Intervention** The Supreme Court in *S.R. Bommai v. Union of India (1994)* laid down strict guidelines: (1) The proclamation is subject to judicial review, (2) The floor test in the Assembly is the only way to determine the loss of confidence, and (3) Parliament must approve the proclamation within two months. **Examples of Abuse** The dismissal of the Kerala government in 1959 and various instances in the 1970s and 80s are cited as political misuse. **Conclusion** While necessary for national security, the *Bommai* judgment has successfully curtailed the arbitrary use of Article 356, making it a measure of last resort.",
       "answer_hinglish": "Summary: Art 356 tab lagta hai jab state government Constitution ke hisaab se nahi chal rahi ho. Isse 'President's Rule' kehte hain. Points: (1) Governor ki report par lagta hai, (2) State assembly dissolve ho sakti hai, (3) S.R. Bommai case ne iska misuse kam kiya. Memory Hook: 'S-R-B' (S.R. Bommai, Review, Balance). Exam Tip: S.R. Bommai case ka zikr zaroor karna, kyunki isi case ne bataya ki court President's Rule ko check kar sakti hai."
     },
@@ -97,6 +100,22 @@
       "answer_hinglish": "Summary: Supreme Court India ki sabse badi court hai jo Constitution ki raksha karti hai. Points: 1. Composition: CJI + 33 Judges. 2. Original Jurisdiction: Centre-State disputes. 3. Appellate: High Court ke decisions ke khilaf appeal. 4. Advisory: President ko advice dena. 5. Judicial Review: Laws ko cancel karna agar wo Constitution ke khilaf ho. Memory Hook: 'O-A-A-J' (Original, Appellate, Advisory, Judicial Review). Exam Tip: Kesavananda Bharati case ka naam likhna mat bhoolna, ye answer ko weight deta hai."
     },
     {
+      "id": "B3",
+      "section": "B",
+      "marks": 10,
+      "question_en": "Explain the doctrine of Basic Structure.",
+      "question_hi": "आधारभूत ढाँचे के सिद्धांत की व्याख्या कीजिए।",
+      "years": [
+        2019,
+        2022,
+        2025
+      ],
+      "repeat_count": 3,
+      "badge": "high-chance",
+      "answer_en": "**Introduction** The Doctrine of Basic Structure is a judicial innovation that limits the Parliament's power to amend the Constitution. **Origin and Evolution** While Article 368 gives Parliament the power to amend, the Court held that this power is not absolute. It cannot alter the 'basic structure' or 'essential features' of the Constitution. **Key Elements** The judiciary has identified features like secularism, federalism, judicial review, and the rule of law as part of the basic structure. **Landmark Case Laws** The doctrine was birthed in *Kesavananda Bharati v. State of Kerala (1973)*, where the court overruled *Golaknath* and established this limitation. It was further reinforced in *Minerva Mills v. Union of India (1980)*. **Conclusion** This doctrine acts as a constitutional safeguard, ensuring that the democratic identity of India remains intact against arbitrary amendments.",
+      "answer_hinglish": "Summary: Parliament Constitution badal sakti hai, par uska 'Basic Structure' nahi tod sakti. Points: 1. Kesavananda Bharati case ne ye doctrine di thi. 2. Basic structure mein secularism, democracy aur judicial review aate hain. 3. Parliament apni power ka misuse karke Constitution ka nature nahi badal sakti. Memory Hook: 'Basic Structure = Constitution ki Foundation'. Exam Tip: Kesavananda Bharati aur Minerva Mills case ka naam zaroor likhein."
+    },
+    {
       "id": "B1",
       "section": "B",
       "marks": 10,
@@ -127,19 +146,36 @@
       "answer_hinglish": "Summary: President sirf naam ke head hain, asli power PM ke paas hoti hai. Points: 1. Article 74 ke mutabik President PM ki advice maanne ko majboor hain. 2. PM cabinet ke leader hote hain aur saare major decisions wahi lete hain. 3. PM desh ke spokesperson aur party leader bhi hote hain. Memory Hook: 'PM = Power Manager'. Exam Tip: Samsher Singh case ka zikr zaroor karein, ye answer ko strong banata hai."
     },
     {
-      "id": "B3",
+      "id": "B4",
       "section": "B",
       "marks": 10,
-      "question_en": "Explain the doctrine of Basic Structure.",
-      "question_hi": "आधारभूत ढाँचे के सिद्धांत की व्याख्या कीजिए।",
+      "question_en": "Discuss the procedure for passing a Money Bill.",
+      "question_hi": "धन विधेयक पारित करने की प्रक्रिया की विवेचना कीजिए।",
       "years": [
-        2019,
-        2022
+        2023,
+        2024
       ],
       "repeat_count": 2,
       "badge": "high-chance",
-      "answer_en": "**Introduction** The Doctrine of Basic Structure is a judicial innovation that limits the Parliament's power to amend the Constitution. **Origin and Evolution** While Article 368 gives Parliament the power to amend, the Court held that this power is not absolute. It cannot alter the 'basic structure' or 'essential features' of the Constitution. **Key Elements** The judiciary has identified features like secularism, federalism, judicial review, and the rule of law as part of the basic structure. **Landmark Case Laws** The doctrine was birthed in *Kesavananda Bharati v. State of Kerala (1973)*, where the court overruled *Golaknath* and established this limitation. It was further reinforced in *Minerva Mills v. Union of India (1980)*. **Conclusion** This doctrine acts as a constitutional safeguard, ensuring that the democratic identity of India remains intact against arbitrary amendments.",
-      "answer_hinglish": "Summary: Parliament Constitution badal sakti hai, par uska 'Basic Structure' nahi tod sakti. Points: 1. Kesavananda Bharati case ne ye doctrine di thi. 2. Basic structure mein secularism, democracy aur judicial review aate hain. 3. Parliament apni power ka misuse karke Constitution ka nature nahi badal sakti. Memory Hook: 'Basic Structure = Constitution ki Foundation'. Exam Tip: Kesavananda Bharati aur Minerva Mills case ka naam zaroor likhein."
+      "answer_en": "**Introduction to Money Bill**\n\nA Money Bill is a special type of legislation that deals exclusively with financial matters, such as taxation, government borrowing, or expenditure from the Consolidated Fund of India. Under Article 110 of the Indian Constitution, a bill is considered a Money Bill if it contains provisions only for these specific financial matters.\n\n**Procedure in the Lok Sabha**\n\nA Money Bill can only be introduced in the Lok Sabha, and that too only on the recommendation of the President. Once introduced, it is passed by a simple majority of the members present and voting. After being passed by the Lok Sabha, it is transmitted to the Rajya Sabha for its consideration.\n\n**Role of the Rajya Sabha**\n\nThe Rajya Sabha has very limited powers regarding a Money Bill. It cannot reject or amend the bill. It can only make recommendations, which the Lok Sabha is free to accept or reject. The Rajya Sabha must return the bill within 14 days. If it fails to do so, the bill is deemed to have been passed by both Houses in the form it was passed by the Lok Sabha.\n\n**Presidential Assent**\n\nAfter the bill is passed by the Lok Sabha and sent to the Rajya Sabha, it is presented to the President for assent. The President can either give assent or withhold it, but cannot return the bill for reconsideration because it was introduced with their prior recommendation.\n\n**Certification and Finality**\n\nThe Speaker of the Lok Sabha holds the final authority to certify whether a bill is a Money Bill or not. This certificate is final and cannot be challenged in any court of law. This ensures that the financial supremacy of the Lok Sabha remains intact, preventing any deadlock between the two Houses of Parliament.",
+      "answer_hinglish": "**Simple Summary**\nMoney Bill sirf Lok Sabha mein introduce hota hai aur iska process bahut fast hota hai kyunki Rajya Sabha ke paas isse rokne ki power nahi hoti.\n\n- Sirf Lok Sabha mein introduce hota hai (President ki permission se).\n- Rajya Sabha ke paas sirf 14 days hote hain, wo ise reject ya amend nahi kar sakte.\n- Speaker ka decision final hota hai ki bill Money Bill hai ya nahi.\n- President isse wapas nahi bhej sakte (reconsideration ke liye).\n\n**Memory Hook**: 'L-R-P' (Lok Sabha -> Rajya Sabha (14 days) -> President).\n\n**Exam Tip**: Hamesha Article 110 aur Speaker ki final power ka zikr zaroor karein, ye marks dilane wale keywords hain.",
+      "explanation_hi_full": "**Dhan Vidheyak (Money Bill) ki Prakriya**\n\nBhartiye Samvidhan ke Article 110 mein Money Bill ki paribhasha di gayi hai. Iska mukhya uddeshya desh ki arthvyavastha aur sarkari kharche ko control karna hai. Iski prakriya bahut saral hai lekin ismein Lok Sabha ki supremacy hoti hai.\n\n**Samvidhanik Pravdhan aur Prakriya**\n\n1. **Introduction**: Money Bill sirf Lok Sabha mein pesh kiya ja sakta hai, Rajya Sabha mein nahi. Iske liye Rashtrapati (President) ki purv-anumati (prior recommendation) anivarya hai.\n\n2. **Lok Sabha ka Role**: Jab bill Lok Sabha mein pass ho jata hai, tab ise Rajya Sabha ke paas bheja jata hai.\n\n3. **Rajya Sabha ki Simit Shakti**: Rajya Sabha ke paas Money Bill ko reject ya amend karne ki power nahi hai. Unhe 14 din ke andar bill wapas bhejna hota hai. Agar wo aisa nahi karte, toh bill apne aap pass mana jata hai.\n\n4. **Speaker ka Nirnay**: Article 110(3) ke anusar, Speaker ka certificate final hota hai ki koi bill Money Bill hai ya nahi. Isse kisi bhi court mein challenge nahi kiya ja sakta.\n\n**Mahatvapurn Case Law**\n\n*Mohd. Saeed Siddiqui vs. State of U.P. (2014)* mein Supreme Court ne spasht kiya ki Speaker ka certificate ki koi bill Money Bill hai, wo final hai aur judicial review ke daayre se bahar hai.\n\n**Example**\n\nJab sarkar naya tax lagati hai ya Consolidated Fund se paisa nikalne ka niyam banati hai, toh wo Money Bill ke roop mein aata hai. Budget bhi ek Money Bill ka hi hissa hota hai.\n\n**Exam Writing Tip**\n\nAnswer likhte waqt Article 110 aur 109 ka reference zaroor dein. Ye yaad rakhein ki Money Bill mein 'Joint Sitting' ka koi pravdhan nahi hota, kyunki Lok Sabha ke paas pehle se hi final power hoti hai. Diagram ke roop mein 'Lok Sabha -> Rajya Sabha (14 days) -> President' ka flow chart banayein."
+    },
+    {
+      "id": "A4",
+      "section": "A",
+      "marks": 4,
+      "question_en": "What is the doctrine of colourable legislation?",
+      "question_hi": "छद्म विधान का सिद्धांत क्या है?",
+      "years": [
+        2019,
+        2023,
+        2025
+      ],
+      "repeat_count": 3,
+      "badge": "high-chance",
+      "answer_en": "**Definition** The doctrine of colourable legislation implies that what the legislature cannot do directly, it cannot do indirectly. **Key Aspects** • It applies to the legislative competence of the legislature under the Seventh Schedule. • If the substance of the law is outside the legislature's power, it is void, even if the form is legal. • It prevents the legislature from bypassing constitutional limitations. **Conclusion** This doctrine ensures that the legislature does not exceed its constitutional boundaries through clever drafting.",
+      "answer_hinglish": "Summary: Jo kaam aap seedhe nahi kar sakte, use ghuma-phira kar bhi nahi kar sakte. Points: 1. Legislative competence check hoti hai. 2. Agar law ka 'substance' galat hai, toh wo invalid hai. Memory Hook: 'Direct vs Indirect'. Exam Tip: K.C. Gajapati Narayan Deo v. State of Orissa case zaroor likhein."
     },
     {
       "id": "A1",
@@ -185,21 +221,6 @@
       "badge": "high-chance",
       "answer_en": "**Definition** Under Article 123, the President of India is empowered to promulgate ordinances when Parliament is not in session. **Key Provisions** • It has the same force and effect as an Act of Parliament. • It must be approved by Parliament within six weeks of its reassembly. • It is subject to judicial review to prevent misuse. **Conclusion** This is an emergency legislative power intended to address urgent situations when the legislature cannot meet.",
       "answer_hinglish": "Summary: Jab Parliament session mein na ho aur koi urgent law chahiye, toh President ordinance la sakte hain. Points: 1. Article 123 ke under power milti hai. 2. Parliament ke session mein aane ke 6 weeks ke andar ise pass karwana zaroori hai. Memory Hook: '123 - Emergency Law'. Exam Tip: R.C. Cooper v. Union of India case ka reference dein."
-    },
-    {
-      "id": "A4",
-      "section": "A",
-      "marks": 4,
-      "question_en": "What is the doctrine of colourable legislation?",
-      "question_hi": "छद्म विधान का सिद्धांत क्या है?",
-      "years": [
-        2019,
-        2023
-      ],
-      "repeat_count": 2,
-      "badge": "high-chance",
-      "answer_en": "**Definition** The doctrine of colourable legislation implies that what the legislature cannot do directly, it cannot do indirectly. **Key Aspects** • It applies to the legislative competence of the legislature under the Seventh Schedule. • If the substance of the law is outside the legislature's power, it is void, even if the form is legal. • It prevents the legislature from bypassing constitutional limitations. **Conclusion** This doctrine ensures that the legislature does not exceed its constitutional boundaries through clever drafting.",
-      "answer_hinglish": "Summary: Jo kaam aap seedhe nahi kar sakte, use ghuma-phira kar bhi nahi kar sakte. Points: 1. Legislative competence check hoti hai. 2. Agar law ka 'substance' galat hai, toh wo invalid hai. Memory Hook: 'Direct vs Indirect'. Exam Tip: K.C. Gajapati Narayan Deo v. State of Orissa case zaroor likhein."
     },
     {
       "id": "A5",

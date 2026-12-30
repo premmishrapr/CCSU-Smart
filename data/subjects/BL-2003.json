@@ -95,6 +95,40 @@
       "answer_hinglish": "Simple Summary: Terrorism ka matlab hai dar failakar political goals achieve karna. Isne duniya ke relations badal diye hain. Points: 1. Security focus badal gaya hai. 2. Countries ab intelligence share karti hain. 3. Economy par load badha hai security ke karan. 4. Human rights aur security ke beech balance banana mushkil ho gaya hai. Memory Hook: 'S-C-E-H' (Security, Cooperation, Economy, Human Rights). Exam Tip: UAPA act ka zikr zaroor karein, ye Indian context mein important hai."
     },
     {
+      "id": "B2",
+      "section": "B",
+      "marks": 10,
+      "question_en": "Discuss the role of World Bank in the context of International Economy.",
+      "question_hi": "अंतर्राष्ट्रीय अर्थव्यवस्था के संदर्भ में विश्व बैंक की भूमिका का वर्णन कीजिए।",
+      "years": [
+        2019,
+        2021,
+        2022,
+        2024
+      ],
+      "repeat_count": 4,
+      "badge": "sure-shot",
+      "answer_en": "**Introduction** The World Bank, established in 1944 at the Bretton Woods Conference, serves as a vital international financial institution aimed at reducing poverty and fostering sustainable economic development globally. **Financial Assistance and Loans** The Bank provides low-interest loans, zero-to-low-interest credits, and grants to developing nations for infrastructure, education, and health projects. **Technical Expertise and Policy Advice** Beyond funding, it offers technical assistance and policy guidance to help countries implement structural reforms, improve governance, and stabilize their economies. **Global Economic Stability** By supporting developing economies, the World Bank acts as a stabilizing force in the international economy, preventing financial crises and promoting global trade integration. **Conclusion** The World Bank remains a cornerstone of the international economic order, shifting its focus from post-war reconstruction to modern challenges like climate change and sustainable development.",
+      "answer_hinglish": "World Bank ka main kaam developing countries ko paise aur technical help dena hai taaki poverty kam ho sake. Summary: Ye global economy ko stabilize karta hai. Points: 1. Infrastructure ke liye loans deta hai. 2. Policy advice se governance sudharta hai. 3. Climate change jaise global issues par focus karta hai. Memory Hook: 'Bank for Development'. Exam Tip: Bretton Woods Conference ka zikr zaroor karna."
+    },
+    {
+      "id": "B3",
+      "section": "B",
+      "marks": 10,
+      "question_en": "Write a short note on ideology in the context of International Relations.",
+      "question_hi": "अंतर्राष्ट्रीय संबंधों के संदर्भ में विचारधारा पर एक संक्षिप्त टिप्पणी लिखिए।",
+      "years": [
+        2019,
+        2021,
+        2024,
+        2025
+      ],
+      "repeat_count": 4,
+      "badge": "sure-shot",
+      "answer_en": "**Introduction** Ideology in international relations refers to a set of shared beliefs, values, and political doctrines that influence how states perceive the world and conduct their foreign policy. **Determinant of Foreign Policy** Ideologies like Liberalism, Realism, or Socialism dictate a nation's alliances, trade preferences, and stance on international conflicts. **Cold War Context** The most prominent example of ideology shaping global politics was the Cold War, where the world was divided between the Capitalist ideology of the USA and the Communist ideology of the USSR. **Soft Power and Influence** Ideology acts as a tool of soft power, allowing nations to influence others by promoting their values, such as democracy, human rights, or secularism. **Conclusion** While national interest remains the primary driver of state behavior, ideology provides the framework through which states justify their actions and build international legitimacy.",
+      "answer_hinglish": "Ideology ka matlab hai desh ki soch aur values jo unke foreign policy ko drive karti hain. Summary: Ye decide karta hai ki desh kiske saath dosti karega aur kiske saath nahi. Points: 1. Cold War mein Capitalism vs Communism ka clash ideology ki wajah se tha. 2. Ideology soft power ki tarah kaam karti hai. 3. Ye desh ke decisions ko justify karti hai. Memory Hook: 'Ideology = Soch ka chashma'. Exam Tip: Realism aur Liberalism ka example zaroor likhna."
+    },
+    {
       "id": "B1",
       "section": "B",
       "marks": 10,
@@ -111,36 +145,36 @@
       "answer_hinglish": "Simple Summary: EU Europe ke 27 deshon ka ek group hai jo milkar trade aur politics handle karte hain. Points: 1. Single Market (free trade). 2. Euro currency. 3. Political unity. Memory Hook: 'S-C-P' (Single market, Currency, Political unity). Exam Tip: Maastricht Treaty ka naam likhna na bhoolein, ye foundation hai."
     },
     {
-      "id": "B2",
+      "id": "B4",
       "section": "B",
       "marks": 10,
-      "question_en": "Discuss the role of World Bank in the context of International Economy.",
-      "question_hi": "अंतर्राष्ट्रीय अर्थव्यवस्था के संदर्भ में विश्व बैंक की भूमिका का वर्णन कीजिए।",
-      "years": [
-        2021,
-        2022,
-        2024
-      ],
-      "repeat_count": 3,
-      "badge": "high-chance",
-      "answer_en": "**Introduction** The World Bank, established in 1944 at the Bretton Woods Conference, serves as a vital international financial institution aimed at reducing poverty and fostering sustainable economic development globally. **Financial Assistance and Loans** The Bank provides low-interest loans, zero-to-low-interest credits, and grants to developing nations for infrastructure, education, and health projects. **Technical Expertise and Policy Advice** Beyond funding, it offers technical assistance and policy guidance to help countries implement structural reforms, improve governance, and stabilize their economies. **Global Economic Stability** By supporting developing economies, the World Bank acts as a stabilizing force in the international economy, preventing financial crises and promoting global trade integration. **Conclusion** The World Bank remains a cornerstone of the international economic order, shifting its focus from post-war reconstruction to modern challenges like climate change and sustainable development.",
-      "answer_hinglish": "World Bank ka main kaam developing countries ko paise aur technical help dena hai taaki poverty kam ho sake. Summary: Ye global economy ko stabilize karta hai. Points: 1. Infrastructure ke liye loans deta hai. 2. Policy advice se governance sudharta hai. 3. Climate change jaise global issues par focus karta hai. Memory Hook: 'Bank for Development'. Exam Tip: Bretton Woods Conference ka zikr zaroor karna."
-    },
-    {
-      "id": "B3",
-      "section": "B",
-      "marks": 10,
-      "question_en": "Write a short note on ideology in the context of International Relations.",
-      "question_hi": "अंतर्राष्ट्रीय संबंधों के संदर्भ में विचारधारा पर एक संक्षिप्त टिप्पणी लिखिए।",
+      "question_en": "Discuss the concept and objectives of Foreign Policy.",
+      "question_hi": "विदेश नीति की अवधारणा और उद्देश्यों की विवेचना कीजिए।",
       "years": [
         2019,
-        2021,
-        2024
+        2022
       ],
-      "repeat_count": 3,
+      "repeat_count": 2,
       "badge": "high-chance",
-      "answer_en": "**Introduction** Ideology in international relations refers to a set of shared beliefs, values, and political doctrines that influence how states perceive the world and conduct their foreign policy. **Determinant of Foreign Policy** Ideologies like Liberalism, Realism, or Socialism dictate a nation's alliances, trade preferences, and stance on international conflicts. **Cold War Context** The most prominent example of ideology shaping global politics was the Cold War, where the world was divided between the Capitalist ideology of the USA and the Communist ideology of the USSR. **Soft Power and Influence** Ideology acts as a tool of soft power, allowing nations to influence others by promoting their values, such as democracy, human rights, or secularism. **Conclusion** While national interest remains the primary driver of state behavior, ideology provides the framework through which states justify their actions and build international legitimacy.",
-      "answer_hinglish": "Ideology ka matlab hai desh ki soch aur values jo unke foreign policy ko drive karti hain. Summary: Ye decide karta hai ki desh kiske saath dosti karega aur kiske saath nahi. Points: 1. Cold War mein Capitalism vs Communism ka clash ideology ki wajah se tha. 2. Ideology soft power ki tarah kaam karti hai. 3. Ye desh ke decisions ko justify karti hai. Memory Hook: 'Ideology = Soch ka chashma'. Exam Tip: Realism aur Liberalism ka example zaroor likhna."
+      "answer_en": "**Meaning of Foreign Policy**\n\nForeign policy is a set of strategies and goals that a country uses to interact with other nations. It acts as a blueprint for how a state conducts its external relations to protect its interests. Just as an individual has personal goals, a nation has national interests that it seeks to achieve through diplomacy, trade, and sometimes military strength.\n\n**Objectives of Foreign Policy**\n\n- **National Security:** The primary goal is to protect the country's borders and sovereignty from external threats. This involves building strong defense systems and strategic alliances.\n- **Economic Prosperity:** Nations aim to promote trade, attract foreign investment, and secure resources. By engaging in international trade agreements, countries boost their domestic economy.\n- **Global Peace and Stability:** Every nation strives to maintain a peaceful international environment. This is achieved by participating in international organizations like the United Nations and supporting conflict resolution through dialogue.\n- **Promotion of National Values:** Countries often try to spread their cultural, political, or ideological values globally. For example, India’s foreign policy often emphasizes democracy, non-alignment, and human rights.\n- **International Cooperation:** Solving global issues like climate change, terrorism, and pandemics requires collective action. Foreign policy ensures that a nation contributes to and benefits from global cooperation.\n\n**Conclusion**\n\nIn summary, foreign policy is the bridge between a nation's internal needs and the external world. It is dynamic and changes according to the global situation. By balancing national interests with international responsibilities, a country ensures its growth and safety in the global arena. A successful foreign policy is one that maximizes national gains while maintaining friendly relations with the global community.",
+      "answer_hinglish": "**Simple Summary**\nForeign policy ka matlab hai ki ek desh dusre deshon ke saath kaise rishte banata hai aur apne interests ko kaise protect karta hai.\n\n- **Security:** Apne borders ko safe rakhna.\n- **Economy:** Trade badhana aur investment lana.\n- **Peace:** Global issues par cooperate karna.\n- **Values:** Apne desh ki ideology ko duniya mein represent karna.\n\n**Memory Hook:** S-E-P-V (Security, Economy, Peace, Values).\n\n**Exam Tip:** Answer mein 'National Interest' word ka use zaroor karein, kyunki foreign policy ka main motive wahi hota hai.",
+      "explanation_hi_full": "**Foreign Policy ki Avdharna (Concept)**\n\nForeign policy kisi bhi desh ki 'external behavior' ka blueprint hoti hai. Yeh woh tools aur methods hain jinhe use karke ek state international arena mein apne 'National Interest' ko achieve karta hai. Simple words mein, yeh desh ka woh plan hai jo decide karta hai ki humein kis desh se dosti karni hai, kiske saath trade karna hai, aur global issues par hamara stand kya hoga.\n\n**Foreign Policy ke Mukhya Uddeshya (Objectives)**\n\n- **National Security (Rashtriya Suraksha):** Sabse pehla aim apne borders aur sovereignty ko protect karna hai. India ka 'Panchsheel' principle iska ek bada example hai, jisme humne peaceful coexistence par zor diya.\n- **Economic Interests:** Global market mein apni jagah banana. Aaj ke time mein 'Economic Diplomacy' bahut important hai, jisme hum FDI (Foreign Direct Investment) attract karte hain.\n- **Global Peace:** India hamesha se UN (United Nations) ke Charter ke article 1 aur 2 ke principles ko support karta hai, jo international peace aur security ki baat karte hain.\n- **Soft Power:** Apni culture aur values ko promote karna, jaise International Yoga Day ka global level par celebrate hona.\n\n**Exam Writing Tip**\n\nExam mein answer likhte waqt 'National Interest' ko center mein rakhein. Aap 'Hans Morgenthau' ki theory ka zikr kar sakte hain jo kehti hai ki foreign policy ka ultimate goal power aur interest hota hai. Answer ko points mein likhein aur conclusion mein likhein ki foreign policy static nahi hoti, yeh waqt ke saath badalti rehti hai. Case law ke roop mein aap 'Maneka Gandhi vs Union of India' ka reference de sakte hain, jisme court ne 'Right to Travel' aur international relations ke importance ko indirectly touch kiya tha, jo foreign policy ka hi ek part hai."
+    },
+    {
+      "id": "B5",
+      "section": "B",
+      "marks": 10,
+      "question_en": "Write a short note on the Cold War.",
+      "question_hi": "शीत युद्ध पर एक संक्षिप्त टिप्पणी लिखिए।",
+      "years": [
+        2019,
+        2022
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Meaning and Origin of the Cold War**\n\nThe Cold War was a period of intense geopolitical tension between the United States and the Soviet Union (USSR) and their respective allies, the Western Bloc and the Eastern Bloc, following World War II. It lasted from approximately 1947 to 1991. It was called a 'Cold' war because there was no direct large-scale fighting between the two superpowers, as both possessed nuclear weapons that would have caused mutual destruction.\n\n**Key Characteristics**\n\nThe conflict was primarily ideological, pitting American capitalism and democracy against Soviet communism and authoritarianism. It was characterized by proxy wars, nuclear arms races, space exploration competition, and intense propaganda campaigns. Both nations sought to expand their influence globally, leading to the formation of military alliances like NATO (1949) and the Warsaw Pact (1955).\n\n**Major Events and Impact**\n\nSignificant events included the Berlin Blockade, the Korean War, the Vietnam War, and the Cuban Missile Crisis of 1962, which brought the world to the brink of nuclear war. The Cold War deeply influenced international relations, leading to the division of Europe and the creation of the Non-Aligned Movement (NAM), led by countries like India, which sought to remain neutral.\n\n**Conclusion**\n\nThe Cold War ended with the collapse of the Soviet Union in 1991. Its legacy remains visible in modern international politics, shaping the current global order, the structure of the United Nations, and the ongoing dynamics between major world powers.",
+      "answer_hinglish": "**Simple Summary**\n\nCold War ek aisa daur tha jahan USA aur USSR ke beech direct ladai nahi hui, balki dono ne ek-dusre ko neecha dikhane ke liye proxy wars aur propaganda ka sahara liya.\n\n**Key Points**\n- Ideological war: Capitalism (USA) vs Communism (USSR).\n- Military alliances: NATO aur Warsaw Pact ka gathan.\n- Proxy wars: Korea aur Vietnam jaise deshon mein ladai.\n- India ka role: Non-Aligned Movement (NAM) ke zariye neutral rehna.\n\n**Memory Hook**\n\n'Cold' matlab 'No Direct Heat' (No direct war), sirf 'Ice' (Tension).\n\n**Exam Tip**\n\nAnswer mein NATO aur Warsaw Pact ka zaroor zikr karein, isse marks badhte hain.",
+      "explanation_hi_full": "**Sheet Yuddh (Cold War) ka Arth aur Prishthbhumi**\n\nSheet Yuddh dwitiya vishwayuddh ke baad ka ek aisa kal tha jahan duniya do bade guton mein bant gayi thi. Ek taraf America (USA) tha jo loktantra aur punjiwad (capitalism) ko badhava de raha tha, aur dusri taraf Soviet Union (USSR) tha jo samyavad (communism) ka samarthan karta tha. Ise 'Sheet' isliye kaha gaya kyunki dono deshon ke beech kabhi seedhi (direct) sainik ladai nahi hui, balki tension hamesha bani rahi.\n\n**Mukhya Visheshtayein aur Gathbandhan**\n\nIs daur mein shakti ka santulan banaye rakhne ke liye bade gathbandhan bane. America ne 1949 mein NATO (North Atlantic Treaty Organization) banaya, aur iske jawab mein USSR ne 1955 mein Warsaw Pact banaya. Dono desh ek-dusre se aage nikalne ke liye nuclear hathiyaron ki hod (arms race) aur space mission mein lage rahe.\n\n**Bharat aur Sheet Yuddh**\n\nBharat ne is daur mein ek bahut mahatvapurn bhumika nibhayi. Pandit Jawaharlal Nehru ne 'Guth-Nirpekh Andolan' (Non-Aligned Movement\n- NAM) ki shuruat ki. Iska matlab tha ki Bharat na to America ke gut mein jayega aur na hi Soviet Union ke, balki apni swatantra videsh niti par chalega. Yeh ek bahut badi diplomatic safalta thi.\n\n**Nishkarsh aur Exam Tip**\n\n1991 mein Soviet Union ke vighatan (collapse) ke saath hi Sheet Yuddh ka ant ho gaya. Exam mein likhte waqt NATO aur Warsaw Pact ka zikr zaroor karein aur 'Proxy War' ka concept samjhayein. Yaad rakhein, Sheet Yuddh sirf hathiyaron ki ladai nahi, balki vichardhara (ideology) ki ladai thi. Map ya flowchart banane se marks acche milte hain."
     },
     {
       "id": "A1",
@@ -157,6 +191,22 @@
       "badge": "high-chance",
       "answer_en": "**Definition** The changing nature of Non-Alignment refers to the shift from the Cold War-era policy of staying neutral between two power blocs to a more pragmatic, issue-based approach in a multipolar world. **Key Aspects** * Shift from 'Neutrality' to 'Strategic Autonomy' in decision-making. * Focus on South-South cooperation and economic development rather than just political distancing. * Addressing contemporary global challenges like climate change and terrorism. **Conclusion** Non-Alignment has evolved into a policy of maintaining independent foreign policy choices while engaging actively with all global powers.",
       "answer_hinglish": "Non-Alignment ab sirf 'kisi bloc mein na jana' nahi raha, balki 'apne faisle khud lena' ban gaya hai. Points: 1. Ab focus economic growth par hai. 2. Strategic autonomy main goal hai. 3. Multipolar world mein relevance badh gayi hai. Conclusion: Ye ab ek dynamic aur pragmatic policy hai."
+    },
+    {
+      "id": "A5",
+      "section": "A",
+      "marks": 4,
+      "question_en": "What is the meaning of Disarmament?",
+      "question_hi": "निःशस्त्रीकरण से क्या अभिप्राय है?",
+      "years": [
+        2021,
+        2022,
+        2025
+      ],
+      "repeat_count": 3,
+      "badge": "high-chance",
+      "answer_en": "**Definition of Disarmament**\nDisarmament refers to the reduction, limitation, or total elimination of military weapons, including conventional arms and weapons of mass destruction (WMD).\n\n**Objectives**\n* To reduce the risk of armed conflict and prevent the catastrophic consequences of nuclear warfare.\n* To redirect national resources from military spending toward socio-economic development.\n\n**Global Context**\n* International efforts are led by bodies like the UN Office for Disarmament Affairs (UNODA) to promote global security.\n\nDisarmament is an essential process for achieving sustainable global peace and reducing the threat of global annihilation.",
+      "answer_hinglish": "Summary: Disarmament ka matlab hai weapons (hathiyar) ko kam karna ya khatam karna. Points: 1. Iska aim war ka khatra kam karna hai. 2. Nuclear weapons ko hatana iska main focus hota hai. 3. Paisa jo weapons par kharch hota hai, use development mein lagana. Memory Hook: 'Dis-arm' = 'Dis' (remove) + 'arm' (weapons). Exam Tip: Nuclear disarmament ka zikr zaroor karein."
     },
     {
       "id": "A2",
@@ -202,21 +252,6 @@
       "badge": "high-chance",
       "answer_en": "**Meaning of ICJ**\nThe International Court of Justice (ICJ) is the principal judicial organ of the United Nations, established in 1945 by the UN Charter and based in The Hague, Netherlands.\n\n**Core Functions**\n* It settles legal disputes submitted by States in accordance with international law.\n* It provides advisory opinions on legal questions referred to it by authorized UN organs and specialized agencies.\n\n**Composition**\n* The Court consists of 15 judges elected for nine-year terms by the UN General Assembly and the Security Council.\n\nThe ICJ acts as the primary global forum for the peaceful resolution of international conflicts through judicial adjudication.",
       "answer_hinglish": "Summary: ICJ UN ka main court hai jo countries ke beech ke disputes solve karta hai. Points: 1. Ye The Hague mein located hai. 2. Ismein 15 judges hote hain. 3. Ye legal advice bhi deta hai UN bodies ko. Memory Hook: 'ICJ = International Court of Justice = The Hague'. Exam Tip: Mention karein ki ye UN ka judicial organ hai."
-    },
-    {
-      "id": "A5",
-      "section": "A",
-      "marks": 4,
-      "question_en": "What is the meaning of Disarmament?",
-      "question_hi": "निःशस्त्रीकरण से क्या अभिप्राय है?",
-      "years": [
-        2021,
-        2022
-      ],
-      "repeat_count": 2,
-      "badge": "high-chance",
-      "answer_en": "**Definition of Disarmament**\nDisarmament refers to the reduction, limitation, or total elimination of military weapons, including conventional arms and weapons of mass destruction (WMD).\n\n**Objectives**\n* To reduce the risk of armed conflict and prevent the catastrophic consequences of nuclear warfare.\n* To redirect national resources from military spending toward socio-economic development.\n\n**Global Context**\n* International efforts are led by bodies like the UN Office for Disarmament Affairs (UNODA) to promote global security.\n\nDisarmament is an essential process for achieving sustainable global peace and reducing the threat of global annihilation.",
-      "answer_hinglish": "Summary: Disarmament ka matlab hai weapons (hathiyar) ko kam karna ya khatam karna. Points: 1. Iska aim war ka khatra kam karna hai. 2. Nuclear weapons ko hatana iska main focus hota hai. 3. Paisa jo weapons par kharch hota hai, use development mein lagana. Memory Hook: 'Dis-arm' = 'Dis' (remove) + 'arm' (weapons). Exam Tip: Nuclear disarmament ka zikr zaroor karein."
     }
   ],
   "aliases": [

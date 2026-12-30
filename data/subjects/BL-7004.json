@@ -15,6 +15,23 @@
   "status": "Auto-Processed via Gemini 2.5 Flash",
   "questions": [
     {
+      "id": "C2",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Write an essay on marine insurance in India.",
+      "question_hi": "भारत में समुद्री बीमा पर एक निबंध लिखिए।",
+      "years": [
+        2018,
+        2019,
+        2020,
+        2024
+      ],
+      "repeat_count": 4,
+      "badge": "sure-shot",
+      "answer_en": "**Introduction** Marine insurance is one of the oldest forms of insurance, governed in India by the Marine Insurance Act, 1963. It provides indemnity against losses incidental to marine adventure. **Scope of Marine Insurance** 1. Hull Insurance: Covers the physical damage to the ship or vessel itself. 2. Cargo Insurance: Covers the goods being transported by sea, air, or land against transit risks. 3. Freight Insurance: Protects the shipowner against the loss of freight charges if the cargo is not delivered. 4. Liability Insurance: Covers legal liabilities arising from collisions or damage to third-party property. **Essential Principles** 1. Insurable Interest: The insured must have a financial interest in the subject matter at the time of loss. 2. Utmost Good Faith (Uberrimae Fidei): Both parties must disclose all material facts. 3. Indemnity: The contract aims to restore the insured to the financial position held before the loss. **Marine Perils** These include perils of the sea (storms, sinking), fire, war risks, and piracy. **Conclusion** Marine insurance is the backbone of international trade. By distributing the risks of maritime transport, it encourages global commerce and provides stability to shipowners and exporters alike.",
+      "answer_hinglish": "Summary: Marine insurance samundari safar mein hone wale nuksan (cargo, ship, freight) ko cover karta hai. Points: 1. Hull insurance ship ke liye hota hai. 2. Cargo insurance saaman ke liye. 3. Utmost Good Faith iska sabse bada principle hai. Memory Hook: 'H-C-F' (Hull, Cargo, Freight). Exam Tip: Marine Insurance Act, 1963 ka naam zaroor likhein, ye answer ki authenticity badhata hai."
+    },
+    {
       "id": "C1",
       "section": "C",
       "marks": 20,
@@ -29,22 +46,6 @@
       "badge": "high-chance",
       "answer_en": "**Introduction** Motor insurance in India is governed by the Motor Vehicles Act, 1988, which mandates third-party insurance to protect victims of road accidents. **Types of Policies** 1. Act Only Policy (Third-Party Liability): This is the mandatory minimum coverage required by law. It covers legal liability for death or bodily injury to third parties and damage to their property. 2. Comprehensive Policy: This provides wider coverage, including third-party liability plus own-damage to the vehicle caused by accidents, theft, fire, or natural calamities. 3. Package Policy: A combination of third-party cover and own-damage cover, often including personal accident cover for the owner-driver. 4. Add-on Covers: Optional riders like zero depreciation, engine protection, and roadside assistance that enhance the base policy. **Legal Framework** Section 146 of the Motor Vehicles Act, 1988, makes it compulsory for every vehicle owner to have third-party insurance before using the vehicle in a public place. **Landmark Case Law** In *New India Assurance Co. Ltd. v. C.M. Jaya (2002)*, the Supreme Court clarified that the liability of the insurer is limited to the statutory amount unless the policy specifically provides for higher coverage. **Conclusion** Motor insurance serves as a social security measure, ensuring that victims of motor accidents are not left without financial recourse, while also protecting the vehicle owner from unforeseen financial burdens.",
       "answer_hinglish": "Summary: Motor insurance mein do main types hote hain: Third-party (compulsory) aur Comprehensive (optional but better). Points: 1. Third-party sirf dusron ke nuksan ko cover karta hai. 2. Comprehensive mein khud ki gaadi ka nuksan bhi cover hota hai. 3. Section 146 MV Act ke bina gaadi chalana illegal hai. Memory Hook: 'T' for Third-party (Targeted at others), 'C' for Comprehensive (Covers everything). Exam Tip: Section 146 ka zikr zaroor karna, ye examiner ko impress karta hai."
-    },
-    {
-      "id": "C2",
-      "section": "C",
-      "marks": 20,
-      "question_en": "Write an essay on marine insurance in India.",
-      "question_hi": "भारत में समुद्री बीमा पर एक निबंध लिखिए।",
-      "years": [
-        2018,
-        2019,
-        2024
-      ],
-      "repeat_count": 3,
-      "badge": "high-chance",
-      "answer_en": "**Introduction** Marine insurance is one of the oldest forms of insurance, governed in India by the Marine Insurance Act, 1963. It provides indemnity against losses incidental to marine adventure. **Scope of Marine Insurance** 1. Hull Insurance: Covers the physical damage to the ship or vessel itself. 2. Cargo Insurance: Covers the goods being transported by sea, air, or land against transit risks. 3. Freight Insurance: Protects the shipowner against the loss of freight charges if the cargo is not delivered. 4. Liability Insurance: Covers legal liabilities arising from collisions or damage to third-party property. **Essential Principles** 1. Insurable Interest: The insured must have a financial interest in the subject matter at the time of loss. 2. Utmost Good Faith (Uberrimae Fidei): Both parties must disclose all material facts. 3. Indemnity: The contract aims to restore the insured to the financial position held before the loss. **Marine Perils** These include perils of the sea (storms, sinking), fire, war risks, and piracy. **Conclusion** Marine insurance is the backbone of international trade. By distributing the risks of maritime transport, it encourages global commerce and provides stability to shipowners and exporters alike.",
-      "answer_hinglish": "Summary: Marine insurance samundari safar mein hone wale nuksan (cargo, ship, freight) ko cover karta hai. Points: 1. Hull insurance ship ke liye hota hai. 2. Cargo insurance saaman ke liye. 3. Utmost Good Faith iska sabse bada principle hai. Memory Hook: 'H-C-F' (Hull, Cargo, Freight). Exam Tip: Marine Insurance Act, 1963 ka naam zaroor likhein, ye answer ki authenticity badhata hai."
     },
     {
       "id": "C3",

@@ -15,6 +15,24 @@
   "status": "Auto-Processed via Gemini 2.5 Flash",
   "questions": [
     {
+      "id": "C2",
+      "section": "C",
+      "marks": 20,
+      "question_en": "Discuss the nature and scope of Judicial Activism with reference to the role of the Supreme Court of India.",
+      "question_hi": "न्यायिक सक्रियता की प्रकृति और क्षेत्र के संदर्भ में भारत के सर्वोच्च न्यायालय की भूमिका की व्याख्या कीजिए।",
+      "years": [
+        2020,
+        2021,
+        2022,
+        2024,
+        2025
+      ],
+      "repeat_count": 5,
+      "badge": "sure-shot",
+      "answer_en": "**Introduction** Judicial Activism refers to the proactive role of the judiciary in interpreting the law to protect fundamental rights and fill legislative voids, moving beyond mere mechanical application of statutes. **Nature and Scope** It is the exercise of power by the judiciary to uphold the Constitution. It is not 'judicial adventurism' but a necessary check on the executive and legislative branches. **Role of the Supreme Court** The Supreme Court has used its powers under Article 32 and Article 142 to ensure complete justice. It has expanded the scope of Article 21 to include the right to a clean environment, education, and privacy. **Public Interest Litigation (PIL)** PIL is the most potent tool of judicial activism. It allows any public-spirited citizen to approach the court on behalf of the marginalized, bypassing the traditional rule of 'locus standi'. **Judicial Restraint vs. Activism** While activism is necessary, the court must maintain a balance. It should not encroach upon the policy-making domain of the legislature, as cautioned in various rulings. **Landmark Case Laws** In S.P. Gupta v. Union of India, the court pioneered the concept of PIL. In Kesavananda Bharati v. State of Kerala, the court established the 'Basic Structure Doctrine', a prime example of judicial activism. **Conclusion** Judicial activism is a vital instrument for social engineering in India, ensuring that the law remains a living document that evolves with the needs of society.",
+      "answer_hinglish": "Simple Summary: Judicial Activism is when the Supreme Court goes beyond just reading the law to actively protecting citizens' rights and fixing systemic failures. Key Points: 1. PIL (Public Interest Litigation) is the biggest tool. 2. It helps fill gaps where the government fails to act. 3. It protects the 'Basic Structure' of the Constitution. 4. It turns 'Right to Life' into a broad right including health and environment. Memory Hook: 'J-A-P' (Judiciary, Activism, PIL). Exam Tip: Distinguish between 'Activism' and 'Overreach' to show a balanced legal understanding."
+    },
+    {
       "id": "C1",
       "section": "C",
       "marks": 20,
@@ -29,22 +47,6 @@
       "badge": "high-chance",
       "answer_en": "**Introduction** Presumptions are legal inferences that courts draw to interpret statutes when the legislative intent is ambiguous. They serve as a guide to ensure that laws are interpreted in harmony with constitutional principles and established legal norms. **The Principle of Legality** Courts presume that the legislature does not intend to interfere with fundamental rights or common law rights unless explicitly stated. **Presumption Against Retrospectivity** Statutes are generally presumed to be prospective in nature. Unless the legislature clearly indicates otherwise, a law cannot be applied to past events to create new liabilities. **Presumption of Constitutionality** There is a strong presumption that a statute is constitutional. Courts will interpret a provision in a way that saves it from being declared ultra vires, as seen in the case of Charanjit Lal Chowdhury v. Union of India. **Presumption of Knowledge of Law** The legislature is presumed to be aware of the existing state of the law and the judicial interpretations of previous statutes. **Presumption Against Ousting Jurisdiction** Courts presume that the legislature does not intend to exclude the jurisdiction of the courts unless the statute expressly provides for it. **Landmark Case Laws** In R. Rajagopal v. State of T.N., the court applied the presumption of harmony with fundamental rights. In D.C. Wadhwa v. State of Bihar, the court emphasized the limits of legislative power. **Conclusion** Presumptions act as the 'silent language' of the law, ensuring that statutes remain consistent with the rule of law and the intent of the framers.",
       "answer_hinglish": "Simple Summary: Presumptions are 'default settings' used by judges to understand laws when the wording is unclear. Key Points: 1. Laws are usually prospective, not retrospective. 2. Courts assume the law is constitutional unless proven otherwise. 3. Fundamental rights are protected by default. 4. Courts assume the legislature knows existing laws. Memory Hook: 'P-C-R' (Presumption of Constitutionality, Retrospectivity, Rights). Exam Tip: Always mention that these are not absolute rules but tools to find the 'true intent' of the legislature."
-    },
-    {
-      "id": "C2",
-      "section": "C",
-      "marks": 20,
-      "question_en": "Discuss the nature and scope of Judicial Activism with reference to the role of the Supreme Court of India.",
-      "question_hi": "न्यायिक सक्रियता की प्रकृति और क्षेत्र के संदर्भ में भारत के सर्वोच्च न्यायालय की भूमिका की व्याख्या कीजिए।",
-      "years": [
-        2020,
-        2021,
-        2022
-      ],
-      "repeat_count": 3,
-      "badge": "high-chance",
-      "answer_en": "**Introduction** Judicial Activism refers to the proactive role of the judiciary in interpreting the law to protect fundamental rights and fill legislative voids, moving beyond mere mechanical application of statutes. **Nature and Scope** It is the exercise of power by the judiciary to uphold the Constitution. It is not 'judicial adventurism' but a necessary check on the executive and legislative branches. **Role of the Supreme Court** The Supreme Court has used its powers under Article 32 and Article 142 to ensure complete justice. It has expanded the scope of Article 21 to include the right to a clean environment, education, and privacy. **Public Interest Litigation (PIL)** PIL is the most potent tool of judicial activism. It allows any public-spirited citizen to approach the court on behalf of the marginalized, bypassing the traditional rule of 'locus standi'. **Judicial Restraint vs. Activism** While activism is necessary, the court must maintain a balance. It should not encroach upon the policy-making domain of the legislature, as cautioned in various rulings. **Landmark Case Laws** In S.P. Gupta v. Union of India, the court pioneered the concept of PIL. In Kesavananda Bharati v. State of Kerala, the court established the 'Basic Structure Doctrine', a prime example of judicial activism. **Conclusion** Judicial activism is a vital instrument for social engineering in India, ensuring that the law remains a living document that evolves with the needs of society.",
-      "answer_hinglish": "Simple Summary: Judicial Activism is when the Supreme Court goes beyond just reading the law to actively protecting citizens' rights and fixing systemic failures. Key Points: 1. PIL (Public Interest Litigation) is the biggest tool. 2. It helps fill gaps where the government fails to act. 3. It protects the 'Basic Structure' of the Constitution. 4. It turns 'Right to Life' into a broad right including health and environment. Memory Hook: 'J-A-P' (Judiciary, Activism, PIL). Exam Tip: Distinguish between 'Activism' and 'Overreach' to show a balanced legal understanding."
     },
     {
       "id": "C3",
@@ -138,6 +140,22 @@
       "answer_hinglish": "Simple Summary: Internal aids woh cheezein hain jo statute (law) ke andar hi likhi hoti hain aur meaning samajhne mein help karti hain. Points: 1. Preamble: Ye batata hai ki law kyun banaya gaya. 2. Title: Law ka main topic kya hai. 3. Proviso: Ye main rule ka exception batata hai. 4. Definition Clause: Words ka matlab clear karta hai. Memory Hook: 'Law ke andar ka guide'. Exam Tip: Mention karein ki internal aids ko external aids (like debates) se zyada importance milti hai."
     },
     {
+      "id": "B4",
+      "section": "B",
+      "marks": 10,
+      "question_en": "Explain the doctrine of 'Ut Res Magis Valeat Quam Pereat'.",
+      "question_hi": "उत् रेस मैजिस वैलिएट क्वैम पेरियट (Ut Res Magis Valeat Quam Pereat) के सिद्धांत की व्याख्या कीजिए।",
+      "years": [
+        2021,
+        2025
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Meaning of the Doctrine**\n\nThe Latin maxim 'Ut Res Magis Valeat Quam Pereat' literally means that it is better for a thing to have effect than to be made void. In the context of legal interpretation, this doctrine implies that when a court interprets a statute, it should prefer an interpretation that makes the provision effective and workable rather than one that renders it useless or redundant.\n\n**Core Principle of Interpretation**\n\nCourts operate on the presumption that the legislature does not intend to enact a meaningless or futile provision. If a specific provision of a law is capable of two interpretations, one of which makes it valid and the other makes it invalid, the court must choose the interpretation that preserves the validity of the statute. This ensures that the legislative intent is fulfilled and the purpose of the law is achieved.\n\n**Judicial Application**\n\nThis rule is a fundamental tool for judges to avoid absurdity. It prevents the court from declaring a law unconstitutional or ineffective simply because of a minor drafting error. The Supreme Court of India, in the case of Avinash Nagra v. Navodaya Vidyalaya Samiti (1997), emphasized that the court should adopt a construction that sustains the validity of the statute rather than one that destroys it.\n\n**Conclusion**\n\nIn summary, this doctrine acts as a safeguard for legislative intent. It mandates that judges should lean towards a construction that gives life to the law. By applying this principle, the judiciary ensures that the statute remains functional, purposeful, and aligned with the objectives for which it was originally enacted.",
+      "answer_hinglish": "**Simple Summary**\nIs doctrine ka matlab hai ki kanoon ko aise interpret karo ki wo kaam kare, na ki bekar ho jaye. Agar kisi section ke do matlab nikal rahe hain, toh wo chuno jisse law valid rahe.\n\n- Kanoon ka maqsad khatam nahi hona chahiye.\n- Court ko hamesha 'validity' bachane ki koshish karni chahiye.\n- Drafting ki galtiyon ki wajah se poora law reject nahi hona chahiye.\n- Ye principle 'Legislative Intent' ko protect karta hai.\n\n**Memory Hook**: 'Ut Res' = 'Use it' (Law ko useable banao, waste mat karo).\n\n**Exam Tip**: Answer mein Avinash Nagra case ka zikr zaroor karein, ye marks badhane mein madad karega.",
+      "explanation_hi_full": "**Siddhant ka Arth**\n'Ut Res Magis Valeat Quam Pereat' ka seedha matlab hai ki kisi kanoon ko 'vyarth' (void) karne ke bajaye use 'prabhavi' (effective) banana behtar hai. Jab bhi kisi statute mein koi ambiguity hoti hai, toh judge ko wo rasta chunna chahiye jisse law ka maqsad poora ho sake.\n\n**Kanooni Prabhav aur Case Law**\nSupreme Court ne Avinash Nagra v. Navodaya Vidyalaya Samiti (1997) mein saaf kaha hai ki court ko statute ko is tarah padhna chahiye ki uski validity bani rahe. Agar kisi provision ke do matlab nikal rahe hain, toh wahi interpretation sahi maani jayegi jo us provision ko 'workable' banaye. Iska mukhya uddeshya 'Legislative Intent' ko bachana hai.\n\n**Ek Udaharan**\nMaano ek naya kanoon banta hai jisme ek clause thoda unclear hai. Agar hum uska ek matlab nikalte hain toh wo clause unconstitutional ho jata hai, lekin dusra matlab nikalne par wo valid rehta hai. Is doctrine ke hisaab se, court dusra wala matlab hi chunaegi taaki kanoon ka maqsad poora ho.\n\n**Exam Writing Tip**\nExam mein is doctrine ko 'Rule of Construction' ke saath link karein. Hamesha yaad rakhein ki legislature kabhi nahi chahti ki unka banaya hua kanoon bekar ho jaye. Isliye, 'Interpretation' hamesha 'Validation' ki taraf honi chahiye. Answer ke ant mein ye zaroor likhein ki ye doctrine 'Constitutional Interpretation' mein bhi bahut kaam aati hai."
+    },
+    {
       "id": "A1",
       "section": "A",
       "marks": 4,
@@ -211,6 +229,22 @@
       "badge": "high-chance",
       "answer_en": "**Definition of Repugnancy**\n\nRepugnancy refers to a state of inconsistency or conflict between two laws, typically between a Central law and a State law, when both operate within the same legislative field. Under Article 254 of the Indian Constitution, if a State law is repugnant to a Central law, the Central law prevails.\n\n**Key Characteristics**\n* **Direct Conflict:** The two provisions must be such that they cannot stand together or be obeyed simultaneously.\n* **Legislative Competence:** It arises when both the Parliament and the State Legislature are competent to enact laws on a subject under the Concurrent List (List III).\n* **Operational Inconsistency:** The conflict must be real and direct, not merely hypothetical.\n\n**Conclusion**\nRepugnancy is a constitutional doctrine ensuring the supremacy of Parliamentary legislation in cases of irreconcilable conflict with State statutes.",
       "answer_hinglish": "**Simple Summary:** Repugnancy ka matlab hai jab do laws ke beech mein takrav (conflict) ho. Agar Central aur State law ek hi subject par bane hain aur dono ek saath follow nahi ho sakte, toh Central law jeet jata hai.\n\n**Key Points:**\n* Yeh Article 254 Constitution ke under aata hai.\n* Sirf Concurrent List ke subjects par yeh doctrine apply hota hai.\n* Agar dono laws mein se ek ko follow karne par dusra break ho raha ho, toh use repugnancy kehte hain.\n\n**Memory Hook:** 'Repugnancy = Conflict'. Jab do laws 'takra' jayein, toh Centre ki baat maani jayegi.\n\n**Exam Tip:** Article 254 ka zikr zaroor karein aur 'Concurrent List' ka reference dein."
+    },
+    {
+      "id": "A6",
+      "section": "A",
+      "marks": 4,
+      "question_en": "What is Noscitur a Sociis?",
+      "question_hi": "नोसिटर ए सोसिस (Noscitur a Sociis) क्या है?",
+      "years": [
+        2020,
+        2024
+      ],
+      "repeat_count": 2,
+      "badge": "high-chance",
+      "answer_en": "**Meaning of Noscitur a Sociis**\n\nNoscitur a Sociis is a Latin legal maxim which means 'it is known by its associates'. This rule of interpretation states that the meaning of an unclear or ambiguous word should be determined by looking at the words surrounding it. When a word is part of a list or a group, its meaning is influenced by the other words in that same group.\n\n**Application and Purpose**\n\nThis principle ensures that the legislative intent is preserved by keeping the interpretation consistent with the context. It prevents a word from being given a meaning that is completely out of place with the rest of the provision. In the case of State of Bombay v. Hospital Mazdoor Sabha (1960), the Supreme Court applied this rule to interpret the scope of 'industry' under the Industrial Disputes Act, 1947, by looking at the context of associated words.",
+      "answer_hinglish": "**Simple Summary**\nNoscitur a Sociis ka matlab hai 'company se pehchana jana'. Agar kisi section mein koi word clear nahi hai, toh uske aas-paas ke words ko dekh kar uska matlab samjha jata hai.\n\n- Yeh rule tab use hota hai jab words ka ek group diya ho.\n- Iska maqsad law ka sahi matlab nikalna hai.\n- Context is king in this rule.\n\n**Memory Hook**\n'Show me your friends, and I will tell you who you are' — wahi logic yahan apply hota hai.\n\n**Exam Tip**\nAnswer mein 'State of Bombay v. Hospital Mazdoor Sabha' case ka zikr zaroor karein, yeh marks badhane mein help karega.",
+      "explanation_hi_full": "**Noscitur a Sociis ka Arth**\n\nNoscitur a Sociis ek Latin maxim hai jiska matlab hai 'kisi shabd ki pehchan uske saath wale shabdon se hoti hai'. Jab kisi statute mein koi word ambiguous (aspasht) hota hai, toh court us word ke aas-paas ke words ko dekhti hai taaki uska sahi matlab nikal sake. Yeh rule tab apply hota hai jab words ka ek group ya list di gayi ho.\n\n**Kanooni Mahatva aur Udaharan**\n\nIska mukhya uddeshya legislative intent ko samajhna hai. Agar kisi list mein kuch specific words hain, toh us list ka har word usi category ka hona chahiye. \n\nUdaharan ke liye, agar kisi law mein likha hai 'cars, trucks, tractors, and other vehicles', toh yahan 'vehicles' ka matlab sirf road par chalne wale vehicles se hoga, na ki 'aeroplane' se, kyunki baaki sabhi words road transport se jude hain.\n\n**Landmark Case**\nState of Bombay v. Hospital Mazdoor Sabha (1960) mein Supreme Court ne is rule ka upyog kiya tha. Court ne kaha ki kisi word ka arth uske context se alag nahi ho sakta. Yeh rule interpretation of statutes mein bahut mahatvapurn hai taaki law ka galat arth na nikala jaye."
     }
   ],
   "aliases": [
