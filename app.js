@@ -41,9 +41,29 @@
     progress: 'ccsu_smart_progress_v2',
     showHindi: 'ccsu_smart_show_hi',
     voicePrefs: 'ccsu_smart_tts_voice_v1',
+    syncScale: 'ccsu_smart_tts_sync_v1',
     homeScroll: 'ccsu_smart_home_scroll_v1',
     sessionApiKey: 'ccsu_smart_gemini_key_session'
   };
+
+  function loadSyncScale() {
+    try {
+      const raw = parseFloat(localStorage.getItem(STORAGE_KEYS.syncScale));
+      if (!Number.isNaN(raw) && raw >= 0.75 && raw <= 1.4) {
+        return Math.round(raw * 100) / 100;
+      }
+    } catch (e) {}
+    return 1.0;
+  }
+
+  function saveSyncScale(val) {
+    const clamped = Math.max(0.75, Math.min(1.4, Math.round((Number(val) || 1.0) * 100) / 100));
+    state.speech.syncScale = clamped;
+    try {
+      localStorage.setItem(STORAGE_KEYS.syncScale, String(clamped));
+    } catch (e) {}
+    return clamped;
+  }
 
   function loadVoicePrefs() {
     try {
@@ -125,6 +145,7 @@
       loading: false,
       paused: false,
       rate: 1.0,
+      syncScale: loadSyncScale(),
       pitch: 1.0,
       fullText: '',
       words: [],
@@ -1291,29 +1312,28 @@
     return windowEnd;
   }
 
-  function computeWordDurationMs(wordObj, nextWordObj, mode, rate) {
+  function computeWordDurationMs(wordObj, nextWordObj, mode, rate, syncScale) {
     const raw = String((wordObj && (wordObj.rawText || wordObj.spokenText)) || '');
     const spoken = String((wordObj && wordObj.spokenText) || raw);
     const hasDevanagari = /[\u0900-\u097F]/.test(raw);
     const isHindiLike = mode === 'hinglish' || hasDevanagari;
     const len = Math.min(14, Math.max(1, spoken.replace(/[^\w\u0900-\u097F]/g, '').length));
 
-    // Calibrated to calm Indian TTS pacing (~125–145 WPM at 1.0x including punctuation pauses)
-    let ms = isHindiLike ? (220 + len * 36) : (205 + len * 36);
+    // Calibrated to real Chrome/Edge Indian voices (~155–160 WPM HI, ~170–175 WPM EN at 1.0x)
+    let ms = isHindiLike ? (228 + len * 30) : (198 + len * 27);
 
-    // Small natural pauses on punctuation and line breaks
-    if (/[.!?।]["')\]»]*$/.test(raw)) ms += 260;
-    else if (/[;:—–]["')\]»]*$/.test(raw)) ms += 170;
-    else if (/[,]["')\]»]*$/.test(raw)) ms += 120;
-    else if (nextWordObj && nextWordObj.lineIdx !== wordObj.lineIdx) ms += 130;
+    // Compact natural pauses on punctuation and line breaks (halved from v28 so highlight never lags)
+    if (/[.!?।]["')\]»]*$/.test(raw)) ms += 130;
+    else if (/[;:—–]["')\]»]*$/.test(raw)) ms += 85;
+    else if (/[,]["')\]»]*$/.test(raw)) ms += 60;
+    else if (nextWordObj && nextWordObj.lineIdx !== wordObj.lineIdx) ms += 65;
 
-    return Math.max(160, Math.round(ms / Math.max(0.65, rate || 1.0)));
+    const effectiveSpeed = Math.max(0.65, (rate || 1.0) * (syncScale || 1.0));
+    return Math.max(115, Math.round(ms / effectiveSpeed));
   }
 
   function startFallbackWordTimer(myToken, wordIdx, endChar, runThroughEnd = false) {
     clearFallbackTimer();
-    const firstWord = state.speech.words[wordIdx];
-    const secondWord = state.speech.words[wordIdx + 1] || null;
 
     const step = (idx) => {
       if (myToken !== state.speech.token || state.speech.isPaused || state.speech.paused) return;
@@ -1332,16 +1352,15 @@
       state.speech.savedCharIndex = w.charStart;
       setActiveTtsWord(idx, w.lineIdx !== state.speech.activeLineIdxRendered);
       const nextW = state.speech.words[idx + 1] || null;
-      const ms = computeWordDurationMs(w, nextW, state.speech.mode, state.speech.rate);
+      const ms = computeWordDurationMs(w, nextW, state.speech.mode, state.speech.rate, state.speech.syncScale);
       state.speech.fallbackTimer = window.setTimeout(() => step(idx + 1), ms);
     };
 
-    // Wait a realistic first-word interval (550ms grace scaled by rate) so real onboundary events
-    // arrive first and cancel this fallback timer before any drift or double-advancing occurs.
-    const baseFirstMs = firstWord
-      ? computeWordDurationMs(firstWord, secondWord, state.speech.mode, state.speech.rate)
-      : Math.round(450 / Math.max(0.65, state.speech.rate || 1.0));
-    const initialDelay = runThroughEnd ? baseFirstMs : Math.max(550, baseFirstMs);
+    // Tight 120ms initial grace on onstart so highlight moves with the very first spoken words,
+    // while real onboundary events still immediately cancel/override the fallback timer.
+    const initialDelay = runThroughEnd
+      ? Math.max(120, Math.round(180 / Math.max(0.65, (state.speech.rate || 1.0) * (state.speech.syncScale || 1.0))))
+      : 120;
     state.speech.fallbackTimer = window.setTimeout(() => step(wordIdx + 1), initialDelay);
   }
 
@@ -3838,6 +3857,14 @@ STRICT INSTRUCTIONS:
               ${[0.75, 1, 1.25, 1.5]
                 .map((r) => `<button type="button" class="mp-popover-item" data-mp-speed="${r}" role="menuitem">${r}x</button>`)
                 .join('')}
+              <div class="mp-sync-box" role="group" aria-label="Highlight sync fine-tune">
+                <div class="mp-sync-label">Highlight Sync</div>
+                <div class="mp-sync-controls">
+                  <button type="button" class="mp-sync-btn" id="mpSyncMinus" aria-label="Slow down highlight sync">−</button>
+                  <span class="mp-sync-val" id="mpSyncVal">1.00x</span>
+                  <button type="button" class="mp-sync-btn" id="mpSyncPlus" aria-label="Speed up highlight sync">+</button>
+                </div>
+              </div>
             </div>
             <button type="button" class="mp-chip-btn" id="mpVoiceBtn" aria-haspopup="true" aria-expanded="false">Voice</button>
             <div class="mp-popover" id="mpVoicePopover" hidden role="menu"></div>
@@ -3853,7 +3880,7 @@ STRICT INSTRUCTIONS:
         </div>
         <div class="mp-status-row">
           <span id="mpCounter">W 0/0 · L 0/0</span>
-          <span id="mpSyncBadge">Tap any word to jump</span>
+          <button type="button" class="mp-sync-badge-btn" id="mpSyncBadge" aria-label="Open highlight sync fine-tune">Tap any word to jump</button>
           <button type="button" class="mp-restart-link" id="mpRestartBtn">↺ Restart</button>
         </div>
       `;
@@ -3882,7 +3909,32 @@ STRICT INSTRUCTIONS:
         speedPop.querySelectorAll('[data-mp-speed]').forEach((item) => {
           item.classList.toggle('active', parseFloat(item.getAttribute('data-mp-speed')) === state.speech.rate);
         });
+        const syncValEl = document.getElementById('mpSyncVal');
+        if (syncValEl) syncValEl.textContent = `${state.speech.syncScale.toFixed(2)}x`;
       });
+
+      const applySyncDelta = (delta) => {
+        const nextScale = saveSyncScale(state.speech.syncScale + delta);
+        const syncValEl = document.getElementById('mpSyncVal');
+        if (syncValEl) syncValEl.textContent = `${nextScale.toFixed(2)}x`;
+        updateMiniPlayerUI();
+        // If actively running on fallback timer, re-pace live from current word
+        if (state.speech.isPlaying && !state.speech.isPaused && !state.speech.boundarySeen) {
+          startFallbackWordTimer(
+            state.speech.token,
+            state.speech.currentWordIdx,
+            state.speech.timerOnly ? state.speech.fullText.length : state.speech.chunkEndChar,
+            Boolean(state.speech.timerOnly)
+          );
+        }
+      };
+
+      const syncMinus = document.getElementById('mpSyncMinus');
+      const syncPlus = document.getElementById('mpSyncPlus');
+      if (syncMinus) syncMinus.addEventListener('click', (e) => { e.stopPropagation(); applySyncDelta(-0.05); });
+      if (syncPlus) syncPlus.addEventListener('click', (e) => { e.stopPropagation(); applySyncDelta(0.05); });
+      const syncBadgeBtn = document.getElementById('mpSyncBadge');
+      if (syncBadgeBtn) syncBadgeBtn.addEventListener('click', (e) => { e.stopPropagation(); speedBtn.click(); });
 
       speedPop.addEventListener('click', (e) => {
         const item = e.target.closest('[data-mp-speed]');
@@ -4030,14 +4082,17 @@ STRICT INSTRUCTIONS:
     if (counter) counter.textContent = `W ${curW}/${totalW} · L ${curL}/${totalL}`;
     const syncBadge = document.getElementById('mpSyncBadge');
     if (syncBadge) {
+      const sTag = state.speech.syncScale !== 1 ? ` (${state.speech.syncScale.toFixed(2)}x)` : '';
       syncBadge.textContent = state.speech.isPaused || state.speech.paused
         ? 'Paused'
         : state.speech.syncMode === 'boundary'
           ? 'Live word sync'
           : state.speech.syncMode === 'timer'
-            ? 'Smart timer sync'
+            ? `Sync${sTag || ' −/+'}`
             : 'Tap any word to jump';
     }
+    const syncValEl = document.getElementById('mpSyncVal');
+    if (syncValEl) syncValEl.textContent = `${state.speech.syncScale.toFixed(2)}x`;
   }
 
   let cmdSelectedIndex = 0;

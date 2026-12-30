@@ -3170,6 +3170,65 @@ body.has-mini-player .toast-region {
   text-decoration: underline;
 }
 
+.mp-sync-badge-btn {
+  border: none;
+  background: transparent;
+  color: var(--text-muted);
+  font-size: 0.7rem;
+  font-weight: 700;
+  padding: 2px 6px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.mp-sync-badge-btn:hover {
+  background: var(--indigo-50);
+  color: var(--indigo-700);
+}
+[data-theme="dark"] .mp-sync-badge-btn:hover {
+  color: #c7d2fe;
+}
+
+.mp-sync-box {
+  margin-top: 4px;
+  padding: 7px 8px 5px;
+  border-top: 1px solid var(--border-subtle);
+}
+.mp-sync-label {
+  font-size: 0.68rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--text-muted);
+  margin-bottom: 5px;
+}
+.mp-sync-controls {
+  display: grid;
+  grid-template-columns: 34px 1fr 34px;
+  align-items: center;
+  gap: 6px;
+}
+.mp-sync-btn {
+  min-width: 34px;
+  min-height: 34px;
+  border-radius: 8px;
+  border: 1px solid var(--border-strong);
+  background: var(--bg-surface-alt);
+  color: var(--text-primary);
+  font-size: 1rem;
+  font-weight: 800;
+  line-height: 1;
+}
+.mp-sync-btn:hover {
+  border-color: var(--indigo-600);
+  background: var(--indigo-50);
+}
+.mp-sync-val {
+  text-align: center;
+  font-size: 0.8rem;
+  font-weight: 800;
+  color: var(--text-primary);
+}
+
 /* Origin-Aware Popover Menu */
 .mp-popover {
   position: absolute;
