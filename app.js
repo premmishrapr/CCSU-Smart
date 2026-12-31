@@ -842,7 +842,7 @@
 
   function clearTtsHighlight() {
     if (state.speech.activeWordEl) {
-      state.speech.activeWordEl.classList.remove('is-active');
+      state.speech.activeWordEl.classList.remove('is-active', 'is-tts-active');
       state.speech.activeWordEl = null;
     }
     if (state.speech.activeLineIdxRendered >= 0 && state.speech.lines[state.speech.activeLineIdxRendered]) {
@@ -1297,8 +1297,8 @@
     const wordObj = words[clamped];
     const lineChanged = wordObj.lineIdx !== state.speech.activeLineIdxRendered;
 
-    if (state.speech.activeWordEl && state.speech.activeWordEl !== wordObj.el) {
-      state.speech.activeWordEl.classList.remove('is-active');
+      if (state.speech.activeWordEl && state.speech.activeWordEl !== wordObj.el) {
+      state.speech.activeWordEl.classList.remove('is-active', 'is-tts-active');
     }
     if (lineChanged) {
       if (state.speech.activeLineIdxRendered >= 0 && state.speech.lines[state.speech.activeLineIdxRendered]) {
@@ -1310,13 +1310,14 @@
       state.speech.activeLineIdxRendered = wordObj.lineIdx;
     }
 
-    wordObj.el.classList.add('is-active');
+    wordObj.el.classList.add('is-active', 'is-tts-active');
     state.speech.activeWordEl = wordObj.el;
     state.speech.currentWordIdx = clamped;
     state.speech.currentLineIdx = wordObj.lineIdx;
     state.speech.currentCharIdx = wordObj.charStart;
 
-    if (allowAutoScroll && (lineChanged || wordIdx === clamped)) {
+    // Only read layout & scroll when the active line changes (zero per-word reflow on budget Android)
+    if (allowAutoScroll && lineChanged) {
       const rect = wordObj.el.getBoundingClientRect();
       const topSafe = 148;
       const bottomSafe = window.innerHeight - 172;
@@ -1356,51 +1357,113 @@
     const spoken = String((wordObj && wordObj.spokenText) || raw);
     const hasDevanagari = /[\u0900-\u097F]/.test(raw);
     const isHindiLike = mode === 'hinglish' || hasDevanagari;
-    const len = Math.min(14, Math.max(1, spoken.replace(/[^\w\u0900-\u097F]/g, '').length));
 
-    // Calibrated to real Chrome/Edge Indian voices (~155–160 WPM HI, ~170–175 WPM EN at 1.0x)
-    let ms = isHindiLike ? (228 + len * 30) : (198 + len * 27);
+    // Devanagari-aware effective spoken length: count base consonants/vowels, not combining matras/halant/nukta
+    let effLen;
+    if (hasDevanagari) {
+      const stripped = raw.replace(/[\u0900-\u0903\u093A-\u094F\u0951-\u0957\u0962-\u0963]/g, '').replace(/[^\u0900-\u097F\w]/g, '');
+      const matraCount = (raw.match(/[\u093E-\u094C]/g) || []).length;
+      effLen = Math.min(13, Math.max(1, stripped.length + matraCount * 0.25));
+    } else {
+      effLen = Math.min(14, Math.max(1, spoken.replace(/[^\w]/g, '').length));
+    }
 
-    // Compact natural pauses on punctuation and line breaks (halved from v28 so highlight never lags)
-    if (/[.!?।]["')\]»]*$/.test(raw)) ms += 130;
-    else if (/[;:—–]["')\]»]*$/.test(raw)) ms += 85;
-    else if (/[,]["')\]»]*$/.test(raw)) ms += 60;
-    else if (nextWordObj && nextWordObj.lineIdx !== wordObj.lineIdx) ms += 65;
+    // Calibrated to real Chrome/Edge Indian voices (~160 WPM HI, ~175 WPM EN at 1.0x)
+    let ms = isHindiLike ? (190 + effLen * 32) : (165 + effLen * 28);
 
-    const effectiveSpeed = Math.max(0.65, (rate || 1.0) * (syncScale || 1.0));
-    return Math.max(115, Math.round(ms / effectiveSpeed));
+    // Weighted punctuation pauses (natural breath on ., ?, !, ।, ;, :, ,, and line breaks)
+    if (/[.!?।]["')\]»]*$/.test(raw)) ms += 180;
+    else if (/[;:—–]["')\]»]*$/.test(raw)) ms += 110;
+    else if (/[,]["')\]»]*$/.test(raw)) ms += 80;
+    else if (nextWordObj && nextWordObj.lineIdx !== wordObj.lineIdx) ms += 95;
+
+    const effectiveSpeed = Math.max(0.6, (rate || 1.0) * (syncScale || 1.0));
+    return Math.max(95, Math.round(ms / effectiveSpeed));
+  }
+
+  function buildChunkTimeline(startWordIdx, endChar, runThroughEnd, mode, rate, syncScale) {
+    const words = state.speech.words;
+    const entries = [];
+    let cumMs = 0;
+    for (let i = startWordIdx; i < words.length; i++) {
+      const w = words[i];
+      if (!w) break;
+      if (!runThroughEnd && w.charStart >= endChar) break;
+      entries.push({ wordIdx: i, startMs: cumMs });
+      const nextW = words[i + 1] || null;
+      cumMs += computeWordDurationMs(w, nextW, mode, rate, syncScale);
+    }
+    return { entries, totalMs: cumMs };
   }
 
   function startFallbackWordTimer(myToken, wordIdx, endChar, runThroughEnd = false) {
     clearFallbackTimer();
+    const startPerf = (typeof performance !== 'undefined' && performance.now) ? performance.now() : Date.now();
+    const timeline = buildChunkTimeline(
+      wordIdx,
+      endChar,
+      runThroughEnd,
+      state.speech.mode,
+      state.speech.rate,
+      state.speech.syncScale
+    );
+    const { entries, totalMs } = timeline;
+    if (!entries.length) return;
 
-    const step = (idx) => {
+    state.speech.clockStartPerf = startPerf;
+    let lastShownPos = 0;
+
+    // Drift-free absolute clock scheduler: computes expected word index straight from
+    // elapsed time since utterance.onstart (never accumulates setInterval/setTimeout lag!)
+    const tick = () => {
       if (myToken !== state.speech.token || state.speech.isPaused || state.speech.paused) return;
       if (!runThroughEnd && state.speech.boundarySeen) return;
-      const w = state.speech.words[idx];
-      if (!w) {
-        if (runThroughEnd) {
+
+      const now = (typeof performance !== 'undefined' && performance.now) ? performance.now() : Date.now();
+      const elapsed = Math.max(0, now - startPerf);
+
+      // Binary search latest entry whose startMs <= elapsed
+      let lo = lastShownPos;
+      let hi = entries.length - 1;
+      let pos = lastShownPos;
+      while (lo <= hi) {
+        const mid = (lo + hi) >> 1;
+        if (entries[mid].startMs <= elapsed) {
+          pos = mid;
+          lo = mid + 1;
+        } else {
+          hi = mid - 1;
+        }
+      }
+
+      if (pos !== lastShownPos || elapsed < 60) {
+        lastShownPos = pos;
+        const targetIdx = entries[pos].wordIdx;
+        const w = state.speech.words[targetIdx];
+        if (w) {
+          state.speech.syncMode = 'timer';
+          state.speech.savedWordIndex = targetIdx;
+          state.speech.savedCharIndex = w.charStart;
+          setActiveTtsWord(targetIdx, true);
+        }
+      }
+
+      if (pos + 1 < entries.length) {
+        const waitMs = Math.max(18, Math.round(entries[pos + 1].startMs - elapsed));
+        state.speech.fallbackTimer = window.setTimeout(tick, waitMs);
+      } else if (runThroughEnd) {
+        const tailMs = Math.max(40, Math.round(totalMs - elapsed));
+        state.speech.fallbackTimer = window.setTimeout(() => {
+          if (myToken !== state.speech.token || state.speech.isPaused || state.speech.paused) return;
           showToast('Finished reading answer.');
           stopSpeech(true);
-        }
-        return;
+        }, tailMs);
       }
-      if (!runThroughEnd && w.charStart >= endChar) return;
-      state.speech.syncMode = 'timer';
-      state.speech.savedWordIndex = idx;
-      state.speech.savedCharIndex = w.charStart;
-      setActiveTtsWord(idx, w.lineIdx !== state.speech.activeLineIdxRendered);
-      const nextW = state.speech.words[idx + 1] || null;
-      const ms = computeWordDurationMs(w, nextW, state.speech.mode, state.speech.rate, state.speech.syncScale);
-      state.speech.fallbackTimer = window.setTimeout(() => step(idx + 1), ms);
     };
 
-    // Tight 120ms initial grace on onstart so highlight moves with the very first spoken words,
-    // while real onboundary events still immediately cancel/override the fallback timer.
-    const initialDelay = runThroughEnd
-      ? Math.max(120, Math.round(180 / Math.max(0.65, (state.speech.rate || 1.0) * (state.speech.syncScale || 1.0))))
-      : 120;
-    state.speech.fallbackTimer = window.setTimeout(() => step(wordIdx + 1), initialDelay);
+    // Short 90ms grace on onstart so true onboundary cancels this immediately when supported
+    const firstWait = Math.min(90, entries.length > 1 ? Math.max(45, entries[1].startMs) : 90);
+    state.speech.fallbackTimer = window.setTimeout(tick, firstWait);
   }
 
   function speakFromWord(startWordIdx) {
@@ -1487,9 +1550,12 @@
     utterance.onboundary = (evt) => {
       if (myRunId !== state.speech.utteranceRunId || !state.speech.isPlaying || state.speech.isPaused) return;
       if (evt && evt.name && evt.name !== 'word') return;
-      state.speech.boundarySeen = true;
-      state.speech.syncMode = 'boundary';
-      clearFallbackTimer();
+      if (!state.speech.boundarySeen) {
+        state.speech.boundarySeen = true;
+        state.speech.syncMode = 'boundary';
+        // Permanently kill fallback clock for this utterance so the two never fight!
+        clearFallbackTimer();
+      }
       const globalChar = state.speech.charOffset + (typeof evt.charIndex === 'number' ? evt.charIndex : 0);
       const wIdx = findWordIndexByChar(state.speech.words, globalChar);
       state.speech.savedWordIndex = wIdx;
@@ -4618,47 +4684,72 @@ STRICT INSTRUCTIONS:
     };
     if (!next.width || !next.height) return;
 
-    pill.style.width = `${next.width}px`;
-    pill.style.height = `${next.height}px`;
-
-    // Cancel any in-flight elastic Web Animation safely
+    // Cancel any in-flight WAAPI animation before snapping or starting fresh
     if (typeof pill.getAnimations === 'function') {
       pill.getAnimations().forEach((a) => a.cancel());
     }
 
-    const canElastic = animate && prev && (prev.left !== next.left || prev.top !== next.top || prev.width !== next.width) && typeof pill.animate === 'function';
+    // Subtle tactile pop on the active chip text
+    if (animate) {
+      activeBtn.classList.remove('chip-pop');
+      void activeBtn.offsetWidth;
+      activeBtn.classList.add('chip-pop');
+      window.setTimeout(() => activeBtn.classList.remove('chip-pop'), 380);
+    }
+
+    const moved = prev && (Math.abs(prev.left - next.left) > 1 || Math.abs(prev.top - next.top) > 1 || Math.abs(prev.width - next.width) > 1);
+    const canElastic = animate && moved && typeof pill.animate === 'function';
     if (canElastic) {
-      const sameRow = Math.abs(prev.top - next.top) < 6;
-      const startScaleX = Math.max(0.25, prev.width / next.width);
+      const sameRow = Math.abs(prev.top - next.top) < 8;
       if (sameRow) {
-        // Leading edge snaps faster than trailing edge => YouTube-style liquid stretch!
-        const minL = Math.min(prev.left, next.left);
-        const maxR = Math.max(prev.left + prev.width, next.left + next.width);
-        const rawSpan = maxR - minL;
-        const maxStretch = next.width * 2.15;
-        const stretchW = Math.min(rawSpan, maxStretch);
+        // Unmistakable two-phase YouTube-style liquid stretch (380ms):
+        // Phase 1 (0 -> 36%): leading edge snaps past target (+6px overshoot) while trailing edge lags!
+        // Phase 2 (36% -> 72%): trailing edge catches up with a slight rubber squash (-4px)!
+        // Phase 3 (72% -> 100%): crisp spring settle at exact target chip rect (circular ends stay intact via width!)
         const movingRight = next.left >= prev.left;
-        const midLeft = movingRight ? Math.max(minL, next.left + next.width - stretchW) : minL;
-        const midScaleX = stretchW / next.width;
-        pill.animate(
+        const prevRight = prev.left + prev.width;
+        const nextRight = next.left + next.width;
+        const stretchL = movingRight ? prev.left + Math.min(10, (next.left - prev.left) * 0.08) : Math.max(0, next.left - 6);
+        const stretchR = movingRight ? nextRight + 6 : prevRight - Math.min(10, (prevRight - nextRight) * 0.08);
+        const stretchW = Math.max(next.width, Math.min(next.width * 3.4, stretchR - stretchL));
+        const p1L = movingRight ? (stretchR - stretchW) : stretchL;
+        const squashW = Math.max(next.width * 0.94, next.width - 5);
+        const squashL = movingRight ? nextRight - squashW : next.left;
+
+        const anim = pill.animate(
           [
-            { transform: `translate3d(${prev.left}px, ${prev.top}px, 0) scaleX(${startScaleX.toFixed(3)})`, opacity: 0.94 },
-            { transform: `translate3d(${midLeft}px, ${next.top}px, 0) scaleX(${midScaleX.toFixed(3)})`, opacity: 1, offset: 0.42 },
-            { transform: `translate3d(${next.left}px, ${next.top}px, 0) scaleX(1)`, opacity: 1 }
+            { transform: `translate3d(${prev.left}px, ${prev.top}px, 0)`, width: `${prev.width}px` },
+            { transform: `translate3d(${p1L}px, ${next.top}px, 0)`, width: `${stretchW}px`, offset: 0.36 },
+            { transform: `translate3d(${squashL}px, ${next.top}px, 0)`, width: `${squashW}px`, offset: 0.72 },
+            { transform: `translate3d(${next.left}px, ${next.top}px, 0)`, width: `${next.width}px` }
           ],
-          { duration: 360, easing: 'cubic-bezier(0.34, 1.56, 0.64, 1)', fill: 'forwards' }
+          { duration: 390, easing: 'cubic-bezier(0.22, 1.4, 0.36, 1)' }
         );
+        anim.onfinish = () => {
+          pill.style.width = `${next.width}px`;
+          pill.style.height = `${next.height}px`;
+          pill.style.transform = `translate3d(${next.left}px, ${next.top}px, 0)`;
+        };
       } else {
-        pill.animate(
+        // Cross-row stretch-pop fallback (wrapped course pills on narrow phones)
+        const anim = pill.animate(
           [
-            { transform: `translate3d(${prev.left}px, ${prev.top}px, 0) scale(0.92)`, opacity: 0.55 },
-            { transform: `translate3d(${next.left}px, ${next.top}px, 0) scale(1)`, opacity: 1 }
+            { transform: `translate3d(${prev.left}px, ${prev.top}px, 0) scale(0.92)`, width: `${prev.width}px`, opacity: 0.55 },
+            { transform: `translate3d(${next.left}px, ${next.top}px, 0) scale(1.06)`, width: `${next.width}px`, opacity: 1, offset: 0.65 },
+            { transform: `translate3d(${next.left}px, ${next.top}px, 0) scale(1)`, width: `${next.width}px`, opacity: 1 }
           ],
-          { duration: 300, easing: 'cubic-bezier(0.34, 1.56, 0.64, 1)', fill: 'forwards' }
+          { duration: 340, easing: 'cubic-bezier(0.22, 1.4, 0.36, 1)' }
         );
+        anim.onfinish = () => {
+          pill.style.width = `${next.width}px`;
+          pill.style.height = `${next.height}px`;
+          pill.style.transform = `translate3d(${next.left}px, ${next.top}px, 0)`;
+        };
       }
     }
-    pill.style.transform = `translate3d(${next.left}px, ${next.top}px, 0) scaleX(1)`;
+    pill.style.width = `${next.width}px`;
+    pill.style.height = `${next.height}px`;
+    pill.style.transform = `translate3d(${next.left}px, ${next.top}px, 0)`;
     state.pillRects.set(group, next);
   }
 
