@@ -1,5 +1,5 @@
 /* CCSU Smart Service Worker — Offline-First App Shell & Visited Subject Cache */
-const CACHE_VERSION = 'ccsu-smart-v33';
+const CACHE_VERSION = 'ccsu-smart-v34';
 const SHELL_CACHE = `${CACHE_VERSION}-shell`;
 const DATA_CACHE = `${CACHE_VERSION}-data`;
 

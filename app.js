@@ -153,7 +153,10 @@
     langModeByQ: new Map(), // questionId -> 'en' | 'hinglish'
     globalLang: 'en',
     progress: loadProgress(),
-    // AI Maker (strictly in-memory unless user opts into sessionStorage tab persistence)
+    // Remember last tap coordinates for origin-aware container morph & modal pop
+    lastTapOrigin: null,
+    // Remember previous elastic pill rects across renders
+    pillRects: new WeakMap(),
     aiFiles: [],
     aiApiKey: '',
     aiRememberTab: false,
@@ -1871,7 +1874,16 @@
     }
     if (route.view === 'ai-maker') {
       await loadCatalog();
-      renderAiMakerView(route.params);
+      const mountAi = () => {
+        renderAiMakerView(route.params);
+        applyOriginMorph(appEl);
+        window.scrollTo({ top: 0, behavior: 'auto' });
+      };
+      if (typeof document.startViewTransition === 'function' && !prefersReducedMotion() && state.lastTapOrigin) {
+        document.startViewTransition(mountAi);
+      } else {
+        mountAi();
+      }
       return;
     }
     if (route.view === 'answers' || route.view === 'paper') {
@@ -2041,6 +2053,8 @@
 
     bindHomeEvents(courses, subjects);
     observeRevealCards(document.getElementById('subjectResultsArea'));
+    syncElasticPill(document.querySelector('.course-grid'), document.querySelector('.course-grid .pill-btn.active'), { animate: false });
+    syncElasticPill(document.getElementById('semesterChipsRow'), document.querySelector('#semesterChipsRow .chip-btn.active'), { animate: false });
 
     if (savedScroll && savedScroll.y > 0) {
       window.requestAnimationFrame(() => {
@@ -2334,36 +2348,67 @@
           window.clearTimeout(state.searchDebounceTimer);
           state.searchDebounceTimer = null;
         }
+        triggerHaptic(8);
         const courseId = btn.getAttribute('data-course-btn');
+        if (courseId === state.selectedCourse && !state.searchQuery) {
+          syncElasticPill(btn.closest('.course-grid'), btn, { animate: true });
+          btn.scrollIntoView({ behavior: prefersReducedMotion() ? 'auto' : 'smooth', inline: 'center', block: 'nearest' });
+          return;
+        }
         state.selectedCourse = courseId;
         state.searchQuery = '';
+        if (searchInput) searchInput.value = '';
         const meta = courses.find((c) => c.id === courseId);
         const sems = meta && Array.isArray(meta.semesters) ? meta.semesters : [];
         if (courseId === 'BALLB' && sems.includes(9)) state.selectedSemester = 9;
         else if (meta && meta.defaultSem && sems.includes(meta.defaultSem)) state.selectedSemester = meta.defaultSem;
         else if (sems.length) state.selectedSemester = sems[0];
         else state.selectedSemester = 1;
-        renderHomeView({ skipScrollRestore: true });
-      });
-    });
 
-    document.querySelectorAll('[data-sem-btn]').forEach((btn) => {
-      btn.addEventListener('click', () => {
-        if (state.searchDebounceTimer) {
-          window.clearTimeout(state.searchDebounceTimer);
-          state.searchDebounceTimer = null;
-        }
-        state.selectedSemester = Number(btn.getAttribute('data-sem-btn'));
-        state.searchQuery = '';
-        if (searchInput) searchInput.value = '';
-        document.querySelectorAll('[data-sem-btn]').forEach((b) => {
-          const active = Number(b.getAttribute('data-sem-btn')) === Number(state.selectedSemester);
+        // Keep course-grid DOM intact so the elastic pill visibly stretches & glides!
+        const courseGrid = btn.closest('.course-grid');
+        document.querySelectorAll('[data-course-btn]').forEach((b) => {
+          const active = b.getAttribute('data-course-btn') === courseId;
           b.classList.toggle('active', active);
           b.setAttribute('aria-pressed', active ? 'true' : 'false');
         });
+        syncElasticPill(courseGrid, btn, { animate: true });
+        if (courseGrid && courseGrid.scrollWidth > courseGrid.clientWidth) {
+          btn.scrollIntoView({ behavior: prefersReducedMotion() ? 'auto' : 'smooth', inline: 'center', block: 'nearest' });
+        }
+
+        const fullNameEl = document.getElementById('courseFullName');
+        if (fullNameEl && meta) fullNameEl.textContent = meta.name || meta.fullName || '';
+
+        const semRow = document.getElementById('semesterChipsRow');
+        if (semRow) {
+          const prevSemLabel = semRow.parentElement ? semRow.parentElement.querySelector('.filter-label span:last-child') : null;
+          if (prevSemLabel) prevSemLabel.textContent = sems.map((s) => `Sem ${s}`).join(' · ');
+          semRow.innerHTML = sems
+            .map((sem) => {
+              const count = subjects.filter((s) => s.course === courseId && Number(s.semester) === Number(sem)).length;
+              return `
+                <button
+                  type="button"
+                  class="chip-btn ${Number(state.selectedSemester) === Number(sem) ? 'active' : ''}"
+                  data-sem-btn="${escapeHtml(sem)}"
+                  aria-pressed="${Number(state.selectedSemester) === Number(sem) ? 'true' : 'false'}"
+                >Sem ${escapeHtml(sem)} (${count})</button>`;
+            })
+            .join('');
+          bindSemesterChipEvents(semRow, courses, subjects, searchInput);
+          const activeSemBtn = semRow.querySelector('.chip-btn.active');
+          syncElasticPill(semRow, activeSemBtn, { animate: false });
+          if (activeSemBtn) {
+            activeSemBtn.scrollIntoView({ behavior: prefersReducedMotion() ? 'auto' : 'smooth', inline: 'center', block: 'nearest' });
+          }
+        }
         updateFilteredHomeResults(courses, subjects);
       });
     });
+
+    const semRowEl = document.getElementById('semesterChipsRow');
+    if (semRowEl) bindSemesterChipEvents(semRowEl, courses, subjects, searchInput);
 
     document.querySelectorAll('[data-placeholder-link]').forEach((link) => {
       const kind = link.getAttribute('data-placeholder-link');
@@ -2376,40 +2421,74 @@
     bindEmptyStateButtons(courses, subjects);
   }
 
+  function bindSemesterChipEvents(semRow, courses, subjects, searchInput) {
+    semRow.querySelectorAll('[data-sem-btn]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        if (state.searchDebounceTimer) {
+          window.clearTimeout(state.searchDebounceTimer);
+          state.searchDebounceTimer = null;
+        }
+        triggerHaptic(8);
+        state.selectedSemester = Number(btn.getAttribute('data-sem-btn'));
+        state.searchQuery = '';
+        if (searchInput) searchInput.value = '';
+        semRow.querySelectorAll('[data-sem-btn]').forEach((b) => {
+          const active = Number(b.getAttribute('data-sem-btn')) === Number(state.selectedSemester);
+          b.classList.toggle('active', active);
+          b.setAttribute('aria-pressed', active ? 'true' : 'false');
+        });
+        syncElasticPill(semRow, btn, { animate: true });
+        btn.scrollIntoView({ behavior: prefersReducedMotion() ? 'auto' : 'smooth', inline: 'center', block: 'nearest' });
+        updateFilteredHomeResults(courses, subjects);
+      });
+    });
+  }
+
   /* ------------------------------------------------------------------------
-     Subject Route Loader (View B & View C)
+     Subject Route Loader (View B & View C) — 60ms shimmer delay + morph reveal
      ------------------------------------------------------------------------ */
   async function renderSubjectRoute(code, viewType) {
-    appEl.innerHTML = `
-      <div class="container" style="padding:24px 0 48px;" role="status" aria-live="polite" aria-label="Loading ${escapeHtml(code)}">
-        <div class="skeleton-card" style="margin-bottom:16px;">
-          <div class="skeleton-line short"></div>
-          <div class="skeleton-line title"></div>
-          <div class="skeleton-line" style="width:60%;"></div>
+    let shimmerShown = false;
+    const shimmerTimer = window.setTimeout(() => {
+      shimmerShown = true;
+      appEl.innerHTML = `
+        <div class="container shimmer-wrap" style="padding:24px 0 48px;" role="status" aria-live="polite" aria-label="Loading ${escapeHtml(code)}">
+          <div class="skeleton-card" style="margin-bottom:16px;">
+            <div class="skeleton-line short"></div>
+            <div class="skeleton-line title"></div>
+            <div class="skeleton-line" style="width:60%;"></div>
+          </div>
+          <div class="skeleton-card" style="margin-bottom:14px;">
+            <div class="skeleton-line short"></div>
+            <div class="skeleton-line title"></div>
+            <div class="skeleton-line block"></div>
+          </div>
+          <div class="skeleton-card">
+            <div class="skeleton-line short"></div>
+            <div class="skeleton-line title"></div>
+            <div class="skeleton-line block"></div>
+          </div>
         </div>
-        <div class="skeleton-card" style="margin-bottom:14px;">
-          <div class="skeleton-line short"></div>
-          <div class="skeleton-line title"></div>
-          <div class="skeleton-line block"></div>
-        </div>
-        <div class="skeleton-card">
-          <div class="skeleton-line short"></div>
-          <div class="skeleton-line title"></div>
-          <div class="skeleton-line block"></div>
-        </div>
-      </div>
-    `;
+      `;
+    }, 60);
 
     try {
       const subject = await loadSubject(code);
+      window.clearTimeout(shimmerTimer);
       state.currentSubject = subject;
-      if (viewType === 'paper') {
-        renderRepeatingPaperView(subject);
+      const mount = () => {
+        if (viewType === 'paper') renderRepeatingPaperView(subject);
+        else renderSolvedAnswersView(subject);
+        applyOriginMorph(appEl);
+        window.scrollTo({ top: 0, behavior: 'auto' });
+      };
+      if (!shimmerShown && typeof document.startViewTransition === 'function' && !prefersReducedMotion() && state.lastTapOrigin) {
+        document.startViewTransition(mount);
       } else {
-        renderSolvedAnswersView(subject);
+        mount();
       }
-      window.scrollTo({ top: 0, behavior: 'auto' });
     } catch (err) {
+      window.clearTimeout(shimmerTimer);
       appEl.innerHTML = `
         <div class="container" style="padding-top:32px;">
           <div class="empty-state">
@@ -3819,6 +3898,7 @@ STRICT INSTRUCTIONS:
       lastTrigger = triggerEl || null;
       titleEl.textContent = doc.title;
       bodyEl.innerHTML = doc.html;
+      setModalOrigin(modal, triggerEl);
       modal.hidden = false;
       document.body.style.overflow = 'hidden';
       closeBtn.focus();
@@ -4199,13 +4279,14 @@ STRICT INSTRUCTIONS:
   let cmdSelectedIndex = 0;
   let cmdItemsList = [];
 
-  async function openCommandPalette() {
+  async function openCommandPalette(triggerEl = null) {
     ensureGlobalOverlays();
     const modal = document.getElementById('cmdModal');
     const input = document.getElementById('cmdSearchInput');
     if (!modal || !input) return;
     closeAllPopovers();
     closeShortcutsModal();
+    setModalOrigin(modal, triggerEl || document.getElementById('navCmdBtn'));
     modal.hidden = false;
     document.body.style.overflow = 'hidden';
     input.value = '';
@@ -4311,12 +4392,13 @@ STRICT INSTRUCTIONS:
     document.body.style.overflow = '';
   }
 
-  function openShortcutsModal() {
+  function openShortcutsModal(triggerEl = null) {
     ensureGlobalOverlays();
     const modal = document.getElementById('shortcutsModal');
     if (!modal) return;
     closeAllPopovers();
     closeCommandPalette();
+    setModalOrigin(modal, triggerEl || document.getElementById('navShortcutsBtn'));
     modal.hidden = false;
     document.body.style.overflow = 'hidden';
     const closeBtn = document.getElementById('shortcutsClose');
@@ -4332,7 +4414,11 @@ STRICT INSTRUCTIONS:
 
   function initGlobalShortcuts() {
     ensureGlobalOverlays();
-    window.addEventListener('resize', syncAllTabGlides);
+    window.addEventListener('resize', () => {
+      syncAllTabGlides();
+      syncElasticPill(document.querySelector('.course-grid'), document.querySelector('.course-grid .pill-btn.active'), { animate: false });
+      syncElasticPill(document.getElementById('semesterChipsRow'), document.querySelector('#semesterChipsRow .chip-btn.active'), { animate: false });
+    });
     document.addEventListener('keydown', (e) => {
       const target = e.target;
       const inField =
@@ -4351,7 +4437,9 @@ STRICT INSTRUCTIONS:
 
       if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') {
         e.preventDefault();
-        openCommandPalette();
+        const cmdBtn = document.getElementById('navCmdBtn');
+        pulseControl(cmdBtn);
+        openCommandPalette(cmdBtn);
         return;
       }
 
@@ -4364,16 +4452,23 @@ STRICT INSTRUCTIONS:
 
       if (e.key === '/') {
         e.preventDefault();
-        openCommandPalette();
+        const cmdBtn = document.getElementById('navCmdBtn');
+        pulseControl(cmdBtn);
+        openCommandPalette(cmdBtn);
         return;
       }
       if (e.key === '?') {
         e.preventDefault();
-        openShortcutsModal();
+        const helpBtn = document.getElementById('navShortcutsBtn');
+        pulseControl(helpBtn);
+        openShortcutsModal(helpBtn);
         return;
       }
       if (e.code === 'Space' && (state.speech.activeQId || document.querySelector('[data-question-card]'))) {
         e.preventDefault();
+        const mpPlay = document.getElementById('mpPlayPause');
+        const targetPlay = (state.speech.activeQId && mpPlay) ? mpPlay : document.querySelector('[data-audio-action="play"]');
+        pulseControl(targetPlay);
         togglePlayPauseActive();
         return;
       }
@@ -4448,28 +4543,182 @@ STRICT INSTRUCTIONS:
     }
   }
 
+  function triggerHaptic(ms = 8) {
+    try {
+      if (typeof navigator !== 'undefined' && typeof navigator.vibrate === 'function') {
+        navigator.vibrate(ms);
+      }
+    } catch (e) {}
+  }
+
+  function pulseControl(el) {
+    if (!el || prefersReducedMotion()) return;
+    el.classList.remove('kbd-pulse');
+    void el.offsetWidth;
+    el.classList.add('kbd-pulse');
+    window.setTimeout(() => el.classList.remove('kbd-pulse'), 460);
+  }
+
+  function setModalOrigin(modalEl, triggerEl) {
+    if (!modalEl) return;
+    const card = modalEl.querySelector('.legal-modal-card');
+    if (!card) return;
+    let cx = window.innerWidth * 0.5;
+    let cy = window.innerHeight * 0.25;
+    if (triggerEl && typeof triggerEl.getBoundingClientRect === 'function') {
+      const r = triggerEl.getBoundingClientRect();
+      if (r.width || r.height) {
+        cx = r.left + r.width * 0.5;
+        cy = r.top + r.height * 0.5;
+      }
+    } else if (state.lastTapOrigin) {
+      cx = state.lastTapOrigin.x;
+      cy = state.lastTapOrigin.y;
+    }
+    const ox = Math.max(0, Math.min(100, (cx / Math.max(1, window.innerWidth)) * 100));
+    const oy = Math.max(0, Math.min(100, (cy / Math.max(1, window.innerHeight)) * 100));
+    card.style.setProperty('--modal-ox', `${ox.toFixed(1)}%`);
+    card.style.setProperty('--modal-oy', `${oy.toFixed(1)}%`);
+    card.classList.remove('modal-morph-in');
+    void card.offsetWidth;
+    card.classList.add('modal-morph-in');
+  }
+
+  function applyOriginMorph(targetEl) {
+    if (!targetEl || prefersReducedMotion()) return;
+    const o = state.lastTapOrigin;
+    const ox = o ? Math.max(0, Math.min(100, (o.x / Math.max(1, window.innerWidth)) * 100)) : 50;
+    const oy = o ? Math.max(0, Math.min(100, (o.y / Math.max(1, window.innerHeight)) * 100)) : 12;
+    targetEl.style.setProperty('--morph-x', `${ox.toFixed(1)}%`);
+    targetEl.style.setProperty('--morph-y', `${oy.toFixed(1)}%`);
+    targetEl.classList.remove('origin-morph-in');
+    void targetEl.offsetWidth;
+    targetEl.classList.add('origin-morph-in');
+    state.lastTapOrigin = null;
+  }
+
+  function syncElasticPill(group, activeBtn, opts = {}) {
+    if (!group || !activeBtn) return;
+    const animate = Boolean(opts.animate) && !prefersReducedMotion();
+    let pill = group.querySelector('.elastic-glide-pill');
+    if (!pill) {
+      pill = document.createElement('span');
+      pill.className = 'elastic-glide-pill';
+      pill.setAttribute('aria-hidden', 'true');
+      group.insertBefore(pill, group.firstChild);
+      group.classList.add('has-elastic-pill');
+    }
+
+    const prev = state.pillRects.get(group) || null;
+    const next = {
+      left: activeBtn.offsetLeft,
+      top: activeBtn.offsetTop,
+      width: activeBtn.offsetWidth,
+      height: activeBtn.offsetHeight
+    };
+    if (!next.width || !next.height) return;
+
+    pill.style.width = `${next.width}px`;
+    pill.style.height = `${next.height}px`;
+
+    // Cancel any in-flight elastic Web Animation safely
+    if (typeof pill.getAnimations === 'function') {
+      pill.getAnimations().forEach((a) => a.cancel());
+    }
+
+    const canElastic = animate && prev && (prev.left !== next.left || prev.top !== next.top || prev.width !== next.width) && typeof pill.animate === 'function';
+    if (canElastic) {
+      const sameRow = Math.abs(prev.top - next.top) < 6;
+      const startScaleX = Math.max(0.25, prev.width / next.width);
+      if (sameRow) {
+        // Leading edge snaps faster than trailing edge => YouTube-style liquid stretch!
+        const minL = Math.min(prev.left, next.left);
+        const maxR = Math.max(prev.left + prev.width, next.left + next.width);
+        const rawSpan = maxR - minL;
+        const maxStretch = next.width * 2.15;
+        const stretchW = Math.min(rawSpan, maxStretch);
+        const movingRight = next.left >= prev.left;
+        const midLeft = movingRight ? Math.max(minL, next.left + next.width - stretchW) : minL;
+        const midScaleX = stretchW / next.width;
+        pill.animate(
+          [
+            { transform: `translate3d(${prev.left}px, ${prev.top}px, 0) scaleX(${startScaleX.toFixed(3)})`, opacity: 0.94 },
+            { transform: `translate3d(${midLeft}px, ${next.top}px, 0) scaleX(${midScaleX.toFixed(3)})`, opacity: 1, offset: 0.42 },
+            { transform: `translate3d(${next.left}px, ${next.top}px, 0) scaleX(1)`, opacity: 1 }
+          ],
+          { duration: 360, easing: 'cubic-bezier(0.34, 1.56, 0.64, 1)', fill: 'forwards' }
+        );
+      } else {
+        pill.animate(
+          [
+            { transform: `translate3d(${prev.left}px, ${prev.top}px, 0) scale(0.92)`, opacity: 0.55 },
+            { transform: `translate3d(${next.left}px, ${next.top}px, 0) scale(1)`, opacity: 1 }
+          ],
+          { duration: 300, easing: 'cubic-bezier(0.34, 1.56, 0.64, 1)', fill: 'forwards' }
+        );
+      }
+    }
+    pill.style.transform = `translate3d(${next.left}px, ${next.top}px, 0) scaleX(1)`;
+    state.pillRects.set(group, next);
+  }
+
   function initVisualDelight() {
     applyFontScale(state.readerFontScale);
 
-    // Reading progress hairline bar (rAF-throttled, GPU scaleX)
-    const bar = document.getElementById('readingProgressBar');
-    if (bar) {
-      let ticking = false;
-      const updateBar = () => {
-        ticking = false;
-        const max = document.documentElement.scrollHeight - window.innerHeight;
-        const ratio = max > 0 ? Math.max(0, Math.min(1, window.scrollY / max)) : 0;
-        bar.style.transform = `scaleX(${ratio.toFixed(4)})`;
+    // Track last tap origin for container-transform / origin-aware reveals
+    document.addEventListener('click', (e) => {
+      const target = e.target.closest ? e.target.closest('.subject-card, #navAiBtn, #navCmdBtn, #navShortcutsBtn, [data-legal-modal], .card-actions a, .brand') : null;
+      if (!target) return;
+      const r = target.getBoundingClientRect();
+      state.lastTapOrigin = {
+        x: e.clientX || (r.left + r.width * 0.5),
+        y: e.clientY || (r.top + r.height * 0.5)
       };
-      window.addEventListener('scroll', () => {
-        if (!ticking) {
-          ticking = true;
-          window.requestAnimationFrame(updateBar);
+      if (target.matches('#navAiBtn, #navCmdBtn, #navShortcutsBtn, .card-actions a')) {
+        triggerHaptic(8);
+      }
+    }, true);
+
+    // Haptic feedback on theme toggle & Padh Liya checkboxes
+    document.addEventListener('change', (e) => {
+      if (e.target && e.target.matches && e.target.matches('[data-done-checkbox]')) {
+        triggerHaptic(10);
+      }
+    });
+    const themeBtn = document.getElementById('themeToggleBtn');
+    if (themeBtn) themeBtn.addEventListener('click', () => triggerHaptic(8));
+
+    // Reading progress hairline bar + compact frosted scroll header (> 48px, hysteresis-guarded)
+    const bar = document.getElementById('readingProgressBar');
+    const navbar = document.querySelector('.navbar');
+    let ticking = false;
+    let headerScrolled = false;
+    const updateOnScroll = () => {
+      ticking = false;
+      const y = window.scrollY || 0;
+      if (bar) {
+        const max = document.documentElement.scrollHeight - window.innerHeight;
+        const ratio = max > 0 ? Math.max(0, Math.min(1, y / max)) : 0;
+        bar.style.transform = `scaleX(${ratio.toFixed(4)})`;
+      }
+      if (navbar) {
+        if (!headerScrolled && y > 48) {
+          headerScrolled = true;
+          navbar.classList.add('is-scrolled');
+        } else if (headerScrolled && y < 24) {
+          headerScrolled = false;
+          navbar.classList.remove('is-scrolled');
         }
-      }, { passive: true });
-      window.addEventListener('resize', updateBar, { passive: true });
-      updateBar();
-    }
+      }
+    };
+    window.addEventListener('scroll', () => {
+      if (!ticking) {
+        ticking = true;
+        window.requestAnimationFrame(updateOnScroll);
+      }
+    }, { passive: true });
+    window.addEventListener('resize', updateOnScroll, { passive: true });
+    updateOnScroll();
 
     // Desktop hover spotlight radial cursor-follow on subject cards
     if (window.matchMedia && window.matchMedia('(hover: hover) and (pointer: fine)').matches) {

@@ -4336,6 +4336,192 @@ body.zen-mode .navbar:hover {
   box-shadow: 0 1px 0 rgba(255, 255, 255, 0.05) inset, 0 10px 30px rgba(0, 0, 0, 0.36);
 }
 
+/* ==========================================================================
+   Part D (v34 Native-App Motion & Feel Layer)
+   Elastic / Liquid Stretch Pills · Origin-Aware Reveals · Compact Scroll Header
+   Specular Hover Sheen · Shimmer Delay · Shortcut Key Pulse · 60fps GPU-only
+   ========================================================================== */
+
+/* 1. YouTube-Style Elastic / Liquid Stretch Course & Semester Chip Bars */
+.course-grid,
+.semester-scroll {
+  position: relative;
+  -webkit-overflow-scrolling: touch;
+}
+.semester-scroll {
+  scrollbar-width: none;
+}
+.semester-scroll::-webkit-scrollbar {
+  display: none;
+}
+.elastic-glide-pill {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 0;
+  pointer-events: none;
+  border-radius: var(--radius-pill);
+  transform-origin: left center;
+  will-change: transform;
+  background: linear-gradient(135deg, rgba(30, 41, 82, 0.96) 0%, rgba(67, 56, 202, 0.94) 100%);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  box-shadow:
+    0 6px 18px rgba(49, 46, 129, 0.28),
+    inset 0 1px 0 rgba(255, 255, 255, 0.28);
+  backdrop-filter: blur(12px) saturate(160%);
+  -webkit-backdrop-filter: blur(12px) saturate(160%);
+}
+[data-theme="dark"] .elastic-glide-pill {
+  background: linear-gradient(135deg, rgba(79, 70, 229, 0.92) 0%, rgba(124, 58, 237, 0.88) 100%);
+  border-color: rgba(199, 210, 254, 0.34);
+  box-shadow:
+    0 6px 22px rgba(99, 102, 241, 0.38),
+    inset 0 1px 0 rgba(255, 255, 255, 0.24);
+}
+.course-grid.has-elastic-pill .pill-btn,
+.semester-scroll.has-elastic-pill .chip-btn {
+  position: relative;
+  z-index: 1;
+}
+.course-grid.has-elastic-pill .pill-btn.active,
+.semester-scroll.has-elastic-pill .chip-btn.active {
+  background: transparent !important;
+  border-color: transparent !important;
+  box-shadow: none !important;
+  color: #ffffff !important;
+}
+
+/* 2. Compact Frosted Scroll Header (> 48px) */
+.navbar {
+  transition: height 0.22s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+}
+.navbar .navbar-inner {
+  transition: padding 0.22s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.navbar .brand-mark {
+  transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.navbar.is-scrolled {
+  height: 54px;
+  background: linear-gradient(135deg, rgba(20, 28, 62, 0.9) 0%, rgba(43, 40, 118, 0.88) 100%);
+  backdrop-filter: blur(22px) saturate(185%);
+  -webkit-backdrop-filter: blur(22px) saturate(185%);
+  border-bottom-color: rgba(255, 255, 255, 0.2);
+  box-shadow: 0 8px 30px rgba(15, 23, 42, 0.26), inset 0 1px 0 rgba(255, 255, 255, 0.16);
+}
+[data-theme="dark"] .navbar.is-scrolled {
+  background: linear-gradient(135deg, rgba(7, 11, 22, 0.88) 0%, rgba(19, 24, 52, 0.88) 100%);
+  border-bottom-color: rgba(148, 163, 184, 0.24);
+  box-shadow: 0 10px 34px rgba(0, 0, 0, 0.56), inset 0 1px 0 rgba(255, 255, 255, 0.1);
+}
+.navbar.is-scrolled .brand-mark {
+  transform: scale(0.9);
+}
+
+/* 3. Shimmer Skeleton Polish (delayed >60ms in JS) */
+.shimmer-wrap .skeleton-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 16px;
+}
+
+/* 4. Origin-Aware Container Transform / Modal Pop & Specular Sheen (Motion-Safe) */
+@media (prefers-reduced-motion: no-preference) {
+  .origin-morph-in {
+    transform-origin: var(--morph-x, 50%) var(--morph-y, 12%);
+    animation: originMorphIn 0.26s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  @keyframes originMorphIn {
+    from {
+      opacity: 0.42;
+      transform: scale(0.965) translateY(8px);
+    }
+    to {
+      opacity: 1;
+      transform: scale(1) translateY(0);
+    }
+  }
+
+  .legal-modal-card.modal-morph-in {
+    transform-origin: var(--modal-ox, 50%) var(--modal-oy, 25%);
+    animation: modalMorphIn 0.24s cubic-bezier(0.34, 1.42, 0.64, 1);
+  }
+  @keyframes modalMorphIn {
+    from {
+      opacity: 0;
+      transform: scale(0.88) translateY(8px);
+    }
+    to {
+      opacity: 1;
+      transform: scale(1) translateY(0);
+    }
+  }
+
+  /* Crisp scale(0.96) native-app tactile press feedback */
+  .btn:active,
+  .pill-btn:active,
+  .chip-btn:active,
+  .lang-btn:active,
+  .audio-btn:active,
+  .comfort-btn:active,
+  .mp-seek-btn:active,
+  .mp-play-btn:active,
+  .mp-chip-btn:active,
+  .btn-nav-ai:active,
+  .btn-nav-theme:active,
+  .btn-nav-icon:active,
+  .done-check:active {
+    transform: scale(0.96);
+  }
+  .subject-card:active {
+    transform: scale(0.985);
+  }
+
+  /* Specular diagonal / top-edge hover sheen on desktop cards */
+  @media (hover: hover) and (pointer: fine) {
+    .subject-card::after {
+      background:
+        linear-gradient(115deg, transparent 22%, rgba(255, 255, 255, 0.28) 50%, transparent 78%),
+        linear-gradient(90deg, var(--sem-accent), transparent 82%);
+      background-size: 260% 100%, 100% 100%;
+      background-position: 140% 0, 0 0;
+      transition: background-position 0.65s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.25s ease;
+    }
+    .subject-card:hover::after {
+      opacity: 0.95;
+      background-position: -60% 0, 0 0;
+    }
+  }
+
+  /* Shortcut Key Pulse (Space, Ctrl+K, ?, /) */
+  .kbd-pulse {
+    animation: kbdPulse 0.44s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  @keyframes kbdPulse {
+    0% {
+      box-shadow: 0 0 0 0 rgba(99, 102, 241, 0.65);
+      transform: scale(0.96);
+    }
+    45% {
+      box-shadow: 0 0 0 6px rgba(99, 102, 241, 0.22);
+      transform: scale(1.03);
+    }
+    100% {
+      box-shadow: 0 0 0 11px rgba(99, 102, 241, 0);
+      transform: scale(1);
+    }
+  }
+}
+
+@media print {
+  .elastic-glide-pill {
+    display: none !important;
+  }
+  .navbar.is-scrolled {
+    height: auto;
+  }
+}
+
 /* Respect User Motion Preferences */
 @media (prefers-reduced-motion: reduce) {
   html {
