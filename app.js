@@ -685,7 +685,25 @@
 
     if ('serviceWorker' in navigator && /^https?:$/i.test(window.location.protocol)) {
       window.addEventListener('load', () => {
-        navigator.serviceWorker.register('/sw.js', { updateViaCache: 'none' }).catch(() => {});
+        const hadController = Boolean(navigator.serviceWorker.controller);
+        let swReloading = false;
+        navigator.serviceWorker.addEventListener('controllerchange', () => {
+          if (!hadController || swReloading) return;
+          swReloading = true;
+          window.location.reload();
+        });
+        navigator.serviceWorker.register('/sw.js', { updateViaCache: 'none' }).then((reg) => {
+          reg.addEventListener('updatefound', () => {
+            const installing = reg.installing;
+            if (!installing) return;
+            installing.addEventListener('statechange', () => {
+              if (installing.state === 'installed' && navigator.serviceWorker.controller) {
+                // New SW activates immediately via skipWaiting() -> triggers controllerchange once
+              }
+            });
+          });
+          if (typeof reg.update === 'function') reg.update().catch(() => {});
+        }).catch(() => {});
       });
     }
   }
@@ -845,6 +863,7 @@
       state.speech.activeWordEl.classList.remove('is-active', 'is-tts-active');
       state.speech.activeWordEl = null;
     }
+    state.speech.readingQuestion = false;
     if (state.speech.activeLineIdxRendered >= 0 && state.speech.lines[state.speech.activeLineIdxRendered]) {
       state.speech.lines[state.speech.activeLineIdxRendered].els.forEach((el) => {
         el.classList.remove('is-line-active');
@@ -1683,7 +1702,100 @@
     }
 
     const targetIdx = typeof startWordIdx === 'number' ? startWordIdx : 0;
+    const rawQuestion = useHinglish
+      ? (question.question_hi || question.question_en || '')
+      : (question.question_en || question.question_hi || '');
+    const questionSpeech = normalizeSpeechText(rawQuestion);
+
+    // Speak the Question FIRST when starting from the beginning, pause ~500ms, then start Answer
+    if (targetIdx === 0 && questionSpeech) {
+      speakQuestionIntroThenAnswer(questionSpeech, useHinglish, myToken);
+      return;
+    }
+    state.speech.readingQuestion = false;
     speakFromWord(targetIdx);
+  }
+
+  function speakQuestionIntroThenAnswer(questionSpeech, useHinglish, myToken) {
+    const myRunId = ++state.speech.utteranceRunId;
+    clearFallbackTimer();
+    clearPendingSpeechTimers();
+    detachActiveUtterance();
+
+    state.speech.readingQuestion = true;
+    state.speech.loading = false;
+    state.speech.isPaused = false;
+    state.speech.paused = false;
+    state.speech.isPlaying = true;
+    state.speech.savedWordIndex = 0;
+    state.speech.savedCharIndex = 0;
+    state.speech.currentWordIdx = 0;
+    state.speech.currentLineIdx = 0;
+    updateAudioCardUI(state.speech.activeQId);
+    updateMiniPlayerUI();
+
+    const qUtterance = new SpeechSynthesisUtterance(questionSpeech);
+    state.speech.activeUtterance = qUtterance;
+    const voice = pickPreferredVoice(state.speech.mode);
+    qUtterance.lang = useHinglish ? 'hi-IN' : 'en-IN';
+    if (voice) {
+      qUtterance.voice = voice;
+      if (!useHinglish) qUtterance.lang = /en-in/i.test(voice.lang) ? 'en-IN' : (voice.lang || 'en-IN');
+    }
+    qUtterance.rate = state.speech.rate;
+    qUtterance.pitch = state.speech.pitch;
+
+    let startedAt = Date.now();
+    qUtterance.onstart = () => {
+      if (myRunId !== state.speech.utteranceRunId || !state.speech.isPlaying || state.speech.isPaused) return;
+      startedAt = Date.now();
+    };
+
+    const advanceToAnswer = (pauseMs) => {
+      if (myRunId !== state.speech.utteranceRunId || myToken !== state.speech.token) return;
+      if (!state.speech.isPlaying || state.speech.isPaused) return;
+      state.speech.readingQuestion = false;
+      state.speech.pendingSpeakTimer = window.setTimeout(() => {
+        state.speech.pendingSpeakTimer = null;
+        if (myRunId !== state.speech.utteranceRunId || myToken !== state.speech.token) return;
+        if (!state.speech.isPlaying || state.speech.isPaused) return;
+        // speakFromWord(0) launches answer utterance & resets buildChunkTimeline() on answer's onstart
+        speakFromWord(0);
+      }, pauseMs);
+    };
+
+    qUtterance.onend = () => {
+      qUtterance.onstart = null;
+      qUtterance.onend = null;
+      qUtterance.onerror = null;
+      if (state.speech.activeUtterance === qUtterance) state.speech.activeUtterance = null;
+      const elapsed = Date.now() - startedAt;
+      // Shorten pause cleanly if engine ended immediately (no audio output)
+      advanceToAnswer(elapsed < 180 ? 50 : 500);
+    };
+
+    qUtterance.onerror = (evt) => {
+      qUtterance.onstart = null;
+      qUtterance.onend = null;
+      qUtterance.onerror = null;
+      if (state.speech.activeUtterance === qUtterance) state.speech.activeUtterance = null;
+      if (myRunId !== state.speech.utteranceRunId || !state.speech.isPlaying || state.speech.isPaused) return;
+      const errType = evt && evt.error ? String(evt.error) : '';
+      if (errType && errType !== 'canceled' && errType !== 'interrupted') {
+        advanceToAnswer(150);
+      }
+    };
+
+    state.speech.pendingSpeakTimer = window.setTimeout(() => {
+      state.speech.pendingSpeakTimer = null;
+      if (myRunId !== state.speech.utteranceRunId || !state.speech.isPlaying || state.speech.isPaused) return;
+      try {
+        window.speechSynthesis.cancel();
+        window.speechSynthesis.speak(qUtterance);
+      } catch (e) {
+        if (myRunId === state.speech.utteranceRunId) advanceToAnswer(100);
+      }
+    }, 0);
   }
 
   function pauseQuestionAudio(questionId) {
@@ -1706,6 +1818,7 @@
     state.speech.paused = true;
     state.speech.isPlaying = false;
     state.speech.loading = false;
+    state.speech.readingQuestion = false;
     const myRunId = ++state.speech.utteranceRunId;
     state.speech.token += 1;
 
@@ -1774,6 +1887,7 @@
     state.speech.pausedWordIdx = clamped;
     state.speech.pausedLineIdx = state.speech.words[clamped].lineIdx;
     state.speech.pausedCharIdx = charStart;
+    state.speech.readingQuestion = false;
     if (autoPlay) {
       speakFromWord(clamped);
     } else {
@@ -4332,11 +4446,13 @@ STRICT INSTRUCTIONS:
       const sTag = state.speech.syncScale !== 1 ? ` (${state.speech.syncScale.toFixed(2)}x)` : '';
       syncBadge.textContent = state.speech.isPaused || state.speech.paused
         ? 'Paused'
-        : state.speech.syncMode === 'boundary'
-          ? 'Live word sync'
-          : state.speech.syncMode === 'timer'
-            ? `Sync${sTag || ' −/+'}`
-            : 'Tap any word to jump';
+        : state.speech.readingQuestion
+          ? 'Reading Question…'
+          : state.speech.syncMode === 'boundary'
+            ? 'Live word sync'
+            : state.speech.syncMode === 'timer'
+              ? `Sync${sTag || ' −/+'}`
+              : 'Tap any word to jump';
     }
     const syncValEl = document.getElementById('mpSyncVal');
     if (syncValEl) syncValEl.textContent = `${state.speech.syncScale.toFixed(2)}x`;

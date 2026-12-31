@@ -1,5 +1,5 @@
-/* CCSU Smart Service Worker — Offline-First App Shell & Visited Subject Cache */
-const CACHE_VERSION = 'ccsu-smart-v35';
+/* CCSU Smart Service Worker — Network-First App Shell & Offline Fallback */
+const CACHE_VERSION = 'ccsu-smart-v36';
 const SHELL_CACHE = `${CACHE_VERSION}-shell`;
 const DATA_CACHE = `${CACHE_VERSION}-data`;
 
@@ -20,7 +20,7 @@ self.addEventListener('install', (event) => {
     caches.open(SHELL_CACHE).then((cache) => {
       return Promise.allSettled(
         APP_SHELL_FILES.map((url) =>
-          cache.add(new Request(url, { cache: 'reload' })).catch(() => null)
+          cache.add(new Request(url, { cache: 'no-store' })).catch(() => null)
         )
       );
     }).then(() => self.skipWaiting())
@@ -45,15 +45,15 @@ self.addEventListener('fetch', (event) => {
 
   const url = new URL(request.url);
 
-  // Never intercept cross-origin API calls (e.g., Gemini API, WhatsApp, fonts fallback)
+  // Never intercept cross-origin API calls (e.g., Gemini API, WhatsApp, fonts)
   if (url.origin !== self.location.origin) return;
 
-  // Subject JSON & Catalog JSON: Network-first with offline cache fallback so updated papers appear immediately
+  // Subject JSON & Catalog JSON: Network-First (no-store) with offline cache fallback
   if (url.pathname.includes('/data/subjects/') || url.pathname.endsWith('/data/catalog.json')) {
     event.respondWith(
       caches.open(DATA_CACHE).then(async (cache) => {
         try {
-          const networkResp = await fetch(request);
+          const networkResp = await fetch(request, { cache: 'no-store' });
           if (networkResp && networkResp.ok) {
             cache.put(request, networkResp.clone());
           }
@@ -71,34 +71,40 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  // Navigation requests: network first with offline app shell fallback
-  if (request.mode === 'navigate') {
+  // HTML navigations & .html files: Network-First (no-store) with offline fallback
+  if (request.mode === 'navigate' || url.pathname.endsWith('.html')) {
     event.respondWith(
-      fetch(request)
+      fetch(request, { cache: 'no-store' })
         .then((response) => {
           if (response && response.ok) {
             const copy = response.clone();
-            caches.open(SHELL_CACHE).then((cache) => cache.put('/index.html', copy));
+            caches.open(SHELL_CACHE).then((cache) => {
+              cache.put(request, copy.clone());
+              cache.put('/index.html', copy);
+            });
           }
           return response;
         })
-        .catch(() => caches.match('/index.html'))
+        .catch(() => caches.match(request).then((c) => c || caches.match('/index.html')))
     );
     return;
   }
 
-  // Static app shell CSS/JS: network-first with cache fallback so updates apply immediately
+  // Core CSS/JS: Network-First (no-store) with offline cache fallback so deploys reflect immediately
   if (url.pathname.endsWith('/styles.css') || url.pathname.endsWith('/app.js')) {
     event.respondWith(
-      fetch(request)
+      fetch(request, { cache: 'no-store' })
         .then((response) => {
           if (response && response.ok) {
             const copy = response.clone();
-            caches.open(SHELL_CACHE).then((cache) => cache.put(request, copy));
+            caches.open(SHELL_CACHE).then((cache) => {
+              cache.put(request, copy.clone());
+              cache.put(url.pathname, copy);
+            });
           }
           return response;
         })
-        .catch(() => caches.match(request))
+        .catch(() => caches.match(request).then((c) => c || caches.match(url.pathname)))
     );
     return;
   }
